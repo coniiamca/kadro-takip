@@ -143,7 +143,18 @@ function dedupe(items) {
       if (k.id === item.id) return true;
       if (k.deadline && item.deadline && k.deadline !== item.deadline) return false;
       if (k.publishedAt && item.publishedAt && Math.abs(daysBetween(k.publishedAt, item.publishedAt)) > 4) return false;
-      return jaccard(k.tokens, tokens) >= 0.72;
+      const sim = jaccard(k.tokens, tokens);
+      // Farklı kaynaklar aynı ilana farklı başlık atar; son başvuru günü aynıysa daha gevşek eşik yeter
+      if (k.deadline && k.deadline === item.deadline && k.source && item.source && k.source !== item.source) {
+        if (sim >= 0.5) return true;
+        // Biri diğerinin uzun hâli olabilir ("Bakanlık – Genel Müdürlük – …"): kısa başlığın çoğu ortaksa aynı ilandır
+        const a = new Set(k.tokens);
+        const b = new Set(tokens);
+        let shared = 0;
+        for (const t of b) if (a.has(t)) shared++;
+        if (shared >= 3 && shared / Math.min(a.size, b.size) >= 0.6) return true;
+      }
+      return sim >= 0.72;
     });
     if (twin) {
       twin.mergedIds.push(item.id);
@@ -152,6 +163,8 @@ function dedupe(items) {
       if (!twin.applyUrl && item.applyUrl) twin.applyUrl = item.applyUrl;
       if (!twin.officialUrl && item.officialUrl) twin.officialUrl = item.officialUrl;
       if (!twin.institution && item.institution) twin.institution = item.institution;
+      // Kadro bazında (yapısal) değerlendirme varsa, metinden tahmin edilene tercih edilir
+      if (!twin.fixed && item.fixed) twin.fixed = item.fixed;
       if ((item.summary || '').length > (twin.summary || '').length) twin.summary = item.summary;
       if (item.body && item.body.length > (twin.body || '').length) twin.body = item.body;
     } else {

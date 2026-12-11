@@ -62,3 +62,17 @@ npm run site
 - Eşleştirme kural tabanlıdır; ilan metnini okuyup karar vermenize yardım eder, resmî ilanın yerini tutmaz. Başvurmadan önce şartları her zaman resmî ilandan doğrulayın.
 - Kaynak sitelerin yapısı değişirse ilgili kaynak "hata" durumuna düşer; `collector/sources/` altındaki ayrıştırıcının güncellenmesi gerekir.
 - Uygulama başvuruyu sizin yerinize yapmaz; resmî başvuru sayfasına (Kariyer Kapısı, e-Devlet, İŞKUR, ÖSYM) yönlendirir.
+
+## Kaynaklar (güncel)
+
+| Kaynak | Ne getirir |
+|---|---|
+| `pinned` | `collector/pinned.json` içindeki elle eklenen kayıtlar |
+| `memurlar` | ilan.memurlar.net arşivi: resmî ilan metinlerinin tamamı |
+| `ilangov` | ilan.gov.tr (Basın İlan Kurumu): Resmî Gazete personel alımı ilanları, tam metin |
+| `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
+| `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları |
+| `isinolsa`, `kpsshaber` | Haber beslemeleri (yalnızca gerçek ilan haberleri) |
+
+Kariyer Kapısı ilanlarında değerlendirme kadro bazında yapılır: büro kadrosu lise düzeyinde değilse ya da
+lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.

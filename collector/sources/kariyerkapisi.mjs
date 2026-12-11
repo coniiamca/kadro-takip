@@ -1,0 +1,160 @@
+// Kariyer Kapısı (Cumhurbaşkanlığı İnsan Kaynakları Ofisi) — e-Devlet üzerinden başvurulan kamu ilanları.
+// Önce JSON servisi denenir (son başvuru tarihi ve kadro koşulları gelir). Servis yurt dışından
+// zaman aşımına uğrayabildiği için yedek olarak RSS okunur (yalnızca başlık ve bağlantı).
+import { readFeed } from './rss.mjs';
+
+export const id = 'kariyerkapisi';
+export const name = 'Kariyer Kapısı (e-Devlet)';
+export const homepage = 'https://kariyerkapisi.gov.tr/isealim';
+
+const API = 'https://api.kariyerkapisi.gov.tr/api';
+const RSS = 'https://kariyerkapisi.gov.tr/RSS';
+const MAX_DETAILS = 50;
+const ANTALYA_RE = /antalya|alanya|manavgat|serik|kumluca|korkuteli|gazipasa|finike|elmali|akdeniz universitesi/;
+const OFFICE_RE = /buro|katip|sekreter|memur|veri hazirlama|veri giris|bilgisayar isletmeni|hasta kayit|mubasir|santral|vhki|idari destek/;
+const SKIP_RE =/ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik|ogrenci al|stajyer|staj /;
+
+function post(ctx, path, body, opts = {}) {
+  return ctx.fetchJson(API + path, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+    timeoutMs: 12000,
+    retries: 1,
+    ...opts,
+  });
+}
+
+/** "TARIM VE ORMAN BAKANLIĞI" → "Tarım ve Orman Bakanlığı" */
+function tidyName(s) {
+  const lower = String(s || '').trim().toLocaleLowerCase('tr');
+  return lower
+    .replace(/(^|[\s(\-])(\p{L})/gu, (_, pre, ch) => pre + ch.toLocaleUpperCase('tr'))
+    .replace(/ (Ve|İle) /g, (m) => m.toLocaleLowerCase('tr'));
+}
+
+/** İlan metinlerindeki [justify], [size=14pt] gibi biçim etiketlerini atar. */
+function plain(ctx, text) {
+  return ctx.cleanText(String(text || '').replace(/\[\/?[a-z*][^\]\n]{0,40}\]/gi, ' '));
+}
+
+const day = (stamp) => (/^\d{4}-\d{2}-\d{2}/.test(stamp || '') ? stamp.slice(0, 10) : null);
+
+async function fromRss(ctx) {
+  const feed = await readFeed(ctx, RSS);
+  return feed
+    .filter((it) => it.title && it.url && !SKIP_RE.test(ctx.fold(`${it.title} ${(it.categories || []).join(' ')}`)))
+    .map((it) => ({
+      idKey: `kk:${/[?&]i=([\w-]+)/.exec(it.url)?.[1] || it.url}`,
+      title: tidyName(ctx.cleanText(it.title)),
+      url: it.url,
+      officialUrl: it.url,
+      applyUrl: it.url,
+      publishedAt: it.publishedAt || null,
+      deadline: null,
+      summary: (it.categories || []).join(', '),
+    }));
+}
+
+export async function fetchListings(ctx) {
+  let list;
+  try {
+    list = await post(ctx, '/ilan/SearchIlanPublic', { krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' });
+    if (!Array.isArray(list)) throw new Error('Beklenmeyen yanıt');
+  } catch {
+    return fromRss(ctx);
+  }
+
+  const items = [];
+  for (const row of list) {
+    if (!row?.guid || !row.ilanBaslik) continue;
+    if (row.sonDurumu && !/aktif/i.test(row.sonDurumu)) continue;
+    if (SKIP_RE.test(ctx.fold(`${row.ilanBaslik} ${row.ilanTuru || ''}`))) continue;
+    const url = `https://kariyerkapisi.gov.tr/IlanDetay?i=${row.guid}`;
+    const unit = row.birimAdi && row.birimAdi !== row.kurumAdi ? ` – ${tidyName(row.birimAdi)}` : '';
+    items.push({
+      guid: row.guid,
+      idKey: `kk:${row.guid}`,
+      title: tidyName(ctx.cleanText(row.ilanBaslik)),
+      institution: tidyName(row.kurumAdi) + unit,
+      url,
+      officialUrl: url,
+      applyUrl: /^https?:\/\//.test(row.basvuruLinki || '') ? row.basvuruLinki : url,
+      // Onay tarihi ilan düzeltilince yenilenir; başvuru başlangıcı daha eskiyse yayın günü odur
+      publishedAt: [day(row.onayDate), day(row.basTarih)].filter(Boolean).sort()[0] || null,
+      deadline: day(row.bitTarih),
+      summary: [row.ilanTuru, day(row.basTarih) && `Başvuru başlangıcı: ${day(row.basTarih).split('-').reverse().join('.')}`].filter(Boolean).join(' · '),
+    });
+  }
+
+  // Ayrıntı: ilan metni + alt ilanlar (unvan ve aranan nitelikler)
+  await ctx.mapLimit(items.slice(0, MAX_DETAILS), 4, async (it) => {
+    const [preview, subs] = await Promise.all([
+      post(ctx, '/ilan/GetIlanPreviewPublic', { ilanGuid: it.guid }, { retries: 0 }).catch(() => null),
+      post(ctx, '/altilan/GetAltIlanInfoByIlanIdPublic', { ilanGuid: it.guid }, { retries: 0 }).catch(() => null),
+    ]);
+    const parts = [];
+    if (preview?.ilanMetni) parts.push(plain(ctx, preview.ilanMetni));
+    if (/^https?:\/\//.test(preview?.eDevletServisURL || '')) it.applyUrl = preview.eDevletServisURL;
+
+    // Kadro bazında değerlendirme: hangi unvan lise düzeyinde ve Antalya'da kontenjanı var mı?
+    const homeLocal = ANTALYA_RE.test(ctx.fold(`${it.title} ${it.institution}`));
+    const all = (Array.isArray(subs) ? subs : []).map((sub) => {
+      const title = plain(ctx, sub.ilanBaslik);
+      const text = plain(ctx, sub.ilanMetni);
+      const f = ctx.fold(`${title} ${text}`);
+      const lise = /ortaogretim|(?<![a-z])lise(?![a-z])/.test(f);
+      const higher = /lisans|yuksekogretim|yuksekokul|fakulte/.test(f);
+      const quotas = Array.isArray(sub.kontenjanList) ? sub.kontenjanList : [];
+      const count = (list) => list.reduce((n, q) => n + (Number(q?.kontenjan) || 0), 0);
+      const local = homeLocal ? count(quotas) : count(quotas.filter((q) => ANTALYA_RE.test(ctx.fold(q?.il || ''))));
+      return { title: tidyName(title), text, open: lise || !higher, office: OFFICE_RE.test(ctx.fold(title)), hasQuota: quotas.length > 0, local };
+    });
+    const open = all.filter((s) => s.open);
+    for (const s of open.length ? open : all) {
+      parts.push(`${s.title}: ${s.text}${s.open && s.local ? ` Antalya kontenjanı: ${s.local}.` : ''}`);
+    }
+    if (parts.length) it.body = parts.join('\n').slice(0, 30000);
+    if (!all.length) return;
+
+    const names = (list) => [...new Set(list.map((s) => s.title))].slice(0, 5).join(', ');
+    const office = open.filter((s) => s.office);
+    const quotaKnown = open.length > 0 && open.every((s) => s.hasQuota);
+    const localOpen = open.filter((s) => s.local > 0);
+    const localOffice = office.filter((s) => s.local > 0);
+    const localLine = (list) => `Antalya kontenjanı var: ${[...new Set(list.map((s) => `${s.title} (${s.local})`))].slice(0, 5).join(', ')}`;
+    const base = { scope: 'ulusal', positions: [], tags: ['Kariyer Kapısı'] };
+    if (open.length) it.summary += ` · Lise mezunlarına açık görünen kadrolar: ${names(open)}`;
+
+    if (!open.length) {
+      it.fixed = { ...base, level: 'uygun_degil', score: 12, reasons: [], warnings: ['İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor'] };
+    } else if (quotaKnown && !localOpen.length) {
+      it.fixed = { ...base, level: 'uygun_degil', score: 18, reasons: [`Lise mezunlarına açık görünen kadro: ${names(open)}`], warnings: ['Bu kadroların Antalya kontenjanı yok'] };
+    } else if (!office.length) {
+      it.fixed = {
+        ...base,
+        scope: localOpen.length ? 'antalya' : 'ulusal',
+        cities: localOpen.length ? ['Antalya'] : [],
+        level: 'incele',
+        score: 48,
+        tags: ['Kariyer Kapısı', 'Lise'],
+        reasons: [`Lise mezunlarına açık görünen kadro: ${names(open)}`, localOpen.length ? localLine(localOpen) : null].filter(Boolean),
+        warnings: ['Büro/kâtiplik kadrosu yok ya da önlisans–lisans istiyor; lise düzeyinde yalnızca bu kadrolar açık'],
+      };
+    } else if (quotaKnown && !localOffice.length) {
+      it.fixed = {
+        ...base,
+        level: 'incele',
+        score: 50,
+        positions: [...new Set(office.map((s) => s.title))].slice(0, 4),
+        tags: ['Kariyer Kapısı', 'Lise'],
+        reasons: [`Lise düzeyinde büro kadrosu var: ${names(office)}`],
+        warnings: ['Bu büro kadrosunun Antalya kontenjanı görünmüyor; başka ilde çalışmayı düşünüyorsanız inceleyin'],
+      };
+    } else if (localOffice.length) {
+      it.summary += ` · ${localLine(localOffice)}`;
+    }
+  });
+
+  return items.map(({ guid, ...rest }) => rest);
+}

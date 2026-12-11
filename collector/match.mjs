@@ -24,7 +24,7 @@ const POSITIONS = [
 ];
 
 // Başlıkta geçtiğinde ilanın başka bir meslek grubuna yönelik olduğunu gösteren ifadeler
-const OTHER_ROLE_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel|profesor|docent|uzman yardimcisi|mufettis yardimcisi|denetmen yardimcisi|kontrolor yardimcisi|hakim|savci|avukat|muhendis|mimar|sehir plancisi|(?<![a-z])tabip|hekim|doktor|hemsire|(?<![a-z])ebe(?![a-z])|eczaci|ogretmen|subay|astsubay|uzman erbas|bekci|polis memuru|komiser|jandarma|sozlesmeli er(?![a-z])|komando|uzman cavus|erbas|bekci|imam|muezzin|kur'?an kursu|vaiz|pilot|kaptan|veteriner|psikolog|diyetisyen|fizyoterapist|bilisim personeli|ic denetci|itfaiye|irfaiye|zabita|restorator|kontrolor|alan uzmani|koruma ve guvenlik|infaz ve koruma|ozel guvenlik|guvenlik gorevlisi|sofor|tekniker|teknisyen|programci|cozumleyici|saglik personeli|uzman personel|gemi adami|orman muhafaza/;
+const OTHER_ROLE_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel|profesor|docent|uzman yardimci|mufettis yardimci|denetmen yardimci|denetci yardimci|kontrolor yardimci|yarisma sinavi|giris sinavi|yurt disina gonder|hakim|savci|avukat|muhendis|mimar|sehir plancisi|(?<![a-z])tabip|hekim|doktor|hemsire|(?<![a-z])ebe(?![a-z])|eczaci|ogretmen|subay|astsubay|uzman erbas|bekci|polis memuru|komiser|jandarma|sozlesmeli er(?![a-z])|komando|uzman cavus|erbas|bekci|imam|muezzin|kur'?an kursu|vaiz|pilot|kaptan|veteriner|psikolog|diyetisyen|fizyoterapist|bilisim personeli|ic denetci|itfaiye|irfaiye|zabita|restorator|kontrolor|alan uzmani|koruma ve guvenlik|infaz ve koruma|ozel guvenlik|guvenlik gorevlisi|sofor|tekniker|teknisyen|programci|cozumleyici|saglik personeli|uzman personel|gemi adami|orman muhafaza/;
 const ACADEMIC_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel/;
 
 const RE = {
@@ -153,6 +153,11 @@ export function evaluate(listing, profile, today) {
   const targets = filtered.filter((p) => p.target).map((p) => p.label);
   if (targets.length) reasons.push(`Hedef kadro: ${targets.slice(0, 3).join(', ')}`);
   else if (filtered.length) reasons.push(`${filtered[0].label} kadrosu var`);
+  // Destek personeli büro işi değildir; hedef kadro yoksa bunu açıkça söyle
+  if (!targetFound && filtered.some((p) => p.label === 'Destek Personeli')) {
+    const kinds = [/temizlik/.test(f) && 'temizlik', /hizmetli/.test(f) && 'hizmetli', /sofor/.test(f) && 'şoför'].filter(Boolean);
+    warnings.push(`Büro kadrosu görünmüyor; kadro destek personeli${kinds.length ? ` (${kinds.join(', ')})` : ''}`);
+  }
 
   if (RE.contract.test(f)) { score += 4; tags.push('4/B Sözleşmeli'); }
   if (RE.worker.test(f)) { score += 4; tags.push('Sürekli işçi'); }
@@ -269,14 +274,17 @@ export function evaluate(listing, profile, today) {
   // Tam metinde lise düzeyi hiç geçmiyorsa hedef kadro olsa bile başvurulamaz
   const fullText = f.length > 1500;
   const hardFail = scope === 'diger' || minFail || academic || otherRole || (eduNegative && (fullText || !targetFound)) || score < 25;
+  // Yalnızca destek personeli (temizlik, şoför, hizmetli) bulunan ilan "uygun" sayılmaz; en fazla "incele"
+  const supportOnly = !targetFound && filtered.some((p) => p.label === 'Destek Personeli');
   let level;
   if (hardFail) {
     level = 'uygun_degil';
     score = Math.min(score, 30);
-  } else if (score >= 66 && (eduPositive || targetFound)) {
+  } else if (score >= 66 && (eduPositive || targetFound) && !supportOnly) {
     level = 'uygun';
   } else {
     level = 'incele';
+    if (supportOnly) score = Math.min(score, 62);
   }
 
   return {
