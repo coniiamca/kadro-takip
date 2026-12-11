@@ -70,7 +70,8 @@ function normalizeItem(raw, source, today) {
   const institution = cleanText(raw.institution) || INSTITUTION_RE.exec(title)?.[1]?.trim() || null;
   const f = fold(`${title} ${summary} ${body}`);
   return {
-    id: shortId(url),
+    id: shortId(raw.idKey || url),
+    fixed: raw.fixed || null,
     title,
     institution,
     source: source.id,
@@ -157,9 +158,20 @@ async function main() {
   const listings = [];
   const seenIds = new Set();
   for (const item of fetched) {
-    const loc = locate(item, profile);
-    const located = { ...item, scope: loc.scope, cities: loc.cities, locationNote: loc.note };
-    const result = evaluate(located, profile, today);
+    let loc = locate(item, profile);
+    let result;
+    if (item.fixed) {
+      // Elle eklenen ilan: değerlendirme dosyada verilmiştir
+      const fx = item.fixed;
+      loc = { scope: fx.scope || 'ulusal', cities: fx.cities || [], note: null };
+      result = {
+        match: { level: fx.level || 'incele', score: fx.score ?? 60, reasons: fx.reasons || [], warnings: fx.warnings || [] },
+        tags: fx.tags || [],
+        positions: fx.positions || [],
+      };
+    } else {
+      result = evaluate({ ...item, scope: loc.scope, cities: loc.cities, locationNote: loc.note }, profile, today);
+    }
     const firstSeen = item.mergedIds.map((id) => prevById.get(id)?.firstSeen).filter(Boolean).sort()[0] || today;
     for (const id of item.mergedIds) seenIds.add(id);
     listings.push({

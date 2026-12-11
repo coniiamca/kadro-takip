@@ -147,8 +147,58 @@ test('Tıbbi sekreter → mezuniyet uyarısı', () => {
     summary: 'Tıbbi sekreter ve büro personeli kadroları. Ortaöğretim, P94.',
     deadline: '2026-12-16',
   });
-  assert.ok(r.match.warnings.some((x) => x.includes('tıbbi sekreterlik')));
+  assert.ok(r.match.warnings.some((x) => x.includes('Tıp Sekreterliği')));
   assert.notEqual(r.match.level, 'uygun_degil');
+});
+
+test('Dalı Tıp Sekreterliği olan profilde tıbbi sekreter uyarı değil, neden olur', () => {
+  const listing = { title: 'Sağlık Bakanlığı sözleşmeli personel alımı', summary: 'Tıbbi sekreter kadroları. Ortaöğretim, P94.', deadline: '2026-12-16' };
+  const p = { ...profile, dal: 'Tıp Sekreterliği' };
+  const loc = locate(listing, p);
+  const r = evaluate({ ...listing, scope: loc.scope, cities: loc.cities }, p, TODAY);
+  assert.ok(r.match.reasons.some((x) => x.includes('Tıp Sekreterliği')));
+  assert.ok(!r.match.warnings.some((x) => x.includes('2101')));
+});
+
+test('KPSSP(94) yazımı ve taban puanı tanınır', () => {
+  const r = run({
+    title: 'Hakimler ve Savcılar Kurulu 8 Memur Alacak',
+    summary: 'Veri hazırlama ve kontrol işletmeni. Lise mezunları KPSSP(94) puan türünden en az 70 puan almış olmak. Daktilo sertifikası.',
+    deadline: '2026-12-18',
+  });
+  assert.ok(r.tags.includes('P94 ≥ 70'));
+  assert.ok(r.positions.includes('VHKİ'));
+  assert.equal(r.match.level, 'uygun');
+});
+
+test('Başka ildeki yerel kurum (ili adında geçmese de) → uygun değil', () => {
+  for (const title of ['Munzur Üniversitesi 10 sözleşmeli personel alacak', 'Karatay Belediyesi 9 Memur Alacak', 'Türkeli Belediyesi 3 işçi alımı']) {
+    const r = run({ title, summary: 'Lise mezunu, P94.', deadline: '2026-12-23' });
+    assert.equal(r.scope, 'diger', title);
+    assert.equal(r.match.level, 'uygun_degil', title);
+  }
+});
+
+test('Bakanlık adı yerel kurum sayılmaz; Antalya ilçe belediyesi Antalya sayılır', () => {
+  assert.equal(run({ title: 'Kültür ve Turizm Bakanlığı 50 büro personeli alacak', summary: 'Lise, P94', deadline: '2026-12-23' }).scope, 'ulusal');
+  assert.equal(run({ title: 'Kaş Belediyesi 2 memur alacak', summary: 'Lise', deadline: '2026-12-23' }).scope, 'antalya');
+  assert.equal(run({ title: 'Akdeniz Belediyesi 3 işçi alımı', summary: '', deadline: '2026-12-23' }).scope, 'diger');
+});
+
+test('"Askerlikle ilişiği bulunmamak" cinsiyet şartı sayılmaz; "sınav yapılmaksızın" mülakatsızdır', () => {
+  const r = run({
+    title: 'Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak',
+    summary: 'Yazılı ve/veya sözlü sınav yapılmaksızın KPSS (B) grubu puan sıralaması esas alınır. Ortaöğretim, P94. Erkek adaylar için askerlikle ilişiği bulunmamak.',
+    deadline: '2026-12-22',
+  });
+  assert.ok(!r.match.warnings.some((x) => x.includes('erkek')));
+  assert.ok(r.tags.includes('Mülakatsız'));
+  assert.ok(!r.tags.includes('Sözlü sınav'));
+});
+
+test('2024 KPSS isteyen ilan uyarı alır', () => {
+  const r = run({ title: 'Adalet Bakanlığı zabıt kâtibi alımı', summary: 'Lise mezunu, 2024 KPSS P94 puanı en az 70.', deadline: '2026-12-22' });
+  assert.ok(r.match.warnings.some((x) => x.includes('2024 KPSS')));
 });
 
 test('Genel Sekreterlik kurum adı sekreter kadrosu sayılmaz', () => {

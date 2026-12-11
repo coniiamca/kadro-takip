@@ -1,0 +1,27 @@
+[
+  {
+    "title": "KPSS-2026/2 Merkezi Yerleştirme Tercihleri",
+    "institution": "ÖSYM",
+    "url": "https://www.osym.gov.tr/",
+    "applyUrl": "https://ais.osym.gov.tr/",
+    "publishedAt": "2026-12-11",
+    "deadline": "2026-12-24",
+    "summary": "ÖSYM takvimine göre KPSS-2026/2 tercihleri 17–24 Aralık 2026 arasında alınacak. Tercih kılavuzu ve kadro tabloları 11 Aralık itibarıyla henüz yayımlanmadı. Kılavuz çıkınca ortaöğretim tablosunda (Tablo-1) nitelik kodu 2001 (herhangi bir alan) ve 2015 (büro yönetimi alanı) olan, Antalya'daki kadrolara bakın.",
+    "fixed": {
+      "level": "uygun",
+      "score": 96,
+      "scope": "ulusal",
+      "positions": [],
+      "tags": ["ÖSYM yerleştirme", "P94", "Lise"],
+      "reasons": [
+        "KPSS P94 puanınızla (76) doğrudan tercih yapılır; sınav ya da mülakat yok",
+        "Ortaöğretim kadroları: nitelik kodu 2001 ve 2015 size uygun"
+      ],
+      "warnings": [
+        "Tercih kılavuzu henüz yayımlanmadı; tarihleri ve kadroları ÖSYM'den doğrulayın",
+        "Antalya'daki kadroları kılavuzdaki tablodan seçmeniz gerekir",
+        "Merkezi yerleştirmeyle bir kadroya yerleşmek aynı puanla sonraki yerleştirmeleri etkiler; kılavuzdaki kuralı okuyun"
+      ]
+    }
+  }
+]

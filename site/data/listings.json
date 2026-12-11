@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:09:54.419Z",
+ "generatedAt": "2026-12-11T17:11:45.934Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -13,6 +13,14 @@
   ]
  },
  "sources": [
+  {
+   "id": "sabit",
+   "name": "Elle eklenen",
+   "url": "https://www.osym.gov.tr/",
+   "ok": true,
+   "count": 1,
+   "error": null
+  },
   {
    "id": "memurlar",
    "name": "Memurlar.net İlan",
@@ -39,6 +47,42 @@
   }
  ],
  "listings": [
+  {
+   "id": "2ae3eff6db38",
+   "title": "KPSS-2026/2 Merkezi Yerleştirme Tercihleri",
+   "institution": "ÖSYM",
+   "source": "sabit",
+   "sourceName": "Elle eklenen",
+   "url": "https://www.osym.gov.tr",
+   "applyUrl": "https://ais.osym.gov.tr",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "ÖSYM takvimine göre KPSS-2026/2 tercihleri 17–24 Aralık 2026 arasında alınacak. Tercih kılavuzu ve kadro tabloları 11 Aralık itibarıyla henüz yayımlanmadı. Kılavuz çıkınca ortaöğretim tablosunda (Tablo-1) nitelik kodu 2001 (herhangi bir alan) ve 2015 (büro yönetimi alanı) olan, Antalya'daki kadrolara bakın.",
+   "match": {
+    "level": "uygun",
+    "score": 96,
+    "reasons": [
+     "KPSS P94 puanınızla (76) doğrudan tercih yapılır; sınav ya da mülakat yok",
+     "Ortaöğretim kadroları: nitelik kodu 2001 ve 2015 size uygun"
+    ],
+    "warnings": [
+     "Tercih kılavuzu henüz yayımlanmadı; tarihleri ve kadroları ÖSYM'den doğrulayın",
+     "Antalya'daki kadroları kılavuzdaki tablodan seçmeniz gerekir",
+     "Merkezi yerleştirmeyle bir kadroya yerleşmek aynı puanla sonraki yerleştirmeleri etkiler; kılavuzdaki kuralı okuyun"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme",
+    "P94",
+    "Lise"
+   ],
+   "isNew": true
+  },
   {
    "id": "64a9ef8f4c2c",
    "title": "Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak",

@@ -232,7 +232,18 @@ export function evaluate(listing, profile, today) {
     warnings.push('Bazı kadrolar yalnızca erkek adaylar için olabilir');
   }
   if (filtered.some((p) => p.medical) || RE.medicalField.test(f)) {
-    warnings.push('Tıbbi sekreter kadroları çoğunlukla tıbbi sekreterlik / tıbbi dokümantasyon mezuniyeti ister; şartı kontrol edin');
+    // Sağlık Bakanlığı tıbbi sekreter kadroları lise düzeyinde nitelik kodu 2101 ister
+    if (/tip sekreter|tibbi sekreter/.test(fold(profile.dal || ''))) {
+      score += 8;
+      reasons.push('Diploma dalınız Tıp Sekreterliği: tıbbi sekreter kadrosuna uygun');
+    } else {
+      warnings.push('Tıbbi sekreter kadroları diplomada "Tıp Sekreterliği" dalı ister (nitelik kodu 2101); diplomanızdaki dalı kontrol edin');
+    }
+  }
+  // Geçerliliği dolmuş sınav dönemi
+  if (/2024[\s-]*(?:yili\s*)?kpss|kpss[\s-]*2024/.test(f) && !/2026[\s-]*(?:yili\s*)?kpss|kpss[\s-]*2026/.test(f)) {
+    score -= 25;
+    warnings.push('İlan 2024 KPSS puanı istiyor görünüyor; 2026 puanının geçerli olup olmadığını kontrol edin');
   }
 
   // --- Başka meslek grubu
