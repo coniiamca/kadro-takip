@@ -29,7 +29,8 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
   }
 
   const lines = [];
-  const line = (l) => `• ${l.title}${l.deadline ? ` (son: ${trDate(l.deadline)})` : ''}`;
+  const openRoles = (l) => (l.roles || []).filter((r) => r.fit === 'hedef' || r.fit === 'acik').slice(0, 2).map((r) => r.name).join(', ');
+  const line = (l) => `• ${l.title}${openRoles(l) ? ` — ${openRoles(l)}` : ''}${l.deadline ? ` (son: ${trDate(l.deadline)})` : ''}`;
   const top = [...strong, ...maybe].slice(0, 5);
   for (const l of top) lines.push(line(l));
   if (fresh.length > top.length) lines.push(`+${fresh.length - top.length} ilan daha`);

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { fold, parseTrDate, findDeadline, detectCities, cleanText, jaccard, titleTokens } from '../normalize.mjs';
 import { evaluate, locate } from '../match.mjs';
+import { rolesFromText, headline, tidyRoles } from '../roles.mjs';
 
 const profile = { puanTuru: 'P94', puan: 76, iller: ['Antalya'], belgeler: ['klavye'] };
 const TODAY = '2026-12-11';
@@ -209,4 +210,32 @@ test('Genel Sekreterlik kurum adı sekreter kadrosu sayılmaz', () => {
 test('Süresi geçmiş ilan işaretlenir', () => {
   const r = run({ title: 'Antalya memur alımı', summary: 'Lise mezunu', deadline: '2026-12-01' });
   assert.equal(r.expired, true);
+});
+
+test('headline: başlıktaki kişi sayısı ve tür', () => {
+  assert.deepEqual(headline('Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak'), { count: 406, kind: 'sözleşmeli personel' });
+  assert.deepEqual(headline('Antalya Elmalı SYDV Geçici 4 İşçi Alacak'), { count: 4, kind: 'işçi' });
+  assert.equal(headline('2026 Yılı Sözleşmeli Personel Alımı').count, null);
+});
+
+test('rolesFromText: sayılı unvanlar ve hedef kadrolar', () => {
+  const roles = rolesFromText('Karatay Belediyesi 9 Memur Alacak', '657 sayılı Devlet Memurları Kanunu uyarınca 3 zabıta memuru, 2 (iki) büro personeli ve 1 adet sözleşmeli tekniker alınacaktır. Avukatlık stajı aranmaz.');
+  const by = Object.fromEntries(roles.map((r) => [r.name, r]));
+  assert.equal(by['Memur'].count, 9);
+  assert.equal(by['Zabıta Memuru'].count, 3);
+  assert.equal(by['Büro Personeli'].count, 2);
+  assert.equal(by['Büro Personeli'].fit, 'hedef');
+  assert.equal(by['Tekniker'].count, 1);
+  assert.ok(!by['Avukat']);
+});
+
+test('tidyRoles: hedef kadrolar önce, kapalılar sonda', () => {
+  const { roles, total } = tidyRoles([
+    { name: 'Mühendis', count: 10, fit: 'kapali', level: 'lisans' },
+    { name: 'Destek Personeli', count: 5, fit: 'acik', level: 'lise', local: 2, places: ['Alanya'] },
+    { name: 'Büro Personeli', count: 1, fit: 'hedef', level: 'lise' },
+  ]);
+  assert.equal(total, 3);
+  assert.deepEqual(roles.map((r) => r.name), ['Büro Personeli', 'Destek Personeli', 'Mühendis']);
+  assert.deepEqual(roles[1].places, ['Alanya']);
 });

@@ -15,8 +15,8 @@ const STATUSES = [
 const STATUS_LABEL = Object.fromEntries(STATUSES);
 const APPLIED = new Set(['basvurdum', 'sonuc_bekliyorum', 'sonuclandi']);
 const LEVELS = {
-  uygun: { label: 'Uygun', icon: 'checkCircle', cls: 'badge--ok' },
-  incele: { label: 'İncele', icon: 'eye', cls: 'badge--warn' },
+  uygun: { label: 'Uygun', icon: 'checkCircle', cls: 'pill--ok' },
+  incele: { label: 'İncele', icon: 'eye', cls: 'pill--warn' },
   uygun_degil: { label: 'Uygun değil', icon: 'minusCircle', cls: '' },
 };
 const SCOPES = { antalya: 'Antalya', ulusal: 'Türkiye geneli', diger: 'Diğer iller' };
@@ -69,6 +69,19 @@ const ICONS = {
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.01"/>',
   inbox: '<path d="M4 13 6.5 5h11L20 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 13h4.5l1 2.5h5l1-2.5H20"/>',
   user: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+  users: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5a6 6 0 0 1 12 0"/><path d="M16 5.6a3.2 3.2 0 0 1 0 5.8M17.5 14.2a6 6 0 0 1 3.5 5.3"/>',
+  lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+  star: '<path d="m12 3.5 2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/>',
+  dot: '<circle cx="12" cy="12" r="3"/>',
+  ban: '<circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/>',
+  cap: '<path d="m2.5 9.5 9.5-4.5 9.5 4.5-9.5 4.5z"/><path d="M6.5 11.6V16c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5v-4.4"/><path d="M21.5 9.5v5"/>',
+  landmark: '<path d="M3 9.5 12 4l9 5.5z"/><path d="M5.5 10v7M9.8 10v7M14.2 10v7M18.5 10v7"/><path d="M3.5 20h17M4.5 17h15"/>',
+  building: '<rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 8h1.5M13.5 8H15M9 12h1.5M13.5 12H15M10.5 20.5v-4h3v4"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/>',
+  scale: '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.7 2.7 0 0 0 5 0zM19 7l-2.5 6a2.7 2.7 0 0 0 5 0z"/>',
+  doc: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/>',
+  cross: '<path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5z"/>',
+  briefcase: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/>',
 };
 const SVG_NS = 'http://www.w3.org/2000/svg';
 function icon(name, cls = '') {
@@ -128,14 +141,14 @@ const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); r
 function daysLeft(s) { const d = parseYmd(s); return d ? Math.round((d - today()) / 864e5) : null; }
 function deadlineInfo(s) {
   const n = daysLeft(s);
-  if (n == null) return { kind: 'none', text: 'Tarih belirtilmemiş', date: '' };
+  if (n == null) return { kind: 'none', text: 'Tarih belirtilmemiş', date: '', days: null };
   const date = fmtShort.format(parseYmd(s));
-  if (n < 0) return { kind: 'expired', text: 'Süresi geçti', date };
-  if (n === 0) return { kind: 'urgent', text: 'Bugün son gün', date };
-  if (n === 1) return { kind: 'urgent', text: 'Yarın son gün', date };
-  if (n <= 3) return { kind: 'urgent', text: `Son ${n} gün`, date };
-  if (n <= 7) return { kind: 'soon', text: `${n} gün kaldı`, date };
-  return { kind: 'normal', text: `${n} gün kaldı`, date };
+  if (n < 0) return { kind: 'expired', text: 'Süresi geçti', date, days: n };
+  if (n === 0) return { kind: 'urgent', text: 'Bugün son gün', date, days: n };
+  if (n === 1) return { kind: 'urgent', text: 'Yarın son gün', date, days: n };
+  if (n <= 3) return { kind: 'urgent', text: `Son ${n} gün`, date, days: n };
+  if (n <= 7) return { kind: 'soon', text: `${n} gün kaldı`, date, days: n };
+  return { kind: 'normal', text: `${n} gün kaldı`, date, days: n };
 }
 function relTime(d) {
   const day = new Date(d); day.setHours(0, 0, 0, 0);
@@ -200,6 +213,19 @@ const state = {
   detailId: null, detailFromApp: false, pendingDetail: null, limit: PAGE_SIZE, query: '', lastFetch: 0,
 };
 
+const FITS = new Set(['hedef', 'acik', 'kapali']);
+const EDU = { ilk: 'İlköğretim', lise: 'Lise', onlisans: 'Önlisans', lisans: 'Lisans' };
+const posInt = (v) => { const n = Number(v); return Number.isFinite(n) && n > 0 ? Math.round(n) : null; };
+/** Aranan kadrolar: { name, count, level, fit, local, places } — fit: hedef (büro), acik (lise), kapali (önlisans/lisans) */
+function normRoles(v) {
+  const out = [];
+  for (const r of Array.isArray(v) ? v : []) {
+    if (!isObj(r) || !str(r.name)) continue;
+    out.push({ name: str(r.name).slice(0, 90), count: posInt(r.count), level: EDU[r.level] ? r.level : null, fit: FITS.has(r.fit) ? r.fit : null, local: posInt(r.local), places: list(r.places).slice(0, 6) });
+    if (out.length >= 40) break;
+  }
+  return out;
+}
 function normListing(raw) {
   if (!isObj(raw)) return null;
   const id = str(raw.id);
@@ -216,6 +242,8 @@ function normListing(raw) {
     url: safeUrl(raw.url), applyUrl: safeUrl(raw.applyUrl), officialUrl: safeUrl(raw.officialUrl),
     publishedAt: ymd(raw.publishedAt), firstSeen: ymd(raw.firstSeen), deadline: ymd(raw.deadline),
     cities, scope, positions: list(raw.positions), summary: str(raw.summary),
+    roles: normRoles(raw.roles), rolesTotal: posInt(raw.rolesTotal), rolesNote: str(raw.rolesNote),
+    headcount: posInt(raw.headcount), kind: str(raw.kind),
     level: LEVELS[m.level] ? m.level : 'incele',
     score: Number.isFinite(score) ? Math.max(0, Math.min(100, score)) : 0,
     reasons: list(m.reasons), warnings: list(m.warnings), tags: list(raw.tags), isNew: raw.isNew === true,
@@ -226,7 +254,7 @@ function normData(json) {
   const byId = new Map();
   for (const raw of Array.isArray(j.listings) ? j.listings : []) {
     const l = normListing(raw);
-    if (l && !byId.has(l.id)) { l.haystack = fold([l.title, l.institution, l.sourceName, l.summary, ...l.positions, ...l.tags, ...l.cities].join(' ')); byId.set(l.id, l); }
+    if (l && !byId.has(l.id)) { l.haystack = fold([l.title, l.institution, l.sourceName, l.summary, ...l.positions, ...l.roles.map((r) => r.name), ...l.tags, ...l.cities].join(' ')); byId.set(l.id, l); }
   }
   const sources = (Array.isArray(j.sources) ? j.sources : []).filter(isObj).map((s) => ({
     name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true,
@@ -286,7 +314,107 @@ const byNewest = (a, b) => (b.firstSeen || b.publishedAt || '').localeCompare(a.
 
 function matchBadge(level) {
   const L = LEVELS[level] || LEVELS.incele;
-  return h('span', { class: `badge ${L.cls}` }, icon(L.icon, 'icon--sm'), L.label);
+  return h('span', { class: `pill ${L.cls}` }, icon(L.icon, 'icon--sm'), L.label);
+}
+/* Halka: kalan süreyi ya da ilerlemeyi gösterir (0–1). Yalnızca sayılardan üretilir. */
+const RING_C = 2 * Math.PI * 15;
+function ring(frac, cls = '') {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 36 36');
+  svg.setAttribute('class', ('ring ' + cls).trim());
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  svg.innerHTML = '<circle class="ring-track" cx="18" cy="18" r="15"/><circle class="ring-value" cx="18" cy="18" r="15" transform="rotate(-90 18 18)"/>';
+  setRing(svg, frac);
+  return svg;
+}
+function setRing(svg, frac) {
+  const f = Math.max(0, Math.min(1, Number(frac) || 0));
+  svg.querySelector('.ring-value').setAttribute('stroke-dasharray', `${(RING_C * f).toFixed(1)} ${RING_C.toFixed(1)}`);
+}
+/* Kurum türüne göre simge ve renk */
+function instType(name) {
+  const f = fold(name);
+  if (/osym|olcme secme/.test(f)) return ['doc', 'orange'];
+  if (/universite|rektorlu|fakulte|enstitu/.test(f)) return ['cap', 'indigo'];
+  if (/adalet|adliye|mahkeme|hakimler|yargitay|danistay|icra/.test(f)) return ['scale', 'purple'];
+  if (/hastane|saglik|tip merkezi/.test(f)) return ['cross', 'red'];
+  if (/sydv|sosyal yardimlasma|vakfi|vakif/.test(f)) return ['heart', 'pink'];
+  if (/belediye/.test(f)) return ['building', 'teal'];
+  if (/bakanlig|baskanlig|mudurlu|kurumu|kurulu|valili|kaymakamlig/.test(f)) return ['landmark', 'blue'];
+  // İlan kaynakları (Ayarlar > Kaynaklar)
+  if (/ilan\.gov/.test(f)) return ['landmark', 'blue'];
+  if (/kariyer kapisi/.test(f)) return ['briefcase', 'indigo'];
+  if (/memurlar/.test(f)) return ['users', 'purple'];
+  if (/isin olsa/.test(f)) return ['search', 'teal'];
+  if (/kpss haber/.test(f)) return ['bell', 'pink'];
+  if (/elle eklenen/.test(f)) return ['star', 'green'];
+  return ['briefcase', 'gray'];
+}
+function glyph(name, cls = '') {
+  const [ic, tone] = instType(name);
+  return h('span', { class: `glyph glyph--${tone} ${cls}`.trim(), 'aria-hidden': 'true' }, icon(ic));
+}
+/* Kartta kurum adı ayrı satırda durur; başlıktaki tekrarını ayıklar. */
+function display(l) {
+  let inst = l.institution;
+  if (!inst) {
+    const m = /^(.{4,70}?)\s+(?:(?:geçici|sürekli|daimi)\s+)?\d{1,5}\s+\p{L}/iu.exec(l.title);
+    if (m) inst = m[1];
+  }
+  let title = l.title;
+  if (inst) {
+    const iw = inst.split(' – ')[0].split(/\s+/), tw = l.title.split(/\s+/);
+    if (iw.length < tw.length && iw.every((w, i) => fold(w) === fold(tw[i]))) {
+      const rest = tw.slice(iw.length).join(' ').replace(/^[-–—:·\s]+/, '');
+      if (rest.length >= 8) title = rest.charAt(0).toLocaleUpperCase('tr-TR') + rest.slice(1);
+    }
+  }
+  return { inst: inst || l.sourceName || 'Kurum belirtilmemiş', title };
+}
+const homeCity = () => list(state.data?.profile?.iller)[0] || 'Antalya';
+const mineRoles = (l) => l.roles.filter((r) => r.fit === 'hedef' || r.fit === 'acik');
+const ROLE_ICON = { hedef: 'star', acik: 'check', kapali: 'lock' };
+const ROLE_SR = { hedef: 'Hedef kadro: ', acik: 'Lise mezununa açık: ', kapali: 'Önlisans ya da lisans ister: ' };
+function roleRow(r, full = false) {
+  const meta = [r.level ? EDU[r.level] : '', r.count ? `${r.count} kişi` : ''].filter(Boolean).join(' · ');
+  let local = null;
+  if (r.local && r.fit !== 'kapali') {
+    const city = homeCity();
+    const places = full ? r.places.filter((p) => fold(p) !== fold(city)) : [];
+    local = h('span', { class: 'role-local' }, `${city} ${r.local}`, places.length ? ` (${places.join(', ')})` : '');
+  }
+  return h('li', { class: `role role--${r.fit || 'none'}` },
+    h('span', { class: 'role-ic', 'aria-hidden': 'true' }, icon(ROLE_ICON[r.fit] || 'dot', 'icon--sm')),
+    h('span', { class: 'role-body' }, r.fit ? h('span', { class: 'sr-only' }, ROLE_SR[r.fit]) : null,
+      h('span', { class: 'role-name' }, r.name),
+      meta || local ? h('span', { class: 'role-meta' }, meta, meta && local ? ' · ' : '', local) : null));
+}
+const OFFICE_NAME_RE = /buro|katip|katib|sekreter|memur|veri|santral|mubasir/;
+/* Kadroları kullanıcı açısından sıralar: başvurabilecekleri, belirsizler, sonra kapalılar (büro olanlar önde). */
+function orderedRoles(l) {
+  const closed = l.roles.filter((r) => r.fit === 'kapali').sort((a, b) => OFFICE_NAME_RE.test(fold(b.name)) - OFFICE_NAME_RE.test(fold(a.name)));
+  return [...mineRoles(l), ...l.roles.filter((r) => !r.fit), ...closed];
+}
+function rolesLabel(l) {
+  const structured = l.roles.some((r) => r.fit === 'acik' || r.fit === 'kapali');
+  const mine = mineRoles(l).length;
+  if (structured) return mine ? { text: `Lise mezununa açık ${mine} kadro`, ok: true } : { text: 'Lise düzeyinde kadro yok', ok: false };
+  return { text: 'Aranan kadrolar', ok: false };
+}
+function rolesBox(l, max = 3) {
+  const total = l.headcount ? h('span', { class: 'roles-total' }, icon('users', 'icon--xs'), `${l.headcount} kişi`) : null;
+  const head = (label) => h('div', { class: 'roles-head' }, h('span', { class: 'roles-label' + (label.ok ? ' roles-label--ok' : '') }, label.text), total);
+  if (!l.roles.length) {
+    const note = l.rolesNote || (l.kind ? `${l.kind.charAt(0).toLocaleUpperCase('tr-TR') + l.kind.slice(1)} alımı. Unvanlar ilan metninde.` : '');
+    if (!note && !total) return null;
+    return h('div', { class: 'roles' }, head({ text: 'Aranan kadrolar', ok: false }), note ? h('p', { class: 'roles-note' }, note) : null);
+  }
+  const shown = orderedRoles(l).slice(0, max);
+  const rest = Math.max(l.rolesTotal || 0, l.roles.length) - shown.length;
+  return h('div', { class: 'roles' }, head(rolesLabel(l)),
+    h('ul', { class: 'role-list' }, shown.map((r) => roleRow(r))),
+    rest > 0 ? h('p', { class: 'roles-more' }, `+${rest} kadro daha`) : null);
 }
 function locText(l) {
   if (l.scope === 'antalya') return 'Antalya';
@@ -296,24 +424,38 @@ function locText(l) {
 function statusChip(id) {
   const st = statusOf(id), it = itemOf(id);
   const extra = st === 'basvurdum' && it.appliedAt ? ` · ${fmtYmd(it.appliedAt, fmtShort)}` : '';
-  return h('span', { class: 'badge badge--accent badge--plain' }, STATUS_LABEL[st] + extra);
+  return h('span', { class: 'pill pill--accent pill--plain' }, STATUS_LABEL[st] + extra);
 }
 function deadlineEl(info) {
-  return h('span', { class: `deadline deadline--${info.kind}` }, icon(info.kind === 'urgent' ? 'alert' : 'clock', 'icon--sm'),
+  const frac = info.days == null || info.days < 0 ? 0 : Math.max(0.07, Math.min(1, info.days / 14));
+  return h('span', { class: `deadline deadline--${info.kind}` }, ring(frac),
     h('span', { class: 'deadline-text' }, info.text), info.date ? h('span', { class: 'deadline-date' }, '· ' + info.date) : null);
 }
+const shortSource = (l) => l.sourceName.replace(/\s*\(.*\)\s*$/, '');
 function card(l) {
-  const st = statusOf(l.id), info = deadlineInfo(l.deadline), seen = itemOf(l.id).seen === true;
-  return h('article', { class: `card card--${info.kind}${st === 'ilgilenmiyorum' ? ' card--dim' : ''}`, 'data-card-id': l.id },
-    h('div', { class: 'card-top' },
-      h('span', { class: 'card-inst' }, l.institution || l.sourceName || 'Kurum belirtilmemiş'),
+  const st = statusOf(l.id), info = deadlineInfo(l.deadline), seen = itemOf(l.id).seen === true, v = display(l);
+  return h('article', { class: `card card--${l.level}${st === 'ilgilenmiyorum' ? ' card--dim' : ''}`, 'data-card-id': l.id },
+    h('div', { class: 'card-head' }, glyph(v.inst),
+      h('div', { class: 'card-headtext' }, h('span', { class: 'card-inst' }, v.inst),
+        h('span', { class: 'card-sub' }, icon('pin', 'icon--xs'), h('span', null, [locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
       l.isNew ? h('span', { class: 'new-pill' + (seen ? ' is-seen' : '') }, 'Yeni') : null),
-    h('h3', { class: 'card-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, l.title)),
-    h('div', { class: 'card-meta' }, matchBadge(l.level),
-      h('span', { class: 'badge badge--outline' }, icon('pin', 'icon--sm'), locText(l)),
-      st !== 'yeni' ? statusChip(l.id) : null),
-    l.tags.length ? h('ul', { class: 'tags', 'aria-label': 'Etiketler' }, l.tags.slice(0, 3).map((t) => h('li', { class: 'tag' }, t))) : null,
-    h('div', { class: 'card-foot' }, deadlineEl(info), icon('chevronRight', 'card-chev')));
+    h('h3', { class: 'card-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
+    rolesBox(l),
+    h('div', { class: 'card-foot' }, deadlineEl(info),
+      h('span', { class: 'card-pills' }, st !== 'yeni' ? statusChip(l.id) : matchBadge(l.level))));
+}
+/* Süresi dolanlar şeridindeki küçük kart: kalan gün öne çıkar. */
+function railCard(l) {
+  const n = daysLeft(l.deadline), v = display(l), mine = mineRoles(l);
+  const big = n === 0 ? 'Bugün' : n === 1 ? 'Yarın' : String(n);
+  const role = mine.length ? mine.slice(0, 2).map((r) => r.name).join(', ') : l.roles.length ? l.roles[0].name : l.kind;
+  return h('article', { class: 'rail-card', 'data-card-id': l.id },
+    h('div', { class: 'rail-top' },
+      h('span', { class: 'rail-days' }, h('span', { class: 'rail-num' }, big), h('span', { class: 'rail-unit' }, n > 1 ? 'gün kaldı' : 'son gün')),
+      glyph(v.inst)),
+    h('span', { class: 'rail-inst' }, v.inst),
+    h('h3', { class: 'rail-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
+    role ? h('p', { class: 'rail-role' }, mine.length ? icon('checkCircle', 'icon--sm') : null, h('span', null, role)) : null);
 }
 function cardGrid(items) { return h('div', { class: 'card-grid' }, items.map(card)); }
 function emptyBox(iconName, title, text, action) {
@@ -356,36 +498,44 @@ function renderBugun(root) {
     const n = daysLeft(l.deadline), st = statusOf(l.id);
     return n != null && n >= 0 && n <= 3 && (isRelevant(l) || st === 'inceliyorum') && !APPLIED.has(st) && live(l);
   }).sort(cmpDeadline);
-  const shown = new Set([...fresh, ...closing].map((l) => l.id));
-  const others = all.filter((l) => isRelevant(l) && !isExpired(l) && !shown.has(l.id) && live(l)).sort(byScore);
   const appliedCount = Object.keys(store.items).filter((id) => APPLIED.has(statusOf(id))).length;
 
-  root.append(h('div', { class: 'update-row' },
-    h('span', { class: 'update-text' }, icon('clock', 'icon--sm'), d.generatedAt ? `Son güncelleme: ${relTime(d.generatedAt)}` : 'Son güncelleme zamanı bilinmiyor')));
+  // Özet kartı: bugün neye bakmalı?
+  const open = all.filter((l) => isRelevant(l) && !isExpired(l) && live(l));
+  const nUygun = open.filter((l) => l.level === 'uygun').length, nIncele = open.length - nUygun;
+  const title = nUygun ? `${nUygun} ilan size uygun` : nIncele ? `${nIncele} ilan incelemeye değer` : 'Bugün açık ilan yok';
+  const sub = nUygun && nIncele ? `${nIncele} ilan da incelemeye değer.` : nUygun ? 'Son başvuru tarihini kaçırmayın.' : nIncele ? 'Kadroları ve şartları tek tek kontrol edin.' : 'Liste her sabah yeniden taranır.';
+  const jump = (id) => () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.querySelector('h2')?.focus({ preventScroll: true }); } };
+  const stat = (num, label, hot, onclick) => h('button', { class: 'hero-stat' + (hot ? ' is-hot' : ''), type: 'button', onclick },
+    h('span', { class: 'hero-num' }, String(num)), h('span', { class: 'hero-cap' }, label));
+  const p = d.profile;
+  const chips = p ? [[str(p.puanTuru), str(p.puan) ? `${str(p.puan)} puan` : ''].filter(Boolean).join(' · '), [str(p.ogrenim), str(p.alan)].filter(Boolean).join(' · '), list(p.iller).join(', ')].filter(Boolean) : [];
+  root.append(h('section', { class: 'hero', 'aria-label': 'Bugünün özeti' },
+    h('div', { class: 'hero-top' }, h('span', { class: 'hero-label' }, 'Bugünün özeti'),
+      h('span', { class: 'hero-time' }, icon('clock', 'icon--xs'), d.generatedAt ? `Güncellendi: ${relTime(d.generatedAt)}` : 'Güncelleme zamanı bilinmiyor')),
+    h('p', { class: 'hero-title' }, title), h('p', { class: 'hero-sub' }, sub),
+    h('div', { class: 'hero-stats' },
+      stat(fresh.length, 'Yeni ilan', fresh.length > 0, jump('sec-yeni')),
+      stat(closing.length, 'Süresi doluyor', closing.length > 0, jump(closing.length ? 'sec-yaklasan' : 'sec-yeni')),
+      stat(appliedCount, 'Başvurdum', false, () => goTab('basvurularim'))),
+    chips.length ? h('ul', { class: 'hero-chips', 'aria-label': 'Profil' }, chips.map((c) => h('li', { class: 'hero-chip' }, c))) : null));
   if (d.generatedAt && (Date.now() - d.generatedAt.getTime()) / 36e5 > STALE_HOURS) {
     root.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
   }
-  const tile = (iconName, num, label, tone, onclick) => h('button', { class: `tile ${tone}`, type: 'button', onclick },
-    h('span', { class: 'tile-icon' }, icon(iconName)), h('span', { class: 'tile-num' }, String(num)), h('span', { class: 'tile-label' }, label));
-  const jump = (id) => () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.querySelector('h2')?.focus({ preventScroll: true }); } };
-  root.append(h('div', { class: 'tiles' },
-    tile('bell', fresh.length, 'Yeni ilan', fresh.length ? 'tile--accent' : '', jump('sec-yeni')),
-    tile('clock', closing.length, 'Süresi doluyor', closing.length ? 'tile--danger' : '', jump('sec-yaklasan')),
-    tile('check', appliedCount, 'Başvurdum', appliedCount ? 'tile--ok' : '', () => goTab('basvurularim'))));
 
-  const section = (id, title, items, empty, more) => h('section', { class: 'section', id, 'aria-labelledby': id + '-h' },
-    h('div', { class: 'section-head' }, h('h2', { id: id + '-h', tabindex: '-1' }, title, items.length ? h('span', { class: 'count' }, String(items.length)) : null), more || null),
-    items.length ? cardGrid(items) : empty);
-  root.append(section('sec-yeni', 'Yeni ve uygun', fresh,
-    emptyBox('inbox', 'Bugün yeni uygun ilan yok', 'Yarın sabah liste yeniden taranacak. O zamana kadar belgelerinizi hazır tutabilirsiniz.',
+  const section = (id, title, count, body, more) => h('section', { class: 'section', id, 'aria-labelledby': id + '-h' },
+    h('div', { class: 'section-head' }, h('h2', { id: id + '-h', tabindex: '-1' }, title, count ? h('span', { class: 'count' }, String(count)) : null), more || null), body);
+  if (closing.length) root.append(section('sec-yaklasan', 'Süresi dolmak üzere', closing.length, h('div', { class: 'rail' }, closing.map(railCard))));
+  root.append(section('sec-yeni', 'Yeni ilanlar', fresh.length, fresh.length ? cardGrid(fresh)
+    : emptyBox('inbox', 'Bugün yeni uygun ilan yok', 'Yarın sabah liste yeniden taranacak. O zamana kadar belgelerinizi hazır tutabilirsiniz.',
       h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => goTab('belgeler') }, 'Belgelere göz at'))));
-  root.append(section('sec-yaklasan', 'Süresi dolmak üzere', closing,
-    h('p', { class: 'empty empty--inline' }, 'Önümüzdeki üç gün içinde süresi dolan ilan yok.')));
+  const freshIds = new Set(fresh.map((l) => l.id));
+  const others = open.filter((l) => !freshIds.has(l.id)).sort(byScore);
   if (others.length) {
     const top = others.slice(0, 6);
-    root.append(section('sec-diger', 'Diğer uygun ilanlar', top, null,
-      h('a', { class: 'link-more', href: '#ilanlar', 'data-tab': 'ilanlar' }, others.length > top.length ? `Tümünü gör (${others.length})` : 'Tüm ilanlar', icon('chevronRight', 'icon--sm'))));
+    root.append(section('sec-diger', 'Açık ilanlar', others.length, cardGrid(top),
+      h('a', { class: 'link-more', href: '#ilanlar', 'data-tab': 'ilanlar' }, others.length > top.length ? 'Tümünü gör' : 'Tüm ilanlar', icon('chevronRight', 'icon--sm'))));
   }
 }
 
@@ -483,12 +633,15 @@ function renderBasvurularim(root) {
     root.append(emptyBox('inbox', 'Henüz takip ettiğiniz ilan yok', 'Bir ilanı açıp durumunu “İnceliyorum” ya da “Başvurdum” yaptığınızda burada görünür.',
       h('button', { class: 'btn btn--primary', type: 'button', onclick: () => goTab('ilanlar') }, 'İlanlara göz at')));
   } else {
-    const hints = { inceliyorum: 'İncelediğiniz ilan yok.', basvurdum: 'Henüz başvuru kaydı yok.', sonuc_bekliyorum: 'Sonucu beklenen başvuru yok.', sonuclandi: 'Sonuçlanan başvuru yok.' };
+    const caps = { inceliyorum: 'İnceliyorum', basvurdum: 'Başvurdum', sonuc_bekliyorum: 'Sonuç bekliyor', sonuclandi: 'Sonuçlandı' };
+    root.append(h('dl', { class: 'pipe', 'aria-label': 'Aşamalara göre ilan sayısı' }, tracked.map((k) =>
+      h('div', { class: 'pipe-cell' + (groups[k].length ? ' has' : '') }, h('dd', { class: 'pipe-num' }, String(groups[k].length)), h('dt', { class: 'pipe-cap' }, caps[k])))));
     for (const k of tracked) {
       const items = groups[k].sort(cmpDeadline);
+      if (!items.length) continue;
       root.append(h('section', { class: 'section', 'aria-labelledby': 'grp-' + k },
         h('div', { class: 'section-head' }, h('h2', { id: 'grp-' + k }, STATUS_LABEL[k], h('span', { class: 'count' }, String(items.length)))),
-        items.length ? cardGrid(items) : h('p', { class: 'small muted' }, hints[k])));
+        cardGrid(items)));
     }
   }
   const skipped = groups.ilgilenmiyorum;
@@ -504,10 +657,16 @@ function renderBelgeler(root) {
   root.classList.add('view-narrow');
   root.append(viewHead('belgeler', 'Belgeler', null, 'Başvurularda en sık istenen belgeler. Hazır olanları işaretleyin; ilan çıktığında vakit kaybetmezsiniz.'));
   const done = () => DOCS.filter((d) => store.docs[d.id]).length;
-  const bar = h('span', null), label = h('p', { class: 'small', role: 'status' });
-  const sync = () => { const n = done(); bar.style.width = `${Math.round((n / DOCS.length) * 100)}%`; label.textContent = n === DOCS.length ? 'Tüm belgeler hazır. Harika!' : `${DOCS.length} belgeden ${n} tanesi hazır`; };
+  const meter = ring(0, 'ring--tint'), num = h('b', { 'aria-hidden': 'true' }), label = h('strong', { role: 'status' }), tip = h('p', null);
+  const sync = () => {
+    const n = done(), left = DOCS.length - n;
+    setRing(meter, n / DOCS.length); num.textContent = `${n}/${DOCS.length}`;
+    label.textContent = left ? `${DOCS.length} belgeden ${n} tanesi hazır` : 'Tüm belgeler hazır';
+    tip.textContent = left ? `${left} belge daha hazırlanınca başvuruya hazırsınız.` : 'İlan çıktığında doğrudan başvurabilirsiniz.';
+  };
   sync();
-  const panel = h('div', { class: 'panel' }, h('div', { class: 'panel-pad progress' }, label, h('div', { class: 'progress-bar', 'aria-hidden': 'true' }, bar)));
+  root.append(h('div', { class: 'doc-hero' }, h('span', { class: 'ring-wrap' }, meter, num), h('div', null, label, tip)));
+  const panel = h('div', { class: 'panel' });
   for (const d of DOCS) {
     const cb = h('input', { class: 'checkbox', type: 'checkbox', id: 'doc-' + d.id, checked: store.docs[d.id] === true });
     const row = h('div', { class: 'doc' + (store.docs[d.id] ? ' is-done' : '') },
@@ -566,19 +725,22 @@ function renderAyarlar(root) {
   const d = state.data, p = d && d.profile;
 
   if (p) {
-    const rows = [['Puan türü', str(p.puanTuru)], ['Puan', str(p.puan)], ['Öğrenim', [str(p.ogrenim), str(p.alan)].filter(Boolean).join(' · ')], ['İller', list(p.iller).join(', ')], ['Belgeler', list(p.belgeler).join(', ')]].filter(([, v]) => v);
-    root.append(sec('h-profil', 'Profil', h('div', { class: 'panel' },
-      h('dl', { class: 'panel-pad kv' }, rows.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, v)])),
-      h('p', { class: 'panel-pad small muted' }, 'İlanlar bu bilgilere göre değerlendirilir. Profil ayarları depodaki collector/profile.json dosyasından değişir.'))));
+    const rows = [['Öğrenim', [str(p.ogrenim), str(p.alan)].filter(Boolean).join(' · ')], ['İller', list(p.iller).join(', ')], ['Belgeler', list(p.belgeler).join(', ')]].filter(([, v]) => v);
+    root.append(sec('h-profil', 'Profil',
+      h('div', { class: 'profile' }, h('span', { class: 'avatar', 'aria-hidden': 'true' }, icon('user')),
+        h('div', { class: 'profile-main' }, h('span', { class: 'profile-name' }, [str(p.puanTuru) ? `KPSS ${str(p.puanTuru)}` : 'KPSS', str(p.puan) ? `${str(p.puan)} puan` : ''].filter(Boolean).join(' · ')),
+          h('span', { class: 'profile-sub' }, 'İlanlar bu profile göre değerlendirilir'))),
+      h('dl', { class: 'panel' }, rows.map(([k, v]) => h('div', { class: 'row' }, h('dt', { class: 'row-main row-title' }, k), h('dd', { class: 'row-value' }, v)))),
+      h('p', { class: 'small muted' }, 'Profil ayarları depodaki collector/profile.json dosyasından değişir.')));
   } else {
     root.append(sec('h-profil', 'Profil', h('p', { class: 'small muted' }, d ? 'Profil bilgisi bulunamadı. Profil ayarları depodaki collector/profile.json dosyasından değişir.' : 'Profil bilgisi liste yüklenince görünür.')));
   }
 
   const srcPanel = h('div', { class: 'panel' });
   for (const s of (d ? d.sources : [])) {
-    srcPanel.append(h('div', { class: 'row' },
-      h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name), h('span', { class: 'row-sub' }, s.ok ? `${s.count} ilan tarandı` : (s.error || 'Kaynağa ulaşılamadı'))),
-      s.ok ? h('span', { class: 'badge badge--ok' }, icon('checkCircle', 'icon--sm'), 'Çalışıyor') : h('span', { class: 'badge badge--danger' }, icon('alert', 'icon--sm'), 'Hata')));
+    srcPanel.append(h('div', { class: 'row' }, glyph(s.name, 'glyph--sm'),
+      h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, s.ok ? `${s.count} ilan tarandı` : (s.error || 'Kaynağa ulaşılamadı'))),
+      h('span', { class: 'dot' + (s.ok ? '' : ' dot--bad') }), h('span', { class: 'sr-only' }, s.ok ? 'Çalışıyor' : 'Hata')));
   }
   root.append(sec('h-kaynak', 'Kaynaklar',
     d && d.sources.length ? srcPanel : h('p', { class: 'small muted' }, 'Kaynak bilgisi yok.'),
@@ -652,13 +814,12 @@ function buildDetail(l) {
   const appliedLine = h('p', { class: 'small muted', role: 'status' });
   const syncApplied = () => { const a = itemOf(l.id).appliedAt; appliedLine.textContent = a ? `Başvuru tarihi: ${fmtYmd(a)}` : ''; appliedLine.hidden = !a; };
   syncApplied();
-  const statusSeg = segmented('status', STATUSES, statusOf(l.id), (k) => {
+  const statusSeg = stepper(statusOf(l.id), (k) => {
     const patch = { status: k };
     if (k === 'basvurdum') patch.appliedAt = itemOf(l.id).appliedAt || toYmd(new Date());
     else if (!APPLIED.has(k)) patch.appliedAt = null;
     patchItem(l.id, patch, l); syncApplied(); announce('Durum güncellendi: ' + STATUS_LABEL[k]); renderCurrent();
-  }, 2);
-  statusSeg.setAttribute('aria-label', 'Başvuru durumu');
+  });
 
   const saved = h('span', { class: 'hint', 'aria-hidden': 'true' });
   const note = h('textarea', { class: 'textarea', id: 'note', rows: '3', maxlength: '5000', placeholder: 'Örn. Başvuru numarası, eksik belge, hatırlatma…' });
@@ -678,36 +839,104 @@ function buildDetail(l) {
   }));
 
   const head = h('div', { class: 'sheet-head' }, h('span', { class: 'sheet-grabber', 'aria-hidden': 'true' }),
-    h('span', { class: 'sheet-kicker' }, l.institution || l.sourceName || 'İlan ayrıntısı'),
+    h('span', { class: 'sheet-kicker' }, 'İlan ayrıntısı'),
     h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Ayrıntıyı kapat', onclick: closeDetail }, icon('x')));
   enableSheetDrag(head);
-  const ddSub = l.deadline ? `Son başvuru: ${fmtYmd(l.deadline, fmtFull)}` : 'Son başvuru tarihini resmî ilandan kontrol edin.';
+
+  const v = display(l), mine = mineRoles(l), localSum = mine.reduce((n, r) => n + (r.local || 0), 0);
+  const fact = (cap, val, sub, tone) => h('div', { class: 'fact' + (tone ? ` fact--${tone}` : '') },
+    h('dt', { class: 'fact-cap' }, cap), h('dd', { class: 'fact-val' }, val), sub ? h('dd', { class: 'fact-sub' }, sub) : null);
+  const roleCount = Math.max(l.rolesTotal || 0, l.roles.length);
+  const facts = h('dl', { class: 'facts' },
+    fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', l.deadline ? info.text : 'İlandan kontrol edin', info.kind === 'urgent' || info.kind === 'soon' ? info.kind : ''),
+    fact('Alınacak', l.headcount ? String(l.headcount) : roleCount ? String(roleCount) : '—', l.headcount ? 'kişi' : roleCount ? 'kadro' : 'İlanda yazıyor'),
+    fact('Konum', l.scope === 'antalya' ? homeCity() : l.scope === 'ulusal' ? 'Türkiye' : (l.cities[0] || 'Diğer il'),
+      localSum ? `${localSum} kontenjan` : l.scope === 'ulusal' ? 'geneli' : l.scope === 'diger' && l.cities.length > 1 ? `+${l.cities.length - 1} il` : ''));
+
+  // Aranan kadrolar: önce başvurulabilecekler, kapalı olanlar açılır listede
+  let rolesEl = null;
+  if (l.roles.length) {
+    const unknown = l.roles.filter((r) => !r.fit), closed = orderedRoles(l).filter((r) => r.fit === 'kapali');
+    rolesEl = h('div', { class: 'roles' });
+    if (mine.length) rolesEl.append(h('p', { class: 'role-group' }, 'Lise mezununa açık'), h('ul', { class: 'role-list' }, mine.map((r) => roleRow(r, true))));
+    if (unknown.length) rolesEl.append(h('ul', { class: 'role-list' }, unknown.map((r) => roleRow(r, true))));
+    if (closed.length) rolesEl.append(h('details', { class: 'more-roles', open: !mine.length && !unknown.length },
+      h('summary', null, `Önlisans ya da lisans isteyen ${closed.length} kadro`, icon('chevronDown', 'icon--sm')),
+      h('ul', { class: 'role-list' }, closed.map((r) => roleRow(r, true)))));
+    if (roleCount > l.roles.length) rolesEl.append(h('p', { class: 'roles-more' }, `+${roleCount - l.roles.length} kadro daha; tümü resmî ilanda.`));
+  } else if (l.rolesNote || l.kind) {
+    rolesEl = h('div', { class: 'roles' }, h('p', { class: 'roles-note' }, l.rolesNote || `${l.kind.charAt(0).toLocaleUpperCase('tr-TR') + l.kind.slice(1)} alımı. Unvanlar ve şartlar ilan metninde yazıyor.`));
+  }
+
+  const bar = h('span', null); bar.style.width = `${Math.max(4, Math.round(l.score))}%`;
+  const fitEl = h('div', { class: 'fit' },
+    h('div', { class: 'fit-top' }, matchBadge(l.level), h('span', { class: 'fit-score' }, 'Uyum ', h('b', null, String(Math.round(l.score))), ' / 100')),
+    h('div', { class: `meter meter--${l.level}`, 'aria-hidden': 'true' }, bar),
+    l.reasons.length ? h('ul', { class: 'reasons reasons--ok' }, l.reasons.map((r) => h('li', null, icon('checkCircle'), h('span', null, h('span', { class: 'sr-only' }, 'Olumlu: '), r)))) : null,
+    l.warnings.length ? h('ul', { class: 'reasons reasons--warn' }, l.warnings.map((r) => h('li', null, icon('alert'), h('span', null, h('span', { class: 'sr-only' }, 'Dikkat: '), r)))) : null);
+
+  let summaryEl = null;
+  if (l.summary) {
+    const long = l.summary.length > 260, text = h('p', { class: long ? 'is-clamped' : '' }, l.summary);
+    const more = long ? h('button', { class: 'link-btn', type: 'button', 'aria-expanded': 'false' }, 'Devamını göster') : null;
+    if (more) more.addEventListener('click', () => {
+      const open = !text.classList.toggle('is-clamped');
+      more.textContent = open ? 'Daha az göster' : 'Devamını göster'; more.setAttribute('aria-expanded', String(open));
+    });
+    summaryEl = h('div', { class: 'summary' }, text, more);
+  }
+  const addToCalendar = () => { download(new Blob([buildIcs(l)], { type: 'text/calendar;charset=utf-8' }), `son-basvuru-${l.id.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 24) || 'ilan'}.ics`); announce('Takvim dosyası indirildi'); };
+
   const body = h('div', { class: 'sheet-body' },
-    h('div', { class: 'detail-head' },
-      h('h2', { class: 'detail-title', id: 'detail-title', tabindex: '-1' }, l.title),
-      h('div', { class: 'card-meta' }, matchBadge(l.level), h('span', { class: 'badge badge--outline' }, icon('pin', 'icon--sm'), l.scope === 'diger' && l.cities.length ? l.cities.join(', ') : locText(l)), l.isNew ? h('span', { class: 'new-pill' }, 'Yeni') : null),
-      meta ? h('p', { class: 'small muted' }, meta) : null,
-      h('div', { class: `detail-deadline detail-deadline--${info.kind}` }, icon(info.kind === 'urgent' ? 'alert' : 'clock', 'icon--lg'),
-        h('div', null, h('p', { class: 'dd-main' }, info.text), h('p', { class: 'dd-sub' }, ddSub))),
-      l.archived ? h('p', { class: 'notice' }, icon('info'), h('span', null, 'Bu ilan güncel listede artık yer almıyor; kayıtlı bilgiler gösteriliyor.')) : null),
-    l.reasons.length ? block('Neden uygun?', h('ul', { class: 'reasons reasons--ok' }, l.reasons.map((r) => h('li', null, icon('checkCircle'), h('span', null, r))))) : null,
-    l.warnings.length ? block('Dikkat', h('ul', { class: 'reasons reasons--warn' }, l.warnings.map((r) => h('li', null, icon('alert'), h('span', null, r))))) : null,
-    l.summary ? block('Özet', h('p', null, l.summary)) : null,
-    l.positions.length ? block('Kadrolar', h('ul', { class: 'tags' }, l.positions.map((t) => h('li', { class: 'badge badge--accent badge--plain' }, t)))) : null,
-    l.tags.length ? block('Etiketler', h('ul', { class: 'tags' }, l.tags.map((t) => h('li', { class: 'tag' }, t)))) : null,
-    h('div', { class: 'btn-row' },
-      l.deadline && info.kind !== 'expired' ? h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => { download(new Blob([buildIcs(l)], { type: 'text/calendar;charset=utf-8' }), `son-basvuru-${l.id.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 24) || 'ilan'}.ics`); announce('Takvim dosyası indirildi'); } }, icon('calendarPlus'), 'Takvime ekle') : null,
-      h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => shareListing(l) }, icon('share'), 'Paylaş')),
-    block('Durumum', statusSeg, appliedLine),
+    h('div', { class: 'd-hero' }, glyph(v.inst, 'glyph--lg'),
+      h('div', { class: 'd-hero-text' }, h('span', { class: 'd-inst' }, v.inst), meta ? h('span', { class: 'd-src' }, meta) : null)),
+    h('h2', { class: 'detail-title', id: 'detail-title', tabindex: '-1' }, v.title),
+    h('div', { class: 'detail-pills' }, matchBadge(l.level), l.isNew ? h('span', { class: 'pill pill--accent pill--plain' }, 'Yeni') : null,
+      l.tags.slice(0, 3).map((t) => h('span', { class: 'pill pill--plain' }, t))),
+    facts,
+    l.archived ? h('p', { class: 'notice' }, icon('info'), h('span', null, 'Bu ilan güncel listede artık yer almıyor; kayıtlı bilgiler gösteriliyor.')) : null,
+    rolesEl ? h('section', { class: 'block' }, h('h3', { class: 'block-title' }, 'Aranan kadrolar', l.headcount ? h('span', { class: 'hint' }, `Toplam ${l.headcount} kişi`) : null), rolesEl) : null,
+    block('Uygunluk', fitEl),
+    summaryEl ? block('İlan özeti', summaryEl) : null,
+    h('div', { class: 'actions' },
+      l.deadline && info.kind !== 'expired' ? h('button', { class: 'action', type: 'button', onclick: addToCalendar }, icon('calendarPlus'), 'Takvime ekle') : null,
+      h('button', { class: 'action', type: 'button', onclick: () => shareListing(l) }, icon('share'), 'Paylaş')),
+    block('Başvuru durumu', statusSeg, appliedLine),
     h('section', { class: 'block' }, h('h3', { class: 'block-title' }, h('label', { for: 'note' }, 'Notum'), saved), note),
     h('section', { class: 'block' }, h('h3', { class: 'block-title' }, 'Başvuru adımları', doneCount), checklist),
     h('p', { class: 'disclaimer' }, 'Uygunluk değerlendirmesi otomatik yapılır. Kesin şartlar ve tarihler için resmî ilanı esas alın.'));
   const newTab = () => h('span', { class: 'sr-only' }, ' (yeni sekmede açılır)');
+  const official = l.officialUrl || l.url, apply = l.applyUrl && l.applyUrl !== official ? l.applyUrl : null;
   const foot = h('div', { class: 'sheet-foot' },
-    l.applyUrl ? extLink(l.applyUrl, 'btn btn--secondary', 'Başvuru sayfasını aç', newTab()) : null,
-    (l.officialUrl || l.url) ? extLink(l.officialUrl || l.url, 'btn btn--primary', l.officialUrl ? 'Resmî ilanı aç' : 'İlan metnini aç', icon('external', 'icon--sm'), newTab())
-      : h('p', { class: 'small muted' }, 'Bu ilan için resmî bağlantı bulunamadı; kurumun sitesinden kontrol edin.'));
+    official ? extLink(official, apply ? 'btn btn--secondary' : 'btn btn--primary', apply ? 'Resmî ilan' : 'Resmî ilanı aç', apply ? null : icon('external', 'icon--sm'), newTab()) : null,
+    apply ? extLink(apply, 'btn btn--primary', 'Başvuruya git', icon('external', 'icon--sm'), newTab()) : null,
+    !official && !apply ? h('p', { class: 'small muted' }, 'Bu ilan için resmî bağlantı bulunamadı; kurumun sitesinden kontrol edin.') : null);
   dlg.replaceChildren(head, body, foot);
+}
+/* Başvuru durumu: beş adımlı izleyici + "ilgilenmiyorum" seçeneği (tek radyo grubu). */
+const STEP_KEYS = ['yeni', 'inceliyorum', 'basvurdum', 'sonuc_bekliyorum', 'sonuclandi'];
+const STEP_SHORT = { yeni: 'Yeni', inceliyorum: 'İnceleme', basvurdum: 'Başvuru', sonuc_bekliyorum: 'Bekleme', sonuclandi: 'Sonuç' };
+function stepper(value, onChange) {
+  const fill = h('span', { class: 'steps-fill', 'aria-hidden': 'true' });
+  const steps = STEP_KEYS.map((k) => {
+    const input = h('input', { type: 'radio', name: 'status', value: k, checked: k === value, 'aria-label': STATUS_LABEL[k] });
+    return { input, el: h('label', { class: 'step' }, input, h('span', { class: 'step-node' }, icon('check')), h('span', { class: 'step-label', 'aria-hidden': 'true' }, STEP_SHORT[k])) };
+  });
+  const skip = h('input', { type: 'radio', name: 'status', value: 'ilgilenmiyorum', checked: value === 'ilgilenmiyorum' });
+  const row = h('div', { class: 'steps-row' }, fill, steps.map((s) => s.el));
+  const box = h('div', { class: 'stepper', role: 'radiogroup', 'aria-label': 'Başvuru durumu' }, row,
+    h('label', { class: 'skip-opt' }, skip, icon('ban', 'icon--sm'), 'Bu ilanla ilgilenmiyorum'));
+  const sync = (val) => {
+    const idx = STEP_KEYS.indexOf(val);
+    box.classList.toggle('is-skipped', idx < 0);
+    steps.forEach((s, i) => { s.el.classList.toggle('is-done', idx >= 0 && i < idx); s.el.classList.toggle('is-current', i === idx); });
+    row.style.setProperty('--p', String(idx <= 0 ? 0 : idx / (STEP_KEYS.length - 1)));
+  };
+  sync(value);
+  for (const input of [...steps.map((s) => s.input), skip]) {
+    input.addEventListener('change', () => { if (input.checked) { sync(input.value); onChange(input.value); } });
+  }
+  return box;
 }
 function openDetailUI(id) {
   const l = getListing(id);

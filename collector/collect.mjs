@@ -11,6 +11,7 @@ import { SOURCES } from './sources/index.mjs';
 import { fetchText, fetchJson, mapLimit, absoluteUrl } from './http.mjs';
 import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, findDeadline, titleTokens, jaccard } from './normalize.mjs';
 import { evaluate, locate } from './match.mjs';
+import { rolesFromText, headline, tidyRoles } from './roles.mjs';
 import { buildDigest, sendNtfy } from './notify.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -103,6 +104,9 @@ function normalizeItem(raw, source, today) {
   return {
     id: shortId(raw.idKey || url),
     fixed: raw.fixed || null,
+    roles: Array.isArray(raw.roles) && raw.roles.length ? raw.roles : null,
+    headcount: Number.isFinite(raw.headcount) && raw.headcount > 0 ? raw.headcount : null,
+    rolesNote: cleanText(raw.rolesNote).slice(0, 200) || null,
     title,
     institution,
     source: source.id,
@@ -165,6 +169,8 @@ function dedupe(items) {
       if (!twin.institution && item.institution) twin.institution = item.institution;
       // Kadro bazında (yapısal) değerlendirme varsa, metinden tahmin edilene tercih edilir
       if (!twin.fixed && item.fixed) twin.fixed = item.fixed;
+      if (!twin.roles && item.roles) { twin.roles = item.roles; twin.headcount = item.headcount || twin.headcount; }
+      if (!twin.rolesNote && item.rolesNote) twin.rolesNote = item.rolesNote;
       if ((item.summary || '').length > (twin.summary || '').length) twin.summary = item.summary;
       if (item.body && item.body.length > (twin.body || '').length) twin.body = item.body;
     } else {
@@ -216,6 +222,14 @@ async function main() {
     } else {
       result = evaluate({ ...item, scope: loc.scope, cities: loc.cities, locationNote: loc.note }, profile, today);
     }
+    // Aranan kadrolar: yapısal kaynak verdiyse o, yoksa başlık ve metinden çıkarım
+    const head = headline(item.title);
+    let rawRoles = item.roles;
+    if (!rawRoles) {
+      const eduClosed = result.match.warnings.some((w) => w.startsWith('Öğrenim şartı önlisans/lisans'));
+      rawRoles = rolesFromText(item.title, item.body).map((r) => (eduClosed && r.fit === 'hedef' ? { ...r, fit: null } : r));
+    }
+    const tidy = tidyRoles(rawRoles);
     const firstSeen = item.mergedIds.map((id) => prevById.get(id)?.firstSeen).filter(Boolean).sort()[0] || today;
     for (const id of item.mergedIds) seenIds.add(id);
     listings.push({
@@ -233,6 +247,11 @@ async function main() {
       cities: loc.cities,
       scope: loc.scope,
       positions: result.positions,
+      roles: tidy.roles,
+      rolesTotal: tidy.total,
+      rolesNote: item.rolesNote || null,
+      headcount: item.headcount || head.count || null,
+      kind: head.kind,
       summary: item.summary,
       match: result.match,
       tags: result.tags,

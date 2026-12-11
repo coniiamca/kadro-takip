@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:47:51.448Z",
+ "generatedAt": "2026-12-11T17:58:14.339Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -86,6 +86,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": "Kadrolar tercih kılavuzuyla açıklanacak. Ortaöğretim tablosunda nitelik kodu 2001 ve 2015 olan Antalya kadrolarına bakın.",
+   "headcount": null,
+   "kind": null,
    "summary": "ÖSYM takvimine göre KPSS-2026/2 tercihleri 17–24 Aralık 2026 arasında alınacak. Tercih kılavuzu ve kadro tabloları 11 Aralık itibarıyla henüz yayımlanmadı. Kılavuz çıkınca ortaöğretim tablosunda (Tablo-1) nitelik kodu 2001 (herhangi bir alan) ve 2015 (büro yönetimi alanı) olan, Antalya'daki kadrolara bakın.",
    "match": {
     "level": "uygun",
@@ -124,6 +129,211 @@
    ],
    "scope": "antalya",
    "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Şoför)",
+     "count": 98,
+     "level": "lise",
+     "fit": "acik",
+     "local": 3,
+     "places": [
+      "Muratpaşa",
+      "Kemer",
+      "Antalya"
+     ]
+    },
+    {
+     "name": "Destek Personeli (Temizlik)",
+     "count": 66,
+     "level": "lise",
+     "fit": "acik",
+     "local": 2,
+     "places": [
+      "Muratpaşa",
+      "Antalya"
+     ]
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 36,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Aşçı)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Elektrik-Elektronik)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Orman Muhafaza Memuru",
+     "count": 86,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Orman)",
+     "count": 42,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Veteriner Hekim",
+     "count": 25,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Biolog",
+     "count": 12,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Harita)",
+     "count": 6,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (İnşaat)",
+     "count": 5,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Orman Endüstri)",
+     "count": 5,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Bilgisayar)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Elektrik-Elektronik)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Gıda)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Makine)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Su Ürünleri)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (Av ve Yaban Hayatı)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (Bilgisayar)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (Elektrik)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (Gıda)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (Harita)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 25,
+   "rolesNote": null,
+   "headcount": 406,
+   "kind": "sözleşmeli personel",
    "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak. Son başvuru tarihi 13 Aralık 2026 İlan metninden: “…maddesinin (b) fıkrası uyarınca sözleşmeli personel pozisyonlarında çalıştırılmak üzere; merkez teşkilatında 1 mühendis, 2 tekniker, 2 teknisyen, 16 destek personeli ile taşra teşkilatında 36 koruma ve güvenlik görevlisi, 150 destek personeli, 86 orman muhafaza memuru, 62 mühendis, 4 tekniker, 25 veteriner hekim,… …B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTİHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlannın herhangi bir alanından mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Ortaöğretim), KPSSP94 puan türünden…”",
    "match": {
     "level": "incele",
@@ -159,7 +369,143 @@
    ],
    "scope": "antalya",
    "positions": [],
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Temizlik Görevlisi) İlan metninden: “…mavi kart sahibi olup mavi kartlılar kütüğüne kayıtlı adaylar ve yabancı uyruklu adaylar tercih yapamayacaktır. 5) Yerleştirme işlemlerinde, ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. 6) Sosyal Güvenlik Kurumundan…”",
+   "roles": [
+    {
+     "name": "Destek Personeli (Temizlik Görevlisi)",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": 1,
+     "places": [
+      "Antalya İl Tarım ve Orman Müdürlüğü"
+     ]
+    },
+    {
+     "name": "Veteriner Hekim",
+     "count": 46,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Ziraat Mühendisi)",
+     "count": 18,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli",
+     "count": 14,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Harita Mühendisi)",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 8,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Gıda Mühendisi)",
+     "count": 8,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Şoför)",
+     "count": 5,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Silahlı / Silahsız)",
+     "count": 4,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Aşçı)",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Biyolog",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Silahlı)",
+     "count": 2,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Su Ürünleri Mühendisi)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kimyager",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kimyager (Yabancı Dil Şartı Aranmaktadır)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Balıkçılık Teknolojisi Mühendisi)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 16,
+   "rolesNote": null,
+   "headcount": 128,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Temizlik Görevlisi) İlan metninden: “…mavi kart sahibi olup mavi kartlılar kütüğüne kayıtlı adaylar ve yabancı uyruklu adaylar tercih yapamayacaktır. 5) Yerleştirme işlemlerinde, ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. 6) Sosyal Güvenlik Kurumundan… …Tarım ve Orman Bakanlığı Personel Genel Müdürlüğü Adres: Üniversiteler Mah. Dumlupınar Bulvarı, No: 161, 06800, Çankaya/ANKARA Tel : (312) 287 33 60 Destek Personeli (Temizlik Görevlisi): 1. Lise ve dengi okulların aşağıda belirtilen bölümlerin herhangi birinden mezun olmak, • Ortaöğretim Kurumlarının Aile ve…”",
    "match": {
     "level": "incele",
     "score": 48,
@@ -194,6 +540,62 @@
    ],
    "scope": "antalya",
    "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Kadın)",
+     "count": 5,
+     "level": "lise",
+     "fit": "acik",
+     "local": 5,
+     "places": [
+      "Alanya"
+     ]
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 9,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli",
+     "count": 6,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Psikolog",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 23,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 08.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Dp01) (Kadın) İlan metninden: “…kurumlar arası naklen geçici (ataması) yasal olarak mümkün olmadığından başvuru yapacak adayların bu durumu göz önünde bulundurmaları gerekmektedir. DESTEK PERSONELİ POZİSYONU İÇİN ARANAN ÖZEL ŞARTLAR 1. 657 sayılı Devlet Memurları Kanunu’nda tesis edilen yardımcı hizmetler sınıfı kapsamına giren “hizmetli”… …mezunları için 2026 KPSS (B) Grubu KPSS P3 puanı esas alınacaktır. Ön Lisans mezunları için 2026 KPSS (B) Grubu KPSS P93 puanı esas alınacaktır. Ortaöğretim mezunları için 2026 KPSS (B) Grubu KPSS P94 puanı esas alınacaktır. Adaylar için KPSS puan türü ve asgari puan şartları ilan metninde mevcuttur.)…”",
    "match": {
     "level": "incele",
@@ -229,6 +631,20 @@
    ],
    "scope": "antalya",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 4,
+   "kind": "işçi",
    "summary": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak. Son başvuru tarihi 15 Aralık 2026",
    "match": {
     "level": "incele",
@@ -260,6 +676,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 23.11.2026",
    "match": {
     "level": "incele",
@@ -291,6 +712,20 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "işçi",
    "summary": "Akdeniz Belediyesi 3 işçi alımı için iki tesisat ustası ve bir mühendis aranıyor. Şahsen başvuru 11 Aralık’ta sona erecek.",
    "match": {
     "level": "uygun_degil",
@@ -324,6 +759,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "işçi",
    "summary": "Türkeli Belediyesi 3 işçi alımı için başvuru 10–11 Aralık. Temizlik işçisi adayları Türkeli’de şahsen başvuracak. İlan metninden: “…ilçesinde üç daimi temizlik işçisi alınacak. Başvurular 10–11 Aralık 2026 tarihlerinde şahsen kabul ediliyor. Bu, belediye şirketinde işçi alımı; memur kadrosu değil. İçindekiler Türkeli Belediyesi 3 işçi alımı için şartlar 11 Aralık’ta başvuru nereye yapılacak? Evrak, çalışma süresi ve görüşme bilgisi…”",
    "match": {
     "level": "uygun_degil",
@@ -358,6 +807,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 18,
+   "kind": "sözleşmeli personel",
    "summary": "Selçuk Üniversitesi 18 sözleşmeli personel alacak. Son başvuru tarihi 18 Aralık 2026 İlan metninden: “…tamamlamış olmaları gerekmektedir. 3- Lisans mezunları için 2026 KPSS (B) grubu P3 puanı, önlisans mezunları için 2026 KPSS (B) grubu P93 puanı, ortaöğretim mezunları için KPSS (B) grubu P94 puanı esas alınacak olup, puan türlerinden en az 60 puan almış olmak. Ayrıca aranan nitelikler kısmındaki özel…”",
    "match": {
     "level": "uygun_degil",
@@ -397,6 +851,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "memur",
    "summary": "Tokat Tanoba Belediyesi 1 memur alacak. Son başvuru tarihi 18 Aralık 2026 İlan metninden: “…kaydıyla belirtilen boş kadroya açıktan atama yoluyla memur alınacaktır. BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadrosu için yapılacak başvurularda aranan genel ve özel şartlar aşağıdadır. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen memur kadrosuna atanmak için…”",
    "match": {
     "level": "uygun_degil",
@@ -432,6 +900,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 9,
+   "kind": "memur",
    "summary": "Karatay Belediyesi 9 Memur Alacak. Son başvuru tarihi 18 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -472,6 +954,11 @@
    "positions": [
     "Destek Personeli"
    ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 59,
+   "kind": "sözleşmeli personel",
    "summary": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak. Son başvuru tarihi 19 Aralık 2026 İlan metninden: “…birinden mezun olmak, aranan nitelikleri taşımak ve belgelendirmek. 7- Adaylann ilgili 2026 KPSS (B) grubu puan türüne sahip olması gerekmektedir. Ortaöğretim Mezunları için 2026 KPSS-P94, Ön Lisans Mezunlan 2026 KPSS-P93, Lisans Mezunları için 2026 KPSS-P3 puan türü esas alınacaktır. 8-Tüm pozisyonlar… …için görevini tam zamanlı yapmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. 10- Sağlık Birimi erinde,'Hastanelerde Hemşire, Destek Personeli kadrolarına başvuran adayların kan-yara fobisi, alerji ve benzeri engelleri bulunmamak. 11- Teknisyen kadrolarına başvuran adayların yüksek katlı…”",
    "match": {
     "level": "uygun_degil",
@@ -513,6 +1000,11 @@
    "positions": [
     "Destek Personeli"
    ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
    "summary": "İlan metninden: “…ünvanlarda sözleşmeli personel alınacaktır. İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA Başvuru No Ünvan Kadro Sayısı Cinsiyet Aranan Nitelikler D.P.HB-H Destek Personeli (Hasta Bakımı ve Temizliği) 1 Erkek  Ortaöğretim (lise ve dengi) kurumlarının hasta ve yaşlı hizmetleri alanı ve dallarının birinden mezun olmak.  2026 KPSS P94 puan türünden 50 ve üzeri puan…”",
    "match": {
     "level": "uygun_degil",
@@ -551,6 +1043,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "memur",
    "summary": "Mucur Belediyesi 1 Memur Alacak. Son başvuru tarihi 20 Ocak 2026 İlan metninden: “…belirtilen boş kadrolara açıktan atama yoluyla memur alımı yapılacaktır. BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına…”",
    "match": {
     "level": "uygun_degil",
@@ -589,6 +1095,11 @@
    "positions": [
     "Memur"
    ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "İlan metninden: “…için boş kadro sayısının beş katı oranında aday yazılı sınava çağrılacaktır. SINAVIN YERİ, ZAMANI VE KONULARI başlıklı 6 ncı maddenin ilk paragrafı; Memur kadroları alımı için yazılı sınav 18/02/2027 tarihinde saat 09:00’da başlamak üzere Mucur Belediyesi Yenice Mah. Milli Egemenlik Cad. No:6 adresinde…”",
    "match": {
     "level": "uygun_degil",
@@ -622,6 +1133,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "işçi",
    "summary": "İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak. Son başvuru tarihi 12 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -654,6 +1179,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "işçi",
    "summary": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -686,6 +1225,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 7,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 7,
+   "kind": "işçi",
    "summary": "Konya Beyşehir SYDV 7 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -718,6 +1271,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 9,
+   "kind": "işçi",
    "summary": "Kayseri Kay-Tur 9 İşçi Alacak. Son başvuru tarihi 15 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -750,6 +1317,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 50,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 50,
+   "kind": "işçi",
    "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -782,6 +1363,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli personel",
    "summary": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -813,6 +1399,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli",
    "summary": "Safranbolu Belediyesi 1 Sözleşmeli Alacak. Son başvuru tarihi 27 Ocak 2027",
    "match": {
     "level": "uygun_degil",
@@ -847,6 +1438,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "işçi",
    "summary": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak",
    "match": {
     "level": "uygun_degil",
@@ -882,6 +1487,20 @@
    "positions": [
     "Destek Personeli"
    ],
+   "roles": [
+    {
+     "name": "Şoför",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "Marmara Üniversitesi şoför alımı 3 sözleşmeli kadro için açıldı. KPSS P94, ehliyet, SGK deneyim belgesi ve Göztepe’ye şahsen teslim şartı. İlan metninden: “…Üniversitesi şoför alımı için 11 Aralık tarihli ilanda D01 koduyla üç sözleşmeli destek personeli pozisyonu yer alıyor. Kadro erkek ortaöğretim mezunlarına yönelik. Adayın son başvuru gününde 35 yaşını doldurmamış olması ve en az iki yıllık şoförlük süresini SGK hizmet dökümüyle belgelemesi…”",
    "match": {
     "level": "uygun_degil",
@@ -923,6 +1542,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -953,6 +1577,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -982,6 +1611,20 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "zabıta memuru",
    "summary": "İlan metninden: “…Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 11 1 -Ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri, Kimya Teknolojisi alanlarının herhangi birinden mezun olmak. -En az (B)…”",
    "match": {
     "level": "uygun_degil",
@@ -1019,6 +1662,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Sözleşmeli Destek Personeli (Şoför) Başvuru Şartları",
+     "count": 5,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 27.11.2026 · Lise mezunlarına açık görünen kadrolar: Sözleşmeli Destek Personeli (Şoför) Başvuru Şartları İlan metninden: “…Esaslar uyarınca Başkanlığımız bünyesinde çalıştırılmak üzere Ek-1 listede unvanı, sayısı ve özel şartları belirtilen toplam 5 adet sözleşmeli destek personeli (şoför) alımı yapılacaktır. 2. BAŞVURU ŞARTLARI a. 657 sayılı Devlet Memurları Kanununun 48/1-A maddesinde belirtilen genel şartları taşımak, b. 657… …SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) TEŞKİLAT: MERKEZ ALIM USULÜ: KPSS PUAN ÜSTÜNLÜĞÜNE GÖRE İL / İLÇE: ANKARA/ ÇANKAYA KONTENJAN: 5 ÖĞRENİM DURUMU: ORTAÖĞRETİM VEYA ÖN LİSANS KPSS PUAN TÜRÜ: P94 / P93 ÖZEL ŞARTLAR: - Ortaöğretim veya ön lisans mezunu olmak. - ÖSYM tarafından 2026 yılında gerçekleştirilen…”",
    "match": {
     "level": "uygun_degil",
@@ -1050,7 +1707,45 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 30.11.2026 · Lise mezunlarına açık görünen kadrolar: S2026-02 Destek Personeli, S2026-03 Destek Personeli, S2026-04 Destek Personeli, S2026-05 Destek Personeli İlan metninden: “…sorumluluğundadır. Silik, tahribata uğramış, okunaksız, kimlik ve belge doğrulaması yapılamayan vb. belgeler değerlendirmeye alınmayacaktır. 14- Destek Personeli (Temizlik) pozisyonuna atanmaya hak kazanan adaylardan “Bulaşıcı hastalığı, temizlik görevini devamlı yapmasına engel olabilecek hastalığı,…”",
+   "roles": [
+    {
+     "name": "S2026-02 Destek Personeli",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "S2026-03 Destek Personeli",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "S2026-04 Destek Personeli",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "S2026-05 Destek Personeli",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 7,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 30.11.2026 · Lise mezunlarına açık görünen kadrolar: S2026-02 Destek Personeli, S2026-03 Destek Personeli, S2026-04 Destek Personeli, S2026-05 Destek Personeli İlan metninden: “…sorumluluğundadır. Silik, tahribata uğramış, okunaksız, kimlik ve belge doğrulaması yapılamayan vb. belgeler değerlendirmeye alınmayacaktır. 14- Destek Personeli (Temizlik) pozisyonuna atanmaya hak kazanan adaylardan “Bulaşıcı hastalığı, temizlik görevini devamlı yapmasına engel olabilecek hastalığı,… …farklı birimlere kurum içi görevlendirme yapma hakkına sahip olup başvuran adaylar bu durumu kabul etmiş olur. S2026-02 Destek Personeli: 1- Ortaöğretim (Lise) mezunu olmak. 2- Cinsiyeti erkek olmak. 3- Askerlikle ilişiği olmamak. 4- Temizlik alanında en az 3 (üç) ay mesleki tecrübeye sahip olmak ve…”",
    "match": {
     "level": "uygun_degil",
     "score": 18,
@@ -1081,6 +1776,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Veri Hazırlama ve Kontrol İşletmeni Unvanı",
+     "count": 7,
+     "level": "lise",
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İstatistikçi Unvanı",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 8,
+   "kind": "memur",
    "summary": "B Grubu Memur · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Veri Hazırlama ve Kontrol İşletmeni Unvanı İlan metninden: “…Hâkimler ve Savcılar Kurulu Personeli Sınav, Atama ve Nakil Yönetmeliği hükümleri çerçevesinde 9’uncu dereceli 1 istatistikçi ve 9’uncu dereceli 7 veri hazırlama ve kontrol işletmeni olmak üzere toplam 8 kadroya 2026 yılı KPSS puanı esas alınarak yapılacak yarışma (uygulamalı ve/veya sözlü) sınav sonucu ve… …bilgisayar bölümü, adalet yüksekokulu, meslek yüksekokullarının adalet bölümü, adalet ön lisans programı, adalet meslek lisesi veya diğer lise ve dengi okulların ticaret ya da bilgisayar bölümlerinden mezun olmak veya en az lise ve dengi okul mezunu olup, başvuru tarihinde Milli Eğitim Bakanlığınca…”",
    "match": {
     "level": "uygun_degil",
@@ -1112,6 +1829,52 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "04-Destek Personeli (Hizmetli):",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "05-Destek Personeli (Temizlik Görevlisi):",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "01-Hemşire:",
+     "count": 12,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "02-Diyetisyen:",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "03-Sağlık Teknikeri: (Diş Protez Teknikeri)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 5,
+   "rolesNote": null,
+   "headcount": 18,
+   "kind": "personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 04.12.2026 · Lise mezunlarına açık görünen kadrolar: 04-Destek Personeli (Hizmetli):, 05-Destek Personeli (Temizlik Görevlisi): İlan metninden: “…tamamlamış olmaları gerekmektedir. 3- Lisans mezunları için 2026 KPSS (B) grubu P3 puanı, önlisans mezunları için 2026 KPSS (B) grubu P93 puanı, ortaöğretim mezunları için KPSS (B) grubu P94 puanı esas alınacak olup, puan türlerinden en az 60 puan almış olmak. Ayrıca aranan nitelikler kısmındaki özel… …tabi olmadığını gösteren belge ve e-devlet kapısı üzerinden alınmış BARKODLU SGK Hizmet Dökümü. İletişim : 0-332-223 8118 : 0-332-223 8128 04-Destek Personeli (Hizmetli):: - Ortaöğretim mezunu olmak. - 657 sayılı DMK Hizmetli kadrosu tanımına göre çalıştırılacaktır. - Vardiyalı çalışmaya engel durumu…”",
    "match": {
     "level": "uygun_degil",
@@ -1143,6 +1906,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Ts1-Teknisyen (Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ts2-Teknisyen (Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 08.12.2026 · Lise mezunlarına açık görünen kadrolar: Ts1-Teknisyen (Erkek), Ts2-Teknisyen (Erkek) İlan metninden: “…devamlı yapmasına engel olabilecek akıl hastalığı ile gece nöbeti tutmasına ve vardiyalı çalışmasına engel olabilecek sağlık problemi bulunmamak. 5- Ortaöğretim mezunları için 2026 KPSS (B) grubu (P94) puanı esas alınacaktır. Adaylar için KPSS Puan Türü ve Asgari Puan Şartları ilan metninde mevcuttur. 6-…”",
    "match": {
     "level": "uygun_degil",
@@ -1174,6 +1959,36 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Tn.r. Teknisyen (Makine Bakım Onarım Teknisyeni)",
+     "count": 2,
+     "level": null,
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "D.p.hb.h. Destek Personeli (Hasta Bakımı ve Temizliği-Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hm Hemşire",
+     "count": 56,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 59,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 05.12.2026 · Lise mezunlarına açık görünen kadrolar: D.p.hb.h. Destek Personeli (Hasta Bakımı ve Temizliği-Erkek), Tn.r. Teknisyen (Makine Bakım Onarım Teknisyeni) İlan metninden: “…birinden mezun olmak, aranan nitelikleri taşımak ve belgelendirmek. 7- Adayların ilgili 2026 KPSS (B) grubu puan türüne sahip olması gerekmektedir. Ortaöğretim Mezunları için 2026 KPSS-P94, Ön Lisans Mezunları 2026 KPSS-P93, Lisans Mezunları için 2026 KPSS-P3 puan türü esas alınacaktır. 8-Tüm pozisyonlar… …için görevini tam zamanlı yapmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. 10- Sağlık Birimlerinde/Hastanelerde Hemşire, Destek Personeli kadrolarına başvuran adayların kan-yara fobisi, alerji ve benzeri engelleri bulunmamak. 11- Teknisyen kadrolarına başvuran adayların yüksek katlı…”",
    "match": {
     "level": "uygun_degil",
@@ -1205,6 +2020,68 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Mü-4- Destek Personeli (Temizlik) -(Erkek)",
+     "count": 4,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-2- Destek Personeli (Şoför) -(Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-3- Destek Personeli (Temizlik) -(Kadın)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-5- Destek Personeli (Temizlik) -(Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-6- Destek Personeli (Aşçı) -(Erkek)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-1- Mühendis (Bilgisayar Mühendisliği)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mü-7- Tekniker (Makine Teknikeri ) -(Erkek)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 10,
+   "kind": "sözleşmeli personel",
    "summary": "Munzur Üniversitesi 10 sözleşmeli personel alacak. Son başvuru tarihi 23 Aralık 2026 İlan metninden: “…(B) Sınavına girmiş olmak. (Lisans mezunları için 2026 KPSS (B) grubu KPSS (P3) puanı, Önlisans mezunları için 2026 KPSS (B) grubu KPSS (P93) puam. Ortaöğretim mezunları için 2026 KPSS (B) grubu KPSS (P94) puam esas alınacaktır) 6- Tüm unvanlara başvuran adayların yükseköğretim kurumlannda (açık ve uzaktan… …Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak. d- Yükseköğretim Kurumlannda aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. MÜ-2- DESTEK PERSONELİ (Şoför) -(Erkek) - (1 Kişi) a- Herhangi bir ortaöğretim kurumundan mezun olmak. b- 2026 KPSS P94 Puan Türünde En az 60 Puan almış olmak. c- E ve G…”",
    "match": {
     "level": "uygun_degil",
@@ -1236,6 +2113,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Alan Uzmanı",
+     "count": 11,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 11,
+   "kind": null,
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 02.12.2026 · Lise mezunlarına açık görünen kadrolar: Alan Uzmanı İlan metninden: “…Danimarka, Finlandiya, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Kanada, Lihtenştayn, Lüksemburg, Norveç ülkelerinden herhangi birinde ortaöğretim, lisans veya lisansüstü öğrenimini tamamlamış olmak ve ilgili ülkede vatandaşlarımıza yönelik faaliyet gösteren uluslararası kuruluş, STK, kamu…”",
    "match": {
     "level": "uygun_degil",
@@ -1267,6 +2158,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (2026/3-1)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 10.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (2026/3-1) İlan metninden: “…28.12.2026 Başvuru sonuçlarını açıklama tarihi : 06.01.2027 Sonuçların ilan edileceği internet sitesi: www.btu.edu.tr İLAN NO : 2026/3-1 POZİSYON : Destek Personeli ADET : 2 MEZUNİYET : Ortaöğretim (Lise ve dengi) mezunu olmak. CİNSİYET : Kadın BAŞVURACAK ADAYLARDA ARANACAK ŞARTLAR: İlan edilen pozisyona başvuracak adaylarda aşağıda belirtilen…”",
    "match": {
     "level": "uygun_degil",
@@ -1298,6 +2203,36 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Yurt Dışı Staj Başvurusu",
+     "count": 5,
+     "level": null,
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "0-12 Ay Süreli Yüksek Lisans Eğitimi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "0-24 Ay Süreli Yüksek Lisans Eğitimi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 9,
+   "kind": null,
    "summary": "Yurt Dışı Eğitim İlanları · Başvuru başlangıcı: 01.12.2026 · Lise mezunlarına açık görünen kadrolar: Yurt Dışı Staj Başvurusu",
    "match": {
     "level": "uygun_degil",
@@ -1333,6 +2268,28 @@
    "positions": [
     "Destek Personeli"
    ],
+   "roles": [
+    {
+     "name": "Destek Personeli",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şoför",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "şoför",
    "summary": "Marmara Üniversitesi, ulaşım ve taşıma hizmetlerinde görevlendirmek üzere 3 sözleşmeli şoför alacak. Adaylardan en az iki yıl şoförlük deneyimi ve 2026 KPSS P94 puanı isteniyor. Başvuru için hem Kariyer Kapısı’ndan form doldurmak hem de belgeleri Göztepe Yerleşkesi’ne şahsen teslim etmek gerekiyor. Marmara Üniversitesi Rektörlüğü, 657 sayılı Kanun’un 4/B maddesi kapsamında D01 koduyla 3 destek personeli […]",
    "match": {
     "level": "uygun_degil",
@@ -1374,6 +2331,36 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Tu1a",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tu3a",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tu2a",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "işçi",
    "summary": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -1403,6 +2390,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "01- Sözleşmeli Bilişim Personeli",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "02- Sözleşmeli Bilişim Personeli",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": null,
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 27.11.2026",
    "match": {
     "level": "uygun_degil",
@@ -1432,6 +2441,44 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "A3 (Uluslararası İlişkiler ile Siyaset Bilimi ve Uluslararası İlişkiler)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "A1 (İkstisat)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "A2 (Kamu Yönetimi ile Siyaset Bilimi ve Kamu Yönetimi)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "A4 (İletişim)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 01.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1461,6 +2508,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Uzman Personel (İibf)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Uzman Personel (Mühendislik, Şehir ve Bölge Planlama)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 25.11.2026",
    "match": {
     "level": "uygun_degil",
@@ -1482,7 +2551,7 @@
    "source": "kariyerkapisi",
    "sourceName": "Kariyer Kapısı (e-Devlet)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
+   "applyUrl": "https://www.turkiye.gov.tr/turk-alman-universitesi-kariyer-kapisi-kamu-ise-alim",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
    "publishedAt": "2026-11-24",
    "firstSeen": "2026-12-11",
@@ -1490,6 +2559,44 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Sistem Uzmanı (2 Kişi-2 Katına Kadar)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kıdemli Ağ ve Güvenlik Uzmanı (1 Kişi, 3 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kıdemli Yazılım Geliştirme Uzmanı (1 Kişi, 3 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Yazılım Geliştirme Uzmanı (1 Kişi, 2 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": null,
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 30.11.2026",
    "match": {
     "level": "uygun_degil",
@@ -1519,6 +2626,60 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İnşaat Mühendisi",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Elektrik-Elektronik Mühendisi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Harita Mühendisi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İnşaat Teknikeri",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Makine Mühendisi",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 14,
+   "kind": "sözleşmeli personel",
    "summary": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak. Son başvuru tarihi 17 Aralık 2026 İlan metninden: “…adaylar için seyahate ve/veya arazide çalışmaya elverişli olmak. 2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak 3) Büro personeli pozisyonu için MEB onaylı bilgisayar sertifikasına sahip olmak veya üniversitede bilgisayar dersi aldığını gösterir transkript belgesi. 4) Tüm…”",
    "match": {
     "level": "uygun_degil",
@@ -1548,6 +2709,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Sözleşmeli Pilot (Uçak) Alım İlanı",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "ucak pilotu",
    "summary": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak. Son başvuru tarihi 18 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -1577,6 +2752,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Hukuk, İktisat, Siyasal Bilgiler, İşletme, İkdisadi ve İdari Bilimler Fakültesi Mezunları ",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İnşaat Mühendisliği Mezunları İçin Alım İlanı",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 07.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1606,6 +2803,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı Alımı",
+     "count": 50,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 50,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 07.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1635,6 +2846,36 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Uzman-3: İstatistik, Matematik, Şehir ve Bölge Planlama, Bilgisayar Mühendisliği, Çevre Mü",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Uzman-1: İktisat, İşletme, Maliye",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Uzman-2: Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, Çalışma Ekonomisi ve Endüstri İli",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 4,
+   "kind": "uzman personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 04.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1664,6 +2905,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Özel Bilgi ve İhtisas Alanları",
+     "count": 26,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 26,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 20.11.2026",
    "match": {
     "level": "uygun_degil",
@@ -1693,6 +2948,44 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Rekabet Uzman Yardımcılığı (Genel)",
+     "count": 15,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Rekabet Uzman Yardımcılığı (Hukuk)",
+     "count": 15,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Rekabet Uzman Yardımcılığı (İktisat)",
+     "count": 15,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Rekabet Uzman Yardımcılığı (Bilişim)",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 55,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 07.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1722,6 +3015,44 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Alan Uzmanı 1",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 4",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 2",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 3",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": null,
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1751,6 +3082,76 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Ktu.yrd.1- Mimarlık Bölümü Mezunları",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.2- Şehir ve Bölge Planlama Bölümü Mezunları",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.3- Makine Mühendisliği Bölümü Mezunları",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.5- İktisat, İşletme Bölümü Mezunları",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.7- Uluslararası İlişkiler Bölümü Mezunları",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.4- Çevre Mühendisliği Bölümü Mezunları",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.6- Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi Bölümleri Mezunları",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ktu.yrd.8- Sanat Tarihi Bölümü Mezunları",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 09.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1780,6 +3181,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Psikolog (Rektörlük)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 11.12.2026 · Lise mezunlarına açık görünen kadrolar: D01- Destek Personeli (Şoför) İlan metninden: “…Kanununun 48. maddesinde belirtilen genel şartları taşıması gerekmektedir. 2- 2026 KPSS (B) grubu sınavına girmiş olmak şarttır. Değerlendirmede ortaöğretim mezunları için 2026 KPSS (P94) puanı esas alınacaktır. 3- Adayların durumunun; 657 sayılı Kanunun 4/B maddesinde yer alan, hizmet sözleşmesi… …Araştırması Kanununun 3. maddesi gereğince arşiv araştırması yapılacak olup, sonucun olumlu olması halinde atama işlemleri gerçekleştirilecektir. DESTEK PERSONELİ (D01 - ŞOFÖR) POZİSYONU İÇİN ARANAN ÖZEL ŞARTLAR 1- Üniversitemiz birimlerinin taşıma, ulaşım ve lojistik hizmetlerine ilişkin şoförlük görevlerini…”",
    "match": {
     "level": "uygun_degil",
@@ -1809,6 +3224,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Bilgisayar Mühendisi",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli personel",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 26.11.2026",
    "match": {
     "level": "uygun_degil",
@@ -1838,6 +3267,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı İlanı",
+     "count": 7,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 7,
+   "kind": "vkhi",
    "summary": "Nükleer Düzenleme Kurumu 7 Personel Alacak. Son başvuru tarihi 31 Aralık 2026 İlan metninden: “…ve 31883 sayılı Resmi Gazete'de yayımlanan Nükleer Düzenleme Kurumu İnsan Kaynakları Yönetmeliği hükümleri çerçevesinde giriş sınavı ile 7 (yedi) Veri Hazırlama ve Kontrol İşletmeni alınacaktır. Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı sözlü sınav şeklinde 25 Ocak 2027 -29 Ocak 2027 tarihleri…”",
    "match": {
     "level": "uygun_degil",
@@ -1867,6 +3310,68 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Veteriner Lisans Programı",
+     "count": 6,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ziraat Mühendisliği Lisans Programı",
+     "count": 6,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İstatistik Lisans Programı",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kamu Yönetimi, İktisat, Maliye, İşletme, Çalışma Ekonomisi ve Endüstri İlişkileri, Siyaset",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bilgisayar Mühendisliği Lisans Programı",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Gıda Mühendisliği Lisans Programı",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Matematik Lisans Programı",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 24,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 14.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1896,6 +3401,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcılığı Sınavı (İktisadi İdari Bilimler, Siyasal Bilgiler, İktisat, İşletme ",
+     "count": 20,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Müfettiş Yardımcılığı Sınavı (Hukuk Fakültesi",
+     "count": 15,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 35,
+   "kind": null,
    "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 21.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -1929,6 +3456,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 90,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 90,
+   "kind": "memur",
    "summary": "Bursa Büyükşehir Belediyesi 90 Memur Alacak. Son başvuru tarihi 8 Ocak 2027",
    "match": {
     "level": "uygun_degil",
@@ -1964,6 +3505,28 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Büro Görevlisi)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Uzman Personel (İstatistik, Ekonometri, İstatistik ve Bilgisayar Bilimleri, İşletme, İktis",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "personel",
    "summary": "İlan metninden: “…uyum sağlayabilen, insan ilişkileri, kendini ifade yeteneği ve iletişim becerileri güçlü, organizasyon becerisine sahip 1 (bir) Uzman ve 1 (bir) Destek Personeli (Büro Görevlisi) alımı yapacaktır. Tablo 1: Başvuru ve Sınav Takvimi* İlan Tarihi: 05.12.2026 Başvuru Tarihleri: 25.12.2026-11.01.2027 Başvuru Yeri:…”",
    "match": {
     "level": "uygun_degil",
@@ -1993,6 +3556,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": "sözleşmeli personel",
    "summary": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2029,6 +3597,20 @@
    "positions": [
     "VHKİ"
    ],
+   "roles": [
+    {
+     "name": "VHKİ",
+     "count": 7,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "personel",
    "summary": "İlan metninden: “…ve 31883 sayılı Resmî Gazete’de yayımlanan Nükleer Düzenleme Kurumu İnsan Kaynakları Yönetmeliği hükümleri çerçevesinde giriş sınavı ile 7 (yedi) Veri Hazırlama ve Kontrol İşletmeni alınacaktır. Ünvan Öğrenim Dalları ve Özel Şartlar Kadro Adedi Puan Türü Asgari Puan Sınava Çağırılacak Aday Sayısı Veri…”",
    "match": {
     "level": "uygun_degil",
@@ -2065,6 +3647,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli personel",
    "summary": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak. Son başvuru tarihi 14 arlaık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2098,6 +3685,20 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Bilişim Personeli",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "sözleşmeli personel",
    "summary": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak. Son başvuru tarihi 14 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2131,6 +3732,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2159,6 +3765,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "irfaiye eri",
    "summary": "Bozköy Belediyesi 1 İrfaiye Eri Alacak. Son başvuru tarihi 23 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2195,6 +3806,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": "alan uzmanı",
    "summary": "TİKA, KPSS şartı olmadan 20 sözleşmeli alan uzmanı alacak. 14-23 Aralık başvuruları için kontenjanlar, YDS puanları, deneyim şartları ve sınav takvimi.",
    "match": {
     "level": "uygun_degil",
@@ -2229,6 +3845,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Psikolog",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "sözleşmeli personel",
    "summary": "Çanakkale Onsekiz Mart Üniversitesi 2 Sözleşmeli Personel Alacak. Son başvuru tarihi 25 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2261,6 +3891,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Psikolog",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "psikolog",
    "summary": "ÇOMÜ, 2026 KPSS P3’ten en az 60 puan ve klinik psikolog tesciliyle 2 sözleşmeli psikolog alacak. Mülakatsız alımda son başvuru 25 Aralık saat 13.00.",
    "match": {
     "level": "uygun_degil",
@@ -2296,6 +3940,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Öğretim Üyesi",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "Boğaziçi Üniversitesi öğretim üyesi alımı 2 doçent ve 3 doktor öğretim üyesi kadrosu için yapılıyor. Teslim adresi unvana göre değişiyor.",
    "match": {
     "level": "uygun_degil",
@@ -2325,6 +3983,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Mühendis",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli personel",
    "summary": "Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak. Son başvuru tarihi 29 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2357,6 +4029,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "Askeri Personel İlanları, · Başvuru başlangıcı: 09.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -2386,6 +4063,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 6,
+   "kind": "sözleşmeli restoratör",
    "summary": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak. Son başvuru tarihi 30 Aralık 2026",
    "match": {
     "level": "uygun_degil",
@@ -2418,6 +4100,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 10,
+   "kind": "muhasebat kontrolörü",
    "summary": "Hazine ve Maliye Bakanlığı 80 KPSS P48 puanıyla 10 Stajyer Muhasebat Kontrolörü alacak. Başvurular 28 Aralık-8 Ocak arasında, yazılı sınav 11 Nisan’da.",
    "match": {
     "level": "uygun_degil",
@@ -2451,6 +4138,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2483,6 +4184,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 08.12.2026",
    "match": {
     "level": "uygun_degil",
@@ -2518,6 +4233,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 30,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 30,
+   "kind": "zabıta memuru",
    "summary": "Zeytinburnu Belediyesi 30 zabıta memuru alacak. Önlisans mezunlarının KPSS P93'ten en az 70 puanla başvuracağı ilanda başvuru 11-13 Ocak 2027'de.",
    "match": {
     "level": "uygun_degil",
@@ -2552,6 +4281,20 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "zabıta memuru",
    "summary": "Bozköy Belediyesi 1 Zabıta Memuru Alacak. Son başvuru tarihi 20 Ocak 2027",
    "match": {
     "level": "uygun_degil",
@@ -2590,6 +4333,20 @@
    "positions": [
     "Memur"
    ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "memur",
    "summary": "İlan metninden: “…mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 55 BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına…”",
    "match": {
     "level": "uygun_degil",
@@ -2622,6 +4379,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "TİKA alan uzmanı alımı için 20 sözleşmeli kadro açıldı. Kariyer Kapısı ön başvurusu 14–23 Aralık; gruplara göre YDS ve deneyim şartları.",
    "match": {
     "level": "uygun_degil",
@@ -2658,6 +4420,20 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [
+    {
+     "name": "Şehir Plancısı",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2691,6 +4467,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2720,6 +4501,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2751,6 +4537,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2782,6 +4573,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2813,6 +4609,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2844,6 +4645,11 @@
    ],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2873,6 +4679,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Uzman Yardımcısı",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2903,6 +4723,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -2933,6 +4767,11 @@
    "cities": [],
    "scope": "diger",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "personel",
    "summary": "Mudanya Üniversitesi akademik personel alımı kapsamında 25 pozisyon açıldı. Öğretim üyeleri, öğretim ve araştırma görevlileri için şartlar.",
    "match": {
     "level": "uygun_degil",
@@ -2963,6 +4802,20 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [
+    {
+     "name": "Psikolog",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "ÇOMÜ psikolog alımı için 2 sözleşmeli kadro açıldı. KPSS P3 60, klinik psikolog tescili ve 25 Aralık saat 13.00 başvuru sınırının ayrıntıları.",
    "match": {
     "level": "uygun_degil",
@@ -2996,6 +4849,11 @@
    "cities": [],
    "scope": "ulusal",
    "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
    "summary": "İSPER çocuk gelişimcisi alımı için iki daimi kadro açıldı. 11 Aralık’a kadar İBB Kariyer’de Genel Başvuru kullanılacak.",
    "match": {
     "level": "uygun_degil",

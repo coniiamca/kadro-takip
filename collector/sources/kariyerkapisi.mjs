@@ -65,6 +65,22 @@ function plain(ctx, text) {
 
 const day = (stamp) => (/^\d{4}-\d{2}-\d{2}/.test(stamp || '') ? stamp.slice(0, 10) : null);
 
+/** "Destek Personeli (Dp01) (Kadın) - B Sınıfı Ehliyet Şartı Olan Birimler" → "Destek Personeli (Kadın)" */
+function roleName(title) {
+  return String(title || '')
+    .split(/\s+[-–—]\s+/)[0]
+    .replace(/\(\s*[A-Za-zÇĞİÖŞÜçğıöşü]{1,4}\s?-?\d{1,3}\s*\)/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** "ANTALYA / MURATPAŞA" → "Muratpaşa", "ANTALYA" → "Antalya" */
+function placeName(il) {
+  const parts = String(il || '').split('/').map((p) => p.trim()).filter(Boolean);
+  if (!parts.length) return null;
+  return tidyName(parts[parts.length - 1]);
+}
+
 async function fromRss(ctx) {
   const feed = await readFeed(ctx, RSS);
   return feed
@@ -135,9 +151,37 @@ export async function fetchListings(ctx) {
       const higher = /lisans|yuksekogretim|yuksekokul|fakulte/.test(f);
       const quotas = Array.isArray(sub.kontenjanList) ? sub.kontenjanList : [];
       const count = (list) => list.reduce((n, q) => n + (Number(q?.kontenjan) || 0), 0);
-      const local = homeLocal ? count(quotas) : count(quotas.filter((q) => ANTALYA_RE.test(ctx.fold(q?.il || ''))));
-      return { title: tidyName(title), text, open: lise || !higher, office: OFFICE_RE.test(ctx.fold(title)), hasQuota: quotas.length > 0, local };
+      const localQuotas = homeLocal ? quotas : quotas.filter((q) => ANTALYA_RE.test(ctx.fold(q?.il || '')));
+      const local = count(localQuotas);
+      const level = lise ? 'lise' : /on ?lisans|meslek yuksekokul/.test(f) ? 'onlisans' : higher ? 'lisans' : /ilkogretim|ilkokul|ortaokul/.test(f) ? 'ilk' : null;
+      return {
+        title: tidyName(title), text, open: lise || !higher, office: OFFICE_RE.test(ctx.fold(title)), hasQuota: quotas.length > 0, local,
+        total: count(quotas), level, places: [...new Set(localQuotas.map((q) => placeName(q?.il)).filter(Boolean))],
+      };
     });
+    // Arayüz için kadro listesi: aynı unvanın alt kırılımları ("… - B sınıfı ehliyet") tek satırda toplanır
+    const byName = new Map();
+    const levelRank = { ilk: 0, lise: 1, onlisans: 2, lisans: 3 };
+    for (const s of all) {
+      const name = roleName(s.title);
+      if (!name) continue;
+      const cur = byName.get(name) || { name, count: 0, local: 0, level: null, open: false, office: false, places: [] };
+      cur.count += s.total;
+      cur.local += s.open ? s.local : 0;
+      cur.open = cur.open || s.open;
+      cur.office = cur.office || (s.open && s.office);
+      if (s.level && (cur.level == null || levelRank[s.level] < levelRank[cur.level])) cur.level = s.level;
+      for (const p of s.open ? s.places : []) if (!cur.places.includes(p)) cur.places.push(p);
+      byName.set(name, cur);
+    }
+    if (byName.size) {
+      it.roles = [...byName.values()].map((r) => ({
+        name: r.name, count: r.count || null, level: r.level, local: r.local || null, places: r.places.slice(0, 6),
+        fit: !r.open ? 'kapali' : r.office ? 'hedef' : 'acik',
+      }));
+      const sum = it.roles.reduce((n, r) => n + (r.count || 0), 0);
+      if (sum) it.headcount = sum;
+    }
     const open = all.filter((s) => s.open);
     for (const s of open.length ? open : all) {
       parts.push(`${s.title}: ${s.text}${s.open && s.local ? ` Antalya kontenjanı: ${s.local}.` : ''}`);
