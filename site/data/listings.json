@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T18:14:12.473Z",
+ "generatedAt": "2026-12-11T18:28:23.346Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -58,7 +58,7 @@
    "name": "İşin Olsa",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 7,
+   "count": 9,
    "error": null
   },
   {
@@ -4068,7 +4068,7 @@
    "rolesNote": null,
    "headcount": 6,
    "kind": "sözleşmeli restoratör",
-   "summary": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak. Son başvuru tarihi 30 Aralık 2026",
+   "summary": "Kültür ve Turizm Bakanlığı Ankara ve Muğla'ya 6 restoratör alacak. 16-30 Aralık 2026 başvuru takvimi, mezuniyet, deneyim ve sınav şartları.",
    "match": {
     "level": "uygun_degil",
     "score": 0,
@@ -4105,7 +4105,7 @@
    "rolesNote": null,
    "headcount": 10,
    "kind": "muhasebat kontrolörü",
-   "summary": "Hazine ve Maliye Bakanlığı 80 KPSS P48 puanıyla 10 Stajyer Muhasebat Kontrolörü alacak. Başvurular 28 Aralık-8 Ocak arasında, yazılı sınav 11 Nisan’da.",
+   "summary": "Hazine ve Maliye Bakanlığı 10 Muhasebat Kontrolörü alımı Yapacak. Son başvuru tarihi 8 Ocak 2027",
    "match": {
     "level": "uygun_degil",
     "score": 0,
@@ -4198,11 +4198,13 @@
    "rolesNote": null,
    "headcount": null,
    "kind": null,
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 08.12.2026",
+   "summary": "TCDD, 2025 veya 2026 KPSS P48’den en az 70 puanla 3 müfettiş yardımcısı alacak. Son başvuru 8 Ocak, yazılı sınav 24 Ocak 2027’de Ankara’da yapılacak.",
    "match": {
     "level": "uygun_degil",
     "score": 0,
-    "reasons": [],
+    "reasons": [
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
@@ -4211,8 +4213,8 @@
     ]
    },
    "tags": [
-    "4/B Sözleşmeli",
-    "Sözlü sınav"
+    "Sözlü sınav",
+    "KPSS ≥ 70"
    ],
    "isNew": true
   },
@@ -4753,6 +4755,109 @@
    "isNew": true
   },
   {
+   "id": "9b9464a8b2aa",
+   "title": "Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alacak",
+   "institution": "Karayolları Genel Müdürlüğü",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "müfettiş yardımcısı",
+   "summary": "Karayolları Genel Müdürlüğü 2 müfettiş yardımcısı alacak. Başvurular 7-18 Aralık'ta Kariyer Kapısı'ndan, sözlü sınav 19 Ocak 2027'de yapılacak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS en az 80 isteniyor (puanınız 76)",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "164b87b55065",
+   "title": "Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak",
+   "institution": "Tarım ve Orman Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Uzman Yardımcısı",
+     "count": 24,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Veteriner Hekim",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 24,
+   "kind": "uzman yardımcısı",
+   "summary": "Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak. Başvurular 14-31 Aralık'ta Kariyer Kapısı'ndan, yazılı sınav 21 Şubat 2027'de yapılacak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
    "id": "2febaff90f1a",
    "title": "Mudanya Üniversitesi akademik personel alımı: 25 kadro",
    "institution": "Mudanya Üniversitesi",
@@ -4862,73 +4967,6 @@
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sözlü sınav"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "9b9464a8b2aa",
-   "title": "Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alacak",
-   "institution": "Karayolları Genel Müdürlüğü",
-   "source": "isinolsa",
-   "sourceName": "İşin Olsa",
-   "url": "https://www.isinolsa.com/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-07",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "summary": "Karayolları Genel Müdürlüğü 2 müfettiş yardımcısı alacak. Başvurular 7-18 Aralık'ta Kariyer Kapısı'ndan, sözlü sınav 19 Ocak 2027'de yapılacak.",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "KPSS en az 80 isteniyor (puanınız 76)",
-     "Sürücü belgesi şartı olabilir",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sözlü sınav"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "164b87b55065",
-   "title": "Tarım ve Orman Bakanlığı 24 Uzman Yardımcısı Alacak",
-   "institution": "Tarım ve Orman Bakanlığı",
-   "source": "isinolsa",
-   "sourceName": "İşin Olsa",
-   "url": "https://www.isinolsa.com/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-07",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "summary": "Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak. Başvurular 14-31 Aralık'ta Kariyer Kapısı'ndan, yazılı sınav 21 Şubat 2027'de yapılacak.",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
      "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
    },
