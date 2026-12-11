@@ -81,6 +81,15 @@ const ICONS = {
   scale: '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7 2.5 13a2.7 2.7 0 0 0 5 0zM19 7l-2.5 6a2.7 2.7 0 0 0 5 0z"/>',
   doc: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/>',
   cross: '<path d="M9.5 4h5v5.5H20v5h-5.5V20h-5v-5.5H4v-5h5.5z"/>',
+  car: '<path d="M5.3 10.8 6.8 7a2.3 2.3 0 0 1 2.1-1.5h6.2A2.3 2.3 0 0 1 17.2 7l1.5 3.8"/><rect x="3.5" y="10.8" width="17" height="6.2" rx="2.2"/><path d="M6.7 17v1.6M17.3 17v1.6M7 13.9h1.6M15.4 13.9H17"/>',
+  sparkles: '<path d="M10 4.5 11.5 9l4.5 1.5-4.5 1.5L10 16.5 8.5 12 4 10.5 8.5 9z"/><path d="m17.5 14 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/><path d="m17.5 3.5.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6z"/>',
+  shield: '<path d="M12 3.5 5 6.2v5.2c0 4.4 2.9 7.7 7 9.1 4.1-1.4 7-4.7 7-9.1V6.2z"/><path d="m9 12 2.2 2.2 3.9-4.2"/>',
+  chef: '<path d="M7.5 14.2A3.8 3.8 0 1 1 9 7a3.8 3.8 0 0 1 6 0 3.8 3.8 0 1 1 1.5 7.2"/><path d="M7.5 14.2V19a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1v-4.8M7.5 17h9"/>',
+  keyboard: '<rect x="2.5" y="6.5" width="19" height="11" rx="2.6"/><path d="M6.2 10.2h.01M9.1 10.2h.01M12 10.2h.01M14.9 10.2h.01M17.8 10.2h.01M6.2 13.8h.01M17.8 13.8h.01M9.2 13.8h5.6"/>',
+  wrench: '<path d="M20 7.2a4.2 4.2 0 0 1-5.6 4L7 18.6A1.8 1.8 0 0 1 4.4 16l7.4-7.4a4.2 4.2 0 0 1 5-5.4l-2.4 2.4.6 2.4 2.4.6 2.3-2.4c.2.3.3.6.3 1z"/>',
+  hardhat: '<path d="M4.5 16.5v-1a7.5 7.5 0 0 1 15 0v1"/><path d="M2.8 16.5h18.4v1.6a1.2 1.2 0 0 1-1.2 1.2H4a1.2 1.2 0 0 1-1.2-1.2z"/><path d="M10 8.3v4.2M14 8.3v4.2"/>',
+  leaf: '<path d="M5.5 18.5C5 10.5 10 5.5 19 5c.5 9-4.5 14-12.5 13.5z"/><path d="M5 19.5c2.5-4.5 5.5-7.5 9.5-9.5"/>',
+  bolt: '<path d="M13.2 3 5.8 13.2h5.4L10.4 21l7.8-10.6h-5.6z"/>',
   briefcase: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/>',
 };
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -374,21 +383,59 @@ function display(l) {
 }
 const homeCity = () => list(state.data?.profile?.iller)[0] || 'Antalya';
 const mineRoles = (l) => l.roles.filter((r) => r.fit === 'hedef' || r.fit === 'acik');
-const ROLE_ICON = { hedef: 'star', acik: 'check', kapali: 'lock' };
 const ROLE_SR = { hedef: 'Hedef kadro: ', acik: 'Lise mezununa açık: ', kapali: 'Önlisans ya da lisans ister: ' };
+/* Kadro türü: simge + renk. Ad, Türkçe harfleri sadeleştirilmiş (fold) metinle eşleştirilir; ilk uyan kazanır. */
+const JOBS = [
+  [/tibbi sekreter|saglik|hemsire|hasta|eczane|laborant|hekim|doktor|veteriner/, 'cross', 'red'],
+  [/zabit|mubasir|icra|infaz|avukat|hukuk/, 'scale', 'purple'],
+  [/guvenlik|koruma|bekci|muhafaza|gardiyan|zabita|itfaiye/, 'shield', 'indigo'],
+  [/ogretmen|egitmen|ogretici/, 'cap', 'indigo'],
+  [/buro|katip|katib|sekreter|memur|veri hazirlama|santral|tahsildar|ambar|bilgisayar islet/, 'keyboard', 'purple'],
+  [/sofor|surucu|operator/, 'car', 'blue'],
+  [/temizlik|hizmetli|bulasik|camasir/, 'sparkles', 'teal'],
+  [/asci|mutfak|garson|kasap|firin/, 'chef', 'orange'],
+  [/elektrik|elektronik/, 'bolt', 'amber'],
+  [/teknisyen|tekniker|muhendis|mimar|tesisat|kalorifer|bakim|onarim|usta|kaynak|marangoz|boya/, 'wrench', 'slate'],
+  [/bahce|bahcivan|peyzaj|ziraat|biolog|biyolog/, 'leaf', 'green'],
+  [/isci|beden|vasifsiz/, 'hardhat', 'amber'],
+];
+function jobType(name) {
+  const f = fold(name);
+  for (const [re, ic, tone] of JOBS) if (re.test(f)) return [ic, tone];
+  return ['briefcase', 'blue'];
+}
+function jobGlyph(name) {
+  const [ic, tone] = jobType(name);
+  return h('span', { class: `jg tone--${tone}`, 'aria-hidden': 'true' }, icon(ic));
+}
+const lockGlyph = () => h('span', { class: 'jg jg--off', 'aria-hidden': 'true' }, icon('lock'));
+const capFirst = (s) => (s ? s.charAt(0).toLocaleUpperCase('tr-TR') + s.slice(1) : '');
+/* "Destek Personeli (Şoför)" → asıl ad "Şoför", üst satır "Destek Personeli". */
+function splitRole(name) {
+  const m = /^(.+?)\s*\(([^()]+)\)\s*$/.exec(name);
+  if (!m) return { main: name, over: '' };
+  const base = m[1].trim(), par = m[2].trim();
+  if (/^(kadin|erkek)$/.test(fold(par))) return { main: base, over: par };
+  if (/^(destek personeli|surekli isci|gecici isci|isci|personel|sozlesmeli personel)$/.test(fold(base))) return { main: capFirst(par), over: base };
+  return { main: base, over: par };
+}
+function openDetail(id) { state.detailFromApp = true; location.hash = '#ilan/' + encodeURIComponent(id); }
+
+/* Ayrıntı sayfasındaki kadro satırı */
 function roleRow(r, full = false) {
+  const closed = r.fit === 'kapali';
   const meta = [r.level ? EDU[r.level] : '', r.count ? `${r.count} kişi` : ''].filter(Boolean).join(' · ');
   let local = null;
-  if (r.local && r.fit !== 'kapali') {
+  if (r.local && !closed) {
     const city = homeCity();
     const places = full ? r.places.filter((p) => fold(p) !== fold(city)) : [];
     local = h('span', { class: 'role-local' }, `${city} ${r.local}`, places.length ? ` (${places.join(', ')})` : '');
   }
-  return h('li', { class: `role role--${r.fit || 'none'}` },
-    h('span', { class: 'role-ic', 'aria-hidden': 'true' }, icon(ROLE_ICON[r.fit] || 'dot', 'icon--sm')),
+  return h('li', { class: `role role--${r.fit || 'none'}` }, closed ? lockGlyph() : jobGlyph(r.name),
     h('span', { class: 'role-body' }, r.fit ? h('span', { class: 'sr-only' }, ROLE_SR[r.fit]) : null,
       h('span', { class: 'role-name' }, r.name),
-      meta || local ? h('span', { class: 'role-meta' }, meta, meta && local ? ' · ' : '', local) : null));
+      meta || local ? h('span', { class: 'role-meta' }, meta, meta && local ? ' · ' : '', local) : null),
+    r.fit === 'hedef' ? h('span', { class: 'pill pill--ok pill--plain' }, 'Hedef') : null);
 }
 const OFFICE_NAME_RE = /buro|katip|katib|sekreter|memur|veri|santral|mubasir/;
 /* Kadroları kullanıcı açısından sıralar: başvurabilecekleri, belirsizler, sonra kapalılar (büro olanlar önde). */
@@ -402,19 +449,82 @@ function rolesLabel(l) {
   if (structured) return mine ? { text: `Lise mezununa açık ${mine} kadro`, ok: true } : { text: 'Lise düzeyinde kadro yok', ok: false };
   return { text: 'Aranan kadrolar', ok: false };
 }
-function rolesBox(l, max = 3) {
+/* İlan kartındaki küçük kadro kartı */
+function miniRole(r) {
+  const closed = r.fit === 'kapali', s = splitRole(r.name);
+  const meta = [s.over, closed && r.level ? EDU[r.level] : '', r.count ? `${r.count} kişi` : ''].filter(Boolean).join(' · ');
+  return h('li', { class: 'mini' + (closed ? ' mini--closed' : '') },
+    h('span', { class: 'mini-top' }, closed ? lockGlyph() : jobGlyph(r.name),
+      r.local && !closed ? h('span', { class: 'mini-loc' }, `${homeCity()} ${r.local}`) : null),
+    h('span', { class: 'mini-name' }, r.fit ? h('span', { class: 'sr-only' }, ROLE_SR[r.fit]) : null, s.main),
+    meta ? h('span', { class: 'mini-meta' }, meta) : null);
+}
+/* İlan kartında kadrolar: yana kaydırılan küçük kartlar. Dokununca ilan açılır. */
+function kadroStrip(l, max = 8) {
   const total = l.headcount ? h('span', { class: 'roles-total' }, icon('users', 'icon--xs'), `${l.headcount} kişi`) : null;
   const head = (label) => h('div', { class: 'roles-head' }, h('span', { class: 'roles-label' + (label.ok ? ' roles-label--ok' : '') }, label.text), total);
   if (!l.roles.length) {
-    const note = l.rolesNote || (l.kind ? `${l.kind.charAt(0).toLocaleUpperCase('tr-TR') + l.kind.slice(1)} alımı. Unvanlar ilan metninde.` : '');
+    const note = l.rolesNote || (l.kind ? `${capFirst(l.kind)} alımı. Unvanlar ilan metninde.` : '');
     if (!note && !total) return null;
     return h('div', { class: 'roles' }, head({ text: 'Aranan kadrolar', ok: false }), note ? h('p', { class: 'roles-note' }, note) : null);
   }
   const shown = orderedRoles(l).slice(0, max);
   const rest = Math.max(l.rolesTotal || 0, l.roles.length) - shown.length;
-  return h('div', { class: 'roles' }, head(rolesLabel(l)),
-    h('ul', { class: 'role-list' }, shown.map((r) => roleRow(r))),
-    rest > 0 ? h('p', { class: 'roles-more' }, `+${rest} kadro daha`) : null);
+  return h('div', { class: 'kadro' }, head(rolesLabel(l)),
+    h('ul', { class: 'minis', onclick: () => openDetail(l.id) }, shown.map(miniRole),
+      rest > 0 ? h('li', { class: 'mini mini--more' }, `+${rest}`, h('span', null, 'kadro daha')) : null));
+}
+
+/* ---------- Ana sayfa: kadro kartları ---------- */
+/* Her açık kadro ayrı bir kart olur; kadrosu belli olmayan ilan tek kartla temsil edilir.
+ * Sıra: hedef (büro) kadrolar ve tam uygun ilanlar, Antalya kontenjanı olanlar, yeri belirsizler, başka illerdekiler. */
+function roleEntries(listings) {
+  const out = [];
+  for (const l of listings) {
+    if (!l.roles.length) { out.push({ l, r: null, away: false, rank: l.level === 'uygun' ? 0 : 3 }); continue; }
+    const hasLocal = l.roles.some((r) => r.local);
+    for (const r of l.roles) {
+      if (r.fit === 'kapali') continue;
+      out.push({ l, r, away: hasLocal && !r.local, rank: r.fit === 'hedef' ? 0 : r.local ? 1 : hasLocal ? 4 : 2 });
+    }
+  }
+  const cnt = (e) => (e.r && e.r.count) || 0;
+  return out.sort((a, b) => a.rank - b.rank || cmpDeadline(a.l, b.l) || cnt(b) - cnt(a));
+}
+const isWideTile = (e) => (e.r ? e.r.fit === 'hedef' : e.l.level === 'uygun');
+function roleTile(e, i = 0) {
+  const { l, r } = e, v = display(l), wide = isWideTile(e), n = daysLeft(l.deadline);
+  let ic, tone, over = '', main, sub, count;
+  if (r) {
+    [ic, tone] = jobType(r.name);
+    const s = splitRole(r.name);
+    main = s.main; over = s.over; sub = v.inst; count = r.count;
+  } else {
+    [ic, tone] = instType(v.inst);
+    if (tone === 'gray') tone = 'slate';
+    count = l.headcount;
+    if (wide) { over = v.inst; main = v.title; sub = l.rolesNote; } else { main = l.kind ? capFirst(l.kind) : v.title; sub = v.inst; }
+  }
+  const due = n == null || n < 0 ? null : h('span', { class: 'rt-due' + (n <= 3 ? ' rt-due--urgent' : '') }, icon('clock', 'icon--xs'),
+    n === 0 ? 'Bugün' : n === 1 ? 'Yarın' : `${n} gün`, h('span', { class: 'sr-only' }, n > 1 ? ' kaldı' : ' son gün'));
+  const flag = r && r.fit === 'hedef' ? h('span', { class: 'rt-flag' }, icon('star', 'icon--xs'), 'Hedef')
+    : !r && wide ? h('span', { class: 'rt-flag' }, icon('checkCircle', 'icon--xs'), 'Uygun') : null;
+  const loc = r && r.local ? h('span', { class: 'rt-loc' }, icon('pin', 'icon--xs'), `${homeCity()} · ${r.local}`, h('span', { class: 'sr-only' }, ' kontenjan'))
+    : e.away ? h('span', { class: 'rt-loc rt-loc--away' }, 'Diğer iller')
+      : h('span', { class: 'rt-loc rt-loc--soft' }, icon('pin', 'icon--xs'), locText(l));
+  const isNew = l.isNew && itemOf(l.id).seen !== true;
+  const countEl = count ? h('span', { class: 'rt-count' }, h('b', null, String(count)), 'kişi') : r && r.level ? h('span', { class: 'rt-count' }, EDU[r.level]) : null;
+  const inTop = wide && !countEl;
+  const el = h('a', { class: `rt tone--${tone}${wide ? ' rt--wide' : ''}${isNew ? ' is-new' : ''}`, href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id },
+    icon(ic, 'rt-bg'),
+    h('span', { class: 'rt-top' }, h('span', { class: 'rt-glyph', 'aria-hidden': 'true' }, icon(ic)), flag, inTop ? loc : null, due),
+    over ? h('span', { class: 'rt-over' }, over) : null,
+    h('span', { class: 'rt-name' }, main),
+    sub ? h('span', { class: 'rt-inst' }, sub) : null,
+    inTop ? null : h('span', { class: 'rt-foot' }, countEl, loc),
+    isNew ? h('span', { class: 'sr-only' }, ' Yeni ilan.') : null);
+  el.style.setProperty('--i', String(Math.min(i, 9)));
+  return el;
 }
 function locText(l) {
   if (l.scope === 'antalya') return 'Antalya';
@@ -440,7 +550,7 @@ function card(l) {
         h('span', { class: 'card-sub' }, icon('pin', 'icon--xs'), h('span', null, [locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
       l.isNew ? h('span', { class: 'new-pill' + (seen ? ' is-seen' : '') }, 'Yeni') : null),
     h('h3', { class: 'card-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
-    rolesBox(l),
+    kadroStrip(l),
     h('div', { class: 'card-foot' }, deadlineEl(info),
       h('span', { class: 'card-pills' }, st !== 'yeni' ? statusChip(l.id) : matchBadge(l.level))));
 }
@@ -489,8 +599,7 @@ function renderBanner() {
 function greeting(d) { const hr = d.getHours(); return hr >= 5 && hr < 12 ? 'Günaydın' : hr < 18 ? 'İyi günler' : hr < 23 ? 'İyi akşamlar' : 'İyi geceler'; }
 function renderBugun(root) {
   const now = new Date();
-  root.append(viewHead('bugun', greeting(now), fmtFull.format(now)));
-  if (!state.data) { root.append(loadingOrError()); return; }
+  if (!state.data) { root.append(viewHead('bugun', greeting(now), fmtFull.format(now)), loadingOrError()); return; }
   const d = state.data, all = d.listings;
   const live = (l) => statusOf(l.id) !== 'ilgilenmiyorum';
   const fresh = all.filter((l) => l.isNew && isRelevant(l) && !isExpired(l) && live(l)).sort(byScore);
@@ -499,26 +608,21 @@ function renderBugun(root) {
     return n != null && n >= 0 && n <= 3 && (isRelevant(l) || st === 'inceliyorum') && !APPLIED.has(st) && live(l);
   }).sort(cmpDeadline);
   const appliedCount = Object.keys(store.items).filter((id) => APPLIED.has(statusOf(id))).length;
-
-  // Özet kartı: bugün neye bakmalı?
   const open = all.filter((l) => isRelevant(l) && !isExpired(l) && live(l));
-  const nUygun = open.filter((l) => l.level === 'uygun').length, nIncele = open.length - nUygun;
-  const title = nUygun ? `${nUygun} ilan size uygun` : nIncele ? `${nIncele} ilan incelemeye değer` : 'Bugün açık ilan yok';
-  const sub = nUygun && nIncele ? `${nIncele} ilan da incelemeye değer.` : nUygun ? 'Son başvuru tarihini kaçırmayın.' : nIncele ? 'Kadroları ve şartları tek tek kontrol edin.' : 'Liste her sabah yeniden taranır.';
+  const entries = roleEntries(open);
+  const nKadro = entries.filter((e) => e.r).length;
+
+  // Başlık: tek cümlelik özet
+  const lead = (nKadro ? `Size uygun olabilecek ${nKadro} kadro var.` : open.length ? `${open.length} açık ilan var.` : 'Bugün açık ilan yok.');
+  root.append(viewHead('bugun', greeting(now), fmtFull.format(now), lead));
+
   const jump = (id) => () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.querySelector('h2')?.focus({ preventScroll: true }); } };
-  const stat = (num, label, hot, onclick) => h('button', { class: 'hero-stat' + (hot ? ' is-hot' : ''), type: 'button', onclick },
-    h('span', { class: 'hero-num' }, String(num)), h('span', { class: 'hero-cap' }, label));
-  const p = d.profile;
-  const chips = p ? [[str(p.puanTuru), str(p.puan) ? `${str(p.puan)} puan` : ''].filter(Boolean).join(' · '), [str(p.ogrenim), str(p.alan)].filter(Boolean).join(' · '), list(p.iller).join(', ')].filter(Boolean) : [];
-  root.append(h('section', { class: 'hero', 'aria-label': 'Bugünün özeti' },
-    h('div', { class: 'hero-top' }, h('span', { class: 'hero-label' }, 'Bugünün özeti'),
-      h('span', { class: 'hero-time' }, icon('clock', 'icon--xs'), d.generatedAt ? `Güncellendi: ${relTime(d.generatedAt)}` : 'Güncelleme zamanı bilinmiyor')),
-    h('p', { class: 'hero-title' }, title), h('p', { class: 'hero-sub' }, sub),
-    h('div', { class: 'hero-stats' },
-      stat(fresh.length, 'Yeni ilan', fresh.length > 0, jump('sec-yeni')),
-      stat(closing.length, 'Süresi doluyor', closing.length > 0, jump(closing.length ? 'sec-yaklasan' : 'sec-yeni')),
-      stat(appliedCount, 'Başvurdum', false, () => goTab('basvurularim'))),
-    chips.length ? h('ul', { class: 'hero-chips', 'aria-label': 'Profil' }, chips.map((c) => h('li', { class: 'hero-chip' }, c))) : null));
+  const quick = (num, label, tone, onclick) => h('button', { class: 'quick-cell' + (num ? ` is-${tone}` : ''), type: 'button', onclick },
+    h('span', { class: 'quick-num' }, String(num)), h('span', { class: 'quick-cap' }, label));
+  root.append(h('div', { class: 'quick' },
+    quick(fresh.length, 'Yeni ilan', 'tint', jump('sec-yeni')),
+    quick(closing.length, 'Süresi doluyor', 'red', jump(closing.length ? 'sec-yaklasan' : 'sec-yeni')),
+    quick(appliedCount, 'Başvurdum', 'green', () => goTab('basvurularim'))));
   if (d.generatedAt && (Date.now() - d.generatedAt.getTime()) / 36e5 > STALE_HOURS) {
     root.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
@@ -526,6 +630,22 @@ function renderBugun(root) {
 
   const section = (id, title, count, body, more) => h('section', { class: 'section', id, 'aria-labelledby': id + '-h' },
     h('div', { class: 'section-head' }, h('h2', { id: id + '-h', tabindex: '-1' }, title, count ? h('span', { class: 'count' }, String(count)) : null), more || null), body);
+
+  // Kadro kartları: ilk ekranda hangi işlerin arandığı görünür
+  if (entries.length) {
+    const limit = state.allTiles ? entries.length : Math.min(entries.length, entries.slice(0, 6).some(isWideTile) ? 7 : 6);
+    const grid = h('div', { class: 'rt-grid' }, entries.slice(0, limit).map(roleTile));
+    const more = entries.length > limit ? h('button', { class: 'btn btn--secondary btn--block rt-more', type: 'button' }, `${entries.length - limit} kadro daha göster`) : null;
+    if (more) more.addEventListener('click', () => {
+      state.allTiles = true;
+      grid.append(...entries.slice(limit).map((e, i) => roleTile(e, i)));
+      more.remove();
+      announce(`${entries.length} kadro gösteriliyor`);
+    });
+    const stamp = d.generatedAt ? h('span', { class: 'stamp' }, icon('clock', 'icon--xs'), h('span', { class: 'sr-only' }, 'Son güncelleme: '), relTime(d.generatedAt)) : null;
+    root.append(section('sec-kadro', 'Açık kadrolar', 0, h('div', null, grid, more), stamp));
+  }
+
   if (closing.length) root.append(section('sec-yaklasan', 'Süresi dolmak üzere', closing.length, h('div', { class: 'rail' }, closing.map(railCard))));
   root.append(section('sec-yeni', 'Yeni ilanlar', fresh.length, fresh.length ? cardGrid(fresh)
     : emptyBox('inbox', 'Bugün yeni uygun ilan yok', 'Yarın sabah liste yeniden taranacak. O zamana kadar belgelerinizi hazır tutabilirsiniz.',
