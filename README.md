@@ -81,11 +81,19 @@ lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
 
 Kariyer Kapısı'nın ayrıntı servisi yalnızca Türkiye'den açılıyor; GitHub sunucularından ulaşılamıyor.
 GitHub'daki günlük tarama bu yüzden `collector/cache/kariyerkapisi.json` önbelleğini ve RSS başlıklarını kullanır.
-Önbelleği tazelemek için Türkiye'deki bir bilgisayarda (Node 20+ ve git yeterli):
+Önbelleği tazelemek için Türkiye'deki bir bilgisayarda (Node 22+ ve git yeterli):
 
 ```
-npm run collect:sessiz
-git add collector/cache && git commit -m "Kariyer Kapısı önbelleği" && git push
+node tools/kariyer-kapisi-tazele.mjs
 ```
+
+Betik depoyu günceller, yalnızca Kariyer Kapısı'nı tarar (bildirim göndermez) ve önbellek değiştiyse
+commit edip gönderir; gönderim GitHub'daki taramayı tetikler. Sonuç `tazele.log` dosyasına yazılır.
+`--dene` hiçbir şey göndermeden servisi ve gönderim yetkisini sınar.
+
+Her gün kendiliğinden çalışması için depoyu yalnızca bu işe ayrılmış bir klasöre klonlayıp betiği
+zamanlanmış görev olarak `--sifirla` ile çalıştırın (Windows Görev Zamanlayıcı, GitHub taramasından
+önceki bir saatte). `--sifirla` her çalışmada kopyayı `origin/main` ile eşitler; içinde elle değişiklik
+yapılan bir klasörde kullanmayın.
 
 Bu yapılmazsa yeni Kariyer Kapısı ilanları yalnızca başlıkla (ve varsa diğer kaynaklardaki tam metinle) değerlendirilir.
