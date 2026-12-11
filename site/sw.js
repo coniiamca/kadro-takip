@@ -1,7 +1,7 @@
 /* Kadro Takip — service worker
  * Kabuk dosyaları: stale-while-revalidate. data/listings.json: önce ağ, olmazsa önbellek.
  * Kabukta değişiklik yaptığınızda VERSION değerini artırın. */
-const VERSION = 'v3-20261211';
+const VERSION = 'v4-20261211';
 const SHELL_CACHE = `kadro-shell-${VERSION}`;
 const DATA_CACHE = 'kadro-data-v1';
 const DATA_TIMEOUT_MS = 9000;
@@ -11,7 +11,10 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: 'reload' → tarayıcının HTTP önbelleğini atla; yoksa yeni sürüme eski dosyalar yerleşebilir
+  event.waitUntil(caches.open(SHELL_CACHE)
+    .then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
@@ -72,7 +75,10 @@ async function staleWhileRevalidate(event, req) {
   const cache = await caches.open(SHELL_CACHE);
   const key = req.mode === 'navigate' ? './' : req;
   const cached = await cache.match(key, { ignoreSearch: true });
-  const network = fetch(req).then((res) => {
+  // Arka plandaki tazeleme sunucuya sorar (no-cache); HTTP önbelleğindeki eski kopyayla yetinmez
+  let fresh;
+  try { fresh = new Request(req.url, { cache: 'no-cache', credentials: 'same-origin' }); } catch { fresh = req; }
+  const network = fetch(fresh).then((res) => {
     if (res && res.ok && res.type === 'basic') cache.put(key, res.clone()).catch(() => {});
     return res;
   }).catch(() => null);

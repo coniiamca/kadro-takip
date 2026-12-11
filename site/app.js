@@ -869,5 +869,12 @@ window.addEventListener('storage', (e) => {
   try { store = cleanStore(JSON.parse(e.newValue)); applyTheme(); ilanlarBuilt = false; if (!dlg.open) renderCurrent(); } catch { /* yoksay */ }
 });
 if ('serviceWorker' in navigator && !new URLSearchParams(location.search).has('nosw')) {
+  // Yeni sürüm devreye girince sayfayı bir kez yenile: güncel arayüz aynı açılışta görünsün
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    reloading = true; flushNote(); location.reload();
+  });
   window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
 }
