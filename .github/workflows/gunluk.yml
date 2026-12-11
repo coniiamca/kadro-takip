@@ -42,7 +42,7 @@ jobs:
           node-version: 24
 
       - name: Testler
-        run: node --test collector/test/
+        run: node --test "collector/test/*.test.mjs"
 
       - name: İlanları topla
         id: topla

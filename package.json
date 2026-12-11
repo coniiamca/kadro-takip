@@ -10,7 +10,7 @@
   "scripts": {
     "collect": "node collector/collect.mjs",
     "collect:sessiz": "node collector/collect.mjs --no-notify",
-    "test": "node --test collector/test/",
+    "test": "node --test \"collector/test/*.test.mjs\"",
     "site": "node site/tools/serve.mjs"
   }
 }
