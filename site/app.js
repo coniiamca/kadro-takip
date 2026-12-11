@@ -360,20 +360,19 @@ function renderBugun(root) {
   const others = all.filter((l) => isRelevant(l) && !isExpired(l) && !shown.has(l.id) && live(l)).sort(byScore);
   const appliedCount = Object.keys(store.items).filter((id) => APPLIED.has(statusOf(id))).length;
 
-  const refreshBtn = h('button', { class: 'icon-btn' + (state.loading ? ' is-spinning' : ''), type: 'button', 'aria-label': 'Listeyi yenile', onclick: loadData }, icon('refresh'));
   root.append(h('div', { class: 'update-row' },
-    h('span', { class: 'update-text' }, icon('clock', 'icon--sm'), d.generatedAt ? `Son güncelleme: ${relTime(d.generatedAt)}` : 'Son güncelleme zamanı bilinmiyor'), refreshBtn));
+    h('span', { class: 'update-text' }, icon('clock', 'icon--sm'), d.generatedAt ? `Son güncelleme: ${relTime(d.generatedAt)}` : 'Son güncelleme zamanı bilinmiyor')));
   if (d.generatedAt && (Date.now() - d.generatedAt.getTime()) / 36e5 > STALE_HOURS) {
     root.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
   }
-  const tile = (num, label, tone, onclick) => h('button', { class: `tile ${tone}`, type: 'button', onclick },
-    h('span', { class: 'tile-num' }, String(num)), h('span', { class: 'tile-label' }, label));
+  const tile = (iconName, num, label, tone, onclick) => h('button', { class: `tile ${tone}`, type: 'button', onclick },
+    h('span', { class: 'tile-icon' }, icon(iconName)), h('span', { class: 'tile-num' }, String(num)), h('span', { class: 'tile-label' }, label));
   const jump = (id) => () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.querySelector('h2')?.focus({ preventScroll: true }); } };
   root.append(h('div', { class: 'tiles' },
-    tile(fresh.length, 'Yeni ilan', fresh.length ? 'tile--accent' : '', jump('sec-yeni')),
-    tile(closing.length, 'Son günü yaklaşan', closing.length ? 'tile--danger' : '', jump('sec-yaklasan')),
-    tile(appliedCount, 'Başvurduk­larım', appliedCount ? 'tile--ok' : '', () => goTab('basvurularim'))));
+    tile('bell', fresh.length, 'Yeni ilan', fresh.length ? 'tile--accent' : '', jump('sec-yeni')),
+    tile('clock', closing.length, 'Süresi doluyor', closing.length ? 'tile--danger' : '', jump('sec-yaklasan')),
+    tile('check', appliedCount, 'Başvurdum', appliedCount ? 'tile--ok' : '', () => goTab('basvurularim'))));
 
   const section = (id, title, items, empty, more) => h('section', { class: 'section', id, 'aria-labelledby': id + '-h' },
     h('div', { class: 'section-head' }, h('h2', { id: id + '-h', tabindex: '-1' }, title, items.length ? h('span', { class: 'count' }, String(items.length)) : null), more || null),
@@ -429,11 +428,11 @@ function buildIlanlar(root) {
     group('Uygunluk', 'uygunluk', Object.entries(LEVELS).map(([k, v]) => [k, v.label])),
     group('Durum', 'durum', STATUSES),
     h('div', { class: 'chip-group' },
-      h('label', { class: 'check-row' }, (() => {
-        const cb = h('input', { class: 'checkbox', type: 'checkbox', checked: f.hideExpired });
+      h('label', { class: 'switch-row' }, h('span', null, 'Süresi geçenleri gizle'), (() => {
+        const cb = h('input', { class: 'switch', type: 'checkbox', role: 'switch', checked: f.hideExpired });
         cb.addEventListener('change', () => { f.hideExpired = cb.checked; changed(); });
         return cb;
-      })(), 'Süresi geçenleri gizle'),
+      })()),
       h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: () => { store.prefs.filters = DEFAULT_FILTERS(); state.query = ''; ilanlarBuilt = false; store.prefs.filtersOpen = true; saveStore(); renderCurrent(); announce('Filtreler sıfırlandı'); } }, 'Filtreleri sıfırla')));
   const toggle = h('button', { class: 'btn btn--secondary btn--sm filter-toggle', type: 'button', 'aria-expanded': String(store.prefs.filtersOpen), 'aria-controls': 'filter-panel',
     onclick: () => { const open = panel.hidden; panel.hidden = !open; toggle.setAttribute('aria-expanded', String(open)); store.prefs.filtersOpen = open; saveStore(); } }, icon('filter'), 'Filtreler');
@@ -531,7 +530,7 @@ function renderBelgeler(root) {
 function applyTheme() {
   const t = store.prefs.theme, root = document.documentElement;
   if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t); else root.removeAttribute('data-theme');
-  const colors = { light: '#F3F6F7', dark: '#0C1418' };
+  const colors = { light: '#F2F2F7', dark: '#000000' };
   for (const m of document.querySelectorAll('meta[data-theme-color]')) m.setAttribute('content', colors[t === 'system' ? m.dataset.themeColor : t]);
 }
 function segmented(name, options, value, onChange, cols) {
@@ -678,8 +677,10 @@ function buildDetail(l) {
     return h('label', { class: 'check-row' }, cb, label);
   }));
 
-  const head = h('div', { class: 'sheet-head' }, h('span', { class: 'sheet-kicker' }, l.institution || l.sourceName || 'İlan ayrıntısı'),
+  const head = h('div', { class: 'sheet-head' }, h('span', { class: 'sheet-grabber', 'aria-hidden': 'true' }),
+    h('span', { class: 'sheet-kicker' }, l.institution || l.sourceName || 'İlan ayrıntısı'),
     h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Ayrıntıyı kapat', onclick: closeDetail }, icon('x')));
+  enableSheetDrag(head);
   const ddSub = l.deadline ? `Son başvuru: ${fmtYmd(l.deadline, fmtFull)}` : 'Son başvuru tarihini resmî ilandan kontrol edin.';
   const body = h('div', { class: 'sheet-body' },
     h('div', { class: 'detail-head' },
@@ -712,6 +713,7 @@ function openDetailUI(id) {
   const l = getListing(id);
   if (!l) { announce('Bu ilan artık listede yok.'); history.replaceState(null, '', '#' + state.tab); state.detailFromApp = false; return; }
   state.detailId = id;
+  if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; dlg.classList.remove('is-closing'); dlg.style.transform = ''; }
   const firstOpen = !itemOf(id).seen;
   if (firstOpen) patchItem(id, { seen: true });
   buildDetail(l);
@@ -722,13 +724,49 @@ function openDetailUI(id) {
   document.title = `${l.title} — Kadro Takip`;
   if (firstOpen) for (const el of document.querySelectorAll('[data-card-id]')) if (el.dataset.cardId === id) $('.new-pill', el)?.classList.add('is-seen');
 }
-function closeDetailUI() {
-  if (!state.detailId && !dlg.open) return null;
+/* Alt sayfa aşağı kayarak kapanır; animasyon bitince iletişim kutusu gerçekten kapatılır. */
+let closeTimer = null;
+function hideSheet(after) {
+  const finish = () => {
+    closeTimer = null;
+    dlg.classList.remove('is-closing');
+    dlg.style.transform = '';
+    document.body.append(toastEl);
+    if (dlg.open) dlg.close();
+    document.documentElement.classList.remove('has-modal');
+    if (after) after();
+  };
+  clearTimeout(closeTimer);
+  if (!dlg.open || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
+  dlg.classList.add('is-closing');
+  closeTimer = setTimeout(finish, 270);
+}
+/* Başlık çubuğundan aşağı sürükleyerek kapatma (iOS alt sayfa davranışı). */
+function enableSheetDrag(handle) {
+  let startY = 0, dy = 0, t0 = 0, active = false;
+  handle.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1 || closeTimer) return;
+    active = true; startY = e.touches[0].clientY; dy = 0; t0 = e.timeStamp; dlg.style.transition = 'none';
+  }, { passive: true });
+  handle.addEventListener('touchmove', (e) => {
+    if (!active) return;
+    dy = Math.max(0, e.touches[0].clientY - startY);
+    dlg.style.transform = dy ? `translateY(${dy}px)` : '';
+  }, { passive: true });
+  const end = (e) => {
+    if (!active) return;
+    active = false; dlg.style.transition = '';
+    const fast = dy > 24 && dy / Math.max(1, e.timeStamp - t0) > 0.55;
+    if (dy > 120 || fast) closeDetail(); else dlg.style.transform = '';
+  };
+  handle.addEventListener('touchend', end);
+  handle.addEventListener('touchcancel', end);
+}
+function closeDetailUI(after) {
+  if (!state.detailId && (!dlg.open || closeTimer)) return null;
   flushNote(); flushNote = () => {};
   const id = state.detailId; state.detailId = null; state.detailFromApp = false;
-  document.body.append(toastEl);
-  if (dlg.open) dlg.close();
-  document.documentElement.classList.remove('has-modal');
+  hideSheet(after);
   document.title = `${TAB_TITLES[state.tab]} — Kadro Takip`;
   return id;
 }
@@ -756,6 +794,12 @@ function announce(msg) {
 
 /* ---------- Görünüm ve yönlendirme ---------- */
 const views = Object.fromEntries(TABS.map((t) => [t, $('#view-' + t)]));
+/* Üst çubuk: büyük başlık çubuğun altına girince ortada küçük başlık belirir (iOS gezinme çubuğu). */
+const navTitle = $('#navbar-title');
+let scrollRaf = 0;
+function syncScrolled() { scrollRaf = 0; document.documentElement.classList.toggle('is-scrolled', window.scrollY > 52); }
+window.addEventListener('scroll', () => { if (!scrollRaf) scrollRaf = requestAnimationFrame(syncScrolled); }, { passive: true });
+$('#nav-refresh')?.addEventListener('click', () => { if (!state.loading) loadData(); });
 const RENDER = { bugun: renderBugun, ilanlar: renderIlanlar, basvurularim: renderBasvurularim, belgeler: renderBelgeler, ayarlar: renderAyarlar };
 function renderCurrent() {
   const root = views[state.tab];
@@ -772,8 +816,10 @@ function setTab(tab, { scroll = true } = {}) {
   for (const a of document.querySelectorAll('.nav-item')) { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
   if (changed) { state.limit = PAGE_SIZE; ilanlarBuilt = false; }
   renderCurrent();
+  if (navTitle) navTitle.textContent = TAB_TITLES[tab];
   if (!dlg.open) document.title = `${TAB_TITLES[tab]} — Kadro Takip`;
   if (changed && scroll) window.scrollTo(0, 0);
+  syncScrolled();
 }
 function parseHash() {
   let hash = location.hash.replace(/^#\/?/, '');
@@ -788,9 +834,10 @@ function route() {
     openDetailUI(r.detail);
     return;
   }
-  const closedId = closeDetailUI();
+  let closedId = null;
+  closedId = closeDetailUI(() => { if (closedId) focusCard(closedId); });
   setTab(r.tab || state.tab);
-  if (closedId) focusCard(closedId);
+  if (closedId && !dlg.open) focusCard(closedId);
 }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', (e) => {
