@@ -1,0 +1,2013 @@
+{
+ "generatedAt": "2026-12-11T17:06:19.865Z",
+ "profile": {
+  "puanTuru": "P94",
+  "puan": 76,
+  "ogrenim": "Lise",
+  "alan": "Büro Yönetimi",
+  "iller": [
+   "Antalya"
+  ],
+  "belgeler": [
+   "Klavye sertifikası"
+  ]
+ },
+ "sources": [
+  {
+   "id": "memurlar",
+   "name": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/",
+   "ok": true,
+   "count": 46,
+   "error": null
+  },
+  {
+   "id": "isinolsa",
+   "name": "İşin Olsa",
+   "url": "https://www.isinolsa.com/",
+   "ok": true,
+   "count": 7,
+   "error": null
+  },
+  {
+   "id": "kpsshaber",
+   "name": "KPSS Haber",
+   "url": "https://kpsshaber.net/",
+   "ok": true,
+   "count": 8,
+   "error": null
+  }
+ ],
+ "listings": [
+  {
+   "id": "64a9ef8f4c2c",
+   "title": "Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak",
+   "institution": "Alanya Alaaddin Keykubat Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-22",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Alanya Alaaddin Keykubat Üniversitesi 23 Sözleşmeli Personel Alacak. Son başvuru tarihi 22 Aralık 2026",
+   "match": {
+    "level": "uygun",
+    "score": 70,
+    "reasons": [
+     "Antalya ilinde",
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "6179fd893b8c",
+   "title": "Hakimler ve Savcılar Kurulu 8 Memur Alacak",
+   "institution": "Hakimler ve Savcılar Kurulu",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "VHKİ",
+    "Memur"
+   ],
+   "summary": "Hakimler ve Savcılar Kurulu 8 Memur Alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun",
+    "score": 67,
+    "reasons": [
+     "Hedef kadro: VHKİ",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 70 isteniyor (puanınız 76)",
+     "Klavye/daktilo şartı var; sertifikanız mevcut"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "Lise",
+    "KPSS ≥ 70"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "3b17fcc46d59",
+   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak",
+   "institution": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87158/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-04",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-13",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 Sözleşmeli Personel Alacak. Son başvuru tarihi 13 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 55,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 50 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "KPSS ≥ 50"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "42bbb855e4a5",
+   "title": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87184/antalya-elmali-sydv-gecici-4-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-15",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "summary": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak. Son başvuru tarihi 15 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 44,
+    "reasons": [
+     "Antalya ilinde"
+    ],
+    "warnings": [
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "d37a19c76502",
+   "title": "Antalya Felez Çevre Yönetim 1 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2020-11-22",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "summary": "Antalya Felez Çevre Yönetim 1 İşçi Alacak.",
+   "match": {
+    "level": "incele",
+    "score": 44,
+    "reasons": [
+     "Antalya ilinde"
+    ],
+    "warnings": [
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "9b9e31512be7",
+   "title": "Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak",
+   "institution": "Avrupa Birliği",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87098/avrupa-birligi-baskanligi-5-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Avrupa Birliği Başkanlığı 5 sözleşmeli personel alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 37,
+    "reasons": [
+     "Destek Personeli kadrosu var"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "09a7f0cdaced",
+   "title": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak",
+   "institution": "Karayolları Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87150/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-03",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-17",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli"
+   ],
+   "summary": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak. Son başvuru tarihi 17 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 27,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "KPSS ≥ 70"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "23fa925587f4",
+   "title": "Nükleer Düzenleme Kurumu 7 VKHİ Alacak",
+   "institution": "Nükleer Düzenleme Kurumu",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87203",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-31",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "VHKİ"
+   ],
+   "summary": "Nükleer Düzenleme Kurumu 7 Personel Alacak. Son başvuru tarihi 31 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 25,
+    "reasons": [
+     "Hedef kadro: VHKİ",
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "a93eb513888f",
+   "title": "Akdeniz Belediyesi 3 işçi alımı: Son gün 11 Aralık",
+   "institution": "Akdeniz Belediyesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/akdeniz-belediyesi-3-isci-alimi-11-aralik",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-11",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Akdeniz Belediyesi 3 işçi alımı için iki tesisat ustası ve bir mühendis aranıyor. Şahsen başvuru 11 Aralık’ta sona erecek.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "En az ilköğretim mezunu olmak yeterli"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "2e0d5e1883fe",
+   "title": "Türkeli Belediyesi 3 işçi alımı: Son gün 11 Aralık",
+   "institution": "Türkeli Belediyesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/turkeli-belediyesi-3-isci-alimi-11-aralik",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-11",
+   "cities": [],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "summary": "Türkeli Belediyesi 3 işçi alımı için başvuru 10–11 Aralık. Temizlik işçisi adayları Türkeli’de şahsen başvuracak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Memur kadrosu var",
+     "En az ilköğretim mezunu olmak yeterli"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "fb313e3402e5",
+   "title": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak",
+   "institution": "Bandırma Onyedi Eylül Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87112/bandirma-onyedi-eylul-universitesi-7-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-15",
+   "cities": [
+    "Balıkesir"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Bandırma Onyedi Eylül Üniversitesi 7 Sözleşmeli Personel Alacak. Son başvuru tarihi 15 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (Balıkesir)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ea653c4a2315",
+   "title": "Selçuk Üniversitesi 18 sözleşmeli personel alacak",
+   "institution": "Selçuk Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-04",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [
+    "Konya"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Selçuk Üniversitesi 18 sözleşmeli personel alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Konya)",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "bb899951250c",
+   "title": "Karatay Belediyesi 9 Memur Alacak",
+   "institution": "Karatay Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/86821/karatay-belediyesi-9-memur-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-10-27",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "summary": "Karatay Belediyesi 9 Memur Alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "73d2d64b6590",
+   "title": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak",
+   "institution": "İstanbul Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-19",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak. Son başvuru tarihi 19 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "4040f04ec20b",
+   "title": "Sivas Bilim ve Teknoloji Üniversitesi 2 sözleşmeli personel alacak",
+   "institution": "Sivas Bilim ve Teknoloji Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87194/sivas-bilim-ve-teknoloji-universitesi-2-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-22",
+   "cities": [
+    "Sivas"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Sivas Bilim ve Teknoloji Üniversitesi 2 sözleşmeli personel alacak. Son başvuru tarihi 22 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Sivas)",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ff888850e55f",
+   "title": "Munzur Üniversitesi 10 sözleşmeli personel alacak",
+   "institution": "Munzur Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87200/munzur-universitesi-10-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-09",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-23",
+   "cities": [],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Munzur Üniversitesi 10 sözleşmeli personel alacak. Son başvuru tarihi 23 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "3426539ea2a1",
+   "title": "Marmara Üniversitesi 3 sözleşmeli personel alacak",
+   "institution": "Marmara Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87209",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Marmara Üniversitesi 3 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94 ≥ 70"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "b852fc52c54c",
+   "title": "Bursa Teknik Üniversitesi 2 sözleşmeli personel alacak",
+   "institution": "Bursa Teknik Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87201",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-28",
+   "cities": [
+    "Bursa"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Bursa Teknik Üniversitesi 2 sözleşmeli personel alacak. Son başvuru tarihi 28 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (Bursa)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "010d06466416",
+   "title": "İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87185/istanbul-bilisim-akilli-kent-teknolojileri-5-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-12",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "İstanbul Bilişim Akıllı Kent Teknolojileri 5 İşçi Alacak. Son başvuru tarihi 12 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ab604ef45300",
+   "title": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak",
+   "institution": "Kırklareli Pınarhisar Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87186/kirklareli-pinarhisar-belediyesi-1-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-14",
+   "cities": [
+    "Kırklareli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Kırklareli Pınarhisar Belediyesi 1 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Kırklareli)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "95453b29d7be",
+   "title": "Konya Beyşehir SYDV 7 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87181/konya-beysehir-sydv-7-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-14",
+   "cities": [
+    "Konya"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Konya Beyşehir SYDV 7 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Konya)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "61071d7efabd",
+   "title": "Kayseri Kay-Tur 9 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87188/kayseri-kay-tur-9-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-15",
+   "cities": [
+    "Kayseri"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Kayseri Kay-Tur 9 İşçi Alacak. Son başvuru tarihi 15 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Kayseri)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "2f71d8e787b7",
+   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
+   "institution": "Denizli Büyükşehir Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-19",
+   "cities": [
+    "Denizli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Denizli)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "59ec5133ed1b",
+   "title": "Tekirdağ Saraykent Turizm 1 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87187/tekirdag-saraykent-turizm-1-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Tekirdağ"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Antalya Elmalı SYDV Geçici 4 İşçi Alacak",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Tekirdağ)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "1655d4bf7009",
+   "title": "Bursa Harmancık Belediyesi 3 İşçi Alacak",
+   "institution": "Bursa Harmancık Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2020-12-25",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Bursa"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Bursa Harmancık Belediyesi 3 İşçi Alacak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Bursa)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "dd107ee1ef53",
+   "title": "Aydın Koçarlı Belediyesi 7 İşçi Alacak",
+   "institution": "Aydın Koçarlı Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2020-12-02",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Aydın"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Aydın Koçarlı Belediyesi 7 İşçi Alacak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Aydın)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "857ca9a31e3a",
+   "title": "Aydın Koçarlı Menderes Turizm 2 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2019-04-23",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Aydın"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Aydın)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "412674258948",
+   "title": "Tokat Tanoba Belediyesi 1 memur alacak",
+   "institution": "Tokat Tanoba Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/86899/tokat-tanoba-belediyesi-1-memur-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [
+    "Tokat"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "summary": "Tokat Tanoba Belediyesi 1 memur alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 22,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (Tokat)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "62d643ae604c",
+   "title": "Mucur Belediyesi 1 Memur Alacak",
+   "institution": "Mucur Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87149/mucur-belediyesi-1-memur-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-02",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "summary": "Mucur Belediyesi 1 Memur Alacak. Son başvuru tarihi 20 Ocak 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 22,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "cbe6e8426658",
+   "title": "Marmara Üniversitesi şoför alımı: 3 kadro, belge teslimi",
+   "institution": "Marmara Üniversitesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/marmara-universitesi-sofor-alimi-aralik-2026",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Marmara Üniversitesi şoför alımı 3 sözleşmeli kadro için açıldı. KPSS P94, ehliyet, SGK deneyim belgesi ve Göztepe’ye şahsen teslim şartı.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 21,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "dee77e7d9725",
+   "title": "Marmara Üniversitesi Lise Mezunu 3 Şoför Alacak",
+   "institution": "Marmara Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/marmara-universitesi-lise-mezunu-3-sofor-alacak",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "summary": "Marmara Üniversitesi, ulaşım ve taşıma hizmetlerinde görevlendirmek üzere 3 sözleşmeli şoför alacak. Adaylardan en az iki yıl şoförlük deneyimi ve 2026 KPSS P94 puanı isteniyor. Başvuru için hem Kariyer Kapısı’ndan form doldurmak hem de belgeleri Göztepe Yerleşkesi’ne şahsen teslim etmek gerekiyor. Marmara Üniversitesi Rektörlüğü, 657 sayılı Kanun’un 4/B maddesi kapsamında D01 koduyla 3 destek personeli […]",
+   "match": {
+    "level": "uygun_degil",
+    "score": 15,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ed0f4e377796",
+   "title": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak",
+   "institution": "Bolu Mudurnu Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87022/bolu-mudurnu-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-18",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [
+    "Bolu"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 14,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Bolu)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "32fbd811ee49",
+   "title": "Safranbolu Belediyesi 1 Sözleşmeli Alacak",
+   "institution": "Safranbolu Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87173/safranbolu-belediyesi-1-sozlesmeli-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-27",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Safranbolu Belediyesi 1 Sözleşmeli Alacak. Son başvuru tarihi 27 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 14,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "324c3ecfa32d",
+   "title": "Bursa Büyükşehir Belediyesi 90 Memur Alacak",
+   "institution": "Bursa Büyükşehir Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87124/bursa-buyuksehir-belediyesi-90-memur-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-08",
+   "cities": [
+    "Bursa"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "summary": "Bursa Büyükşehir Belediyesi 90 Memur Alacak. Son başvuru tarihi 8 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Bursa)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "013d2926d759",
+   "title": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak",
+   "institution": "Türk İşbirliği ve Koordinasyon Ajansı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87211",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 9,
+    "reasons": [
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "KPSS ≥ 70"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "6eaa52600bdd",
+   "title": "Nükleer Düzenleme Kurumu 7 VHKİ Alacak: 10 Fakültenin Mezunları Başvurabilecek",
+   "institution": "Nükleer Düzenleme Kurumu",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/nukleer-duzenleme-kurumu-7-vhki-alacak-10-fakultenin-mezunlari-basvurabilecek",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-31",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "VHKİ"
+   ],
+   "summary": "Nükleer Düzenleme Kurumu 7 VHKİ alacak. 2026 KPSS P3’ten 80 puan isteyen ilanda kabul edilen 10 fakülte, başvuru tarihleri ve sözlü sınav konuları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 5,
+    "reasons": [
+     "Hedef kadro: VHKİ",
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "04b903d067e6",
+   "title": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak",
+   "institution": "Türk-Alman Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87111/turk-alman-universitesi-5-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Türk-Alman Üniversitesi 5 Sözleşmeli Personel Alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "88012e240641",
+   "title": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak",
+   "institution": "Türkiye Bilimler Akademisi Başkanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87126/turkiye-bilimler-akademisi-baskanligi-5-isci-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-01",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Türkiye Bilimler Akademisi Başkanlığı 5 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "80157d5f2e6c",
+   "title": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak",
+   "institution": "Emniyet Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87172/emniyet-genel-mudurlugu-1-ucak-pilotu-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Uygulama sınavı"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ffeef4a14f4a",
+   "title": "Bozköy Belediyesi 1 İrfaiye Eri Alacak",
+   "institution": "Bozköy Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-06",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-23",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Bozköy Belediyesi 1 İrfaiye Eri Alacak. Son başvuru tarihi 23 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "6c66c120b31f",
+   "title": "TİKA KPSS Şartı Olmadan 20 Alan Uzmanı Alacak",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/tika-kpss-sarti-olmadan-20-alan-uzmani-alacak",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-18.pdf",
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-23",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "TİKA, KPSS şartı olmadan 20 sözleşmeli alan uzmanı alacak. 14-23 Aralık başvuruları için kontenjanlar, YDS puanları, deneyim şartları ve sınav takvimi.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "77871df4bc10",
+   "title": "Çanakkale Onsekiz Mart Üniversitesi 2 Sözleşmeli Personel Alacak",
+   "institution": "Çanakkale Onsekiz Mart Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87207",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [
+    "Çanakkale"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Çanakkale Onsekiz Mart Üniversitesi 2 Sözleşmeli Personel Alacak. Son başvuru tarihi 25 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Çanakkale)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "6fe042129fb0",
+   "title": "ÇOMÜ Mülakatsız 2 Psikolog Alacak",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/comu-mulakatsiz-2-psikolog-alacak",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "ÇOMÜ, 2026 KPSS P3’ten en az 60 puan ve klinik psikolog tesciliyle 2 sözleşmeli psikolog alacak. Mülakatsız alımda son başvuru 25 Aralık saat 13.00.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "5f1858b3ec9f",
+   "title": "Boğaziçi Üniversitesi öğretim üyesi alımı: 5 kadro",
+   "institution": "Boğaziçi Üniversitesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/bogazici-universitesi-ogretim-uyesi-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-26",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Boğaziçi Üniversitesi öğretim üyesi alımı 2 doçent ve 3 doktor öğretim üyesi kadrosu için yapılıyor. Teslim adresi unvana göre değişiyor.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": true
+  },
+  {
+   "id": "62040f73aae3",
+   "title": "Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak",
+   "institution": "Türkiye Su Enstitüsü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87086/turkiye-su-enstitusu-baskanligi-1-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-26",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-29",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Türkiye Su Enstitüsü Başkanlığı 1 sözleşmeli personel alacak. Son başvuru tarihi 29 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "37fecaeab875",
+   "title": "Kültür ve Turizm Bakanlığı 6 sözleşmeli restoratör alacak",
+   "institution": "Kültür ve Turizm Bakanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87192/kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak.html",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-30",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Kültür ve Turizm Bakanlığı 6 sözleşmeli personel alacak. Son başvuru tarihi 30 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Uygulama sınavı"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "ddcbdc08d5b7",
+   "title": "Hazine ve Maliye Bakanlığı 10 Muhasebat Kontrolörü alımı Yapacak",
+   "institution": "Hazine ve Maliye Bakanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87208",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-08",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "Hazine ve Maliye Bakanlığı 80 KPSS P48 puanıyla 10 Stajyer Muhasebat Kontrolörü alacak. Başvurular 28 Aralık-8 Ocak arasında, yazılı sınav 11 Nisan’da.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS en az 80 isteniyor (puanınız 76)",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "eb1e286004b8",
+   "title": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak",
+   "institution": "Başyayla Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87123/basyayla-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-01",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-08",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Başyayla Belediyesi 1 Sözleşmeli Personel Alacak. Son başvuru tarihi 14 arlaık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "e63419b99044",
+   "title": "Gerede Belediyesi 1 Zabıta Memuru Alacak",
+   "institution": "Gerede Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-04",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-08",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Gerede Belediyesi 1 Zabıta Memuru Alacak. Son başvuru tarihi 8 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "e92c18c9924a",
+   "title": "İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak",
+   "institution": "İstanbul Zeytinburnu Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-13",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "summary": "İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak. Son başvuru tarihi 13 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "b281a1052fe8",
+   "title": "Zeytinburnu Belediyesi 30 Zabıta Memuru Alımı Yapacak! Ön Lisans Başvuru",
+   "institution": "Zeytinburnu Belediyesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/zeytinburnu-belediyesi-30-zabita-memuru-alimi-yapacak-on-lisans-basvuru",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-13",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Zeytinburnu Belediyesi 30 zabıta memuru alacak. Önlisans mezunlarının KPSS P93'ten en az 70 puanla başvuracağı ilanda başvuru 11-13 Ocak 2027'de.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "fe36adc3a615",
+   "title": "Bozköy Belediyesi 1 Zabıta Memuru Alacak",
+   "institution": "Bozköy Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-20",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Bozköy Belediyesi 1 Zabıta Memuru Alacak. Son başvuru tarihi 20 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "7ad2aa8b7af2",
+   "title": "TİKA alan uzmanı alımı: 20 kadro, KPSS şartı yok",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/tika-alan-uzmani-alimi-aralik-2026",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "TİKA alan uzmanı alımı için 20 sözleşmeli kadro açıldı. Kariyer Kapısı ön başvurusu 14–23 Aralık; gruplara göre YDS ve deneyim şartları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS şartı aranmıyor"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "KPSS'siz"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "2febaff90f1a",
+   "title": "Mudanya Üniversitesi akademik personel alımı: 25 kadro",
+   "institution": "Mudanya Üniversitesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/mudanya-universitesi-akademik-personel-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "summary": "Mudanya Üniversitesi akademik personel alımı kapsamında 25 pozisyon açıldı. Öğretim üyeleri, öğretim ve araştırma görevlileri için şartlar.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": true
+  },
+  {
+   "id": "54dbad629b7a",
+   "title": "ÇOMÜ psikolog alımı: 2 kadro, KPSS 60 ve son başvuru",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/comu-psikolog-alimi-aralik-2026",
+   "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "ÇOMÜ psikolog alımı için 2 sözleşmeli kadro açıldı. KPSS P3 60, klinik psikolog tescili ve 25 Aralık saat 13.00 başvuru sınırının ayrıntıları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "1aa77d10276d",
+   "title": "İSPER çocuk gelişimcisi alımı: 2 kadro, son gün 11 Aralık",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/isper-cocuk-gelisimcisi-alimi-11-aralik",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "summary": "İSPER çocuk gelişimcisi alımı için iki daimi kadro açıldı. 11 Aralık’a kadar İBB Kariyer’de Genel Başvuru kullanılacak.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true
+  }
+ ]
+}
