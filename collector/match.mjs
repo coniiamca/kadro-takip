@@ -1,0 +1,270 @@
+// İlanı profile göre değerlendirir: uygunluk düzeyi, puan, nedenler, uyarılar.
+import { fold, detectCities, daysBetween } from './normalize.mjs';
+
+const POSITIONS = [
+  { label: 'Zabıt Kâtibi', re: /zabit katib/, w: 26, target: true, group: 'katip' },
+  { label: 'İcra Kâtibi', re: /icra katib/, w: 22, target: true, group: 'katip' },
+  { label: 'Kâtip', re: /(?<![a-z])katip(?![a-z])|katib[ie]|katiplik/, w: 18, target: true, group: 'katip' },
+  { label: 'Büro Personeli', re: /buro personel/, w: 26, target: true },
+  { label: 'Büro Memuru', re: /buro memur/, w: 22, target: true },
+  { label: 'Büro İşçisi', re: /buro (?:iscisi|gorevlisi|elemani|destek|hizmet)/, w: 20, target: true },
+  { label: 'Tıbbi Sekreter', re: /tibbi sekreter/, w: 18, target: true, group: 'sekreter', medical: true },
+  { label: 'Sekreter', re: /(?<!genel )sekreter(?!li[gk])/, w: 14, target: true, group: 'sekreter' },
+  { label: 'Hasta Kayıt', re: /hasta (?:kayit|kabul|karsilama|danisman|yonlendirme)/, w: 18, target: true },
+  { label: 'VHKİ', re: /veri hazirlama|(?<![a-z])v\.?h\.?k\.?i\.?(?![a-z])/, w: 18, target: true },
+  { label: 'Veri Giriş', re: /veri giris/, w: 16, target: true },
+  { label: 'Bilgisayar İşletmeni', re: /bilgisayar isletmeni(?! sertifika)(?! belge)/, w: 12 },
+  { label: 'Memur', re: /(?<![a-z])memur (?:al(?:im|acak|inacak)|kadro|unvan|pozisyon)|(?:unvani?|kadrosu?|pozisyonu?)\s*:?\s*memur(?![a-z])|\d+ memur(?![a-z])/, w: 12 },
+  { label: 'Destek Personeli', re: /destek personel/, w: 8 },
+  { label: 'Mübaşir', re: /mubasir/, w: 10 },
+  { label: 'Santral Memuru', re: /santral (?:memur|operator|gorevli)/, w: 10 },
+  { label: 'Tahsildar', re: /tahsildar/, w: 8 },
+  { label: 'Veznedar', re: /veznedar/, w: 8 },
+  { label: 'Ambar Memuru', re: /ambar memur/, w: 8 },
+];
+
+// Başlıkta geçtiğinde ilanın başka bir meslek grubuna yönelik olduğunu gösteren ifadeler
+const OTHER_ROLE_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel|profesor|docent|uzman yardimcisi|mufettis yardimcisi|denetmen yardimcisi|kontrolor yardimcisi|hakim|savci|avukat|muhendis|mimar|sehir plancisi|(?<![a-z])tabip|hekim|doktor|hemsire|(?<![a-z])ebe(?![a-z])|eczaci|ogretmen|subay|astsubay|uzman erbas|bekci|polis memuru|komiser|jandarma|sozlesmeli er(?![a-z])|komando|uzman cavus|erbas|bekci|imam|muezzin|kur'?an kursu|vaiz|pilot|kaptan|veteriner|psikolog|diyetisyen|fizyoterapist|bilisim personeli|ic denetci|itfaiye|irfaiye|zabita|restorator|kontrolor|alan uzmani|koruma ve guvenlik|infaz ve koruma|ozel guvenlik|guvenlik gorevlisi|sofor|tekniker|teknisyen|programci|cozumleyici|saglik personeli|uzman personel|gemi adami|orman muhafaza/;
+const ACADEMIC_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel/;
+
+const RE = {
+  orta: /ortaogretim|ortaogrenim|lise ve dengi|lise mezun|en az lise|(?<![a-z])lise(?![a-z])/,
+  ilk: /ilkogretim|ilkokul|ortaokul|okur ?yazar/,
+  onlisans: /on ?lisans|meslek yuksekokul/,
+  lisans: /(?<!on)(?<!on )(?<!yuksek )(?<![a-z])lisans(?! ?ustu)(?![a-z])|fakulte(?:si|ler)/,
+  p94: /(?<![a-z0-9])p\s?-?94(?!\d)/,
+  p93: /(?<![a-z0-9])p\s?-?93(?!\d)/,
+  p3: /(?<![a-z0-9])p\s?-?3(?!\d)/,
+  kpss: /kpss|kamu personel(?:i)? secme sinav/,
+  kpssFree: /kpss (?:sarti |puani |puan sarti )?(?:aranmaz|aranmayacak|aranmaksizin|aranmamakta|sartsiz|sarti yok|istenmez)|kpss'?siz|kpss sartsiz/,
+  contract: /sozlesmeli personel|4\/b(?![a-z])|4-b(?![a-z])/,
+  worker: /surekli isci|isci alim|isci alacak|isci alinacak|kamu iscisi/,
+  lottery: /(?<![a-z])kura(?![a-z])|kura cekimi|kurayla|kura ile/,
+  oral: /sozlu sinav|mulakat/,
+  practical: /uygulama(?:li)? sinav/,
+  central: /merkezi yerlestirme|tercih kilavuzu|tercih islemleri|kpss-?\s?20\d\d\/\d/,
+  keyboard: /klavye|daktilo|on parmak/,
+  computerCert: /bilgisayar isletmen(?:i|ligi) (?:sertifika|belge|kurs)|operatorluk (?:sertifika|belge)|bilgisayar (?:sertifika|kursu belge)/,
+  driving: /surucu belgesi|ehliyet/,
+  maleOnly: /erkek (?:aday|olmak)|bay aday|yalnizca erkek|sadece erkek/,
+  female: /kadin|bayan/,
+  officeField: /buro yonetimi/,
+  medicalField: /tibbi sekreterlik|tibbi dokumantasyon|saglik kurumlari isletmeciligi/,
+};
+
+function minScore(f) {
+  const patterns = [
+    /p\s?-?94[^.;]{0,80}?(?:en az|asgari)\s*(\d{2})(?!\d)/,
+    /(?:en az|asgari)\s*(\d{2})(?:[.,]\d+)?\s*(?:\(?[a-z]+\)?\s*)?(?:ve uzeri\s*|ve ustu\s*)?(?:kpss\s*)?(?:p\s?-?94\s*)?puan/,
+    /(\d{2})\s*(?:ve uzeri|ve ustu|ve daha yukari)\s*(?:kpss\s*)?(?:p\s?-?94\s*)?puan/,
+    /kpss[^.;]{0,60}?(\d{2})\s*(?:ve uzeri|ve ustu)?\s*puan (?:almis|almak|ve uzeri)/,
+  ];
+  for (const re of patterns) {
+    const m = re.exec(f);
+    if (m) {
+      const n = Number(m[1]);
+      if (n >= 50 && n <= 95) return n;
+    }
+  }
+  return null;
+}
+
+// Yeri kendi adıyla belli olan yerel kurumlar
+const LOCAL_INSTITUTION_RE = /universite|belediye|kaymakamlig|valiligi|sydv|sosyal yardimlasma|il ozel idare|koylere hizmet|il mudurlugu|ilce mudurlugu|hastanesi|(?<![a-z])turizm(?![a-z])|a\.s\.|ltd/;
+// Başka illerde adaşı olabilen Antalya ilçeleri: yalnızca yerel kurum adıyla birlikte sayılır
+const ANTALYA_LOCAL_RE = /(?<![a-z])(?:kas|kemer|aksu|elmali|kepez) (?:belediye|kaymakamlig|sydv|ilce|sosyal yardimlasma)/;
+
+/** Başlık + kurum + gövdeden illeri ve kapsamı çıkarır. */
+export function locate(listing, profile) {
+  const wanted = new Set(profile.iller || []);
+  const headCities = detectCities(`${listing.title || ''} ${listing.institution || ''}`);
+  const bodyCities = detectCities(`${listing.summary || ''} ${listing.body || ''}`);
+  const given = listing.cities || [];
+  const head = [...new Set([...given, ...headCities])];
+  const all = [...new Set([...head, ...bodyCities])];
+  const inWanted = (list) => list.filter((c) => wanted.has(c));
+
+  if (inWanted(head).length) return { scope: 'antalya', cities: inWanted(head), note: null };
+  // Başlık belirli bir başka ili gösteriyorsa gövdede Antalya geçmesi yeterli değildir
+  if (head.length) return { scope: 'diger', cities: head.slice(0, 3), note: null };
+  const headF = fold(`${listing.title || ''} ${listing.institution || ''}`);
+  if (wanted.has('Antalya') && ANTALYA_LOCAL_RE.test(headF)) return { scope: 'antalya', cities: ['Antalya'], note: null };
+  // Yerel kurum (üniversite, belediye, SYDV…) başlıkta seçili il yoksa başka bir yerdedir
+  const national = /bakanlig|baskanlig|genel mudurlu|kurumu(?![a-z])|kurulu(?![a-z])/.test(headF);
+  if (!national && LOCAL_INSTITUTION_RE.test(headF)) return { scope: 'diger', cities: [], note: 'yerel' };
+  if (inWanted(all).length) return { scope: 'antalya', cities: inWanted(all), note: 'govde' };
+  // Başlıkta il yok: ülke geneli ya da konumu belirsiz
+  const manyOthers = bodyCities.length >= 6;
+  return { scope: 'ulusal', cities: [], note: manyOthers ? 'liste-disi' : null };
+}
+
+/**
+ * @param {object} listing  title, institution, summary, body, deadline, scope, cities
+ * @param {object} profile  puan, puanTuru, iller, belgeler
+ * @param {string} today    YYYY-AA-GG
+ */
+export function evaluate(listing, profile, today) {
+  const puan = profile.puan;
+  const has = (b) => (profile.belgeler || []).includes(b);
+  const il = (profile.iller || [])[0] || 'Seçili il';
+  const titleF = fold(`${listing.title || ''} ${listing.institution || ''}`);
+  const f = fold(`${listing.title || ''} ${listing.institution || ''} ${listing.summary || ''} ${listing.body || ''}`);
+
+  const reasons = [];
+  const warnings = [];
+  const tags = [];
+  let score = 20;
+
+  // --- Konum
+  const scope = listing.scope || 'ulusal';
+  if (scope === 'antalya') {
+    score += 20;
+    reasons.push(listing.locationNote === 'govde' ? `İlan metninde ${il} geçiyor` : `${il} ilinde`);
+  } else if (scope === 'ulusal') {
+    score += 5;
+    warnings.push(
+      listing.locationNote === 'liste-disi'
+        ? `İlanda sayılan iller arasında ${il} görünmüyor; kontrol edin`
+        : `Türkiye geneli ya da ili belirsiz ilan: ${il} kontenjanını ilandan kontrol edin`,
+    );
+  } else {
+    warnings.push(`${il} dışında${(listing.cities || []).length ? ` (${listing.cities.join(', ')})` : ' (başka ildeki yerel kurum)'}`);
+  }
+
+  // --- Kadrolar
+  const matched = [];
+  const seenGroups = new Set();
+  for (const p of POSITIONS) {
+    if (!p.re.test(f)) continue;
+    if (p.group) {
+      if (seenGroups.has(p.group)) continue;
+      seenGroups.add(p.group);
+    }
+    matched.push(p);
+  }
+  // "Büro memuru" varsa ayrıca "Memur" sayma
+  const labels = matched.map((p) => p.label);
+  const filtered = matched.filter((p) => !(p.label === 'Memur' && labels.some((l) => /Memuru$/.test(l))));
+  const targetFound = filtered.some((p) => p.target);
+  const posScore = filtered.map((p) => p.w).sort((a, b) => b - a).slice(0, 2).reduce((a, b) => a + b, 0);
+  score += Math.min(28, posScore);
+  const targets = filtered.filter((p) => p.target).map((p) => p.label);
+  if (targets.length) reasons.push(`Hedef kadro: ${targets.slice(0, 3).join(', ')}`);
+  else if (filtered.length) reasons.push(`${filtered[0].label} kadrosu var`);
+
+  if (RE.contract.test(f)) { score += 4; tags.push('4/B Sözleşmeli'); }
+  if (RE.worker.test(f)) { score += 4; tags.push('Sürekli işçi'); }
+  if (RE.lottery.test(f) && RE.worker.test(f)) tags.push('Kura');
+  if (RE.oral.test(f)) tags.push('Sözlü sınav');
+  if (RE.practical.test(f)) tags.push('Uygulama sınavı');
+  if (RE.central.test(f)) {
+    score += 12;
+    tags.push('ÖSYM yerleştirme');
+    reasons.push('KPSS puanıyla merkezi yerleştirme');
+  }
+
+  // --- Öğrenim
+  const orta = RE.orta.test(f);
+  const ilk = RE.ilk.test(f);
+  const higher = RE.onlisans.test(f) || RE.lisans.test(f);
+  let eduPositive = false;
+  let eduNegative = false;
+  if (orta) {
+    score += 18; eduPositive = true; tags.push('Lise');
+    reasons.push('Lise mezunları başvurabiliyor');
+  } else if (ilk) {
+    score += 16; eduPositive = true;
+    reasons.push('En az ilköğretim mezunu olmak yeterli');
+  } else if (higher) {
+    score -= 30; eduNegative = true;
+    warnings.push('Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin');
+  } else {
+    warnings.push('Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin');
+  }
+  if (RE.officeField.test(f)) {
+    score += 8;
+    reasons.push('Büro yönetimi alanı aranıyor (alanınız)');
+  }
+
+  // --- KPSS
+  let minFail = false;
+  const p94 = RE.p94.test(f);
+  const min = minScore(f);
+  const minApplies = min !== null && (p94 || orta || !(RE.p93.test(f) || RE.p3.test(f)));
+  if (minApplies) {
+    if (puan >= min) {
+      score += p94 ? 16 : 10;
+      reasons.push(`KPSS en az ${min} isteniyor (puanınız ${puan})`);
+      tags.push(`${p94 ? 'P94' : 'KPSS'} ≥ ${min}`);
+    } else {
+      minFail = true;
+      warnings.push(`KPSS en az ${min} isteniyor (puanınız ${puan})`);
+    }
+  } else if (p94) {
+    score += 10; tags.push('P94');
+    reasons.push(`KPSS P94 isteniyor (puanınız ${puan})`);
+  } else if ((RE.p93.test(f) || RE.p3.test(f)) && !orta) {
+    score -= 20;
+    warnings.push('KPSS puan türü P93/P3 (önlisans/lisans) görünüyor');
+  }
+  if (RE.kpssFree.test(f)) {
+    score += 5; tags.push("KPSS'siz");
+    reasons.push('KPSS şartı aranmıyor');
+  }
+
+  // --- Belgeler ve özel şartlar
+  if (RE.keyboard.test(f)) {
+    if (has('klavye')) { score += 4; reasons.push('Klavye/daktilo şartı var; sertifikanız mevcut'); }
+    else warnings.push('Klavye/daktilo sertifikası istenebilir');
+  }
+  if (RE.computerCert.test(f) && !has('bilgisayar')) {
+    score -= 8;
+    warnings.push('Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)');
+  }
+  if (RE.driving.test(f) && !has('ehliyet')) warnings.push('Sürücü belgesi şartı olabilir');
+  if (RE.maleOnly.test(f) && !RE.female.test(f)) {
+    score -= 10;
+    warnings.push('Bazı kadrolar yalnızca erkek adaylar için olabilir');
+  }
+  if (filtered.some((p) => p.medical) || RE.medicalField.test(f)) {
+    warnings.push('Tıbbi sekreter kadroları çoğunlukla tıbbi sekreterlik / tıbbi dokümantasyon mezuniyeti ister; şartı kontrol edin');
+  }
+
+  // --- Başka meslek grubu
+  const academic = ACADEMIC_RE.test(titleF) && !RE.contract.test(titleF);
+  const otherRole = OTHER_ROLE_RE.test(titleF) && !targetFound;
+  if (academic || otherRole) {
+    score -= 35;
+    warnings.push('Bu ilan farklı bir meslek grubuna yönelik görünüyor');
+  }
+
+  // --- Son başvuru
+  let expired = false;
+  if (listing.deadline) {
+    if (daysBetween(today, listing.deadline) < 0) {
+      expired = true;
+      warnings.push('Başvuru süresi dolmuş');
+    }
+  } else {
+    warnings.push('Son başvuru tarihi belirlenemedi; ilandan kontrol edin');
+  }
+
+  score = Math.max(0, Math.min(100, Math.round(score)));
+  const hardFail = scope === 'diger' || minFail || academic || otherRole || (eduNegative && !targetFound) || score < 25;
+  let level;
+  if (hardFail) {
+    level = 'uygun_degil';
+    score = Math.min(score, 30);
+  } else if (score >= 66 && (eduPositive || targetFound)) {
+    level = 'uygun';
+  } else {
+    level = 'incele';
+  }
+
+  return {
+    match: { level, score, reasons, warnings },
+    tags: [...new Set(tags)].slice(0, 5),
+    positions: filtered.map((p) => p.label).slice(0, 4),
+    expired,
+  };
+}

@@ -1,0 +1,16 @@
+{
+  "name": "kadro-takip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KPSS puanına uygun kamu ilanlarını her gün toplayan ve telefona bildiren kişisel takip uygulaması",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node collector/collect.mjs",
+    "collect:sessiz": "node collector/collect.mjs --no-notify",
+    "test": "node --test collector/test/",
+    "site": "node site/tools/serve.mjs"
+  }
+}

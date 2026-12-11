@@ -1,0 +1,245 @@
+// Günlük toplayıcı: kaynakları tarar, ilanları profile göre değerlendirir,
+// site/data/listings.json dosyasını yazar ve ntfy bildirimi gönderir.
+//
+//   node collector/collect.mjs            → tara, yaz, bildir
+//   node collector/collect.mjs --no-notify → bildirim gönderme
+//   node collector/collect.mjs --only=resmigazete,osym → yalnızca seçili kaynaklar
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { SOURCES } from './sources/index.mjs';
+import { fetchText, fetchJson, mapLimit, absoluteUrl } from './http.mjs';
+import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, findDeadline, titleTokens, jaccard } from './normalize.mjs';
+import { evaluate, locate } from './match.mjs';
+import { buildDigest, sendNtfy } from './notify.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = process.env.KADRO_OUT || path.join(ROOT, 'site', 'data', 'listings.json');
+const SOURCE_TIMEOUT_MS = 120000;
+const MAX_LISTINGS = 400;
+
+const args = process.argv.slice(2);
+const flag = (name) => args.includes(`--${name}`);
+const only = (args.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
+
+const RELEVANT_RE = /alim|alacak|alinacak|personel|memur|isci|katip|katib|sozlesmeli|kadro|yerlestirme|tercih|istihdam|sekreter/;
+const INSTITUTION_RE = /^(.{3,120}?(?:Üniversitesi|Bakanlığı|Başkanlığı|Belediyesi|Müdürlüğü|Kurumu|Kurulu|Rektörlüğü|Valiliği|Kaymakamlığı|Komisyonu|Enstitüsü|Ajansı|Bankası|Hastanesi|Birliği|ÜNİVERSİTESİ|BAKANLIĞI|BAŞKANLIĞI|BELEDİYESİ|MÜDÜRLÜĞÜ|KURUMU|REKTÖRLÜĞÜ))/u;
+
+const BELGE_LABELS = { klavye: 'Klavye sertifikası', bilgisayar: 'Bilgisayar işletmenliği sertifikası', ehliyet: 'B sınıfı ehliyet' };
+
+function withTimeout(promise, ms, label) {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`Zaman aşımı (${Math.round(ms / 1000)} sn)`)), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+function canonicalUrl(url) {
+  try {
+    const u = new URL(url);
+    u.hash = '';
+    for (const key of [...u.searchParams.keys()]) if (/^(utm_|fbclid|gclid)/i.test(key)) u.searchParams.delete(key);
+    return u.toString().replace(/\/$/, '');
+  } catch {
+    return null;
+  }
+}
+
+function inferApplyUrl(f) {
+  if (/kariyer kapisi|isealimkariyerkapisi|kariyerkapisi/.test(f)) return 'https://isealimkariyerkapisi.cbiko.gov.tr/';
+  if (/iskur|is-kur|turkiye is kurumu/.test(f)) return 'https://esube.iskur.gov.tr/';
+  if (/osym|merkezi yerlestirme|tercih kilavuzu/.test(f)) return 'https://ais.osym.gov.tr/';
+  return null;
+}
+
+function normalizeItem(raw, source, today) {
+  const title = cleanText(raw.title).slice(0, 220);
+  const url = canonicalUrl(raw.url);
+  if (!title || !url || !/^https?:/i.test(url)) return null;
+  const summary = cleanText(raw.summary).slice(0, 600);
+  const body = cleanText(raw.body).slice(0, 30000);
+  let publishedAt = raw.publishedAt ? parseTrDate(String(raw.publishedAt)) : null;
+  if (publishedAt && daysBetween(today, publishedAt) > 1) publishedAt = null;
+  let deadline = raw.deadline ? parseTrDate(String(raw.deadline)) : null;
+  if (!deadline) deadline = findDeadline(`${title}. ${summary}. ${body}`, publishedAt)?.date || null;
+  // Yayım tarihinden önceki ya da 1 yıldan uzak "son tarih" hatalı ayrıştırmadır
+  if (deadline && ((publishedAt && deadline < publishedAt) || daysBetween(today, deadline) > 365)) deadline = null;
+  const institution = cleanText(raw.institution) || INSTITUTION_RE.exec(title)?.[1]?.trim() || null;
+  const f = fold(`${title} ${summary} ${body}`);
+  return {
+    id: shortId(url),
+    title,
+    institution,
+    source: source.id,
+    sourceName: source.name,
+    url,
+    applyUrl: canonicalUrl(raw.applyUrl || '') || inferApplyUrl(f),
+    officialUrl: canonicalUrl(raw.officialUrl || '') || null,
+    publishedAt,
+    deadline,
+    cities: Array.isArray(raw.cities) ? raw.cities : [],
+    summary,
+    body,
+    priority: source.priority,
+  };
+}
+
+async function runSource(source, ctx) {
+  const started = Date.now();
+  try {
+    const items = await withTimeout(source.fetchListings(ctx), SOURCE_TIMEOUT_MS, source.id);
+    const list = (items || []).map((raw) => normalizeItem(raw, source, ctx.today)).filter(Boolean);
+    const kept = source.needsFilter ? list.filter((l) => RELEVANT_RE.test(fold(`${l.title} ${l.summary}`))) : list;
+    console.log(`  ✓ ${source.name}: ${kept.length} ilan (${Date.now() - started} ms)`);
+    return { status: { id: source.id, name: source.name, url: source.homepage, ok: true, count: kept.length, error: null }, items: kept };
+  } catch (err) {
+    console.log(`  ✗ ${source.name}: ${err.message}`);
+    return { status: { id: source.id, name: source.name, url: source.homepage, ok: false, count: 0, error: String(err.message).slice(0, 160) }, items: [] };
+  }
+}
+
+/** Aynı ilanın farklı kaynaklardaki kopyalarını birleştirir (öncelikli kaynak kalır). */
+function dedupe(items) {
+  const sorted = [...items].sort((a, b) => a.priority - b.priority);
+  const kept = [];
+  for (const item of sorted) {
+    const tokens = titleTokens(item.title);
+    const twin = kept.find((k) => {
+      if (k.id === item.id) return true;
+      if (k.deadline && item.deadline && k.deadline !== item.deadline) return false;
+      if (k.publishedAt && item.publishedAt && Math.abs(daysBetween(k.publishedAt, item.publishedAt)) > 4) return false;
+      return jaccard(k.tokens, tokens) >= 0.72;
+    });
+    if (twin) {
+      twin.mergedIds.push(item.id);
+      if (!twin.deadline && item.deadline) twin.deadline = item.deadline;
+      if (!twin.publishedAt && item.publishedAt) twin.publishedAt = item.publishedAt;
+      if (!twin.applyUrl && item.applyUrl) twin.applyUrl = item.applyUrl;
+      if (!twin.officialUrl && item.officialUrl) twin.officialUrl = item.officialUrl;
+      if (!twin.institution && item.institution) twin.institution = item.institution;
+      if ((item.summary || '').length > (twin.summary || '').length) twin.summary = item.summary;
+      if (item.body && item.body.length > (twin.body || '').length) twin.body = item.body;
+    } else {
+      kept.push({ ...item, tokens, mergedIds: [item.id] });
+    }
+  }
+  return kept;
+}
+
+async function readPrevious() {
+  try {
+    const data = JSON.parse(await readFile(OUT, 'utf8'));
+    return Array.isArray(data.listings) ? data.listings : [];
+  } catch {
+    return [];
+  }
+}
+
+const LEVEL_ORDER = { uygun: 0, incele: 1, uygun_degil: 2 };
+
+async function main() {
+  const profile = JSON.parse(await readFile(path.join(ROOT, 'collector', 'profile.json'), 'utf8'));
+  const today = todayTR();
+  const active = SOURCES.filter((s) => !only.length || only.includes(s.id)).map((s, i) => ({ priority: i, ...s }));
+  console.log(`Kadro Takip toplayıcı — ${today} — ${active.length} kaynak`);
+
+  const ctx = { today, fetchText, fetchJson, mapLimit, absoluteUrl, cleanText, fold, parseTrDate, findDeadline };
+  const results = await Promise.all(active.map((s) => runSource(s, ctx)));
+  const fetched = dedupe(results.flatMap((r) => r.items));
+
+  const previous = await readPrevious();
+  const validSources = new Set(SOURCES.map((s) => s.id));
+  const prevById = new Map(previous.filter((p) => validSources.has(p.source)).map((p) => [p.id, p]));
+
+  const listings = [];
+  const seenIds = new Set();
+  for (const item of fetched) {
+    const loc = locate(item, profile);
+    const located = { ...item, scope: loc.scope, cities: loc.cities, locationNote: loc.note };
+    const result = evaluate(located, profile, today);
+    const firstSeen = item.mergedIds.map((id) => prevById.get(id)?.firstSeen).filter(Boolean).sort()[0] || today;
+    for (const id of item.mergedIds) seenIds.add(id);
+    listings.push({
+      id: item.id,
+      title: item.title,
+      institution: item.institution,
+      source: item.source,
+      sourceName: item.sourceName,
+      url: item.url,
+      applyUrl: item.applyUrl,
+      officialUrl: item.officialUrl || null,
+      publishedAt: item.publishedAt,
+      firstSeen,
+      deadline: item.deadline,
+      cities: loc.cities,
+      scope: loc.scope,
+      positions: result.positions,
+      summary: item.summary,
+      match: result.match,
+      tags: result.tags,
+      isNew: firstSeen === today,
+    });
+  }
+
+  // Bugün kaynakta görünmeyen ama süresi dolmamış eski ilanları koru
+  for (const old of prevById.values()) {
+    if (seenIds.has(old.id)) continue;
+    if (only.length && !only.includes(old.source)) { listings.push({ ...old, isNew: false }); continue; }
+    listings.push({ ...old, isNew: old.firstSeen === today });
+  }
+
+  const pruned = listings.filter((l) => {
+    const age = daysBetween(l.firstSeen || today, today);
+    if (l.deadline) return daysBetween(l.deadline, today) <= 3;
+    if (l.match?.level === 'uygun_degil') return age <= 10;
+    return age <= 30;
+  });
+  pruned.sort(
+    (a, b) =>
+      (LEVEL_ORDER[a.match.level] ?? 3) - (LEVEL_ORDER[b.match.level] ?? 3) ||
+      b.match.score - a.match.score ||
+      String(a.deadline || '9999').localeCompare(String(b.deadline || '9999')),
+  );
+  const finalList = pruned.slice(0, MAX_LISTINGS);
+
+  const output = {
+    generatedAt: new Date().toISOString(),
+    profile: {
+      puanTuru: profile.puanTuru,
+      puan: profile.puan,
+      ogrenim: profile.ogrenim,
+      alan: profile.alan,
+      iller: profile.iller,
+      belgeler: (profile.belgeler || []).map((b) => BELGE_LABELS[b] || b),
+    },
+    sources: results.map((r) => r.status),
+    listings: finalList,
+  };
+  await mkdir(path.dirname(OUT), { recursive: true });
+  await writeFile(OUT, JSON.stringify(output, null, 1) + '\n', 'utf8');
+
+  const counts = finalList.reduce((acc, l) => ((acc[l.match.level] = (acc[l.match.level] || 0) + 1), acc), {});
+  const fresh = finalList.filter((l) => l.isNew && l.scope !== 'diger' && l.match.level !== 'uygun_degil');
+  console.log(`Toplam ${finalList.length} ilan — uygun ${counts.uygun || 0}, incele ${counts.incele || 0}, uygun değil ${counts.uygun_degil || 0}; bugün yeni ve ilgili: ${fresh.length}`);
+
+  const okSources = results.filter((r) => r.status.ok).length;
+  if (!flag('no-notify')) {
+    let digest = buildDigest(finalList, today, { notifyWhenEmpty: profile.bildirim?.yeniIlanYoksaDaHaberVer !== false });
+    if (okSources === 0) {
+      digest = { title: 'İlan kaynaklarına ulaşılamadı', message: 'Bugünkü tarama başarısız oldu; yarın yeniden denenecek.', priority: 3, tags: ['warning'] };
+    }
+    if (digest) {
+      const sent = await sendNtfy(digest, { topic: process.env.NTFY_TOPIC, server: process.env.NTFY_SERVER || undefined, click: process.env.SITE_URL });
+      console.log(sent.sent ? `Bildirim gönderildi: ${digest.title}` : `Bildirim gönderilmedi: ${sent.reason}`);
+    } else {
+      console.log('Bildirilecek yeni ilan yok.');
+    }
+  }
+  if (okSources === 0) process.exitCode = 1;
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exitCode = 1;
+});

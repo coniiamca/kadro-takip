@@ -1,0 +1,79 @@
+name: Günlük ilan taraması
+
+on:
+  schedule:
+    # 07:47 UTC = 10:47 Türkiye saati. GitHub zamanlanmış işleri birkaç dakika gecikebilir;
+    # tarama ~2 dakika sürer, bildirim 11.00 civarında telefona ulaşır.
+    - cron: '47 7 * * *'
+  workflow_dispatch:
+    inputs:
+      bildirim:
+        description: 'Telefon bildirimi gönderilsin mi?'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'collector/**'
+      - '.github/workflows/gunluk.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kadro-takip
+  cancel-in-progress: false
+
+jobs:
+  tara-ve-yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Testler
+        run: node --test collector/test/
+
+      - name: İlanları topla
+        id: topla
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          BILDIRIM: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.bildirim) }}
+        run: |
+          export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          if [ "$BILDIRIM" = "true" ]; then
+            node collector/collect.mjs
+          else
+            node collector/collect.mjs --no-notify
+          fi
+
+      - name: Veriyi depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/listings.json
+          git diff --cached --quiet || git commit -m "Veri: $(TZ=Europe/Istanbul date +%F) taraması"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: yayin
+        uses: actions/deploy-pages@v5
+
+      - name: Tarama başarısızsa işi başarısız göster
+        if: steps.topla.outcome == 'failure'
+        run: exit 1

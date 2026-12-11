@@ -1,0 +1,4 @@
+node_modules/
+collector/.tmp-*.json
+.claude/
+*.log

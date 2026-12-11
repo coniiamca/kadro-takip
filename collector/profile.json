@@ -1,0 +1,11 @@
+{
+  "puanTuru": "P94",
+  "puan": 76,
+  "ogrenim": "Lise",
+  "alan": "Büro Yönetimi",
+  "iller": ["Antalya"],
+  "belgeler": ["klavye"],
+  "bildirim": {
+    "yeniIlanYoksaDaHaberVer": true
+  }
+}
