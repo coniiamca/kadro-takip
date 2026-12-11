@@ -1,0 +1,186 @@
+{
+  "generatedAt": "2026-12-11T08:02:11.000Z",
+  "profile": {
+    "puanTuru": "P94",
+    "puan": 76,
+    "ogrenim": "Lise",
+    "alan": "Büro Yönetimi",
+    "iller": ["Antalya"],
+    "belgeler": ["Klavye sertifikası"]
+  },
+  "sources": [
+    { "id": "resmigazete", "name": "Resmî Gazete", "url": "https://www.resmigazete.gov.tr/", "ok": true, "count": 14, "error": null },
+    { "id": "kamuilan", "name": "Kamu İlan (SBB)", "url": "https://kamuilan.sbb.gov.tr/", "ok": true, "count": 31, "error": null },
+    { "id": "kariyerkapisi", "name": "Kariyer Kapısı", "url": "https://isealimkariyerkapisi.cbiko.gov.tr/", "ok": false, "count": 0, "error": "Zaman aşımı (30 sn)" }
+  ],
+  "listings": [
+    {
+      "id": "a1b2c3d4e5f6",
+      "title": "Akdeniz Üniversitesi 62 Sözleşmeli Personel Alacak",
+      "institution": "Akdeniz Üniversitesi",
+      "source": "resmigazete",
+      "sourceName": "Resmî Gazete",
+      "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-1.htm",
+      "applyUrl": "https://isealimkariyerkapisi.cbiko.gov.tr/",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "deadline": "2026-12-24",
+      "cities": ["Antalya"],
+      "scope": "antalya",
+      "positions": ["Büro Personeli", "Destek Personeli"],
+      "summary": "657 sayılı Kanun 4/B kapsamında 62 sözleşmeli personel alınacak. Büro personeli için ortaöğretim mezunu olmak ve 2026 KPSS P94 puanına sahip olmak şartı aranıyor.",
+      "match": {
+        "level": "uygun",
+        "score": 94,
+        "reasons": ["Antalya'da", "Lise mezunları başvurabiliyor", "KPSS P94 isteniyor (puanınız 76)", "Büro personeli kadrosu var"],
+        "warnings": []
+      },
+      "tags": ["4/B Sözleşmeli", "P94", "Lise"],
+      "isNew": true
+    },
+    {
+      "id": "b2c3d4e5f6a1",
+      "title": "Adalet Bakanlığı 4.500 Zabıt Kâtibi Alımı",
+      "institution": "Adalet Bakanlığı",
+      "source": "kamuilan",
+      "sourceName": "Kamu İlan (SBB)",
+      "url": "https://kamuilan.sbb.gov.tr/",
+      "applyUrl": null,
+      "publishedAt": "2026-12-09",
+      "firstSeen": "2026-12-10",
+      "deadline": "2026-12-19",
+      "cities": [],
+      "scope": "ulusal",
+      "positions": ["Zabıt Kâtibi"],
+      "summary": "Adalet komisyonlarınca sözleşmeli zabıt kâtibi alınacak. En az lise mezunu olmak, KPSS P94 puanı en az 70 olmak ve klavye sertifikası ya da ilgili dersi almış olmak gerekiyor.",
+      "match": {
+        "level": "uygun",
+        "score": 88,
+        "reasons": ["Lise mezunları başvurabiliyor", "KPSS P94 en az 70 (puanınız 76)", "Klavye sertifikanız var", "Zabıt kâtibi hedef mesleklerinizden"],
+        "warnings": ["Türkiye geneli ilan: Antalya kontenjanını ilandan kontrol edin"]
+      },
+      "tags": ["P94 ≥ 70", "Lise", "Uygulama sınavı"],
+      "isNew": false
+    },
+    {
+      "id": "c3d4e5f6a1b2",
+      "title": "Antalya Büyükşehir Belediyesi 35 Memur Alımı",
+      "institution": "Antalya Büyükşehir Belediyesi",
+      "source": "kamuilan",
+      "sourceName": "Kamu İlan (SBB)",
+      "url": "https://kamuilan.sbb.gov.tr/",
+      "applyUrl": null,
+      "publishedAt": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "deadline": "2026-12-13",
+      "cities": ["Antalya"],
+      "scope": "antalya",
+      "positions": ["Memur", "Tahsildar"],
+      "summary": "Belediye bünyesinde istihdam edilmek üzere memur alınacak. Bazı kadrolar için bilgisayar işletmenliği sertifikası isteniyor.",
+      "match": {
+        "level": "incele",
+        "score": 71,
+        "reasons": ["Antalya'da", "Lise düzeyinde kadro var"],
+        "warnings": ["Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)", "KPSS taban puanı ilanda belirtilmemiş"]
+      },
+      "tags": ["Memur", "Lise"],
+      "isNew": false
+    },
+    {
+      "id": "d4e5f6a1b2c3",
+      "title": "Sağlık Bakanlığı 18.000 Sözleşmeli Sağlık Personeli Alımı",
+      "institution": "Sağlık Bakanlığı",
+      "source": "resmigazete",
+      "sourceName": "Resmî Gazete",
+      "url": "https://www.resmigazete.gov.tr/",
+      "applyUrl": "https://ais.osym.gov.tr/",
+      "publishedAt": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "deadline": "2026-12-16",
+      "cities": [],
+      "scope": "ulusal",
+      "positions": ["Tıbbi Sekreter", "Büro Personeli"],
+      "summary": "ÖSYM merkezi yerleştirme ile alım yapılacak. Tıbbi sekreter kadroları için ilgili alan mezuniyeti aranıyor.",
+      "match": {
+        "level": "incele",
+        "score": 63,
+        "reasons": ["Tıbbi sekreter hedef mesleklerinizden", "Lise düzeyinde kadro var"],
+        "warnings": ["Tıbbi sekreter kadrosu genellikle tıbbi sekreterlik alanı mezuniyeti ister", "Türkiye geneli ilan: Antalya kontenjanını ilandan kontrol edin"]
+      },
+      "tags": ["ÖSYM yerleştirme", "P94"],
+      "isNew": false
+    },
+    {
+      "id": "e5f6a1b2c3d4",
+      "title": "Alanya Alaaddin Keykubat Üniversitesi 12 Sürekli İşçi Alımı",
+      "institution": "Alanya Alaaddin Keykubat Üniversitesi",
+      "source": "kamuilan",
+      "sourceName": "Kamu İlan (SBB)",
+      "url": "https://kamuilan.sbb.gov.tr/",
+      "applyUrl": "https://esube.iskur.gov.tr/",
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "deadline": "2026-12-15",
+      "cities": ["Antalya"],
+      "scope": "antalya",
+      "positions": ["Hasta Kayıt Görevlisi", "Büro İşçisi"],
+      "summary": "İŞKUR üzerinden kura ile sürekli işçi alınacak. KPSS şartı aranmıyor.",
+      "match": {
+        "level": "uygun",
+        "score": 82,
+        "reasons": ["Antalya'da (Alanya)", "Lise mezunları başvurabiliyor", "KPSS şartı yok, kura ile"],
+        "warnings": []
+      },
+      "tags": ["Sürekli işçi", "Kura", "KPSS'siz"],
+      "isNew": true
+    },
+    {
+      "id": "f6a1b2c3d4e5",
+      "title": "Erzurum Atatürk Üniversitesi 20 Sözleşmeli Personel Alımı",
+      "institution": "Atatürk Üniversitesi",
+      "source": "resmigazete",
+      "sourceName": "Resmî Gazete",
+      "url": "https://www.resmigazete.gov.tr/",
+      "applyUrl": null,
+      "publishedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "deadline": "2026-12-25",
+      "cities": ["Erzurum"],
+      "scope": "diger",
+      "positions": ["Büro Personeli"],
+      "summary": "4/B kapsamında sözleşmeli personel alınacak.",
+      "match": {
+        "level": "uygun_degil",
+        "score": 20,
+        "reasons": ["Lise mezunları başvurabiliyor"],
+        "warnings": ["Antalya dışında (Erzurum)"]
+      },
+      "tags": ["4/B Sözleşmeli", "P94"],
+      "isNew": true
+    },
+    {
+      "id": "a7b8c9d0e1f2",
+      "title": "KPSS-2026/2 Merkezi Yerleştirme Tercih Kılavuzu Yayımlandı",
+      "institution": "ÖSYM",
+      "source": "osym",
+      "sourceName": "ÖSYM",
+      "url": "https://www.osym.gov.tr/",
+      "applyUrl": "https://ais.osym.gov.tr/",
+      "publishedAt": "2026-12-05",
+      "firstSeen": "2026-12-06",
+      "deadline": null,
+      "cities": [],
+      "scope": "ulusal",
+      "positions": [],
+      "summary": "Kamu kurum ve kuruluşlarının boş kadrolarına merkezi yerleştirme için tercihler alınacak.",
+      "match": {
+        "level": "incele",
+        "score": 75,
+        "reasons": ["KPSS puanıyla merkezi yerleştirme", "Ortaöğretim kadroları içerir"],
+        "warnings": ["Son başvuru tarihi belirlenemedi, ilandan kontrol edin"]
+      },
+      "tags": ["ÖSYM yerleştirme"],
+      "isNew": false
+    }
+  ]
+}

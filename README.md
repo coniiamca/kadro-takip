@@ -1,0 +1,64 @@
+# Kadro Takip
+
+KPSS puanına ve mezuniyete uygun kamu personel alım ilanlarını her gün toplayan, profile göre değerlendiren ve telefona bildiren kişisel takip uygulaması.
+
+- **Uygulama:** https://coniiamca.github.io/kadro-takip/ (telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
+- **Tarama:** her gün ~10.50'de (Türkiye saati) GitHub Actions üzerinde çalışır, bildirim 11.00 civarında gelir
+- **Bildirim:** [ntfy](https://ntfy.sh) uygulaması üzerinden; kanal adı depoda değil, `NTFY_TOPIC` gizli değişkeninde durur
+
+## Nasıl çalışır?
+
+```
+GitHub Actions (her gün)
+  └─ collector/collect.mjs
+       ├─ sources/*      kaynaklardan ilanları çeker
+       ├─ normalize.mjs  metni temizler, tarihleri ve illeri algılar
+       ├─ match.mjs      profile göre puanlar: Uygun / İncele / Uygun değil
+       ├─ notify.mjs     yeni uygun ilanları ntfy ile bildirir
+       └─ site/data/listings.json dosyasını yazar ve depoya kaydeder
+  └─ site/ klasörünü GitHub Pages'e yayınlar
+```
+
+Arayüz (`site/`) derleme gerektirmeyen düz HTML/CSS/JS'tir. Başvuru durumu, notlar ve belge listesi yalnızca kullanılan cihazın tarayıcısında saklanır; depoya ya da başka bir yere gönderilmez. Cihaz değiştirirken Ayarlar → "Yedeği indir / yükle" kullanılır.
+
+## Profili değiştirmek
+
+`collector/profile.json`:
+
+| Alan | Anlamı |
+|---|---|
+| `puanTuru`, `puan` | KPSS puan türü ve puanı (P94 = ortaöğretim) |
+| `iller` | İlanların aranacağı iller. Başka ildeki yerel kurumlar "Uygun değil" olur; ülke geneli ilanlar uyarıyla gösterilir |
+| `belgeler` | Sahip olunan belgeler: `klavye`, `bilgisayar`, `ehliyet` |
+| `bildirim.yeniIlanYoksaDaHaberVer` | `true` ise yeni ilan olmayan günlerde de sessiz bir "tarandı" bildirimi gider |
+
+Dosyayı GitHub'da düzenleyip kaydetmek yeterlidir; iş akışı kendiliğinden yeniden çalışır.
+
+## Bildirimleri telefona kurmak
+
+1. Telefona **ntfy** uygulamasını kurun (Google Play / App Store).
+2. Uygulamada "Subscribe to topic" ile size verilen kanal adını yazın (sunucu: `ntfy.sh`).
+3. Bildirime dokununca uygulama açılır.
+
+Kanal adını değiştirmek için: depo → Settings → Secrets and variables → Actions → `NTFY_TOPIC`.
+
+## Elle çalıştırmak
+
+- GitHub'da: Actions → "Günlük ilan taraması" → "Run workflow".
+- Bilgisayarda (Node.js 22+):
+
+```
+npm test
+npm run collect:sessiz
+npm run site
+```
+
+## Kaynak eklemek
+
+`collector/sources/` altına `id`, `name`, `homepage` ve `fetchListings(ctx)` dışa aktaran bir modül ekleyip `sources/index.mjs` listesine yazın. `fetchListings`, `{ title, url, publishedAt, deadline, summary, body, institution, applyUrl, officialUrl }` alanlarından bildiklerini içeren bir dizi döndürür; gerisini toplayıcı yapar. Bir kaynak hata verirse diğerleri çalışmaya devam eder ve durum uygulamanın Ayarlar ekranında görünür.
+
+## Sınırlar
+
+- Eşleştirme kural tabanlıdır; ilan metnini okuyup karar vermenize yardım eder, resmî ilanın yerini tutmaz. Başvurmadan önce şartları her zaman resmî ilandan doğrulayın.
+- Kaynak sitelerin yapısı değişirse ilgili kaynak "hata" durumuna düşer; `collector/sources/` altındaki ayrıştırıcının güncellenmesi gerekir.
+- Uygulama başvuruyu sizin yerinize yapmaz; resmî başvuru sayfasına (Kariyer Kapısı, e-Devlet, İŞKUR, ÖSYM) yönlendirir.

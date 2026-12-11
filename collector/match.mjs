@@ -32,21 +32,23 @@ const RE = {
   ilk: /ilkogretim|ilkokul|ortaokul|okur ?yazar/,
   onlisans: /on ?lisans|meslek yuksekokul/,
   lisans: /(?<!on)(?<!on )(?<!yuksek )(?<![a-z])lisans(?! ?ustu)(?![a-z])|fakulte(?:si|ler)/,
-  p94: /(?<![a-z0-9])p\s?-?94(?!\d)/,
-  p93: /(?<![a-z0-9])p\s?-?93(?!\d)/,
-  p3: /(?<![a-z0-9])p\s?-?3(?!\d)/,
+  // "P94", "P-94", "KPSSP94", "KPSSP(94)" yazımlarının hepsi
+  p94: /(?:(?<![a-z0-9])|kpss\s?-?)p\s?-?\(?\s?94(?!\d)/,
+  p93: /(?:(?<![a-z0-9])|kpss\s?-?)p\s?-?\(?\s?93(?!\d)/,
+  p3: /(?:(?<![a-z0-9])|kpss\s?-?)p\s?-?\(?\s?3(?!\d)/,
   kpss: /kpss|kamu personel(?:i)? secme sinav/,
   kpssFree: /kpss (?:sarti |puani |puan sarti )?(?:aranmaz|aranmayacak|aranmaksizin|aranmamakta|sartsiz|sarti yok|istenmez)|kpss'?siz|kpss sartsiz/,
   contract: /sozlesmeli personel|4\/b(?![a-z])|4-b(?![a-z])/,
   worker: /surekli isci|isci alim|isci alacak|isci alinacak|kamu iscisi/,
   lottery: /(?<![a-z])kura(?![a-z])|kura cekimi|kurayla|kura ile/,
-  oral: /sozlu sinav|mulakat/,
+  oral: /(?:sozlu sinav|mulakat)(?!a? ?(?:yapilmaksizin|yapilmadan|olmaksizin))(?!siz)/,
+  noExam: /sinav yapilmaksizin|sinavsiz|mulakatsiz|mulakat yapilmaksizin/,
   practical: /uygulama(?:li)? sinav/,
   central: /merkezi yerlestirme|tercih kilavuzu|tercih islemleri|kpss-?\s?20\d\d\/\d/,
   keyboard: /klavye|daktilo|on parmak/,
   computerCert: /bilgisayar isletmen(?:i|ligi) (?:sertifika|belge|kurs)|operatorluk (?:sertifika|belge)|bilgisayar (?:sertifika|kursu belge)/,
   driving: /surucu belgesi|ehliyet/,
-  maleOnly: /erkek (?:aday|olmak)|bay aday|yalnizca erkek|sadece erkek/,
+  maleOnly: /cinsiyet[^.]{0,20}erkek|erkek olmak|\(erkek\)|yalnizca erkek|sadece erkek|erkek aday|bay aday/,
   female: /kadin|bayan/,
   officeField: /buro yonetimi/,
   medicalField: /tibbi sekreterlik|tibbi dokumantasyon|saglik kurumlari isletmeciligi/,
@@ -54,7 +56,7 @@ const RE = {
 
 function minScore(f) {
   const patterns = [
-    /p\s?-?94[^.;]{0,80}?(?:en az|asgari)\s*(\d{2})(?!\d)/,
+    /p\s?-?\(?\s?94\)?[^.;]{0,80}?(?:en az|asgari)\s*(\d{2})(?!\d)/,
     /(?:en az|asgari)\s*(\d{2})(?:[.,]\d+)?\s*(?:\(?[a-z]+\)?\s*)?(?:ve uzeri\s*|ve ustu\s*)?(?:kpss\s*)?(?:p\s?-?94\s*)?puan/,
     /(\d{2})\s*(?:ve uzeri|ve ustu|ve daha yukari)\s*(?:kpss\s*)?(?:p\s?-?94\s*)?puan/,
     /kpss[^.;]{0,60}?(\d{2})\s*(?:ve uzeri|ve ustu)?\s*puan (?:almis|almak|ve uzeri)/,
@@ -155,7 +157,8 @@ export function evaluate(listing, profile, today) {
   if (RE.contract.test(f)) { score += 4; tags.push('4/B Sözleşmeli'); }
   if (RE.worker.test(f)) { score += 4; tags.push('Sürekli işçi'); }
   if (RE.lottery.test(f) && RE.worker.test(f)) tags.push('Kura');
-  if (RE.oral.test(f)) tags.push('Sözlü sınav');
+  if (RE.noExam.test(f)) tags.push('Mülakatsız');
+  else if (RE.oral.test(f)) tags.push('Sözlü sınav');
   if (RE.practical.test(f)) tags.push('Uygulama sınavı');
   if (RE.central.test(f)) {
     score += 12;
@@ -222,7 +225,9 @@ export function evaluate(listing, profile, today) {
     warnings.push('Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)');
   }
   if (RE.driving.test(f) && !has('ehliyet')) warnings.push('Sürücü belgesi şartı olabilir');
-  if (RE.maleOnly.test(f) && !RE.female.test(f)) {
+  // "Erkek adaylar için askerlikle ilişiği bulunmamak" genel şarttır, cinsiyet şartı değildir
+  const genderText = f.replace(/erkek aday[a-z]*(?: icin| bakimindan|in)? asker[a-z]*/g, ' ');
+  if (RE.maleOnly.test(genderText) && !RE.female.test(genderText)) {
     score -= 10;
     warnings.push('Bazı kadrolar yalnızca erkek adaylar için olabilir');
   }
@@ -250,7 +255,9 @@ export function evaluate(listing, profile, today) {
   }
 
   score = Math.max(0, Math.min(100, Math.round(score)));
-  const hardFail = scope === 'diger' || minFail || academic || otherRole || (eduNegative && !targetFound) || score < 25;
+  // Tam metinde lise düzeyi hiç geçmiyorsa hedef kadro olsa bile başvurulamaz
+  const fullText = f.length > 1500;
+  const hardFail = scope === 'diger' || minFail || academic || otherRole || (eduNegative && (fullText || !targetFound)) || score < 25;
   let level;
   if (hardFail) {
     level = 'uygun_degil';

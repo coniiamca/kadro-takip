@@ -63,7 +63,7 @@ export const isinolsa = {
         publishedAt: it.publishedAt,
         summary: it.summary,
         body: it.body,
-        applyUrl: /isealimkariyerkapisi/.test(it.body || '') ? 'https://isealimkariyerkapisi.cbiko.gov.tr/' : null,
+        applyUrl: /kariyerkapisi/.test(it.body || '') ? 'https://kariyerkapisi.gov.tr/isealim' : null,
         officialUrl: firstOfficialLink(it.body),
       }));
   },

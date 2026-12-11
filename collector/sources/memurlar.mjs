@@ -74,7 +74,7 @@ export async function fetchListings(ctx) {
     const a1 = a0 >= 0 ? html.indexOf('</article', a0) : -1;
     if (a0 < 0 || a1 < 0) return;
     const article = html.slice(a0, a1);
-    const d0 = article.search(/class="[^"]*detail/i);
+    const d0 = article.search(/<[a-z]+[^>]*class="[^"]*detail/i);
     it.body = ctx.cleanText(d0 >= 0 ? article.slice(d0) : article).slice(0, 30000);
     it.summary = ctx.cleanText(desc);
     if (!it.deadline) it.deadline = ctx.findDeadline(desc)?.date || null;

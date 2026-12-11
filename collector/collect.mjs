@@ -47,7 +47,7 @@ function canonicalUrl(url) {
 }
 
 function inferApplyUrl(f) {
-  if (/kariyer kapisi|isealimkariyerkapisi|kariyerkapisi/.test(f)) return 'https://isealimkariyerkapisi.cbiko.gov.tr/';
+  if (/kariyer kapisi|isealimkariyerkapisi|kariyerkapisi/.test(f)) return 'https://kariyerkapisi.gov.tr/isealim';
   if (/iskur|is-kur|turkiye is kurumu/.test(f)) return 'https://esube.iskur.gov.tr/';
   if (/osym|merkezi yerlestirme|tercih kilavuzu/.test(f)) return 'https://ais.osym.gov.tr/';
   return null;
@@ -65,6 +65,8 @@ function normalizeItem(raw, source, today) {
   if (!deadline) deadline = findDeadline(`${title}. ${summary}. ${body}`, publishedAt)?.date || null;
   // Yayım tarihinden önceki ya da 1 yıldan uzak "son tarih" hatalı ayrıştırmadır
   if (deadline && ((publishedAt && deadline < publishedAt) || daysBetween(today, deadline) > 365)) deadline = null;
+  // Arşivden gelen eski kayıtlar: 60 günden eski ve geçerli son tarihi olmayan ilanları alma
+  if (publishedAt && daysBetween(publishedAt, today) > 60 && !(deadline && deadline >= today)) return null;
   const institution = cleanText(raw.institution) || INSTITUTION_RE.exec(title)?.[1]?.trim() || null;
   const f = fold(`${title} ${summary} ${body}`);
   return {

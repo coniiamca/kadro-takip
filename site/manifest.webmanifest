@@ -1,0 +1,25 @@
+{
+  "name": "Kadro Takip",
+  "short_name": "Kadro",
+  "description": "Antalya ve Türkiye geneli kamu büro personeli ilanlarını tek yerden takip edin.",
+  "lang": "tr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F6F7",
+  "theme_color": "#0B6E7F",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "İlanlar", "url": "./#ilanlar" },
+    { "name": "Başvurularım", "url": "./#basvurularim" }
+  ]
+}
