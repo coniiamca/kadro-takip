@@ -1,13 +1,38 @@
 // Kariyer Kapısı (Cumhurbaşkanlığı İnsan Kaynakları Ofisi) — e-Devlet üzerinden başvurulan kamu ilanları.
 // Önce JSON servisi denenir (son başvuru tarihi ve kadro koşulları gelir). Servis yurt dışından
 // zaman aşımına uğrayabildiği için yedek olarak RSS okunur (yalnızca başlık ve bağlantı).
+//
+// Servis yalnızca Türkiye'den açılıyor (GitHub sunucularından zaman aşımı). Bu yüzden Türkiye'deki bir
+// bilgisayardan yapılan her başarılı tarama sonucu collector/cache/kariyerkapisi.json dosyasına yazılır;
+// servise ulaşılamayan taramalar bu önbelleği (süresi dolmamış ilanlar) + RSS'teki yeni başlıkları kullanır.
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { readFeed } from './rss.mjs';
 
 export const id = 'kariyerkapisi';
 export const name = 'Kariyer Kapısı (e-Devlet)';
 export const homepage = 'https://kariyerkapisi.gov.tr/isealim';
 
-const API = 'https://api.kariyerkapisi.gov.tr/api';
+const API = process.env.KK_API_BASE || 'https://api.kariyerkapisi.gov.tr/api';
+const CACHE_URL = new URL('../cache/kariyerkapisi.json', import.meta.url);
+
+async function readCache(ctx) {
+  try {
+    const data = JSON.parse(await readFile(CACHE_URL, 'utf8'));
+    return (data.items || []).filter((it) => it?.idKey && (!it.deadline || it.deadline >= ctx.today));
+  } catch {
+    return [];
+  }
+}
+
+async function writeCache(ctx, items) {
+  try {
+    await mkdir(new URL('./', CACHE_URL), { recursive: true });
+    const slim = items.map((it) => ({ ...it, body: (it.body || '').slice(0, 8000) }));
+    await writeFile(CACHE_URL, `${JSON.stringify({ savedAt: ctx.today, items: slim }, null, 1)}\n`, 'utf8');
+  } catch {
+    // Önbellek yazılamazsa tarama yine de sürer
+  }
+}
 const RSS = 'https://kariyerkapisi.gov.tr/RSS';
 const MAX_DETAILS = 50;
 const ANTALYA_RE = /antalya|alanya|manavgat|serik|kumluca|korkuteli|gazipasa|finike|elmali|akdeniz universitesi/;
@@ -20,7 +45,7 @@ function post(ctx, path, body, opts = {}) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
     timeoutMs: 12000,
-    retries: 1,
+    retries: 0,
     ...opts,
   });
 }
@@ -62,7 +87,10 @@ export async function fetchListings(ctx) {
     list = await post(ctx, '/ilan/SearchIlanPublic', { krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' });
     if (!Array.isArray(list)) throw new Error('Beklenmeyen yanıt');
   } catch {
-    return fromRss(ctx);
+    const [cached, feed] = await Promise.all([readCache(ctx), fromRss(ctx).catch(() => [])]);
+    if (!cached.length && !feed.length) throw new Error('Servise ve RSS beslemesine ulaşılamadı');
+    const known = new Set(cached.map((it) => it.idKey));
+    return [...cached, ...feed.filter((it) => !known.has(it.idKey))];
   }
 
   const items = [];
@@ -156,5 +184,7 @@ export async function fetchListings(ctx) {
     }
   });
 
-  return items.map(({ guid, ...rest }) => rest);
+  const out = items.map(({ guid, ...rest }) => rest);
+  await writeCache(ctx, out);
+  return out;
 }

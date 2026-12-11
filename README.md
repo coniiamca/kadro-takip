@@ -76,3 +76,16 @@ npm run site
 
 Kariyer Kapısı ilanlarında değerlendirme kadro bazında yapılır: büro kadrosu lise düzeyinde değilse ya da
 lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
+
+### Kariyer Kapısı ayrıntıları ve Türkiye'den tarama
+
+Kariyer Kapısı'nın ayrıntı servisi yalnızca Türkiye'den açılıyor; GitHub sunucularından ulaşılamıyor.
+GitHub'daki günlük tarama bu yüzden `collector/cache/kariyerkapisi.json` önbelleğini ve RSS başlıklarını kullanır.
+Önbelleği tazelemek için Türkiye'deki bir bilgisayarda (Node 20+ ve git yeterli):
+
+```
+npm run collect:sessiz
+git add collector/cache && git commit -m "Kariyer Kapısı önbelleği" && git push
+```
+
+Bu yapılmazsa yeni Kariyer Kapısı ilanları yalnızca başlıkla (ve varsa diğer kaynaklardaki tam metinle) değerlendirilir.
