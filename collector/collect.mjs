@@ -53,12 +53,43 @@ function inferApplyUrl(f) {
   return null;
 }
 
+/** Gövdede desenin geçtiği yerin çevresini, sözcük sınırına hizalayarak döndürür. */
+function snippet(body, foldedBody, re, radius = 150) {
+  const m = re.exec(foldedBody);
+  if (!m) return null;
+  const start = Math.max(0, m.index - radius);
+  const end = Math.min(body.length, m.index + m[0].length + radius);
+  let s = body.slice(start, end);
+  if (start > 0) s = s.replace(/^\S*\s/, '');
+  if (end < body.length) s = s.replace(/\s\S*$/, '');
+  return { text: s.trim(), start, end };
+}
+
+/** Kısa özetleri ilan metnindeki öğrenim/puan ve kadro cümleleriyle zenginleştirir. */
+function buildSummary(summary, body) {
+  if (!body || body.length < 400 || summary.length > 220) return summary;
+  const fb = fold(body);
+  if (fb.length !== body.length) return summary; // dizinler kaymışsa dokunma
+  const picks = [
+    snippet(body, fb, /ortaogretim|lise ve dengi|lise mezun|en az lise|p\s?\(?94/),
+    snippet(body, fb, /buro personeli|zabit katib|veri hazirlama|tibbi sekreter|hasta kayit|destek personeli|buro memur|memur kadro/),
+  ].filter(Boolean);
+  if (!picks.length) return summary;
+  const parts = [];
+  if (picks.length === 2 && picks[0].start < picks[1].end && picks[1].start < picks[0].end) {
+    parts.push(body.slice(Math.min(picks[0].start, picks[1].start), Math.max(picks[0].end, picks[1].end)).replace(/^\S*\s/, '').replace(/\s\S*$/, '').trim());
+  } else {
+    for (const p of picks.sort((a, b) => a.start - b.start)) parts.push(p.text);
+  }
+  return `${summary ? summary + ' ' : ''}İlan metninden: “…${parts.join('… …')}…”`.slice(0, 900);
+}
+
 function normalizeItem(raw, source, today) {
   const title = cleanText(raw.title).slice(0, 220);
   const url = canonicalUrl(raw.url);
   if (!title || !url || !/^https?:/i.test(url)) return null;
-  const summary = cleanText(raw.summary).slice(0, 600);
   const body = cleanText(raw.body).slice(0, 30000);
+  const summary = buildSummary(cleanText(raw.summary).slice(0, 600), body);
   let publishedAt = raw.publishedAt ? parseTrDate(String(raw.publishedAt)) : null;
   if (publishedAt && daysBetween(today, publishedAt) > 1) publishedAt = null;
   let deadline = raw.deadline ? parseTrDate(String(raw.deadline)) : null;
