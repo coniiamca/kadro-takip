@@ -40,8 +40,13 @@ export const FAMILIES = [
     // "Teknoloji Asistanı", "Şube Asistanı" gibi başka işlere ait asistanlıklar alınmaz
     re: /sekreter|(?:yonetici|yonetim kurulu(?: baskani)?|mudur(?:u|lugu)?|baskan(?:i)?|ceo|patron|kurucu|departman|ekip|proje|kisisel|ozel|sirket|isletme|bolum) asistan|^asistan(?:i|lik)?(?![a-z])|(?:personal|executive) assistant/,
   },
+  // Evden çalışılan işler ayrı gösterilir. Başlıktan değil çalışma biçiminden anlaşılır (bkz. isRemote); bu ifade hiçbir başlığa uymaz.
+  { id: 'evden', label: 'Home Ofis (Evden Çalışma)', short: 'Home ofis', re: /(?!)/ },
 ];
 export const FAMILY_BY_ID = new Map(FAMILIES.map((f) => [f.id, f]));
+
+/** İlan evden çalışma ilanı mı? (başlık ya da çalışma biçimi metninden) */
+export const isRemote = (text) => /home ?offi[cs]e?|home ?ofis|evden calis|uzaktan|remote/.test(fold(text));
 
 // Başka bir işe ait olduğu başlıktan belli olan ilanlar
 const EXCLUDE_RE = /engelli|stajyer|kidemli|senior|teknik servis|(?<![a-z])staj(?![a-z])|ofis ?boy|kat hizmetleri|housekeeping|mutfak|(?<![a-z])asci|garson|(?<![a-z])komi(?![a-z])|barmen|barista|kurye|sofor|surucu|(?<![a-z])depo|uretim|montaj|(?<![a-z])usta(?![a-z])|teknisyen|tekniker|muhendis|mimar|avukat(?! (?:katib|sekreter))|ogretmen|egitmen|hemsire|(?:dis hekimi|dis klinigi|hekim|doktor|dis) asistan|eczane|laborant|fizyoterap|diyetisyen|psikolog|temizlik|guvenlik|bahce|animat|(?<![a-z])spa(?![a-z])|kuafor|estetisyen|guzellik|(?:emlak|gayrimenkul|sigorta|satis|egitim|yatirim|finansal) danisman|satis temsilci|satis (?:elemani|personeli|uzmani|asistan)|pazarlama|(?<![a-z])saha(?![a-z])|plasiyer|tezgahtar|kasiyer|magaza|market|reyon|mali musavir|smmm|(?<![a-z])ymm(?![a-z])|denetci|yazilim|developer|grafik|tasarim|sosyal medya|dijital|icerik|editor|ceviri|tercuman|rehber|kariyer danismanligi|is ortagi|franchise|(?<![a-z])bayi|arastirma gorevlisi|ogretim/;
@@ -129,7 +134,11 @@ const EDU_RE = {
   onlisans: /on ?lisans|meslek yuksek ?okul|(?<![a-z])myo(?![a-z])|yuksek ?okul/,
   lisans: /universite|(?<!on)(?<!on )(?<!yuksek )(?<![a-z])lisans(?! ?ustu)(?![a-z])|fakulte/,
 };
-const LANGS = [['İngilizce', /ingilizce|english/], ['Rusça', /rusca|russian/], ['Almanca', /almanca|german/], ['Arapça', /arapca/]];
+const LANGS = [
+  ['İngilizce', /ingilizce|english/], ['Rusça', /rusca|russian/], ['Almanca', /almanca|german/], ['Arapça', /arapca/],
+  ['Fransızca', /fransizca|french/], ['Flemenkçe', /flemenkce|hollandaca|dutch/], ['İspanyolca', /ispanyolca/], ['İtalyanca', /italyanca/],
+  ['Lehçe', /lehce|polonyaca/], ['Yabancı dil', /yabanci dil/],
+];
 
 /**
  * Serbest ilan metninden şartları çıkarır.
@@ -226,8 +235,16 @@ export function evaluateJob(listing, profile, today) {
   let score = 20;
   let hardFail = false;
 
+  // Evden çalışma: şehir fark etmez, ama yabancı dil isteyen ilan alınmaz
+  const remote = facts.remote === true || isRemote(`${listing.title} ${facts.model || ''}`);
+  // Başlıkta geçen dil ("Almanca Bilen …") şarttır
+  const langs = [...new Set([...(facts.lang || []), ...analyzeText(listing.title).lang, ...analyzeText(listing.title).langPref])];
+
   // Konum
-  if (listing.multiCity) { score += 9; reasons.push(`${il} dahil birden çok ilde`); }
+  if (remote) {
+    score += 12; reasons.push('Evden çalışma: şehir fark etmiyor'); tags.push('Home ofis');
+    if (facts.local === false) notes.push('İlan başka bir şehirden verilmiş; oturulan şehir şartı var mı ilandan kontrol edin');
+  } else if (listing.multiCity) { score += 9; reasons.push(`${il} dahil birden çok ilde`); }
   else { score += 12; reasons.push(facts.district ? `${facts.district}, ${il}` : `${il} ilinde`); }
 
   // İş alanı
@@ -270,9 +287,10 @@ export function evaluateJob(listing, profile, today) {
   }
 
   // Yabancı dil, yaş, diğer şartlar
-  if ((facts.lang || []).length) {
-    score -= 12; tags.push(facts.lang[0]);
-    blockers.push(`${facts.lang.join(', ')} bilgisi isteniyor`);
+  if (langs.length) {
+    score -= 12; tags.push(langs[0]);
+    blockers.push(`${langs.join(', ')} bilgisi isteniyor`);
+    if (remote) hardFail = true; // home ofis ilanlarında yabancı dil şartı istenmiyor
   } else if ((facts.langPref || []).length) {
     notes.push(`Tercihen ${facts.langPref.join(', ')} bilen aranıyor`);
   }
@@ -296,5 +314,5 @@ export function evaluateJob(listing, profile, today) {
   if (hardFail || score < 25) { level = 'uygun_degil'; score = Math.min(score, 30); }
   else if (eduOk && !blockers.length) { level = 'uygun'; score = Math.max(score, 60); }
   else { level = 'incele'; score = Math.min(score, 59); }
-  return { match: { level, score, reasons, warnings }, tags: [...new Set(tags)].slice(0, 5), family: family.id, expired };
+  return { match: { level, score, reasons, warnings }, tags: [...new Set(tags)].slice(0, 5), family: remote ? 'evden' : family.id, remote, expired };
 }

@@ -222,3 +222,23 @@ test('collectJobs: geçici hata kalıcı durdurmaz', async () => {
     assert.equal(existsSync(s.file), false, `${error}: işaret yazılmamalı`);
   }
 });
+
+test('home ofis: ayrı kategori, şehir aranmaz, yabancı dil isteyen alınmaz', () => {
+  const profile = { iller: ['Antalya'], belgeler: [] };
+  const base = { publishedAt: TODAY, deadline: null, facts: { detail: true, edu: ['lise'], lang: [], langPref: [] } };
+  const ok = evaluateJob({ ...base, title: 'Home Office Müşteri Temsilcisi', facts: { ...base.facts, remote: true, local: false } }, profile, TODAY);
+  assert.equal(ok.family, 'evden');
+  assert.equal(ok.match.level, 'uygun');
+  assert.ok(ok.match.warnings.some((w) => /başka bir şehirden/.test(w)));
+  // Başlıktan da anlaşılır (önbellekteki eski kayıtlar)
+  assert.equal(evaluateJob({ ...base, title: 'Çağrı Merkezi Müşteri Temsilcisi (Uzaktan)' }, profile, TODAY).family, 'evden');
+  // Yabancı dil: başlıkta ya da şartlarda
+  assert.equal(evaluateJob({ ...base, title: 'Almanca Bilen Müşteri Temsilcisi - Home Office' }, profile, TODAY).match.level, 'uygun_degil');
+  assert.equal(evaluateJob({ ...base, title: 'Flemenkçe / Hollandaca Bilen Müşteri Temsilcisi', facts: { ...base.facts, remote: true } }, profile, TODAY).match.level, 'uygun_degil');
+  assert.equal(evaluateJob({ ...base, title: 'Müşteri Temsilcisi (Evden Çalışma)', facts: { ...base.facts, lang: ['İngilizce'] } }, profile, TODAY).match.level, 'uygun_degil');
+  // İş yerindeki ilanda dil şartı eskisi gibi "incele"
+  const yerinde = evaluateJob({ ...base, title: 'Resepsiyonist', facts: { ...base.facts, lang: ['İngilizce'] } }, profile, TODAY);
+  assert.equal(yerinde.match.level, 'incele');
+  assert.equal(yerinde.family, 'resepsiyon');
+  assert.equal(classify('Home Office Yazılım Geliştirici'), null);
+});

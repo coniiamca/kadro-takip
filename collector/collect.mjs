@@ -283,6 +283,7 @@ async function main() {
           edu: f.edu || null, eduPref: f.eduPref === true, exp: f.exp || null, expYears: f.expYears || null,
           lang: f.lang || [], langPref: f.langPref || [], age: f.age || null, male: f.male === true, driving: f.driving === true,
           office: f.office === true, detail: f.detail === true, multiCity: item.multiCity === true,
+          remote: result.remote === true, local: f.local !== false,
         },
         match: result.match,
         tags: result.tags,

@@ -210,6 +210,35 @@
     "detail": true,
     "multiCity": false
    }
+  },
+  {
+   "idKey": "elemannet:4823837",
+   "title": "Home Office Müşteri Temsilcisi / Muhasebe Tecrübeli",
+   "institution": "Concentrix",
+   "url": "https://www.eleman.net/is-ilani/home-office-musteri-temsilcisi-muhasebe-tecrubeli-i4823837",
+   "applyUrl": "https://www.eleman.net/is-ilani/home-office-musteri-temsilcisi-muhasebe-tecrubeli-i4823837",
+   "publishedAt": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Beşiktaş",
+    "branch": null,
+    "remote": true,
+    "local": false,
+    "edu": [
+     "onlisans"
+    ],
+    "exp": "var",
+    "expYears": 2,
+    "male": true,
+    "detail": true
+   }
   }
  ]
 }

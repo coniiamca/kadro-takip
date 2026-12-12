@@ -13,7 +13,10 @@ const SLUGS = [
   '', 'sekreter', 'yonetici-asistani', 'tip-sekreteri', 'buro-elemani', 'ofis-elemani', 'on-muhasebe-elemani',
   'muhasebe-elemani', 'resepsiyonist', 'musteri-hizmetleri', 'rezervasyon-elemani', 'halkla-iliskiler-elemani',
 ];
-const PAGES = SLUGS.map((s) => `${BASE}/is-ilanlari/antalya${s ? `/${s}` : ''}`);
+const PAGES = [
+  ...SLUGS.map((s) => `${BASE}/is-ilanlari/antalya${s ? `/${s}` : ''}`),
+  { url: `${BASE}/is-ilanlari/home-office`, remote: true },
+];
 
 export function parseList(html, _url, ctx) {
   const out = [];

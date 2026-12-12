@@ -59,6 +59,7 @@ const ICONS = {
   eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.5"/>',
   minusCircle: '<circle cx="12" cy="12" r="9"/><path d="M8 12h8"/>',
   alert: '<path d="M12 4 2.8 19.5a.6.6 0 0 0 .5.9h17.4a.6.6 0 0 0 .5-.9z"/><path d="M12 10v4.5M12 17.5v.01"/>',
+  house: '<path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.2 9.8V19h11.6V9.8"/><path d="M10 19v-5h4v5"/>',
   pin: '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   chevronRight: '<path d="m9 6 6 6-6 6"/>',
@@ -261,6 +262,7 @@ function normFacts(v) {
     exp: f.exp === 'yok' || f.exp === 'var' ? f.exp : null, expYears: posInt(f.expYears),
     lang: list(f.lang).slice(0, 4), langPref: list(f.langPref).slice(0, 4), age,
     male: f.male === true, driving: f.driving === true, detail: f.detail === true, multiCity: f.multiCity === true,
+    remote: f.remote === true, local: f.local !== false,
   };
 }
 function normListing(raw) {
@@ -461,13 +463,14 @@ const isOzel = (l) => l.sector === 'ozel';
 const FAMILY_STYLE = {
   saglik: ['cross', 'red'], muhasebe: ['calc', 'green'], ik: ['users', 'pink'], resepsiyon: ['desk', 'orange'],
   musteri: ['headset', 'teal'], ofis: ['keyboard', 'purple'], operasyon: ['clipboard', 'indigo'], asistan: ['briefcase', 'blue'],
+  evden: ['house', 'amber'],
 };
-const FAMILY_ORDER = ['ofis', 'asistan', 'saglik', 'muhasebe', 'resepsiyon', 'musteri', 'ik', 'operasyon'];
+const FAMILY_ORDER = ['evden', 'ofis', 'asistan', 'saglik', 'muhasebe', 'resepsiyon', 'musteri', 'ik', 'operasyon'];
 // Otomatik taranamayan siteler için arama bağlantıları: [aranacak söz, Kariyer.net adres parçası]
 const SITE_SEARCH = {
   '': ['ofis elemanı', 'ofis+elemani'], ofis: ['ofis elemanı', 'ofis+elemani'], asistan: ['sekreter', 'sekreter'],
   saglik: ['tıbbi sekreter', 'tibbi+sekreter'], muhasebe: ['muhasebe elemanı', 'muhasebe+elemani'], resepsiyon: ['resepsiyonist', 'resepsiyonist'],
-  musteri: ['müşteri temsilcisi', 'musteri+temsilcisi'], ik: ['insan kaynakları', 'insan+kaynaklari+elemani'], operasyon: ['veri giriş', 'buro+elemani'],
+  evden: ['evden çalışma müşteri temsilcisi', 'musteri+temsilcisi'], musteri: ['müşteri temsilcisi', 'musteri+temsilcisi'], ik: ['insan kaynakları', 'insan+kaynaklari+elemani'], operasyon: ['veri giriş', 'buro+elemani'],
 };
 const siteSearch = (fam) => {
   const [term, slug] = SITE_SEARCH[fam] || SITE_SEARCH[''];
@@ -512,7 +515,7 @@ function factChips(l, max = 4) {
   if (!f.detail) out.push(['', 'Şartlar ilanda']);
   return out.slice(0, max);
 }
-const ozelPlace = (l) => (l.facts && l.facts.district ? `${l.facts.district}, ${homeCity()}` : homeCity());
+const ozelPlace = (l) => (l.facts && l.facts.remote ? 'Evden çalışma' : l.facts && l.facts.district ? `${l.facts.district}, ${homeCity()}` : homeCity());
 /* Ana sayfadaki özel sektör kartı: iş, firma, ilçe ve en önemli şart */
 function jobTile(l, i = 0) {
   const [ic, tone] = familyStyle(l.family), f = l.facts, n = daysLeft(l.deadline);
@@ -532,7 +535,7 @@ function jobTile(l, i = 0) {
     h('span', { class: 'rt-name' }, l.title),
     h('span', { class: 'rt-inst' }, l.institution || 'Firma belirtilmemiş'),
     h('span', { class: 'rt-foot' }, key ? h('span', { class: 'rt-count' }, key[1]) : null,
-      h('span', { class: 'rt-loc rt-loc--soft' }, icon('pin', 'icon--xs'), (f && f.district) || homeCity())),
+      h('span', { class: 'rt-loc rt-loc--soft' }, icon(f && f.remote ? 'house' : 'pin', 'icon--xs'), f && f.remote ? 'Evden' : (f && f.district) || homeCity())),
     isNew ? h('span', { class: 'sr-only' }, ' Yeni ilan.') : null);
   el.style.setProperty('--i', String(Math.min(i, 9)));
   return el;
@@ -1168,7 +1171,7 @@ function buildDetail(l) {
     l.deadline ? fact('Son tarih', fmtShort.format(parseYmd(l.deadline)), info.text, dueTone)
       : fact('Yayın', l.publishedAt ? fmtShort.format(parseYmd(l.publishedAt)) : '—', postedText(l) || 'Tarih belirtilmemiş'),
     fact('Öğrenim', eduMin ? EDU[eduMin] : '—', eduMin ? (eduMin === 'ilk' || eduMin === 'lise' ? 'yeterli' : 'en az') : f.detail ? 'Şart belirtilmemiş' : 'İlanda yazıyor'),
-    fact('Konum', f.district || homeCity(), f.district ? homeCity() : f.multiCity ? 've başka iller' : ''))
+    f.remote ? fact('Konum', 'Evden', 'şehir fark etmez') : fact('Konum', f.district || homeCity(), f.district ? homeCity() : f.multiCity ? 've başka iller' : ''))
     : h('dl', { class: 'facts' },
       fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', l.deadline ? info.text : 'İlandan kontrol edin', dueTone),
       fact('Alınacak', l.headcount ? String(l.headcount) : roleCount ? String(roleCount) : '—', l.headcount ? 'kişi' : roleCount ? 'kadro' : 'İlanda yazıyor'),

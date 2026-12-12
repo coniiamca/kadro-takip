@@ -14,7 +14,10 @@ const SLUGS = [
   'sekreter', 'yonetici-asistani', 'ofis-elemani', 'buro-elemani', 'tibbi-sekreter', 'muhasebe-elemani',
   'on-muhasebe-elemani', 'resepsiyonist', 'musteri-temsilcisi', 'insan-kaynaklari', 'hasta-danismani',
 ];
-const PAGES = SLUGS.map((s) => `${BASE}/is-ilanlari/antalya-${s}-is-ilanlari`);
+const PAGES = [
+  ...SLUGS.map((s) => `${BASE}/is-ilanlari/antalya-${s}-is-ilanlari`),
+  { url: `${BASE}/is-ilanlari/home-office-is-ilanlari`, remote: true },
+];
 
 export function parseList(html, _url, ctx) {
   const out = [];
@@ -38,12 +41,12 @@ export function parseList(html, _url, ctx) {
   return out;
 }
 
-export function parseDetail(html, _card, ctx) {
+export function parseDetail(html, card, ctx) {
   const job = jobPosting(html);
   const text = pipeText(html);
   if (!job && !/İş Açıklaması/.test(text)) return null;
   const city = job?.jobLocation?.address?.addressLocality || job?.addressLocality || /\|Şehirler\s*\|([^|]+)\|/.exec(text)?.[1] || '';
-  if (city && !/antalya/.test(ctx.fold(city))) return { gone: true };
+  if (city && !card?.remote && !/antalya/.test(ctx.fold(city))) return { gone: true };
   const from = text.indexOf('İş Açıklaması');
   const to = text.indexOf('İlanı Şikayet Et', from);
   const body = from >= 0 ? text.slice(from, to > from ? to : from + 6000) : `${job?.description || ''} ${job?.qualifications || ''}`;

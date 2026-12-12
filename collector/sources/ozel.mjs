@@ -7,7 +7,7 @@
 //     "refused" tarihi yazılır ve o siteye bir daha istek gönderilmez. Engel aşılmaya çalışılmaz; taramayı
 //     yeniden açmak bir insanın kararıdır (önbellek dosyasındaki "refused" alanını silmek).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { classify, relDate } from '../jobs.mjs';
+import { classify, relDate, isRemote, analyzeText } from '../jobs.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const cacheUrl = (id) => new URL(`../cache/${id}.json`, import.meta.url);
@@ -82,6 +82,7 @@ async function writeCache(id, savedAt, items, refused = null) {
 
 /**
  * @param {object} ctx  toplayıcı bağlamı (fetchText, today, known…)
+ * @param {object} def  pages: adres ya da { url, remote: true } (evden çalışma ilanları; il şartı aranmaz)
  * @param {object} def  { id, pages, parseList(html, url, ctx), parseDetail(html, card, ctx), gapMs, maxDetails, budgetMs }
  */
 export async function collectJobs(ctx, def) {
@@ -106,13 +107,18 @@ export async function collectJobs(ctx, def) {
   let refusedAt = null; // 'liste' | 'ayrıntı'
   let blocked = false; // 401/403/429: kalıcı olarak durulur
   let failed = 0;
-  for (const url of def.pages) {
+  for (const page of def.pages) {
+    const url = typeof page === 'string' ? page : page.url;
+    const remotePage = typeof page === 'object' && page.remote === true;
     if (Date.now() - started > budgetMs * 0.55) break;
     try {
       const html = await ctx.fetchText(url, { timeoutMs: 20000, retries: 0 });
       okPages++;
       for (const card of def.parseList(html, url, ctx)) {
-        if (card?.key && card.title && card.url && !cards.has(card.key)) cards.set(card.key, card);
+        if (!card?.key || !card.title || !card.url) continue;
+        if (remotePage || isRemote(`${card.title} ${card.model || ''} ${card.work || ''}`)) card.remote = true;
+        if (!cards.has(card.key)) cards.set(card.key, card);
+        else if (card.remote) cards.get(card.key).remote = true;
       }
     } catch (err) {
       lastError = err;
@@ -135,7 +141,9 @@ export async function collectJobs(ctx, def) {
   }
 
   // 2. Hedef iş alanları ve Antalya
-  const wanted = [...cards.values()].filter((c) => c.antalya && !c.disabled && classify(c.title));
+  // Evden çalışma ilanında il aranmaz; başlığında yabancı dil geçen home ofis ilanı hiç alınmaz
+  const titleLang = (c) => { const a = analyzeText(c.title); return a.lang.length + a.langPref.length > 0; };
+  const wanted = [...cards.values()].filter((c) => (c.antalya || c.remote) && !c.disabled && classify(c.title) && !(c.remote && titleLang(c)));
   if (process.env.KADRO_DEBUG) {
     // Kuralları ayarlarken: hedef dışı sayılan Antalya ilanlarının başlıkları
     const skipped = [...cards.values()].filter((c) => c.antalya && !c.disabled && !classify(c.title)).map((c) => c.title);
@@ -172,6 +180,7 @@ export async function collectJobs(ctx, def) {
     } else {
       pending.push({ card, item });
     }
+    if (card.remote) { item.facts.remote = true; item.facts.local = card.antalya === true; }
     items.push(item);
   }
   pending.sort((a, b) => String(b.item.publishedAt || '').localeCompare(String(a.item.publishedAt || '')));

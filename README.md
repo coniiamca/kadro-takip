@@ -81,6 +81,7 @@ lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
 ### Özel sektör ilanları
 
 - İş alanları `collector/jobs.mjs` içindeki `FAMILIES` listesindedir (ofis/büro ve kâtiplik, sekreter/asistan, tıbbi sekreter ve hasta kabul, muhasebe, insan kaynakları, resepsiyon, müşteri hizmetleri, operasyon/veri giriş). Yeni bir unvan eklemek için ilgili alanın düzenli ifadesini genişletin; `collector/test/jobs.test.mjs` örnekleri gösterir.
+- Evden çalışma (home ofis) ilanları ayrı bir kategoride (`evden`) gösterilir: başlığından ya da sitenin home ofis sayfasından (SecretCV, Eleman.net) tanınır, il şartı aranmaz, yabancı dil isteyen ilan listeye alınmaz.
 - İlan sayfası bir kez okunur; öğrenim, deneyim, yabancı dil, yaş gibi şartlar çıkarılıp `collector/cache/<kaynak>.json` içinde saklanır. İlan metninin kendisi saklanmaz ve yayımlanmaz.
 - Değerlendirme: lise mezununun başvurabildiği, deneyim/dil şartı olmayan ilan "uygun"; şartı okunamayan ya da bakılması gereken bir şartı olan ilan "incele"; lisans şartı arayan ilan listeye alınmaz.
 - İstekler sırayla ve aralıklı gönderilir, sitelerin `robots.txt` kurallarına uyulur. Bir site otomatik isteği reddederse (401/403/429: erişim engeli, robot doğrulaması, hız sınırı) önbellek dosyasına `"refused"` tarihi yazılır ve o siteye **bir daha istek gönderilmez**; engel aşılmaya çalışılmaz. Taramayı yeniden açmak bilinçli bir karardır: o alanı elle silmek gerekir. 503 gibi geçici hatalarda yalnızca o gün durulur.
