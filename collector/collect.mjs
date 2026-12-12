@@ -136,10 +136,11 @@ async function runSource(source, ctx) {
   const started = Date.now();
   try {
     const items = await withTimeout(source.fetchListings(ctx), source.timeoutMs || SOURCE_TIMEOUT_MS, source.id);
+    const cachedAt = items?.cachedAt || null; // site yanıt vermedi, depodaki önbellek kullanıldı
     const list = (items || []).map((raw) => normalizeItem(raw, source, ctx.today)).filter(Boolean);
     const kept = source.needsFilter ? list.filter((l) => RELEVANT_RE.test(fold(`${l.title} ${l.summary}`))) : list;
     console.log(`  ✓ ${source.name}: ${kept.length} ilan (${Date.now() - started} ms)`);
-    return { status: { id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', url: source.homepage, ok: true, count: kept.length, error: null }, items: kept };
+    return { status: { id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', url: source.homepage, ok: true, count: kept.length, error: null, cachedAt }, items: kept };
   } catch (err) {
     console.log(`  ✗ ${source.name}: ${err.message}`);
     return { status: { id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', url: source.homepage, ok: false, count: 0, error: String(err.message).slice(0, 160) }, items: [] };
@@ -151,11 +152,15 @@ const companyKey = (name) => fold(name).replace(/[.,/()\-–]+/g, ' ').split(/\s
 const titleKey = (title) => fold(title).replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 /** Özel sektör: aynı işverenin aynı unvanlı ilanı farklı sitelerde ya da ilçelerde yinelenir; tek kayıt kalır. */
+const jobKey = (item) => {
+  const company = companyKey(item.institution || '');
+  return company ? `${company}|${titleKey(item.title)}` : null;
+};
+
 function dedupeJobs(items) {
   const kept = new Map();
   for (const item of [...items].sort((a, b) => a.priority - b.priority)) {
-    const company = companyKey(item.institution || '');
-    const key = company ? `${company}|${titleKey(item.title)}` : `id|${item.id}`;
+    const key = jobKey(item) || `id|${item.id}`;
     const twin = kept.get(key);
     if (!twin) { kept.set(key, { ...item, mergedIds: [item.id] }); continue; }
     twin.mergedIds.push(item.id);
@@ -340,11 +345,14 @@ async function main() {
 
   // Bugün kaynakta görünmeyen ama süresi dolmamış eski ilanları koru
   const okSourceIds = new Set(results.filter((r) => r.status.ok).map((r) => r.status.id));
+  const liveJobKeys = new Set(listings.filter((l) => l.sector === 'ozel').map(jobKey).filter(Boolean));
   for (const old of prevById.values()) {
     if (seenIds.has(old.id)) continue;
     if (only.length && !only.includes(old.source)) { listings.push({ ...old, isNew: false }); continue; }
     // Özel sektör ilanı kaynağından kalktıysa (doldu ya da kapandı) birkaç gün sonra listeden düşer
     if (old.sector === 'ozel') {
+      const key = jobKey(old);
+      if (key && liveJobKeys.has(key)) continue; // aynı ilan bugün başka bir kaynaktan geldi
       const unseen = daysBetween(old.lastSeen || old.firstSeen || today, today);
       if (unseen > (okSourceIds.has(old.source) ? OZEL_GRACE_DAYS : OZEL_STALE_DAYS)) continue;
     }

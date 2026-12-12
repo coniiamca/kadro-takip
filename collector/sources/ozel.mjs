@@ -91,6 +91,7 @@ export async function collectJobs(ctx, def) {
   let okPages = 0;
   let lastError = null;
   let refusedAt = null; // 'liste' | 'ayrıntı'
+  let failed = 0;
   for (const url of def.pages) {
     if (Date.now() - started > budgetMs * 0.55) break;
     try {
@@ -102,6 +103,8 @@ export async function collectJobs(ctx, def) {
     } catch (err) {
       lastError = err;
       if (REFUSED.test(String(err?.message))) { refusedAt = 'liste'; break; }
+      // Site hiç yanıt vermiyorsa (ör. yalnızca Türkiye'den açılıyorsa) kalan sayfalar beklenmez
+      if (!okPages && ++failed >= 2) break;
     }
     await sleep(gapMs);
   }
@@ -109,7 +112,7 @@ export async function collectJobs(ctx, def) {
     const age = cache.savedAt ? (Date.parse(ctx.today) - Date.parse(cache.savedAt)) / 864e5 : Infinity;
     if (cache.items.length && age <= CACHE_MAX_AGE_DAYS) {
       console.log(`    ${def.id}: siteye ulaşılamadı (${lastError?.message || 'bilinmiyor'}); ${cache.savedAt} tarihli önbellek kullanıldı`);
-      return cache.items;
+      return Object.assign([...cache.items], { cachedAt: cache.savedAt });
     }
     throw lastError || new Error('Hiçbir sayfa okunamadı');
   }

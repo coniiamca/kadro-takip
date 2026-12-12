@@ -306,6 +306,7 @@ function normData(json) {
   const sources = (Array.isArray(j.sources) ? j.sources : []).filter(isObj).map((s) => ({
     name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true, sector: s.sector === 'ozel' ? 'ozel' : 'kamu',
     count: Number.isFinite(Number(s.count)) ? Number(s.count) : 0, error: str(s.error),
+    cachedAt: /^\d{4}-\d{2}-\d{2}$/.test(s.cachedAt) ? s.cachedAt : null, // site yanıt vermedi, bu tarihli tarama kullanıldı
   }));
   const gen = j.generatedAt ? new Date(j.generatedAt) : null;
   return { generatedAt: gen && !Number.isNaN(gen.getTime()) ? gen : null, profile: isObj(j.profile) ? j.profile : null, sources, families, listings: [...byId.values()], byId };
@@ -1049,7 +1050,8 @@ function renderAyarlar(root) {
   }
 
   const srcRow = (s) => h('div', { class: 'row' }, glyph(s.name, 'glyph--sm'),
-    h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, s.ok ? `${s.count} ilan tarandı` : (s.error || 'Kaynağa ulaşılamadı'))),
+    h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, !s.ok ? (s.error || 'Kaynağa ulaşılamadı')
+      : s.cachedAt ? `Bugün ulaşılamadı · ${fmtShort.format(parseYmd(s.cachedAt))} taramasından ${s.count} ilan` : `${s.count} ilan tarandı`)),
     h('span', { class: 'dot' + (s.ok ? '' : ' dot--bad') }), h('span', { class: 'sr-only' }, s.ok ? 'Çalışıyor' : 'Hata'));
   const srcGroup = (cap, items) => (items.length ? [h('p', { class: 'src-cap' }, cap), h('div', { class: 'panel' }, items.map(srcRow))] : []);
   const srcs = d ? d.sources : [];
