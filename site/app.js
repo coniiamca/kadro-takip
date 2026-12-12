@@ -1051,7 +1051,7 @@ function renderAyarlar(root) {
 
   const srcRow = (s) => h('div', { class: 'row' }, glyph(s.name, 'glyph--sm'),
     h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, !s.ok ? (s.error || 'Kaynağa ulaşılamadı')
-      : s.cachedAt ? `Bugün ulaşılamadı · ${fmtShort.format(parseYmd(s.cachedAt))} taramasından ${s.count} ilan` : `${s.count} ilan tarandı`)),
+      : s.cachedAt ? `${fmtShort.format(parseYmd(s.cachedAt))} taraması · ${s.count} ilan` : `${s.count} ilan tarandı`)),
     h('span', { class: 'dot' + (s.ok ? '' : ' dot--bad') }), h('span', { class: 'sr-only' }, s.ok ? 'Çalışıyor' : 'Hata'));
   const srcGroup = (cap, items) => (items.length ? [h('p', { class: 'src-cap' }, cap), h('div', { class: 'panel' }, items.map(srcRow))] : []);
   const srcs = d ? d.sources : [];

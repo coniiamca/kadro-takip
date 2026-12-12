@@ -51,4 +51,4 @@ export function parseDetail(html, _card, ctx) {
   return { facts };
 }
 
-export const fetchListings = (ctx) => collectJobs(ctx, { id, pages: PAGES, parseList, parseDetail, gapMs: 1500, maxDetails: 30 });
+export const fetchListings = (ctx) => collectJobs(ctx, { id, pages: PAGES, parseList, parseDetail, gapMs: 3000, maxDetails: 20, budgetMs: 200000 });

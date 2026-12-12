@@ -3,14 +3,19 @@
 //  2. Başlığı hedef iş alanlarına girmeyen ilanlar atılır.
 //  3. Yeni ilanların sayfası bir kez okunup şartlar (öğrenim, deneyim, dil…) çıkarılır; ilan metni saklanmaz.
 //  4. Sonuç collector/cache/<kaynak>.json dosyasına yazılır; siteye ulaşılamayan taramalar bu kopyayı kullanır.
+//  5. Site otomatik isteği reddederse (401/403/429: erişim engeli, robot doğrulaması, hız sınırı) önbelleğe
+//     "refused" tarihi yazılır ve o siteye bir daha istek gönderilmez. Engel aşılmaya çalışılmaz; taramayı
+//     yeniden açmak bir insanın kararıdır (önbellek dosyasındaki "refused" alanını silmek).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { classify, relDate } from '../jobs.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const cacheUrl = (id) => new URL(`../cache/${id}.json`, import.meta.url);
 const CACHE_MAX_AGE_DAYS = 3;
-// Site isteği reddediyorsa (erişim engeli ya da hız sınırı) üstüne gidilmez: tarama orada durur
+// Site isteği reddediyorsa üstüne gidilmez: tarama orada durur. 503 geçici bir arıza da olabilir (yalnızca o gün durulur);
+// 401/403/429 ise sitenin otomatik isteği istemediği anlamına gelir (kalıcı olarak durulur).
 const REFUSED = /HTTP (?:401|403|429|503)/;
+const BLOCKED = /HTTP (?:401|403|429)/;
 
 /** HTML'i, etiket sınırları "|" olacak biçimde düz metne çevirir (alan adı | değer çiftlerini okumak için). */
 export function pipeText(html) {
@@ -60,16 +65,16 @@ export function nearDeadline(value, today, ctx) {
 async function readCache(id) {
   try {
     const data = JSON.parse(await readFile(cacheUrl(id), 'utf8'));
-    return { savedAt: data.savedAt || null, items: Array.isArray(data.items) ? data.items : [] };
+    return { savedAt: data.savedAt || null, refused: typeof data.refused === 'string' ? data.refused : null, items: Array.isArray(data.items) ? data.items : [] };
   } catch {
-    return { savedAt: null, items: [] };
+    return { savedAt: null, refused: null, items: [] };
   }
 }
 
-async function writeCache(id, today, items) {
+async function writeCache(id, savedAt, items, refused = null) {
   try {
     await mkdir(new URL('./', cacheUrl(id)), { recursive: true });
-    await writeFile(cacheUrl(id), `${JSON.stringify({ savedAt: today, items }, null, 1)}\n`, 'utf8');
+    await writeFile(cacheUrl(id), `${JSON.stringify({ savedAt, ...(refused ? { refused } : {}), items }, null, 1)}\n`, 'utf8');
   } catch {
     // Önbellek yazılamazsa tarama yine de sürer
   }
@@ -85,12 +90,21 @@ export async function collectJobs(ctx, def) {
   const budgetMs = def.budgetMs ?? 170000;
   const cache = await readCache(def.id);
   const cachedByUrl = new Map(cache.items.map((it) => [it.url, it]));
+  const cacheAge = cache.savedAt ? (Date.parse(ctx.today) - Date.parse(cache.savedAt)) / 864e5 : Infinity;
+  const fromCache = () => Object.assign([...cache.items], { cachedAt: cache.savedAt });
+  if (cache.refused) {
+    // Site daha önce otomatik isteği reddetti: bir daha istek gönderilmez
+    console.log(`    ${def.id}: site ${cache.refused} tarihinde otomatik isteği reddetti; istek gönderilmedi`);
+    if (cache.items.length && cacheAge <= CACHE_MAX_AGE_DAYS) return fromCache();
+    throw new Error(`Site ${cache.refused} tarihinde otomatik isteği reddetti; tarama durduruldu`);
+  }
 
   // 1. Arama sayfaları
   const cards = new Map();
   let okPages = 0;
   let lastError = null;
   let refusedAt = null; // 'liste' | 'ayrıntı'
+  let blocked = false; // 401/403/429: kalıcı olarak durulur
   let failed = 0;
   for (const url of def.pages) {
     if (Date.now() - started > budgetMs * 0.55) break;
@@ -102,17 +116,20 @@ export async function collectJobs(ctx, def) {
       }
     } catch (err) {
       lastError = err;
-      if (REFUSED.test(String(err?.message))) { refusedAt = 'liste'; break; }
+      if (REFUSED.test(String(err?.message))) { refusedAt = 'liste'; blocked = BLOCKED.test(String(err.message)); break; }
       // Site hiç yanıt vermiyorsa (ör. yalnızca Türkiye'den açılıyorsa) kalan sayfalar beklenmez
       if (!okPages && ++failed >= 2) break;
     }
     await sleep(gapMs);
   }
   if (!okPages) {
-    const age = cache.savedAt ? (Date.parse(ctx.today) - Date.parse(cache.savedAt)) / 864e5 : Infinity;
-    if (cache.items.length && age <= CACHE_MAX_AGE_DAYS) {
-      console.log(`    ${def.id}: siteye ulaşılamadı (${lastError?.message || 'bilinmiyor'}); ${cache.savedAt} tarihli önbellek kullanıldı`);
-      return Object.assign([...cache.items], { cachedAt: cache.savedAt });
+    if (blocked) {
+      await writeCache(def.id, cache.savedAt, cache.items, ctx.today);
+      console.log(`    ${def.id}: site otomatik isteği reddetti (${lastError?.message}); tarama kalıcı olarak durduruldu`);
+    }
+    if (cache.items.length && cacheAge <= CACHE_MAX_AGE_DAYS) {
+      if (!blocked) console.log(`    ${def.id}: siteye ulaşılamadı (${lastError?.message || 'bilinmiyor'}); ${cache.savedAt} tarihli önbellek kullanıldı`);
+      return fromCache();
     }
     throw lastError || new Error('Hiçbir sayfa okunamadı');
   }
@@ -174,18 +191,19 @@ export async function collectJobs(ctx, def) {
       }
     } catch (err) {
       // Ayrıntı okunamadı: ilan şartları bilinmeden listelenir, sonraki taramada yeniden denenir
-      if (REFUSED.test(String(err?.message))) { refusedAt = 'ayrıntı'; break; }
+      if (REFUSED.test(String(err?.message))) { refusedAt = 'ayrıntı'; lastError = err; blocked = BLOCKED.test(String(err.message)); break; }
     }
     await sleep(gapMs);
   }
   let out = items.filter((it) => !gone.has(it.idKey));
   if (refusedAt === 'liste') {
     // Arama sayfaları yarıda kesildi: görülemeyen ilanlar taze önbellekten tamamlanır, önbellek tarihi yenilenmez
-    const age = cache.savedAt ? (Date.parse(ctx.today) - Date.parse(cache.savedAt)) / 864e5 : Infinity;
     const seen = new Set(out.map((it) => it.url));
-    if (age <= CACHE_MAX_AGE_DAYS) out = [...out, ...cache.items.filter((it) => !seen.has(it.url))];
+    if (cacheAge <= CACHE_MAX_AGE_DAYS) out = [...out, ...cache.items.filter((it) => !seen.has(it.url))];
   }
   console.log(`    ${def.id}: ${okPages}/${def.pages.length} sayfa, ${cards.size} kart, ${out.length} hedef ilan, ${read} yeni ayrıntı${refusedAt ? `, site ${refusedAt} aşamasında isteği reddetti (${lastError?.message || 'HTTP'})` : ''} (${Math.round((Date.now() - started) / 1000)} sn)`);
-  if (out.length && refusedAt !== 'liste') await writeCache(def.id, ctx.today, out);
+  if (out.length && refusedAt !== 'liste') await writeCache(def.id, ctx.today, out, blocked ? ctx.today : null);
+  else if (blocked) await writeCache(def.id, cache.savedAt, cache.items, ctx.today);
+  if (blocked) console.log(`    ${def.id}: tarama kalıcı olarak durduruldu (önbellekte "refused": ${ctx.today})`);
   return out;
 }

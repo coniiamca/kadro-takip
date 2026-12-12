@@ -83,26 +83,31 @@ lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
 - İş alanları `collector/jobs.mjs` içindeki `FAMILIES` listesindedir (ofis/büro ve kâtiplik, sekreter/asistan, tıbbi sekreter ve hasta kabul, muhasebe, insan kaynakları, resepsiyon, müşteri hizmetleri, operasyon/veri giriş). Yeni bir unvan eklemek için ilgili alanın düzenli ifadesini genişletin; `collector/test/jobs.test.mjs` örnekleri gösterir.
 - İlan sayfası bir kez okunur; öğrenim, deneyim, yabancı dil, yaş gibi şartlar çıkarılıp `collector/cache/<kaynak>.json` içinde saklanır. İlan metninin kendisi saklanmaz ve yayımlanmaz.
 - Değerlendirme: lise mezununun başvurabildiği, deneyim/dil şartı olmayan ilan "uygun"; şartı okunamayan ya da bakılması gereken bir şartı olan ilan "incele"; lisans şartı arayan ilan listeye alınmaz.
-- İstekler sırayla ve aralıklı gönderilir, sitelerin `robots.txt` kurallarına uyulur. Bir site isteği reddederse (401/403/429/503) o kaynak o gün durur.
+- İstekler sırayla ve aralıklı gönderilir, sitelerin `robots.txt` kurallarına uyulur. Bir site otomatik isteği reddederse (401/403/429: erişim engeli, robot doğrulaması, hız sınırı) önbellek dosyasına `"refused"` tarihi yazılır ve o siteye **bir daha istek gönderilmez**; engel aşılmaya çalışılmaz. Taramayı yeniden açmak bilinçli bir karardır: o alanı elle silmek gerekir. 503 gibi geçici hatalarda yalnızca o gün durulur.
 - Kariyer.net, Indeed, Yenibiris, Jooble ve Careerjet otomatik istekleri engellediği (robot doğrulaması), İŞKUR ilan araması da otomatik sorguyu reddettiği için **taranmaz**; bu engeller aşılmaz. Uygulama bu siteler için seçili iş alanının arama bağlantısını verir.
 
-### Kariyer Kapısı ayrıntıları ve Türkiye'den tarama
+### Yalnızca Türkiye'den açılan kaynaklar
 
-Kariyer Kapısı'nın ayrıntı servisi yalnızca Türkiye'den açılıyor; GitHub sunucularından ulaşılamıyor.
-GitHub'daki günlük tarama bu yüzden `collector/cache/kariyerkapisi.json` önbelleğini ve RSS başlıklarını kullanır.
-Önbelleği tazelemek için Türkiye'deki bir bilgisayarda (Node 22+ ve git yeterli):
+Kariyer Kapısı'nın ayrıntı servisi ve İşin Olsun yalnızca Türkiye'den açılıyor; GitHub sunucularından ulaşılamıyor.
+GitHub'daki günlük tarama bu yüzden `collector/cache/kariyerkapisi.json` ve `collector/cache/isinolsun.json`
+önbelleklerini (Kariyer Kapısı için ayrıca RSS başlıklarını) kullanır. İşin Olsun önbelleği en çok 3 gün geçerlidir.
+Önbellekleri tazelemek için Türkiye'deki bir bilgisayarda (Node 22+ ve git yeterli):
 
 ```
 node tools/kariyer-kapisi-tazele.mjs
 ```
 
-Betik depoyu günceller, yalnızca Kariyer Kapısı'nı tarar (bildirim göndermez) ve önbellek değiştiyse
+Betik depoyu günceller, yalnızca bu iki kaynağı tarar (bildirim göndermez) ve önbellek değiştiyse
 commit edip gönderir; gönderim GitHub'daki taramayı tetikler. Sonuç `tazele.log` dosyasına yazılır.
 `--dene` hiçbir şey göndermeden servisi ve gönderim yetkisini sınar.
+
+İşin Olsun günde en çok bir kez, aralıklı isteklerle taranır (`--zorla` aynı gün yeniden taratır).
+Site isteği reddederse betik bunu önbellekteki `"refused"` işaretiyle depoya gönderir ve siteyi bir daha taramaz.
 
 Her gün kendiliğinden çalışması için depoyu yalnızca bu işe ayrılmış bir klasöre klonlayıp betiği
 zamanlanmış görev olarak `--sifirla` ile çalıştırın (Windows Görev Zamanlayıcı, GitHub taramasından
 önceki bir saatte). `--sifirla` her çalışmada kopyayı `origin/main` ile eşitler; içinde elle değişiklik
-yapılan bir klasörde kullanmayın.
+yapılan bir klasörde kullanmayın. Betiğin kendisi güncellendiğinde yeni sürüm bir sonraki çalışmada devreye girer.
 
-Bu yapılmazsa yeni Kariyer Kapısı ilanları yalnızca başlıkla (ve varsa diğer kaynaklardaki tam metinle) değerlendirilir.
+Bu yapılmazsa yeni Kariyer Kapısı ilanları yalnızca başlıkla (ve varsa diğer kaynaklardaki tam metinle) değerlendirilir;
+İşin Olsun ilanları ise önbellek eskiyince listeden düşer.

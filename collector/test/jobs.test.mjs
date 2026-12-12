@@ -2,7 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { classify, familyOf, relDate, analyzeText, eduLevels, expField, evaluateJob } from '../jobs.mjs';
-import { pipeText, jobPosting, nearDeadline } from '../sources/ozel.mjs';
+import { readFile, rm } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { pipeText, jobPosting, nearDeadline, collectJobs } from '../sources/ozel.mjs';
 import { cleanText, fold, parseTrDate } from '../normalize.mjs';
 import * as isinolsun from '../sources/isinolsun.mjs';
 import * as secretcv from '../sources/secretcv.mjs';
@@ -187,4 +189,36 @@ test('elemannet: kart ve ilan sayfası', () => {
   assert.equal(d.facts.expYears, 1);
   assert.deepEqual(d.facts.age, [18, 40]);
   assert.equal(d.facts.male, false);
+});
+
+// Site otomatik isteği reddederse tarama kalıcı olarak durmalı (engel aşılmaya çalışılmaz)
+const fakeSource = (id, error) => {
+  const state = { calls: 0, file: new URL(`../cache/${id}.json`, import.meta.url) };
+  state.ctx = { ...ctx, fetchText: async () => { state.calls++; throw new Error(error); } };
+  state.def = { id, pages: ['https://ornek.test/a', 'https://ornek.test/b', 'https://ornek.test/c'], parseList: () => [], parseDetail: () => null, gapMs: 0 };
+  return state;
+};
+
+test('collectJobs: site isteği reddederse işaret koyar ve bir daha istek göndermez', async () => {
+  const s = fakeSource('_test-ret', 'HTTP 403');
+  await rm(s.file, { force: true });
+  try {
+    await assert.rejects(collectJobs(s.ctx, s.def), /HTTP 403/);
+    assert.equal(s.calls, 1, 'ilk retten sonra durmalı');
+    assert.equal(JSON.parse(await readFile(s.file, 'utf8')).refused, TODAY);
+    await assert.rejects(collectJobs(s.ctx, s.def), /tarama durduruldu/);
+    assert.equal(s.calls, 1, 'işaret varken istek gönderilmemeli');
+  } finally {
+    await rm(s.file, { force: true });
+  }
+});
+
+test('collectJobs: geçici hata kalıcı durdurmaz', async () => {
+  for (const [error, calls] of [['HTTP 503', 1], ['Zaman aşımı (20 sn)', 2]]) {
+    const s = fakeSource('_test-gecici', error);
+    await rm(s.file, { force: true });
+    await assert.rejects(collectJobs(s.ctx, s.def));
+    assert.equal(s.calls, calls, error);
+    assert.equal(existsSync(s.file), false, `${error}: işaret yazılmamalı`);
+  }
 });

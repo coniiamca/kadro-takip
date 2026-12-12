@@ -1,14 +1,19 @@
-// Kariyer Kapısı önbelleğini bu bilgisayardan tazeler ve depoya gönderir.
+// Yalnızca Türkiye'den açılan kaynakların önbelleğini bu bilgisayardan tazeler ve depoya gönderir.
 //
-// Kariyer Kapısı'nın ayrıntı servisi yalnızca Türkiye'den açılıyor; GitHub'daki günlük tarama
-// collector/cache/kariyerkapisi.json dosyasındaki kopyayı kullanıyor. Bu betik o kopyayı yeniler:
+// Kariyer Kapısı'nın ayrıntı servisi ve İşin Olsun yurt dışındaki sunuculara yanıt vermiyor; GitHub'daki
+// günlük tarama bu kaynaklar için collector/cache/<kaynak>.json dosyasındaki kopyayı kullanıyor.
+// Bu betik o kopyaları yeniler:
 //   1. depoyu günceller,
-//   2. yalnızca Kariyer Kapısı kaynağını tarar (bildirim göndermez, listings.json'a dokunmaz),
+//   2. yalnızca bu kaynakları tarar (bildirim göndermez, listings.json'a dokunmaz),
 //   3. önbellek değiştiyse commit edip gönderir; gönderim GitHub'daki taramayı tetikler.
 //
 //   node tools/kariyer-kapisi-tazele.mjs            → çalışma kopyası temizse çalışır
 //   node tools/kariyer-kapisi-tazele.mjs --sifirla  → yalnızca bu işe ayrılmış kopyada: önce origin/main'e sıfırlar
 //   node tools/kariyer-kapisi-tazele.mjs --dene     → commit ve gönderim yapmaz; gönderim yetkisini sınar
+//   node tools/kariyer-kapisi-tazele.mjs --zorla    → İşin Olsun bugün taranmış olsa da yeniden tarar
+//
+// İşin Olsun günde en çok bir kez taranır. Site otomatik isteği reddederse (403, robot doğrulaması, hız sınırı)
+// toplayıcı önbelleğe "refused" tarihi yazar; bu betik o işareti depoya gönderir ve siteyi bir daha taramaz.
 //
 // Sonuç depo kökündeki tazele.log dosyasına yazılır (git bu dosyayı yok sayar).
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -17,8 +22,12 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CACHE = 'collector/cache/kariyerkapisi.json';
-const CACHE_PATH = path.join(ROOT, CACHE);
+const SOURCES = [
+  { id: 'kariyerkapisi', name: 'Kariyer Kapısı' },
+  { id: 'isinolsun', name: 'İşin Olsun', oncePerDay: true },
+];
+const cacheRel = (id) => `collector/cache/${id}.json`;
+const cachePath = (id) => path.join(ROOT, 'collector', 'cache', `${id}.json`);
 const TMP_OUT = path.join(ROOT, 'collector', '.tmp-tazele.json');
 const LOG = process.env.KADRO_LOG || path.join(ROOT, 'tazele.log');
 const LOG_LINES = 300;
@@ -26,6 +35,7 @@ const LOG_LINES = 300;
 const args = process.argv.slice(2);
 const RESET = args.includes('--sifirla');
 const DRY = args.includes('--dene');
+const FORCE = args.includes('--zorla');
 // Görev penceresiz çalışır: git parola sormak yerine hata versin
 const GIT_ENV = { ...process.env, GIT_TERMINAL_PROMPT: '0', GCM_INTERACTIVE: 'never' };
 
@@ -77,18 +87,21 @@ function tryGit(argv) {
   }
 }
 
-function readCache() {
+function readCache(id) {
   try {
-    const text = readFileSync(CACHE_PATH, 'utf8');
+    const text = readFileSync(cachePath(id), 'utf8');
     const data = JSON.parse(text);
-    return { text, items: Array.isArray(data.items) ? data.items : [], savedAt: data.savedAt || null, mtime: statSync(CACHE_PATH).mtimeMs };
+    return {
+      text, items: Array.isArray(data.items) ? data.items : [], savedAt: data.savedAt || null,
+      refused: typeof data.refused === 'string' ? data.refused : null, mtime: statSync(cachePath(id)).mtimeMs,
+    };
   } catch {
-    return { text: null, items: [], savedAt: null, mtime: 0 };
+    return { text: null, items: [], savedAt: null, refused: null, mtime: 0 };
   }
 }
 
-function restore(before) {
-  if (before.text != null) writeFileSync(CACHE_PATH, before.text, 'utf8');
+function restore(id, before) {
+  if (before.text != null) writeFileSync(cachePath(id), before.text, 'utf8');
 }
 
 function syncRepo() {
@@ -111,9 +124,9 @@ function syncRepo() {
   }
 }
 
-function collect() {
-  const run = spawnSync(process.execPath, ['collector/collect.mjs', '--no-notify', '--only=kariyerkapisi'], {
-    cwd: ROOT, env: { ...process.env, KADRO_OUT: TMP_OUT }, encoding: 'utf8', timeout: 240000, windowsHide: true,
+function collect(ids) {
+  const run = spawnSync(process.execPath, ['collector/collect.mjs', '--no-notify', `--only=${ids.join(',')}`], {
+    cwd: ROOT, env: { ...process.env, KADRO_OUT: TMP_OUT }, encoding: 'utf8', timeout: 420000, windowsHide: true,
   });
   rmSync(TMP_OUT, { force: true });
   if (run.status !== 0) {
@@ -133,6 +146,37 @@ function keepDetails(fresh, old) {
     return { ...prev, title: it.title, deadline: it.deadline ?? prev.deadline };
   });
   return { items, kept };
+}
+
+/** Kariyer Kapısı: önbelleği yeni taramayla birleştirir. { ok, changed, note } döndürür; dosyayı son hâline getirir. */
+function settleKariyerKapisi(id, before, after) {
+  if (after.mtime === before.mtime) return { ok: false, changed: false, note: 'servise ulaşılamadı; önbellek olduğu gibi kaldı' };
+  if (!after.items.length && before.items.length) {
+    restore(id, before);
+    return { ok: false, changed: false, note: `servis boş liste döndürdü; eldeki ${before.items.length} ilan korundu` };
+  }
+  const { items, kept } = keepDetails(after.items, before.items);
+  const withRoles = items.filter((it) => it.roles?.length).length;
+  const changed = JSON.stringify(items) !== JSON.stringify(before.items);
+  const note = `${items.length} ilan, ${withRoles} tanesinde kadro dökümü${kept ? `, ${kept} ilanda eski ayrıntı korundu` : ''}`;
+  if (changed) writeFileSync(cachePath(id), `${JSON.stringify({ savedAt: after.savedAt, items }, null, 1)}\n`, 'utf8');
+  else restore(id, before);
+  return { ok: true, changed, note: changed ? note : `değişiklik yok (${note})` };
+}
+
+/** Özel sektör kaynağı: önbelleği toplayıcı yazar; burada yalnızca sonucu değerlendirilir. */
+function settleJobs(id, before, after) {
+  if (after.mtime === before.mtime) return { ok: false, changed: false, note: 'siteye ulaşılamadı; önbellek olduğu gibi kaldı' };
+  if (after.refused) {
+    // İşaret depoya gönderilir ki GitHub'daki tarama da siteye istek göndermesin
+    return { ok: false, changed: after.text !== before.text, note: 'site otomatik isteği reddetti; tarama kalıcı olarak durduruldu' };
+  }
+  if (!after.items.length && before.items.length) {
+    restore(id, before);
+    return { ok: false, changed: false, note: `site boş liste döndürdü; eldeki ${before.items.length} ilan korundu` };
+  }
+  const read = after.items.filter((it) => it.facts?.detail).length;
+  return { ok: true, changed: after.text !== before.text, note: `${after.items.length} ilan, ${read} tanesinin şartları okundu` };
 }
 
 function push() {
@@ -156,48 +200,55 @@ function push() {
 
 function main() {
   trimLog();
-  log(`Başladı${RESET ? ' · ayrılmış kopya' : ''}${DRY ? ' · deneme' : ''}`);
+  log(`Başladı${RESET ? ' · ayrılmış kopya' : ''}${DRY ? ' · deneme' : ''}${FORCE ? ' · zorla' : ''}`);
   syncRepo();
 
-  const before = readCache();
-  collect();
-  const after = readCache();
-
-  if (after.mtime === before.mtime) {
-    log('Kariyer Kapısı servisine ulaşılamadı; önbellek olduğu gibi kaldı');
+  const today = stamp().slice(0, 10);
+  const plan = SOURCES.map((s) => ({ ...s, before: readCache(s.id) }));
+  const active = plan.filter((s) => {
+    if (s.before.refused) {
+      log(`${s.name}: site ${s.before.refused} tarihinde otomatik isteği reddetti; taranmıyor`);
+      return false;
+    }
+    if (s.oncePerDay && !FORCE && s.before.savedAt === today) {
+      log(`${s.name}: bugün zaten tarandı; atlandı`);
+      return false;
+    }
+    return true;
+  });
+  if (!active.length) {
     if (DRY) git(['push', '--dry-run', '--quiet', 'origin', 'HEAD:main'], { timeout: 90000, tries: 3 });
-    if (DRY) log('Deneme: gönderim yetkisi tamam');
-    return 3;
-  }
-  if (!after.items.length && before.items.length) {
-    restore(before);
-    log(`Servis boş liste döndürdü; eldeki ${before.items.length} ilan korundu`);
-    return 3;
+    log(DRY ? 'Deneme: taranacak kaynak yok; gönderim yetkisi tamam' : 'Taranacak kaynak yok');
+    return 0;
   }
 
-  const { items, kept } = keepDetails(after.items, before.items);
-  const withRoles = items.filter((it) => it.roles?.length).length;
-  const changed = JSON.stringify(items) !== JSON.stringify(before.items);
-  const summary = `${items.length} ilan, ${withRoles} tanesinde kadro dökümü${kept ? `, ${kept} ilanda eski ayrıntı korundu` : ''}`;
+  collect(active.map((s) => s.id));
+
+  const results = active.map((s) => {
+    const after = readCache(s.id);
+    const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : settleJobs(s.id, s.before, after);
+    log(`${s.name}: ${r.note}`);
+    return { ...s, ...r };
+  });
+  const changed = results.filter((r) => r.changed);
+  const anyOk = results.some((r) => r.ok);
 
   if (DRY) {
-    restore(before);
+    for (const s of active) restore(s.id, s.before);
     git(['push', '--dry-run', '--quiet', 'origin', 'HEAD:main'], { timeout: 90000, tries: 3 });
-    log(`Deneme: servis açık (${summary}); ${changed ? 'önbellek değişmiş' : 'değişiklik yok'}; gönderim yetkisi tamam`);
-    return 0;
+    log(`Deneme: ${changed.length ? `${changed.map((r) => r.name).join(', ')} önbelleği değişmiş` : 'değişiklik yok'}; gönderim yetkisi tamam`);
+    return anyOk ? 0 : 3;
   }
-  if (!changed) {
-    restore(before);
-    log(`Değişiklik yok (${summary})`);
-    return 0;
+  if (!changed.length) {
+    log('Gönderilecek değişiklik yok');
+    return anyOk ? 0 : 3;
   }
 
-  writeFileSync(CACHE_PATH, `${JSON.stringify({ savedAt: after.savedAt, items }, null, 1)}\n`, 'utf8');
-  git(['add', CACHE]);
-  git(['commit', '--quiet', '-m', `Önbellek: Kariyer Kapısı ${after.savedAt || stamp().slice(0, 10)}`]);
+  for (const r of changed) git(['add', cacheRel(r.id)]);
+  git(['commit', '--quiet', '-m', `Önbellek: ${changed.map((r) => r.name).join(', ')} ${today}`]);
   push();
-  log(`Gönderildi (${summary})`);
-  return 0;
+  log(`Gönderildi (${changed.map((r) => r.name).join(', ')})`);
+  return anyOk ? 0 : 3;
 }
 
 try {
