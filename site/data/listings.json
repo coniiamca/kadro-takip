@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T00:57:56.416Z",
+ "generatedAt": "2026-12-12T01:01:10.833Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -62,7 +62,8 @@
    "url": "https://www.osym.gov.tr/",
    "ok": true,
    "count": 1,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "memurlar",
@@ -71,7 +72,8 @@
    "url": "https://ilan.memurlar.net/",
    "ok": true,
    "count": 39,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "ilangov",
@@ -80,7 +82,8 @@
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
    "count": 32,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "kariyerkapisi",
@@ -89,7 +92,8 @@
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
    "count": 38,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "osym",
@@ -98,7 +102,8 @@
    "url": "https://www.osym.gov.tr/Duyurular/Index",
    "ok": true,
    "count": 0,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "isinolsa",
@@ -107,7 +112,8 @@
    "url": "https://www.isinolsa.com/",
    "ok": true,
    "count": 7,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "kpsshaber",
@@ -116,7 +122,8 @@
    "url": "https://kpsshaber.net/",
    "ok": true,
    "count": 8,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "isinolsun",
@@ -125,7 +132,8 @@
    "url": "https://isinolsun.com/is-ilanlari/antalya",
    "ok": true,
    "count": 136,
-   "error": null
+   "error": null,
+   "cachedAt": "2026-12-12"
   },
   {
    "id": "secretcv",
@@ -134,7 +142,8 @@
    "url": "https://www.secretcv.com/is-ilanlari/antalya-is-ilanlari",
    "ok": true,
    "count": 4,
-   "error": null
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "elemannet",
@@ -143,7 +152,8 @@
    "url": "https://www.eleman.net/is-ilanlari/antalya",
    "ok": true,
    "count": 6,
-   "error": null
+   "error": null,
+   "cachedAt": null
   }
  ],
  "listings": [
@@ -2839,65 +2849,6 @@
    "isNew": true
   },
   {
-   "id": "f454dbca903a",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "ÇETİN İNŞAAT TEKSTİL TURİZM ÜRETİM SANAYİ VE TİCARET ANONİM ŞİRKETİ",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/cetin-insaat-tekstil-turizm-uretim-sanayi-ve-ticar-muhasebe-elemani-4600083",
-   "applyUrl": "https://www.kariyer.net/is-ilani/cetin-insaat-tekstil-turizm-uretim-sanayi-ve-ticar-muhasebe-elemani-4600083",
-   "officialUrl": null,
-   "publishedAt": "2026-12-08",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
    "id": "ff7112dd7925",
    "sector": "ozel",
    "family": "ofis",
@@ -3085,142 +3036,6 @@
    },
    "tags": [
     "Resepsiyon",
-    "Lise"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "34081f8b9b0e",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Büro ve Dokümantasyon Personeli",
-   "institution": "CEYLAN İŞL.İNŞ.TUR.YAT.NAK.GIDA İÇE.SAN.VE TİC.A.Ş",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/ceylan-isl-ins-tur-yat-nak-gida-ice-san-ve-tic-a-s-buro-ve-dokumantasyon-personeli-4612468",
-   "applyUrl": "https://www.kariyer.net/is-ilani/ceylan-isl-ins-tur-yat-nak-gida-ice-san-ve-tic-a-s-buro-ve-dokumantasyon-personeli-4612468",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Turizm",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": true,
-    "exp": "var",
-    "expYears": 2,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": true,
-    "driving": false,
-    "office": true,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 59,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "Lise mezunları başvurabiliyor",
-     "Büro yönetimi alanı aranıyor (alanınız)"
-    ],
-    "warnings": [
-     "En az 2 yıl deneyim isteniyor",
-     "İlan erkek aday arıyor görünüyor",
-     "Tercihen önlisans/lisans mezunu aranıyor"
-    ]
-   },
-   "tags": [
-    "Ofis",
-    "Lise"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "024e9dc11a80",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "oguz kuyumculuk tur inş ltd şti",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/oguz-kuyumculuk-tur-ins-ltd-sti-muhasebe-elemani-4612930",
-   "applyUrl": "https://www.kariyer.net/is-ilani/oguz-kuyumculuk-tur-ins-ltd-sti-muhasebe-elemani-4612930",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Değerli Madenler ve Mamülleri / Kuyumculuk",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": true,
-    "exp": "var",
-    "expYears": 2,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 59,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "En az 2 yıl deneyim isteniyor",
-     "Tercihen önlisans/lisans mezunu aranıyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe",
     "Lise"
    ],
    "isNew": true
@@ -3855,72 +3670,6 @@
    "isNew": true
   },
   {
-   "id": "f623d550612e",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "ANTALYA VİDANJÖR HİZMETLERİ TİCARET LİMİTED ŞİRKETİ",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/antalya-vidanjor-hizmetleri-ticaret-limited-sirket-on-muhasebe-gorevlisi-4604522",
-   "applyUrl": "https://www.kariyer.net/is-ilani/antalya-vidanjor-hizmetleri-ticaret-limited-sirket-on-muhasebe-gorevlisi-4604522",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Döşemealtı",
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": null,
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 3,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 58,
-    "reasons": [
-     "Döşemealtı, Antalya",
-     "İş alanı: Muhasebe",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "En az 3 yıl deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe",
-    "Lise"
-   ],
-   "isNew": true
-  },
-  {
    "id": "c018216a9ad0",
    "sector": "ozel",
    "family": "muhasebe",
@@ -4548,67 +4297,6 @@
    "isNew": true
   },
   {
-   "id": "a09fbd1138c1",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "GÜÇLÜLER GÜÇPA İÇECEK TİCARET ANONİM ŞİRKETİ",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/gucluler-gucpa-icecek-ticaret-anonim-sirketi-muhasebe-elemani-4608821",
-   "applyUrl": "https://www.kariyer.net/is-ilani/gucluler-gucpa-icecek-ticaret-anonim-sirketi-muhasebe-elemani-4608821",
-   "officialUrl": null,
-   "publishedAt": "2026-12-08",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Manavgat",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": "var",
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Manavgat, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
    "id": "43c5edb6fd0e",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -4665,66 +4353,6 @@
    },
    "tags": [
     "Resepsiyon"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "b5d4a2ae6133",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Personeli",
-   "institution": "TROPİTEK TROPİKAL MEYVE ÜRETİM İTHALAT İHRACAT SANAYİ TİCARET ANONİM ŞİRKETİ",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/tropitek-tropikal-meyve-uretim-ithalat-ihracat-san-on-muhasebe-personeli-4603997",
-   "applyUrl": "https://www.kariyer.net/is-ilani/tropitek-tropikal-meyve-uretim-ithalat-ihracat-san-on-muhasebe-personeli-4603997",
-   "officialUrl": null,
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Gıda",
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
    ],
    "isNew": true
   },
@@ -4879,66 +4507,6 @@
     "work": "Tam zamanlı",
     "model": "İş Yerinde",
     "branch": "Finans ve Yatırım Danışmanlığı",
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "f7ebdc46f7af",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Çağrı Merkezi Müşteri Temsilcisi",
-   "institution": "otelara.com",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/otelara-com-cagri-merkezi-musteri-temsilcisi-4526271",
-   "applyUrl": "https://www.kariyer.net/is-ilani/otelara-com-cagri-merkezi-musteri-temsilcisi-4526271",
-   "officialUrl": null,
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Turizm",
     "edu": null,
     "eduPref": false,
     "exp": null,
@@ -11234,68 +10802,6 @@
    "isNew": true
   },
   {
-   "id": "bc42dfee90e0",
-   "sector": "ozel",
-   "family": "operasyon",
-   "title": "Rezervasyon Sorumlusu",
-   "institution": "BEST SERVICE TRAVEL AGENCY",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/best-service-travel-agency-rezervasyon-sorumlusu-4611343",
-   "applyUrl": "https://www.kariyer.net/is-ilani/best-service-travel-agency-rezervasyon-sorumlusu-4611343",
-   "officialUrl": null,
-   "publishedAt": "2026-12-09",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": "var",
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 42,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Operasyon & Veri Giriş",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "Deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Operasyon"
-   ],
-   "isNew": true
-  },
-  {
    "id": "4f065955aa92",
    "sector": "ozel",
    "family": "ik",
@@ -11353,78 +10859,6 @@
    },
    "tags": [
     "İnsan kaynakları"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "1d44338d54c7",
-   "sector": "ozel",
-   "family": "operasyon",
-   "title": "Rezervasyon Sorumlusu",
-   "institution": "Noyan Golf Travel",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/noyan-golf-travel-rezervasyon-sorumlusu-4608425",
-   "applyUrl": "https://www.kariyer.net/is-ilani/noyan-golf-travel-rezervasyon-sorumlusu-4608425",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Turizm",
-    "edu": [
-     "lise",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 1,
-    "lang": [
-     "İngilizce"
-    ],
-    "langPref": [
-     "Almanca"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 41,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Operasyon & Veri Giriş",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "En az 1 yıl deneyim isteniyor",
-     "İngilizce bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Operasyon",
-    "Lise",
-    "İngilizce"
    ],
    "isNew": true
   },
@@ -13028,74 +12462,6 @@
    "isNew": true
   },
   {
-   "id": "0a096f4023ba",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Sorumlusu",
-   "institution": "Akmetal Asansör Sanayi ve Ticaret Limited Şirketi",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/akmetal-asansor-sanayi-ve-ticaret-limited-sirketi-on-muhasebe-sorumlusu-4605646",
-   "applyUrl": "https://www.kariyer.net/is-ilani/akmetal-asansor-sanayi-ve-ticaret-limited-sirketi-on-muhasebe-sorumlusu-4605646",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Taşıma Sistemleri",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 3,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": true,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 26,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "En az 3 yıl deneyim isteniyor",
-     "İlan erkek aday arıyor görünüyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe",
-    "Lise"
-   ],
-   "isNew": true
-  },
-  {
    "id": "5966ed560c9b",
    "sector": "ozel",
    "family": "muhasebe",
@@ -13222,71 +12588,6 @@
    },
    "tags": [
     "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "c444c4a30663",
-   "sector": "ozel",
-   "family": "operasyon",
-   "title": "Satış Destek Uzmanı",
-   "institution": "ANTTECH BİLİŞİM VE AKARYAKIT A.Ş.",
-   "source": "kariyernet",
-   "sourceName": "Kariyer.net",
-   "url": "https://www.kariyer.net/is-ilani/anttech-bilisim-ve-akaryakit-a-s-satis-destek-uzmani-4473961",
-   "applyUrl": "https://www.kariyer.net/is-ilani/anttech-bilisim-ve-akaryakit-a-s-satis-destek-uzmani-4473961",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam zamanlı",
-    "model": "İş Yerinde",
-    "branch": "Bilişim",
-    "edu": [
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 2,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 25,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Operasyon & Veri Giriş"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "En az önlisans mezuniyeti isteniyor",
-     "En az 2 yıl deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Operasyon"
    ],
    "isNew": true
   },
