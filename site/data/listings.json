@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:10:55.052Z",
+ "generatedAt": "2026-12-12T01:14:32.710Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -120,9 +120,10 @@
    "name": "KPSS Haber",
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
-   "ok": false,
-   "count": 0,
-   "error": "Beslemeler okunamadı"
+   "ok": true,
+   "count": 8,
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "isinolsun",
@@ -130,7 +131,7 @@
    "sector": "ozel",
    "url": "https://isinolsun.com/is-ilanlari/antalya",
    "ok": true,
-   "count": 136,
+   "count": 138,
    "error": null,
    "cachedAt": "2026-12-12"
   },
@@ -268,65 +269,6 @@
    "isNew": true
   },
   {
-   "id": "c42145cb886d",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Ofis Görevlisi",
-   "institution": "TUNCAY EMLAK",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
-   "officialUrl": null,
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Alanya",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "uygun",
-    "score": 70,
-    "reasons": [
-     "Alanya, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Ofis"
-   ],
-   "isNew": true
-  },
-  {
    "id": "ee32ab5eb170",
    "sector": "ozel",
    "family": "ofis",
@@ -386,17 +328,17 @@
    "isNew": true
   },
   {
-   "id": "8f8b2f6cf3d3",
+   "id": "c42145cb886d",
    "sector": "ozel",
    "family": "ofis",
    "title": "Ofis Görevlisi",
-   "institution": "Bekir Kocakaya",
+   "institution": "TUNCAY EMLAK",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
    "officialUrl": null,
-   "publishedAt": "2026-11-27",
+   "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "deadline": null,
@@ -412,7 +354,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Muratpaşa",
+    "district": "Alanya",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -431,9 +373,9 @@
    },
    "match": {
     "level": "uygun",
-    "score": 66,
+    "score": 70,
     "reasons": [
-     "Muratpaşa, Antalya",
+     "Alanya, Antalya",
      "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -675,6 +617,65 @@
     "score": 66,
     "reasons": [
      "Kepez, Antalya",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "8f8b2f6cf3d3",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Görevlisi",
+   "institution": "Bekir Kocakaya",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 66,
+    "reasons": [
+     "Muratpaşa, Antalya",
      "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -1048,65 +1049,6 @@
    "isNew": true
   },
   {
-   "id": "07fbbd409551",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Ofis Çalışanı",
-   "institution": "lion inşaat gayrimenkul",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-lion-insaat-gayrimenkul-0ioj21B1CE0C3DF8467CA044E12C6CE68A10",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-lion-insaat-gayrimenkul-0ioj21B1CE0C3DF8467CA044E12C6CE68A10",
-   "officialUrl": null,
-   "publishedAt": "2026-12-03",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Ofis"
-   ],
-   "isNew": true
-  },
-  {
    "id": "45a93a49d980",
    "sector": "ozel",
    "family": "ofis",
@@ -1155,6 +1097,65 @@
     "score": 62,
     "reasons": [
      "Muratpaşa, Antalya",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "07fbbd409551",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Çalışanı",
+   "institution": "lion inşaat gayrimenkul",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-lion-insaat-gayrimenkul-0ioj21B1CE0C3DF8467CA044E12C6CE68A10",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-lion-insaat-gayrimenkul-0ioj21B1CE0C3DF8467CA044E12C6CE68A10",
+   "officialUrl": null,
+   "publishedAt": "2026-12-03",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Kepez, Antalya",
      "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -1833,74 +1834,15 @@
    "isNew": true
   },
   {
-   "id": "98e365acadda",
+   "id": "559529d2616b",
    "sector": "ozel",
    "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "DEDE AKTAŞ",
+   "title": "Şantiye Muhasebecisi",
+   "institution": "İlfet Akkuş Takas",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
-   "officialUrl": null,
-   "publishedAt": "2026-11-28",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Döşemealtı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Döşemealtı, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "1ff8239ae6b5",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "TSA ALÜMİNYUM",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -2364,6 +2306,65 @@
    "isNew": true
   },
   {
+   "id": "5ed8d41d7e6c",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Personeli",
+   "institution": "nefa yazilim",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-nefa-yazilim-0ioj0F83A8477AFE40F595D9C3A1DDF048F4",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-nefa-yazilim-0ioj0F83A8477AFE40F595D9C3A1DDF048F4",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
    "id": "5dcdcc76e6b8",
    "sector": "ozel",
    "family": "muhasebe",
@@ -2541,17 +2542,17 @@
    "isNew": true
   },
   {
-   "id": "a734177d5671",
+   "id": "98e365acadda",
    "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "Dora Spa",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "DEDE AKTAŞ",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
    "officialUrl": null,
-   "publishedAt": "2026-11-29",
+   "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-12",
    "deadline": null,
@@ -2567,7 +2568,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Konyaaltı",
+    "district": "Döşemealtı",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -2588,14 +2589,427 @@
     "level": "uygun",
     "score": 60,
     "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro",
+     "Döşemealtı, Antalya",
+     "İş alanı: Muhasebe",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": []
    },
    "tags": [
-    "Resepsiyon"
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "e64d44a05f06",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "Varuna Gezgin",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-varuna-gezgin-0ioj5DE734A175384236B11A958E62B180D3",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-varuna-gezgin-0ioj5DE734A175384236B11A958E62B180D3",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "7869b4aafac3",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "Evyap Group Emlak",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-evyap-group-emlak-0ioj405861BA36DF4CE19B3E8AF4AB49FCFC",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-evyap-group-emlak-0ioj405861BA36DF4CE19B3E8AF4AB49FCFC",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "9b667d9c5ce5",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "hedef global hırdavat",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-hedef-global-hirdavat-0iojC9B1920E06024EAFBE795BAFCC867793",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-hedef-global-hirdavat-0iojC9B1920E06024EAFBE795BAFCC867793",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "44041b1a7089",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "Talya Farma İlaç",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-talya-farma-ilac-0iojAB36F07DAF3D45AEA6224A74C4287DB8",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-talya-farma-ilac-0iojAB36F07DAF3D45AEA6224A74C4287DB8",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Manavgat",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Manavgat, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "7df2f99e638d",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "Proda Alm Ltd Şti",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-proda-alm-ltd-sti-0iojA1A66E61D7B54E4089FE88F1BAC9AA8E",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-proda-alm-ltd-sti-0iojA1A66E61D7B54E4089FE88F1BAC9AA8E",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "1ff8239ae6b5",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "TSA ALÜMİNYUM",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "804f1727a8ec",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "FABA PROJE İNŞAAT",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
    ],
    "isNew": true
   },
@@ -2715,6 +3129,65 @@
    "tags": [
     "Resepsiyon",
     "Part Time"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "a734177d5671",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Dora Spa",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "officialUrl": null,
+   "publishedAt": "2026-11-29",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Resepsiyon"
    ],
    "isNew": true
   },
@@ -3845,6 +4318,128 @@
     "warnings": [
      "Deneyim isteniyor",
      "Sürücü belgesi istenebilir"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "3337be1773ec",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Personeli",
+   "institution": "TROPİTEK TROPİKAL MEYVE ÜRETİM İTHALAT İHRACAT SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Serik",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Serik, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "9b6fa7adb248",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "Murat Gençoruç",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-murat-gencoruc-0ioj32226E4F299E4856B210D0B2AD889C02",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-murat-gencoruc-0ioj32226E4F299E4856B210D0B2AD889C02",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor"
     ]
    },
    "tags": [
@@ -5021,726 +5616,6 @@
    "isNew": true
   },
   {
-   "id": "5ed8d41d7e6c",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Personeli",
-   "institution": "nefa yazilim",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-nefa-yazilim-0ioj0F83A8477AFE40F595D9C3A1DDF048F4",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-nefa-yazilim-0ioj0F83A8477AFE40F595D9C3A1DDF048F4",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "ee4d5bf64ce9",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "CEYLAN İŞL.İNŞ.TUR.YAT.NAK.GIDA İÇE.SAN.VE TİC.A.Ş / Ceylan İşletme İnşaat Tur. Tic. A.Ş.- Ceysu",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "e64d44a05f06",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "Varuna Gezgin",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-varuna-gezgin-0ioj5DE734A175384236B11A958E62B180D3",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-varuna-gezgin-0ioj5DE734A175384236B11A958E62B180D3",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "7869b4aafac3",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "Evyap Group Emlak",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-evyap-group-emlak-0ioj405861BA36DF4CE19B3E8AF4AB49FCFC",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-evyap-group-emlak-0ioj405861BA36DF4CE19B3E8AF4AB49FCFC",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "56c67ac3b74e",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "ANTALYA VİDANJÖR HİZMETLERİ TİCARET LİMİTED ŞİRKETİ",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-antalya-vidanjor-hizmetleri-ticaret-limited-sirketi-0ioj2182554B458C4023BA54A38C883A6D7A",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-antalya-vidanjor-hizmetleri-ticaret-limited-sirketi-0ioj2182554B458C4023BA54A38C883A6D7A",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "804f1727a8ec",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "FABA PROJE İNŞAAT",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "9b667d9c5ce5",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "hedef global hırdavat",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-hedef-global-hirdavat-0iojC9B1920E06024EAFBE795BAFCC867793",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-hedef-global-hirdavat-0iojC9B1920E06024EAFBE795BAFCC867793",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "44041b1a7089",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "Talya Farma İlaç",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-talya-farma-ilac-0iojAB36F07DAF3D45AEA6224A74C4287DB8",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-talya-farma-ilac-0iojAB36F07DAF3D45AEA6224A74C4287DB8",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Manavgat",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Manavgat, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "3337be1773ec",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Personeli",
-   "institution": "TROPİTEK TROPİKAL MEYVE ÜRETİM İTHALAT İHRACAT SANAYİ TİCARET ANONİM ŞİRKETİ",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Serik",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Serik, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "9b6fa7adb248",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "Murat Gençoruç",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-murat-gencoruc-0ioj32226E4F299E4856B210D0B2AD889C02",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-murat-gencoruc-0ioj32226E4F299E4856B210D0B2AD889C02",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "7df2f99e638d",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "Proda Alm Ltd Şti",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-proda-alm-ltd-sti-0iojA1A66E61D7B54E4089FE88F1BAC9AA8E",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-proda-alm-ltd-sti-0iojA1A66E61D7B54E4089FE88F1BAC9AA8E",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "f99c42510e12",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "mekant yapi",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-mekant-yapi-0iojBD16C2F542364AC0AF8162A050BCF7E2",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-mekant-yapi-0iojBD16C2F542364AC0AF8162A050BCF7E2",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
    "id": "2c942db71d34",
    "sector": "ozel",
    "family": "muhasebe",
@@ -6832,66 +6707,6 @@
    "isNew": true
   },
   {
-   "id": "3d229d55ddbf",
-   "sector": "ozel",
-   "family": "operasyon",
-   "title": "Operasyon Görevlisi",
-   "institution": "Şekerler Turizm Taşımacılık Ve Tic. Ltd. Şti.",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
-   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Operasyon & Veri Giriş"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Operasyon"
-   ],
-   "isNew": true
-  },
-  {
    "id": "afbb51bbdd8b",
    "sector": "ozel",
    "family": "operasyon",
@@ -6945,6 +6760,66 @@
     ],
     "warnings": [
      "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+    ]
+   },
+   "tags": [
+    "Operasyon"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "3d229d55ddbf",
+   "sector": "ozel",
+   "family": "operasyon",
+   "title": "Operasyon Görevlisi",
+   "institution": "Şekerler Turizm Taşımacılık Ve Tic. Ltd. Şti.",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
+   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": false,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Operasyon & Veri Giriş"
+    ],
+    "warnings": [
+     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
     ]
    },
    "tags": [
@@ -9272,6 +9147,67 @@
    "isNew": true
   },
   {
+   "id": "c366ad5bc9c1",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe ve İdari işler Uzmanı",
+   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
    "id": "0a4332c06869",
    "sector": "ozel",
    "family": "muhasebe",
@@ -9337,15 +9273,15 @@
    "isNew": true
   },
   {
-   "id": "c366ad5bc9c1",
+   "id": "ee4d5bf64ce9",
    "sector": "ozel",
    "family": "muhasebe",
-   "title": "Muhasebe ve İdari işler Uzmanı",
-   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "title": "Muhasebe Elemanı",
+   "institution": "CEYLAN İŞL.İNŞ.TUR.YAT.NAK.GIDA İÇE.SAN.VE TİC.A.Ş / Ceylan İşletme İnşaat Tur. Tic. A.Ş.- Ceysu",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -9363,14 +9299,14 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Kepez",
+    "district": null,
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
     "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
+    "eduPref": true,
+    "exp": "var",
+    "expYears": 3,
     "lang": [],
     "langPref": [],
     "age": null,
@@ -9384,12 +9320,13 @@
     "level": "incele",
     "score": 46,
     "reasons": [
-     "Kepez, Antalya",
+     "Antalya ilinde",
      "İş alanı: Muhasebe",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+     "En az 3 yıl deneyim isteniyor",
+     "Tercihen önlisans/lisans mezunu aranıyor"
     ]
    },
    "tags": [
@@ -9460,15 +9397,15 @@
    "isNew": true
   },
   {
-   "id": "4861e87bb254",
+   "id": "56c67ac3b74e",
    "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "ANALOGİA TURİZM SANAYİ VE TİC. A.Ş.",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "ANTALYA VİDANJÖR HİZMETLERİ TİCARET LİMİTED ŞİRKETİ",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-antalya-vidanjor-hizmetleri-ticaret-limited-sirketi-0ioj2182554B458C4023BA54A38C883A6D7A",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-antalya-vidanjor-hizmetleri-ticaret-limited-sirketi-0ioj2182554B458C4023BA54A38C883A6D7A",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -9492,6 +9429,67 @@
     "branch": null,
     "edu": null,
     "eduPref": false,
+    "exp": "var",
+    "expYears": 3,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "En az 3 yıl deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "d999325adff3",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Uzmanı",
+   "institution": "zeynepin mutfağı",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-zeynepin-mutfagi-0ioj45A1AC19EEBD4DCF8A75A59D6D234DF2",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-zeynepin-mutfagi-0ioj45A1AC19EEBD4DCF8A75A59D6D234DF2",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
     "exp": null,
     "expYears": null,
     "lang": [],
@@ -9500,35 +9498,36 @@
     "male": false,
     "driving": false,
     "office": false,
-    "detail": false,
+    "detail": true,
     "multiCity": false
    },
    "match": {
     "level": "incele",
     "score": 46,
     "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
     ]
    },
    "tags": [
-    "Resepsiyon"
+    "Muhasebe"
    ],
    "isNew": true
   },
   {
-   "id": "d804fc351486",
+   "id": "4861e87bb254",
    "sector": "ozel",
    "family": "resepsiyon",
    "title": "Resepsiyonist",
-   "institution": "gzn gorup bonniecity hotel",
+   "institution": "ANALOGİA TURİZM SANAYİ VE TİC. A.Ş.",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -9628,6 +9627,66 @@
     "score": 46,
     "reasons": [
      "Kemer, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro"
+    ],
+    "warnings": [
+     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": true
+  },
+  {
+   "id": "d804fc351486",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "gzn gorup bonniecity hotel",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": false,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Muratpaşa, Antalya",
      "İş alanı: Resepsiyon & Ön Büro"
     ],
     "warnings": [
@@ -10488,6 +10547,68 @@
    "isNew": true
   },
   {
+   "id": "50a4af4d7305",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Uzmanı",
+   "institution": "THE OLD BELFAST IRISH PUB - Liman",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true
+  },
+  {
    "id": "35d3c24baf0e",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -11161,128 +11282,6 @@
     "warnings": [
      "En az önlisans mezuniyeti isteniyor",
      "Deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "50a4af4d7305",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Uzmanı",
-   "institution": "THE OLD BELFAST IRISH PUB - Liman",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 38,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": true
-  },
-  {
-   "id": "d999325adff3",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Uzmanı",
-   "institution": "zeynepin mutfağı",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-zeynepin-mutfagi-0ioj45A1AC19EEBD4DCF8A75A59D6D234DF2",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-zeynepin-mutfagi-0ioj45A1AC19EEBD4DCF8A75A59D6D234DF2",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-12",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false
-   },
-   "match": {
-    "level": "incele",
-    "score": 38,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
     ]
    },
    "tags": [
