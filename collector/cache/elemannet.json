@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-12",
+ "savedAt": "2026-12-13",
  "items": [
   {
    "idKey": "elemannet:4821380",
@@ -106,114 +106,6 @@
      18,
      40
     ],
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   }
-  },
-  {
-   "idKey": "elemannet:4806223",
-   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Kepez",
-   "institution": "DHL eCommerce",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-kepez-i4806223",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-kepez-i4806223",
-   "publishedAt": "2026-12-07",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   }
-  },
-  {
-   "idKey": "elemannet:4806220",
-   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Muratpaşa",
-   "institution": "DHL eCommerce",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-muratpasa-i4806220",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-muratpasa-i4806220",
-   "publishedAt": "2026-12-07",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   }
-  },
-  {
-   "idKey": "elemannet:4806208",
-   "title": "Müşteri Hizmetleri Sorumlusu -Antalya / Döşemealtı",
-   "institution": "DHL eCommerce",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-dosemealti-i4806208",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-dosemealti-i4806208",
-   "publishedAt": "2026-12-07",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Döşemealtı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
     "male": false,
     "driving": false,
     "office": false,
