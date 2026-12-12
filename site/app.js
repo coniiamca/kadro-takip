@@ -24,6 +24,14 @@ const CHECKS = [
   ['okudum', 'İlanı okudum'], ['sartlar', 'Şartları sağlıyorum'], ['belgeler', 'Belgeleri hazırladım'],
   ['gonderdim', 'Başvuruyu gönderdim'], ['kaydettim', 'Başvuru belgesini kaydettim'],
 ];
+// Özel sektör başvurusunun adımları farklıdır (belge yerine özgeçmiş, sonuç yerine geri dönüş)
+const CHECKS_OZEL = [
+  ['okudum', 'İlanı okudum'], ['sartlar', 'Şartları sağlıyorum'], ['cv', 'Özgeçmişimi güncelledim'],
+  ['gonderdim', 'Başvuruyu gönderdim'], ['donus', 'Geri dönüş aldım'],
+];
+const CHECK_KEYS = [...new Set([...CHECKS, ...CHECKS_OZEL].map(([k]) => k))];
+const SECTORS = { kamu: 'Kamu', ozel: 'Özel sektör' };
+const FAMILY_ID = /^[a-z]{2,16}$/;
 const SORTS = [['uygunluk', 'Uygunluğa göre'], ['sonbasvuru', 'Son başvuruya göre'], ['yeni', 'Yeni eklenene göre']];
 const EDEVLET = 'https://www.turkiye.gov.tr/';
 // e-Devlet hizmet adresleri 11.12.2026'da tek tek istekle doğrulandı; doğrulanamayanlar ana sayfaya gider.
@@ -35,12 +43,14 @@ const DOCS = [
   { id: 'nufus', title: 'Nüfus kayıt örneği', hint: 'Bazı ilanlarda kimlik fotokopisiyle birlikte istenir.', url: 'https://www.turkiye.gov.tr/nvi-nufus-kayit-ornegi-belgesi-sorgulama', cta: 'e-Devlet’te aç' },
   { id: 'sgk', title: 'SGK hizmet dökümü', hint: 'Barkodlu “SGK Tescil ve Hizmet Dökümü” belgesini oluşturup PDF olarak kaydedin.', url: 'https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu', cta: 'e-Devlet’te aç' },
   { id: 'klavye', title: 'Klavye sertifikası', hint: 'Zabıt kâtipliği gibi ilanlarda istenir; aslını ve bir fotokopisini hazır tutun.' },
+  { id: 'cv', title: 'Özgeçmiş (CV)', hint: 'Özel sektör başvurularında istenir. Güncel hâlini PDF olarak telefonunuzda tutun; iş sitelerindeki profilinizi de aynı bilgilerle doldurun.' },
   { id: 'foto', title: 'Vesikalık fotoğraf', hint: 'Son altı ayda çekilmiş olsun; dijital kopyasını da telefonunuzda saklayın.' },
   { id: 'saglik', title: 'Sağlık raporu (gerekirse)', hint: 'Çoğunlukla yerleştirme sonrasında istenir; önce ilandaki şartı kontrol edin.' },
 ];
 const QUICK_LINKS = [
-  ['Kariyer Kapısı', 'https://kariyerkapisi.gov.tr/isealim'], ['İŞKUR e-Şube', 'https://esube.iskur.gov.tr/'],
+  ['Kariyer Kapısı', 'https://kariyerkapisi.gov.tr/isealim'], ['İŞKUR iş ilanları', 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx'],
   ['ÖSYM AİS', 'https://ais.osym.gov.tr/'], ['e-Devlet', EDEVLET],
+  ['Kariyer.net', 'https://www.kariyer.net/is-ilanlari/antalya'], ['İşin Olsun', 'https://isinolsun.com/is-ilanlari/antalya'],
 ];
 
 /* ---------- İkonlar (sabit, tek çizgi stili) ---------- */
@@ -91,6 +101,10 @@ const ICONS = {
   leaf: '<path d="M5.5 18.5C5 10.5 10 5.5 19 5c.5 9-4.5 14-12.5 13.5z"/><path d="M5 19.5c2.5-4.5 5.5-7.5 9.5-9.5"/>',
   bolt: '<path d="M13.2 3 5.8 13.2h5.4L10.4 21l7.8-10.6h-5.6z"/>',
   briefcase: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/>',
+  calc: '<rect x="5" y="3" width="14" height="18" rx="2.6"/><path d="M8.5 7.5h7"/><path d="M8.6 11.8h.01M12 11.8h.01M15.4 11.8h.01M8.6 14.8h.01M12 14.8h.01M15.4 14.8h.01M8.6 17.8h.01M12 17.8h.01M15.4 17.8h.01"/>',
+  headset: '<path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3" y="13" width="4.2" height="6.2" rx="1.7"/><rect x="16.8" y="13" width="4.2" height="6.2" rx="1.7"/><path d="M19 19.2v.4a2.4 2.4 0 0 1-2.4 2.4H13"/>',
+  desk: '<path d="M4 17.5a8 8 0 0 1 16 0z"/><path d="M2.5 20.5h19M12 9.5V7M10 7h4"/>',
+  clipboard: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.2"/><path d="M9 4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V6H9z"/><path d="m8.8 12.4 1.6 1.6 3-3.2M8.8 17h6.4"/>',
 };
 const SVG_NS = 'http://www.w3.org/2000/svg';
 function icon(name, cls = '') {
@@ -170,7 +184,7 @@ function relTime(d) {
 const fmtYmd = (s, f = fmtLong) => { const d = parseYmd(s); return d ? f.format(d) : ''; };
 
 /* ---------- Kalıcı kullanıcı verisi ---------- */
-const DEFAULT_FILTERS = () => ({ konum: ['antalya', 'ulusal'], uygunluk: ['uygun', 'incele'], durum: [], hideExpired: true });
+const DEFAULT_FILTERS = () => ({ konum: ['antalya', 'ulusal'], uygunluk: ['uygun', 'incele'], durum: [], sektor: [], alan: [], hideExpired: true });
 const BAD_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 function cleanStore(raw) {
   const out = { v: 1, items: {}, docs: {}, prefs: { theme: 'system', sort: 'uygunluk', filters: DEFAULT_FILTERS(), filtersOpen: false } };
@@ -183,7 +197,7 @@ function cleanStore(raw) {
     if (it.seen === true) item.seen = true;
     if (ymd(it.appliedAt)) item.appliedAt = ymd(it.appliedAt);
     if (typeof it.updatedAt === 'string') item.updatedAt = it.updatedAt.slice(0, 40);
-    if (isObj(it.checks)) { item.checks = {}; for (const [k] of CHECKS) if (it.checks[k] === true) item.checks[k] = true; }
+    if (isObj(it.checks)) { item.checks = {}; for (const k of CHECK_KEYS) if (it.checks[k] === true) item.checks[k] = true; }
     if (isObj(it.snap) && str(it.snap.id)) item.snap = it.snap;
     out.items[id] = item;
   }
@@ -197,6 +211,8 @@ function cleanStore(raw) {
     if (Array.isArray(p.filters.konum)) f.konum = p.filters.konum.filter((k) => SCOPES[k]);
     if (Array.isArray(p.filters.uygunluk)) f.uygunluk = p.filters.uygunluk.filter((k) => LEVELS[k]);
     if (Array.isArray(p.filters.durum)) f.durum = p.filters.durum.filter((k) => STATUS_LABEL[k]);
+    if (Array.isArray(p.filters.sektor)) f.sektor = p.filters.sektor.filter((k) => SECTORS[k]);
+    if (Array.isArray(p.filters.alan)) f.alan = p.filters.alan.filter((k) => typeof k === 'string' && FAMILY_ID.test(k)).slice(0, 12);
     f.hideExpired = p.filters.hideExpired !== false;
   }
   return out;
@@ -235,17 +251,32 @@ function normRoles(v) {
   }
   return out;
 }
+/** Özel sektör ilanının ilan metninden çıkarılmış şartları */
+function normFacts(v) {
+  const f = isObj(v) ? v : {};
+  const age = Array.isArray(f.age) && f.age.length === 2 && f.age.every((n) => Number.isInteger(n) && n >= 15 && n <= 70) ? [f.age[0], f.age[1]] : null;
+  return {
+    district: str(f.district).slice(0, 40), work: str(f.work).slice(0, 40), model: str(f.model).slice(0, 40), branch: str(f.branch).slice(0, 70),
+    edu: list(f.edu).filter((k) => EDU[k]), eduPref: f.eduPref === true,
+    exp: f.exp === 'yok' || f.exp === 'var' ? f.exp : null, expYears: posInt(f.expYears),
+    lang: list(f.lang).slice(0, 4), langPref: list(f.langPref).slice(0, 4), age,
+    male: f.male === true, driving: f.driving === true, detail: f.detail === true, multiCity: f.multiCity === true,
+  };
+}
 function normListing(raw) {
   if (!isObj(raw)) return null;
   const id = str(raw.id);
   if (!id || BAD_KEYS.has(id)) return null;
+  const sector = raw.sector === 'ozel' ? 'ozel' : 'kamu';
   const m = isObj(raw.match) ? raw.match : {};
   const cities = list(raw.cities);
   let scope = SCOPES[raw.scope] ? raw.scope : null;
   if (!scope) scope = cities.some((c) => fold(c) === 'antalya') ? 'antalya' : cities.length ? 'diger' : 'ulusal';
   const score = Number(m.score);
   return {
-    id, raw,
+    id, raw, sector,
+    family: FAMILY_ID.test(str(raw.family)) ? str(raw.family) : '',
+    facts: sector === 'ozel' ? normFacts(raw.facts) : null,
     title: str(raw.title) || 'Başlıksız ilan',
     institution: str(raw.institution), source: str(raw.source), sourceName: str(raw.sourceName),
     url: safeUrl(raw.url), applyUrl: safeUrl(raw.applyUrl), officialUrl: safeUrl(raw.officialUrl),
@@ -261,16 +292,23 @@ function normListing(raw) {
 function normData(json) {
   const j = isObj(json) ? json : {};
   const byId = new Map();
+  const families = (Array.isArray(j.families) ? j.families : []).filter(isObj)
+    .map((f) => ({ id: str(f.id), label: str(f.label).slice(0, 40), short: (str(f.short) || str(f.label)).slice(0, 24) }))
+    .filter((f) => FAMILY_ID.test(f.id) && f.label).slice(0, 12);
+  const famLabel = new Map(families.map((f) => [f.id, f.label]));
   for (const raw of Array.isArray(j.listings) ? j.listings : []) {
     const l = normListing(raw);
-    if (l && !byId.has(l.id)) { l.haystack = fold([l.title, l.institution, l.sourceName, l.summary, ...l.positions, ...l.roles.map((r) => r.name), ...l.tags, ...l.cities].join(' ')); byId.set(l.id, l); }
+    if (!l || byId.has(l.id)) continue;
+    const extra = l.facts ? [l.facts.district, l.facts.branch, l.facts.work, 'özel sektör'] : ['kamu'];
+    l.haystack = fold([l.title, l.institution, l.sourceName, l.summary, famLabel.get(l.family) || '', ...extra, ...l.positions, ...l.roles.map((r) => r.name), ...l.tags, ...l.cities].join(' '));
+    byId.set(l.id, l);
   }
   const sources = (Array.isArray(j.sources) ? j.sources : []).filter(isObj).map((s) => ({
-    name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true,
+    name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true, sector: s.sector === 'ozel' ? 'ozel' : 'kamu',
     count: Number.isFinite(Number(s.count)) ? Number(s.count) : 0, error: str(s.error),
   }));
   const gen = j.generatedAt ? new Date(j.generatedAt) : null;
-  return { generatedAt: gen && !Number.isNaN(gen.getTime()) ? gen : null, profile: isObj(j.profile) ? j.profile : null, sources, listings: [...byId.values()], byId };
+  return { generatedAt: gen && !Number.isNaN(gen.getTime()) ? gen : null, profile: isObj(j.profile) ? j.profile : null, sources, families, listings: [...byId.values()], byId };
 }
 function getListing(id) {
   const live = state.data && state.data.byId.get(id);
@@ -356,6 +394,10 @@ function instType(name) {
   if (/kariyer kapisi/.test(f)) return ['briefcase', 'indigo'];
   if (/memurlar/.test(f)) return ['users', 'purple'];
   if (/isin olsa/.test(f)) return ['search', 'teal'];
+  if (/kariyer\.net/.test(f)) return ['briefcase', 'purple'];
+  if (/isin olsun/.test(f)) return ['users', 'orange'];
+  if (/secretcv/.test(f)) return ['doc', 'pink'];
+  if (/eleman\.net/.test(f)) return ['user', 'green'];
   if (/kpss haber/.test(f)) return ['bell', 'pink'];
   if (/elle eklenen/.test(f)) return ['star', 'green'];
   return ['briefcase', 'gray'];
@@ -366,6 +408,7 @@ function glyph(name, cls = '') {
 }
 /* Kartta kurum adı ayrı satırda durur; başlıktaki tekrarını ayıklar. */
 function display(l) {
+  if (l.sector === 'ozel') return { inst: l.institution || 'Firma belirtilmemiş', title: l.title };
   let inst = l.institution;
   if (!inst) {
     const m = /^(.{4,70}?)\s+(?:(?:geçici|sürekli|daimi)\s+)?\d{1,5}\s+\p{L}/iu.exec(l.title);
@@ -410,6 +453,89 @@ function jobGlyph(name) {
 }
 const lockGlyph = () => h('span', { class: 'jg jg--off', 'aria-hidden': 'true' }, icon('lock'));
 const capFirst = (s) => (s ? s.charAt(0).toLocaleUpperCase('tr-TR') + s.slice(1) : '');
+
+/* ---------- Özel sektör ilanları ---------- */
+const isOzel = (l) => l.sector === 'ozel';
+/* İş alanına göre simge ve renk */
+const FAMILY_STYLE = {
+  saglik: ['cross', 'red'], muhasebe: ['calc', 'green'], ik: ['users', 'pink'], resepsiyon: ['desk', 'orange'],
+  musteri: ['headset', 'teal'], ofis: ['keyboard', 'purple'], operasyon: ['clipboard', 'indigo'], asistan: ['briefcase', 'blue'],
+};
+const FAMILY_ORDER = ['ofis', 'asistan', 'saglik', 'muhasebe', 'resepsiyon', 'musteri', 'ik', 'operasyon'];
+// Otomatik taranamayan siteler için arama bağlantıları: [aranacak söz, Kariyer.net adres parçası]
+const SITE_SEARCH = {
+  '': ['ofis elemanı', 'ofis+elemani'], ofis: ['ofis elemanı', 'ofis+elemani'], asistan: ['sekreter', 'sekreter'],
+  saglik: ['tıbbi sekreter', 'tibbi+sekreter'], muhasebe: ['muhasebe elemanı', 'muhasebe+elemani'], resepsiyon: ['resepsiyonist', 'resepsiyonist'],
+  musteri: ['müşteri temsilcisi', 'musteri+temsilcisi'], ik: ['insan kaynakları', 'insan+kaynaklari+elemani'], operasyon: ['veri giriş', 'buro+elemani'],
+};
+const siteSearch = (fam) => {
+  const [term, slug] = SITE_SEARCH[fam] || SITE_SEARCH[''];
+  return [
+    ['Kariyer.net', `https://www.kariyer.net/is-ilanlari/antalya-${slug}`],
+    ['Indeed', `https://tr.indeed.com/jobs?q=${encodeURIComponent(term)}&l=Antalya`],
+    ['İŞKUR', 'https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx'],
+  ];
+};
+const familyStyle = (id) => FAMILY_STYLE[id] || ['briefcase', 'slate'];
+function familyName(id, short = false) {
+  const f = (state.data?.families || []).find((x) => x.id === id);
+  return f ? (short ? f.short : f.label) : '';
+}
+function famGlyph(id, cls = '') {
+  const [ic, tone] = familyStyle(id);
+  return h('span', { class: `glyph glyph--tone tone--${tone} ${cls}`.trim(), 'aria-hidden': 'true' }, icon(ic));
+}
+const tidyCase = (s) => capFirst(str(s).toLocaleLowerCase('tr-TR'));
+const minEdu = (f) => ['ilk', 'lise', 'onlisans', 'lisans'].find((k) => f.edu.includes(k)) || null;
+/* "3 gün önce" — ilanın yayın tarihi */
+function postedText(l) {
+  const left = daysLeft(l.publishedAt);
+  if (left == null) return '';
+  const n = Math.max(0, -left);
+  if (n === 0) return 'Bugün';
+  if (n === 1) return 'Dün';
+  return n <= 44 ? `${n} gün önce` : `${Math.round(n / 30)} ay önce`;
+}
+/* Kartta küçük etiketler: öğrenim, deneyim, dil, çalışma şekli. [ton, metin] */
+function factChips(l, max = 4) {
+  const f = l.facts, out = [];
+  if (!f) return out;
+  const min = minEdu(f);
+  if (min === 'ilk' || min === 'lise') out.push(['ok', `${EDU[min]} yeterli`]);
+  else if (min) out.push(['warn', `En az ${EDU[min].toLocaleLowerCase('tr-TR')}`]);
+  if (f.exp === 'yok') out.push(['ok', 'Deneyim şartı yok']);
+  else if (f.exp === 'var') out.push(['warn', f.expYears ? `${f.expYears}+ yıl deneyim` : 'Deneyim isteniyor']);
+  for (const lang of f.lang) out.push(['warn', lang]);
+  if (f.work) out.push(['', tidyCase(f.work)]);
+  if (f.model && !/is yerinde/.test(fold(f.model))) out.push(['', tidyCase(f.model)]);
+  if (!f.detail) out.push(['', 'Şartlar ilanda']);
+  return out.slice(0, max);
+}
+const ozelPlace = (l) => (l.facts && l.facts.district ? `${l.facts.district}, ${homeCity()}` : homeCity());
+/* Ana sayfadaki özel sektör kartı: iş, firma, ilçe ve en önemli şart */
+function jobTile(l, i = 0) {
+  const [ic, tone] = familyStyle(l.family), f = l.facts, n = daysLeft(l.deadline);
+  const isNew = l.isNew && itemOf(l.id).seen !== true;
+  const posted = postedText(l);
+  // Üst satır dar: yalnızca "Uygun" rozeti ya da yaklaşan son gün. Yayın tarihi başlığın üstündeki küçük satırda durur.
+  const due = n != null && n >= 0
+    ? h('span', { class: 'rt-due' + (n <= 3 ? ' rt-due--urgent' : '') }, icon('clock', 'icon--xs'), n === 0 ? 'Bugün' : n === 1 ? 'Yarın' : `${n} gün`, h('span', { class: 'sr-only' }, n > 1 ? ' kaldı' : ' son gün'))
+    : null;
+  const flag = l.level === 'uygun' && !due ? h('span', { class: 'rt-flag' }, icon('checkCircle', 'icon--xs'), 'Uygun') : null;
+  const over = due && l.level === 'uygun' ? 'Uygun' : posted === 'Bugün' || posted === 'Dün' ? `${posted} yayınlandı` : posted;
+  const key = f && factChips(l, 1)[0];
+  const el = h('a', { class: `rt tone--${tone}${isNew ? ' is-new' : ''}`, href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id },
+    icon(ic, 'rt-bg'),
+    h('span', { class: 'rt-top' }, h('span', { class: 'rt-glyph', 'aria-hidden': 'true' }, icon(ic)), flag, due),
+    over ? h('span', { class: 'rt-over' }, over) : null,
+    h('span', { class: 'rt-name' }, l.title),
+    h('span', { class: 'rt-inst' }, l.institution || 'Firma belirtilmemiş'),
+    h('span', { class: 'rt-foot' }, key ? h('span', { class: 'rt-count' }, key[1]) : null,
+      h('span', { class: 'rt-loc rt-loc--soft' }, icon('pin', 'icon--xs'), (f && f.district) || homeCity())),
+    isNew ? h('span', { class: 'sr-only' }, ' Yeni ilan.') : null);
+  el.style.setProperty('--i', String(Math.min(i, 9)));
+  return el;
+}
 /* "Destek Personeli (Şoför)" → asıl ad "Şoför", üst satır "Destek Personeli". */
 function splitRole(name) {
   const m = /^(.+?)\s*\(([^()]+)\)\s*$/.exec(name);
@@ -542,16 +668,25 @@ function deadlineEl(info) {
     h('span', { class: 'deadline-text' }, info.text), info.date ? h('span', { class: 'deadline-date' }, '· ' + info.date) : null);
 }
 const shortSource = (l) => l.sourceName.replace(/\s*\(.*\)\s*$/, '');
+/* Son başvuru tarihi olmayan özel sektör ilanında yayın tarihi gösterilir */
+function postedEl(l) {
+  const t = postedText(l);
+  return h('span', { class: 'deadline deadline--posted' }, icon('clock', 'icon--sm'),
+    h('span', { class: 'deadline-text' }, t ? `${t} yayınlandı` : 'Açık ilan'));
+}
 function card(l) {
-  const st = statusOf(l.id), info = deadlineInfo(l.deadline), seen = itemOf(l.id).seen === true, v = display(l);
+  const st = statusOf(l.id), info = deadlineInfo(l.deadline), seen = itemOf(l.id).seen === true, v = display(l), oz = isOzel(l);
+  const chips = oz ? factChips(l) : [];
+  const middle = !oz ? kadroStrip(l)
+    : chips.length ? h('ul', { class: 'jchips' }, chips.map(([tone, text]) => h('li', { class: 'jchip' + (tone ? ` jchip--${tone}` : '') }, text))) : null;
   return h('article', { class: `card card--${l.level}${st === 'ilgilenmiyorum' ? ' card--dim' : ''}`, 'data-card-id': l.id },
-    h('div', { class: 'card-head' }, glyph(v.inst),
+    h('div', { class: 'card-head' }, oz ? famGlyph(l.family) : glyph(v.inst),
       h('div', { class: 'card-headtext' }, h('span', { class: 'card-inst' }, v.inst),
-        h('span', { class: 'card-sub' }, icon('pin', 'icon--xs'), h('span', null, [locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
+        h('span', { class: 'card-sub' }, icon('pin', 'icon--xs'), h('span', null, [oz ? ozelPlace(l) : locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
       l.isNew ? h('span', { class: 'new-pill' + (seen ? ' is-seen' : '') }, 'Yeni') : null),
     h('h3', { class: 'card-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
-    kadroStrip(l),
-    h('div', { class: 'card-foot' }, deadlineEl(info),
+    middle,
+    h('div', { class: 'card-foot' }, oz && !l.deadline ? postedEl(l) : deadlineEl(info),
       h('span', { class: 'card-pills' }, st !== 'yeni' ? statusChip(l.id) : matchBadge(l.level))));
 }
 /* Süresi dolanlar şeridindeki küçük kart: kalan gün öne çıkar. */
@@ -562,7 +697,7 @@ function railCard(l) {
   return h('article', { class: 'rail-card', 'data-card-id': l.id },
     h('div', { class: 'rail-top' },
       h('span', { class: 'rail-days' }, h('span', { class: 'rail-num' }, big), h('span', { class: 'rail-unit' }, n > 1 ? 'gün kaldı' : 'son gün')),
-      glyph(v.inst)),
+      isOzel(l) ? famGlyph(l.family) : glyph(v.inst)),
     h('span', { class: 'rail-inst' }, v.inst),
     h('h3', { class: 'rail-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
     role ? h('p', { class: 'rail-role' }, mine.length ? icon('checkCircle', 'icon--sm') : null, h('span', null, role)) : null);
@@ -602,18 +737,23 @@ function renderBugun(root) {
   if (!state.data) { root.append(viewHead('bugun', greeting(now), fmtFull.format(now)), loadingOrError()); return; }
   const d = state.data, all = d.listings;
   const live = (l) => statusOf(l.id) !== 'ilgilenmiyorum';
-  const fresh = all.filter((l) => l.isNew && isRelevant(l) && !isExpired(l) && live(l)).sort(byScore);
+  // Yeni ilanlarda kamu önce gelir: sayıları az, başvuru süreleri kısadır
+  const fresh = all.filter((l) => l.isNew && isRelevant(l) && !isExpired(l) && live(l)).sort((a, b) => isOzel(a) - isOzel(b) || byScore(a, b));
   const closing = all.filter((l) => {
     const n = daysLeft(l.deadline), st = statusOf(l.id);
     return n != null && n >= 0 && n <= 3 && (isRelevant(l) || st === 'inceliyorum') && !APPLIED.has(st) && live(l);
   }).sort(cmpDeadline);
   const appliedCount = Object.keys(store.items).filter((id) => APPLIED.has(statusOf(id))).length;
   const open = all.filter((l) => isRelevant(l) && !isExpired(l) && live(l));
-  const entries = roleEntries(open);
+  const openKamu = open.filter((l) => !isOzel(l)), openOzel = open.filter(isOzel);
+  const entries = roleEntries(openKamu);
   const nKadro = entries.filter((e) => e.r).length;
 
   // Başlık: tek cümlelik özet
-  const lead = (nKadro ? `Size uygun olabilecek ${nKadro} kadro var.` : open.length ? `${open.length} açık ilan var.` : 'Bugün açık ilan yok.');
+  const kamuText = nKadro ? `${nKadro} kadro` : openKamu.length ? `${openKamu.length} ilan` : '';
+  const lead = kamuText && openOzel.length ? `Kamuda ${kamuText}, özel sektörde ${openOzel.length} ilan açık.`
+    : kamuText ? `Kamuda size uygun olabilecek ${kamuText} var.`
+      : openOzel.length ? `Özel sektörde ${openOzel.length} açık ilan var.` : 'Bugün açık ilan yok.';
   root.append(viewHead('bugun', greeting(now), fmtFull.format(now), lead));
 
   const jump = (id) => () => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.querySelector('h2')?.focus({ preventScroll: true }); } };
@@ -643,19 +783,63 @@ function renderBugun(root) {
       announce(`${entries.length} kadro gösteriliyor`);
     });
     const stamp = d.generatedAt ? h('span', { class: 'stamp' }, icon('clock', 'icon--xs'), h('span', { class: 'sr-only' }, 'Son güncelleme: '), relTime(d.generatedAt)) : null;
-    root.append(section('sec-kadro', 'Açık kadrolar', 0, h('div', null, grid, more), stamp));
+    root.append(section('sec-kadro', 'Kamu kadroları', 0, h('div', null, grid, more), stamp));
+  }
+
+  // Özel sektör: iş alanı seçilir, o alandaki ilanlar kart olarak görünür
+  const showAll = (filters, sort) => () => {
+    store.prefs.filters = { ...DEFAULT_FILTERS(), ...filters };
+    if (sort) store.prefs.sort = sort;
+    state.query = ''; state.limit = PAGE_SIZE; ilanlarBuilt = false; saveStore(); goTab('ilanlar');
+  };
+  const moreLink = (label, onclick) => h('button', { class: 'link-more', type: 'button', onclick }, label, icon('chevronRight', 'icon--sm'));
+  if (openOzel.length) {
+    const byFresh = (a, b) => (a.level === 'uygun' ? 0 : 1) - (b.level === 'uygun' ? 0 : 1) || (b.publishedAt || '').localeCompare(a.publishedAt || '') || b.score - a.score;
+    // Önce büro yönetimi mezununun doğrudan hedefi olan alanlar
+    const order = (id) => { const i = FAMILY_ORDER.indexOf(id); return i < 0 ? 99 : i; };
+    const fams = d.families.map((f) => ({ ...f, items: openOzel.filter((l) => l.family === f.id).sort(byFresh) }))
+      .filter((f) => f.items.length).sort((a, b) => order(a.id) - order(b.id));
+    if (!fams.some((f) => f.id === state.homeFam)) state.homeFam = '';
+    // "Tümü": her alandan sırayla birer ilan alınır ki ilk bakışta iş çeşitleri görünsün
+    const mixed = [];
+    for (let i = 0; mixed.length < openOzel.length; i++) for (const f of fams) if (f.items[i]) mixed.push(f.items[i]);
+    const perPage = window.matchMedia('(min-width: 760px)').matches ? 8 : 6;
+    const grid = h('div', { class: 'rt-grid' });
+    const allBtn = h('button', { class: 'btn btn--secondary btn--block rt-more', type: 'button' });
+    const chipRow = h('div', { class: 'fam-row', role: 'group', 'aria-label': 'İş alanı' });
+    const sites = h('p', { class: 'xsites' });
+    const paint = () => {
+      const fam = fams.find((f) => f.id === state.homeFam);
+      const items = fam ? fam.items : mixed;
+      grid.replaceChildren(...items.slice(0, perPage).map(jobTile));
+      allBtn.textContent = fam ? `${fam.short} ilanlarının tümü (${items.length})` : `Özel sektör ilanlarının tümü (${items.length})`;
+      allBtn.onclick = showAll({ sektor: ['ozel'], alan: fam ? [fam.id] : [] });
+      sites.replaceChildren(h('span', null, 'Başka sitelerde ara:'), ...siteSearch(state.homeFam).map(([name, url]) =>
+        extLink(url, 'xsite', name, icon('external', 'icon--xs'), h('span', { class: 'sr-only' }, ' (yeni sekmede açılır)'))));
+      for (const b of chipRow.children) b.setAttribute('aria-pressed', String(b.dataset.fam === state.homeFam));
+    };
+    const famChip = (id, label, count) => h('button', { class: 'fam', type: 'button', 'data-fam': id, 'aria-pressed': 'false',
+      onclick: () => { state.homeFam = id; paint(); announce(`${label}: ${count} ilan`); } }, label, h('span', { class: 'fam-n' }, String(count)));
+    chipRow.append(famChip('', 'Tümü', openOzel.length), ...fams.map((f) => famChip(f.id, f.short, f.items.length)));
+    paint();
+    const nFit = openOzel.filter((l) => l.level === 'uygun').length;
+    root.append(section('sec-ozel', 'Özel sektör', openOzel.length, h('div', null,
+      h('p', { class: 'sec-lead' }, nFit ? `${nFit} ilanın şartları profilinize uyuyor; diğerlerinde bakılması gereken bir şart var.` : 'İlanların şartlarına tek tek bakmanız gerekiyor.'),
+      chipRow, grid, allBtn, sites)));
   }
 
   if (closing.length) root.append(section('sec-yaklasan', 'Süresi dolmak üzere', closing.length, h('div', { class: 'rail' }, closing.map(railCard))));
-  root.append(section('sec-yeni', 'Yeni ilanlar', fresh.length, fresh.length ? cardGrid(fresh)
+  const FRESH_MAX = 6;
+  root.append(section('sec-yeni', 'Yeni ilanlar', fresh.length, fresh.length ? cardGrid(fresh.slice(0, FRESH_MAX))
     : emptyBox('inbox', 'Bugün yeni uygun ilan yok', 'Yarın sabah liste yeniden taranacak. O zamana kadar belgelerinizi hazır tutabilirsiniz.',
-      h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => goTab('belgeler') }, 'Belgelere göz at'))));
+      h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => goTab('belgeler') }, 'Belgelere göz at')),
+  fresh.length > FRESH_MAX ? moreLink('Tümünü gör', showAll({}, 'yeni')) : null));
   const freshIds = new Set(fresh.map((l) => l.id));
-  const others = open.filter((l) => !freshIds.has(l.id)).sort(byScore);
+  const others = openKamu.filter((l) => !freshIds.has(l.id)).sort(byScore);
   if (others.length) {
     const top = others.slice(0, 6);
-    root.append(section('sec-diger', 'Açık ilanlar', others.length, cardGrid(top),
-      h('a', { class: 'link-more', href: '#ilanlar', 'data-tab': 'ilanlar' }, others.length > top.length ? 'Tümünü gör' : 'Tüm ilanlar', icon('chevronRight', 'icon--sm'))));
+    root.append(section('sec-diger', 'Açık kamu ilanları', others.length, cardGrid(top),
+      others.length > top.length ? moreLink('Tümünü gör', showAll({ sektor: ['kamu'] })) : null));
   }
 }
 
@@ -667,6 +851,8 @@ function filteredListings() {
     if (f.konum.length && !f.konum.includes(l.scope)) return false;
     if (f.uygunluk.length && !f.uygunluk.includes(l.level)) return false;
     if (f.durum.length && !f.durum.includes(statusOf(l.id))) return false;
+    if (f.sektor.length && !f.sektor.includes(l.sector)) return false;
+    if (f.alan.length && !f.alan.includes(l.family)) return false;
     if (f.hideExpired && isExpired(l)) return false;
     return q.every((w) => l.haystack.includes(w));
   });
@@ -690,10 +876,14 @@ function buildIlanlar(root) {
   }, icon('check', 'icon--sm'), label);
   const group = (legend, groupKey, entries) => h('fieldset', { class: 'chip-group' }, h('legend', null, legend),
     h('div', { class: 'chips' }, entries.map(([k, label]) => chip(groupKey, k, label))));
-  const search = h('input', { class: 'input', type: 'search', id: 'q', placeholder: 'Kurum, kadro ya da şehir ara', autocomplete: 'off', enterkeyhint: 'search', 'aria-label': 'İlanlarda ara', value: state.query });
+  const search = h('input', { class: 'input', type: 'search', id: 'q', placeholder: 'Kurum, firma ya da iş ara', autocomplete: 'off', enterkeyhint: 'search', 'aria-label': 'İlanlarda ara', value: state.query });
+  const famRank = (id) => { const i = FAMILY_ORDER.indexOf(id); return i < 0 ? 99 : i; };
+  const families = [...state.data.families].sort((a, b) => famRank(a.id) - famRank(b.id));
   let timer;
   search.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { state.query = search.value; state.limit = PAGE_SIZE; renderIlanList(); }, 120); });
   const panel = h('div', { class: 'filter-panel', id: 'filter-panel', hidden: !store.prefs.filtersOpen },
+    group('Sektör', 'sektor', Object.entries(SECTORS)),
+    families.length ? group('İş alanı', 'alan', families.map((x) => [x.id, x.short])) : null,
     group('Konum', 'konum', Object.entries(SCOPES)),
     group('Uygunluk', 'uygunluk', Object.entries(LEVELS).map(([k, v]) => [k, v.label])),
     group('Durum', 'durum', STATUSES),
@@ -719,6 +909,8 @@ function renderIlanList() {
   const host = $('#ilan-list'); if (!host || !state.data) return;
   const f = store.prefs.filters, items = filteredListings(), total = state.data.listings.length;
   const parts = [];
+  if (f.sektor.length === 1) parts.push(SECTORS[f.sektor[0]]);
+  if (f.alan.length) parts.push(f.alan.map((k) => familyName(k, true)).filter(Boolean).join(', '));
   if (f.konum.length && f.konum.length < 3) parts.push(f.konum.map((k) => SCOPES[k]).join(', '));
   if (f.uygunluk.length && f.uygunluk.length < 3) parts.push(f.uygunluk.map((k) => LEVELS[k].label).join(', '));
   if (f.durum.length) parts.push(f.durum.map((k) => STATUS_LABEL[k]).join(', '));
@@ -728,7 +920,7 @@ function renderIlanList() {
     host.append(total === 0
       ? emptyBox('inbox', 'Henüz ilan yok', 'Liste her sabah yeniden taranır. Yeni ilan çıktığında burada görünecek.')
       : emptyBox('search', 'Bu filtrelerle ilan bulunamadı', 'Aramayı kısaltmayı ya da filtreleri genişletmeyi deneyin.',
-        h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => { store.prefs.filters = { konum: [], uygunluk: [], durum: [], hideExpired: false }; state.query = ''; ilanlarBuilt = false; saveStore(); renderCurrent(); } }, 'Tüm ilanları göster')));
+        h('button', { class: 'btn btn--secondary btn--sm', type: 'button', onclick: () => { store.prefs.filters = { konum: [], uygunluk: [], durum: [], sektor: [], alan: [], hideExpired: false }; state.query = ''; ilanlarBuilt = false; saveStore(); renderCurrent(); } }, 'Tüm ilanları göster')));
     return;
   }
   host.append(cardGrid(items.slice(0, state.limit)));
@@ -856,15 +1048,15 @@ function renderAyarlar(root) {
     root.append(sec('h-profil', 'Profil', h('p', { class: 'small muted' }, d ? 'Profil bilgisi bulunamadı. Profil ayarları depodaki collector/profile.json dosyasından değişir.' : 'Profil bilgisi liste yüklenince görünür.')));
   }
 
-  const srcPanel = h('div', { class: 'panel' });
-  for (const s of (d ? d.sources : [])) {
-    srcPanel.append(h('div', { class: 'row' }, glyph(s.name, 'glyph--sm'),
-      h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, s.ok ? `${s.count} ilan tarandı` : (s.error || 'Kaynağa ulaşılamadı'))),
-      h('span', { class: 'dot' + (s.ok ? '' : ' dot--bad') }), h('span', { class: 'sr-only' }, s.ok ? 'Çalışıyor' : 'Hata')));
-  }
+  const srcRow = (s) => h('div', { class: 'row' }, glyph(s.name, 'glyph--sm'),
+    h('div', { class: 'row-main' }, h('span', { class: 'row-title' }, s.name.replace(/\s*\(.*\)\s*$/, '')), h('span', { class: 'row-sub' }, s.ok ? `${s.count} ilan tarandı` : (s.error || 'Kaynağa ulaşılamadı'))),
+    h('span', { class: 'dot' + (s.ok ? '' : ' dot--bad') }), h('span', { class: 'sr-only' }, s.ok ? 'Çalışıyor' : 'Hata'));
+  const srcGroup = (cap, items) => (items.length ? [h('p', { class: 'src-cap' }, cap), h('div', { class: 'panel' }, items.map(srcRow))] : []);
+  const srcs = d ? d.sources : [];
   root.append(sec('h-kaynak', 'Kaynaklar',
-    d && d.sources.length ? srcPanel : h('p', { class: 'small muted' }, 'Kaynak bilgisi yok.'),
-    d && d.generatedAt ? h('p', { class: 'small muted' }, `Son tarama: ${relTime(d.generatedAt)}. Hata veren bir kaynak varsa o siteyi ara sıra elle kontrol edin.`) : null));
+    srcs.length ? [...srcGroup('Kamu ilanları', srcs.filter((s) => s.sector !== 'ozel')), ...srcGroup('Özel sektör ilanları', srcs.filter((s) => s.sector === 'ozel'))]
+      : h('p', { class: 'small muted' }, 'Kaynak bilgisi yok.'),
+    d && d.generatedAt ? h('p', { class: 'small muted' }, `Son tarama: ${relTime(d.generatedAt)}. Hata veren bir kaynak varsa o siteyi ara sıra elle kontrol edin. Özel sektör sitelerinde yalnızca Antalya’daki büro, sekreterlik, muhasebe, resepsiyon ve müşteri hizmetleri ilanlarına bakılır.`) : null));
 
   root.append(sec('h-tema', 'Görünüm', segmented('theme', [['system', 'Sistem'], ['light', 'Açık'], ['dark', 'Koyu']], store.prefs.theme, (k) => { store.prefs.theme = k; saveStore(); applyTheme(); announce('Tema değiştirildi'); })));
 
@@ -887,7 +1079,7 @@ function renderAyarlar(root) {
     h('p', { class: 'small' }, 'Sabah taramasında yeni uygun ilan bulunursa bildirim, ntfy uygulaması üzerinden telefonunuza gelir.'),
     steps(['ntfy uygulamasını Play Store ya da App Store’dan yükleyin.', 'Uygulamada “Konuya abone ol” deyip size özel olarak verilen konu adını yazın.', 'Konu adını kimseyle paylaşmayın; bildirim gelince bu uygulamayı açıp ilanlara bakın.'])))));
 
-  root.append(h('p', { class: 'disclaimer' }, 'Kadro Takip resmî bir kurum uygulaması değildir. Uygunluk değerlendirmesi otomatik yapılır; başvurmadan önce her zaman resmî ilanı okuyun.'));
+  root.append(h('p', { class: 'disclaimer' }, 'Kadro Takip resmî bir kurum uygulaması değildir; ilan sitelerinin de ortağı değildir. Uygunluk değerlendirmesi otomatik yapılır; başvurmadan önce her zaman ilanın kendisini okuyun.'));
 }
 
 /* ---------- Ayrıntı ---------- */
@@ -904,7 +1096,7 @@ function buildIcs(l) {
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const day = (x) => toYmd(x).replace(/-/g, '');
   const uid = l.id.replace(/[^A-Za-z0-9_-]/g, '') || 'ilan';
-  const desc = [l.institution, 'Son başvuru: ' + fmtLong.format(d), l.url ? 'Resmî ilan: ' + l.url : '', l.applyUrl ? 'Başvuru: ' + l.applyUrl : ''].filter(Boolean).join('\n');
+  const desc = [l.institution, 'Son başvuru: ' + fmtLong.format(d), l.url ? (isOzel(l) ? 'İlan: ' : 'Resmî ilan: ') + l.url : '', l.applyUrl && l.applyUrl !== l.url ? 'Başvuru: ' + l.applyUrl : ''].filter(Boolean).join('\n');
   const ev = (date, prefix, n) => ['BEGIN:VEVENT', `UID:${uid}-${n}@kadro-takip`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${day(date)}`, `DTEND;VALUE=DATE:${day(addDays(date, 1))}`,
     `SUMMARY:${icsEscape(prefix + l.title)}`, `DESCRIPTION:${icsEscape(desc)}`, 'TRANSP:TRANSPARENT',
     'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEscape(prefix + l.title)}`, 'TRIGGER:PT9H', 'END:VALARM', 'END:VEVENT'];
@@ -949,10 +1141,11 @@ function buildDetail(l) {
   note.addEventListener('input', () => { dirty = true; saved.textContent = 'Kaydediliyor…'; clearTimeout(noteTimer); noteTimer = setTimeout(flushNote, 500); });
   note.addEventListener('blur', () => flushNote());
 
+  const oz = isOzel(l), steps = oz ? CHECKS_OZEL : CHECKS;
   const doneCount = h('span', { class: 'hint' });
-  const syncChecks = () => { const c = itemOf(l.id).checks || {}; doneCount.textContent = `${CHECKS.filter(([k]) => c[k]).length}/${CHECKS.length}`; };
+  const syncChecks = () => { const c = itemOf(l.id).checks || {}; doneCount.textContent = `${steps.filter(([k]) => c[k]).length}/${steps.length}`; };
   syncChecks();
-  const checklist = h('div', { class: 'checklist' }, CHECKS.map(([k, label]) => {
+  const checklist = h('div', { class: 'checklist' }, steps.map(([k, label]) => {
     const cb = h('input', { class: 'checkbox', type: 'checkbox', checked: !!(it.checks && it.checks[k]) });
     cb.addEventListener('change', () => { const c = { ...(itemOf(l.id).checks || {}) }; if (cb.checked) c[k] = true; else delete c[k]; patchItem(l.id, { checks: c }, l); syncChecks(); });
     return h('label', { class: 'check-row' }, cb, label);
@@ -967,11 +1160,36 @@ function buildDetail(l) {
   const fact = (cap, val, sub, tone) => h('div', { class: 'fact' + (tone ? ` fact--${tone}` : '') },
     h('dt', { class: 'fact-cap' }, cap), h('dd', { class: 'fact-val' }, val), sub ? h('dd', { class: 'fact-sub' }, sub) : null);
   const roleCount = Math.max(l.rolesTotal || 0, l.roles.length);
-  const facts = h('dl', { class: 'facts' },
-    fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', l.deadline ? info.text : 'İlandan kontrol edin', info.kind === 'urgent' || info.kind === 'soon' ? info.kind : ''),
-    fact('Alınacak', l.headcount ? String(l.headcount) : roleCount ? String(roleCount) : '—', l.headcount ? 'kişi' : roleCount ? 'kadro' : 'İlanda yazıyor'),
-    fact('Konum', l.scope === 'antalya' ? homeCity() : l.scope === 'ulusal' ? 'Türkiye' : (l.cities[0] || 'Diğer il'),
-      localSum ? `${localSum} kontenjan` : l.scope === 'ulusal' ? 'geneli' : l.scope === 'diger' && l.cities.length > 1 ? `+${l.cities.length - 1} il` : ''));
+  const dueTone = info.kind === 'urgent' || info.kind === 'soon' ? info.kind : '';
+  const f = l.facts, eduMin = oz ? minEdu(f) : null;
+  const facts = oz ? h('dl', { class: 'facts' },
+    l.deadline ? fact('Son tarih', fmtShort.format(parseYmd(l.deadline)), info.text, dueTone)
+      : fact('Yayın', l.publishedAt ? fmtShort.format(parseYmd(l.publishedAt)) : '—', postedText(l) || 'Tarih belirtilmemiş'),
+    fact('Öğrenim', eduMin ? EDU[eduMin] : '—', eduMin ? (eduMin === 'ilk' || eduMin === 'lise' ? 'yeterli' : 'en az') : f.detail ? 'Şart belirtilmemiş' : 'İlanda yazıyor'),
+    fact('Konum', f.district || homeCity(), f.district ? homeCity() : f.multiCity ? 've başka iller' : ''))
+    : h('dl', { class: 'facts' },
+      fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', l.deadline ? info.text : 'İlandan kontrol edin', dueTone),
+      fact('Alınacak', l.headcount ? String(l.headcount) : roleCount ? String(roleCount) : '—', l.headcount ? 'kişi' : roleCount ? 'kadro' : 'İlanda yazıyor'),
+      fact('Konum', l.scope === 'antalya' ? homeCity() : l.scope === 'ulusal' ? 'Türkiye' : (l.cities[0] || 'Diğer il'),
+        localSum ? `${localSum} kontenjan` : l.scope === 'ulusal' ? 'geneli' : l.scope === 'diger' && l.cities.length > 1 ? `+${l.cities.length - 1} il` : ''));
+
+  // Özel sektör: ilan metninden çıkarılan iş bilgileri
+  let jobEl = null;
+  if (oz) {
+    const rows = [];
+    const fam = familyName(l.family);
+    if (fam) rows.push(['İş alanı', fam]);
+    const how = [f.work && tidyCase(f.work), f.model && tidyCase(f.model)].filter(Boolean).join(' · ');
+    if (how) rows.push(['Çalışma şekli', how]);
+    if (f.detail || f.exp) rows.push(['Deneyim', f.exp === 'yok' ? 'Şart değil' : f.exp === 'var' ? (f.expYears ? `En az ${f.expYears} yıl` : 'İsteniyor') : 'Belirtilmemiş']);
+    const langs = [...f.lang, ...f.langPref.map((x) => `${x} (tercihen)`)].join(', ');
+    if (langs) rows.push(['Yabancı dil', langs]);
+    if (f.age) rows.push(['Yaş aralığı', `${f.age[0]}–${f.age[1]}`]);
+    if (f.branch) rows.push(['Sektör', f.branch]);
+    jobEl = h('div', null,
+      rows.length ? h('dl', { class: 'panel info-rows' }, rows.map(([k, val]) => h('div', { class: 'row' }, h('dt', { class: 'row-main row-title' }, k), h('dd', { class: 'row-value' }, val)))) : null,
+      f.detail ? null : h('p', { class: 'small muted info-note' }, 'Bu ilanın sayfası okunmadı; öğrenim ve deneyim şartları ilanın kendisinde yazıyor.'));
+  }
 
   // Aranan kadrolar: önce başvurulabilecekler, kapalı olanlar açılır listede
   let rolesEl = null;
@@ -1008,7 +1226,7 @@ function buildDetail(l) {
   const addToCalendar = () => { download(new Blob([buildIcs(l)], { type: 'text/calendar;charset=utf-8' }), `son-basvuru-${l.id.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 24) || 'ilan'}.ics`); announce('Takvim dosyası indirildi'); };
 
   const body = h('div', { class: 'sheet-body' },
-    h('div', { class: 'd-hero' }, glyph(v.inst, 'glyph--lg'),
+    h('div', { class: 'd-hero' }, oz ? famGlyph(l.family, 'glyph--lg') : glyph(v.inst, 'glyph--lg'),
       h('div', { class: 'd-hero-text' }, h('span', { class: 'd-inst' }, v.inst), meta ? h('span', { class: 'd-src' }, meta) : null)),
     h('h2', { class: 'detail-title', id: 'detail-title', tabindex: '-1' }, v.title),
     h('div', { class: 'detail-pills' }, matchBadge(l.level), l.isNew ? h('span', { class: 'pill pill--accent pill--plain' }, 'Yeni') : null,
@@ -1016,6 +1234,7 @@ function buildDetail(l) {
     facts,
     l.archived ? h('p', { class: 'notice' }, icon('info'), h('span', null, 'Bu ilan güncel listede artık yer almıyor; kayıtlı bilgiler gösteriliyor.')) : null,
     rolesEl ? h('section', { class: 'block' }, h('h3', { class: 'block-title' }, 'Aranan kadrolar', l.headcount ? h('span', { class: 'hint' }, `Toplam ${l.headcount} kişi`) : null), rolesEl) : null,
+    jobEl ? block('İş bilgileri', jobEl) : null,
     block('Uygunluk', fitEl),
     summaryEl ? block('İlan özeti', summaryEl) : null,
     h('div', { class: 'actions' },
@@ -1024,13 +1243,18 @@ function buildDetail(l) {
     block('Başvuru durumu', statusSeg, appliedLine),
     h('section', { class: 'block' }, h('h3', { class: 'block-title' }, h('label', { for: 'note' }, 'Notum'), saved), note),
     h('section', { class: 'block' }, h('h3', { class: 'block-title' }, 'Başvuru adımları', doneCount), checklist),
-    h('p', { class: 'disclaimer' }, 'Uygunluk değerlendirmesi otomatik yapılır. Kesin şartlar ve tarihler için resmî ilanı esas alın.'));
+    h('p', { class: 'disclaimer' }, oz
+      ? 'Şartlar ilan metninden otomatik çıkarılır; başvurmadan önce ilanın kendisini okuyun. Başvuru ya da işe giriş için sizden para isteyen ilanlara itibar etmeyin.'
+      : 'Uygunluk değerlendirmesi otomatik yapılır. Kesin şartlar ve tarihler için resmî ilanı esas alın.'));
   const newTab = () => h('span', { class: 'sr-only' }, ' (yeni sekmede açılır)');
   const official = l.officialUrl || l.url, apply = l.applyUrl && l.applyUrl !== official ? l.applyUrl : null;
-  const foot = h('div', { class: 'sheet-foot' },
-    official ? extLink(official, apply ? 'btn btn--secondary' : 'btn btn--primary', apply ? 'Resmî ilan' : 'Resmî ilanı aç', apply ? null : icon('external', 'icon--sm'), newTab()) : null,
-    apply ? extLink(apply, 'btn btn--primary', 'Başvuruya git', icon('external', 'icon--sm'), newTab()) : null,
-    !official && !apply ? h('p', { class: 'small muted' }, 'Bu ilan için resmî bağlantı bulunamadı; kurumun sitesinden kontrol edin.') : null);
+  const foot = oz ? h('div', { class: 'sheet-foot' },
+    l.url ? extLink(l.url, 'btn btn--primary', 'İlanı aç ve başvur', icon('external', 'icon--sm'), newTab())
+      : h('p', { class: 'small muted' }, 'Bu ilanın bağlantısı bulunamadı.'))
+    : h('div', { class: 'sheet-foot' },
+      official ? extLink(official, apply ? 'btn btn--secondary' : 'btn btn--primary', apply ? 'Resmî ilan' : 'Resmî ilanı aç', apply ? null : icon('external', 'icon--sm'), newTab()) : null,
+      apply ? extLink(apply, 'btn btn--primary', 'Başvuruya git', icon('external', 'icon--sm'), newTab()) : null,
+      !official && !apply ? h('p', { class: 'small muted' }, 'Bu ilan için resmî bağlantı bulunamadı; kurumun sitesinden kontrol edin.') : null);
   dlg.replaceChildren(head, body, foot);
 }
 /* Başvuru durumu: beş adımlı izleyici + "ilgilenmiyorum" seçeneği (tek radyo grubu). */

@@ -3,7 +3,7 @@ name: Günlük ilan taraması
 on:
   schedule:
     # 07:47 UTC = 10:47 Türkiye saati. GitHub zamanlanmış işleri birkaç dakika gecikebilir;
-    # tarama ~2 dakika sürer, bildirim 11.00 civarında telefona ulaşır.
+    # tarama 2-4 dakika sürer, bildirim 11.00 civarında telefona ulaşır.
     - cron: '47 7 * * *'
   workflow_dispatch:
     inputs:
@@ -62,7 +62,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/listings.json
+          # Özel sektör kaynaklarının önbelleği de saklanır: okunan ilan sayfaları ertesi gün yeniden istenmez
+          git add site/data/listings.json collector/cache
           git diff --cached --quiet || git commit -m "Veri: $(TZ=Europe/Istanbul date +%F) taraması"
           git pull --rebase origin main
           git push origin HEAD:main

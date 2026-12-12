@@ -12,12 +12,17 @@ import { fetchText, fetchJson, mapLimit, absoluteUrl } from './http.mjs';
 import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, findDeadline, titleTokens, jaccard } from './normalize.mjs';
 import { evaluate, locate } from './match.mjs';
 import { rolesFromText, headline, tidyRoles } from './roles.mjs';
+import { evaluateJob, familyOf, FAMILIES } from './jobs.mjs';
 import { buildDigest, sendNtfy } from './notify.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.KADRO_OUT || path.join(ROOT, 'site', 'data', 'listings.json');
 const SOURCE_TIMEOUT_MS = 120000;
-const MAX_LISTINGS = 400;
+const MAX_LISTINGS = 700;
+// Özel sektör ilanı kaynağında görünmez olduktan sonra bu kadar gün daha listede kalır
+const OZEL_GRACE_DAYS = 2;
+// Kaynağa hiç ulaşılamıyorsa eldeki özel sektör ilanları en çok bu kadar gün tutulur
+const OZEL_STALE_DAYS = 7;
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
@@ -86,6 +91,7 @@ function buildSummary(summary, body) {
 }
 
 function normalizeItem(raw, source, today) {
+  const sector = source.sector === 'ozel' || raw.sector === 'ozel' ? 'ozel' : 'kamu';
   const title = cleanText(raw.title).slice(0, 220);
   const url = canonicalUrl(raw.url);
   if (!title || !url || !/^https?:/i.test(url)) return null;
@@ -99,10 +105,13 @@ function normalizeItem(raw, source, today) {
   if (deadline && ((publishedAt && deadline < publishedAt) || daysBetween(today, deadline) > 365)) deadline = null;
   // Arşivden gelen eski kayıtlar: 60 günden eski ve geçerli son tarihi olmayan ilanları alma
   if (publishedAt && daysBetween(publishedAt, today) > 60 && !(deadline && deadline >= today)) return null;
-  const institution = cleanText(raw.institution) || INSTITUTION_RE.exec(title)?.[1]?.trim() || null;
+  const institution = cleanText(raw.institution).slice(0, 140) || (sector === 'kamu' ? INSTITUTION_RE.exec(title)?.[1]?.trim() : null) || null;
   const f = fold(`${title} ${summary} ${body}`);
   return {
     id: shortId(raw.idKey || url),
+    sector,
+    facts: sector === 'ozel' && raw.facts && typeof raw.facts === 'object' ? raw.facts : null,
+    multiCity: raw.multiCity === true,
     fixed: raw.fixed || null,
     roles: Array.isArray(raw.roles) && raw.roles.length ? raw.roles : null,
     headcount: Number.isFinite(raw.headcount) && raw.headcount > 0 ? raw.headcount : null,
@@ -112,7 +121,7 @@ function normalizeItem(raw, source, today) {
     source: source.id,
     sourceName: source.name,
     url,
-    applyUrl: canonicalUrl(raw.applyUrl || '') || inferApplyUrl(f),
+    applyUrl: canonicalUrl(raw.applyUrl || '') || (sector === 'kamu' ? inferApplyUrl(f) : null),
     officialUrl: canonicalUrl(raw.officialUrl || '') || null,
     publishedAt,
     deadline,
@@ -126,15 +135,35 @@ function normalizeItem(raw, source, today) {
 async function runSource(source, ctx) {
   const started = Date.now();
   try {
-    const items = await withTimeout(source.fetchListings(ctx), SOURCE_TIMEOUT_MS, source.id);
+    const items = await withTimeout(source.fetchListings(ctx), source.timeoutMs || SOURCE_TIMEOUT_MS, source.id);
     const list = (items || []).map((raw) => normalizeItem(raw, source, ctx.today)).filter(Boolean);
     const kept = source.needsFilter ? list.filter((l) => RELEVANT_RE.test(fold(`${l.title} ${l.summary}`))) : list;
     console.log(`  ✓ ${source.name}: ${kept.length} ilan (${Date.now() - started} ms)`);
-    return { status: { id: source.id, name: source.name, url: source.homepage, ok: true, count: kept.length, error: null }, items: kept };
+    return { status: { id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', url: source.homepage, ok: true, count: kept.length, error: null }, items: kept };
   } catch (err) {
     console.log(`  ✗ ${source.name}: ${err.message}`);
-    return { status: { id: source.id, name: source.name, url: source.homepage, ok: false, count: 0, error: String(err.message).slice(0, 160) }, items: [] };
+    return { status: { id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', url: source.homepage, ok: false, count: 0, error: String(err.message).slice(0, 160) }, items: [] };
   }
+}
+
+const COMPANY_NOISE = new Set(['a.s', 'as', 'a.s.', 'ltd', 'sti', 'ltd.sti', 'san', 'tic', 've', 'anonim', 'limited', 'sirketi', 'sirket', 'ins', 'tur', 'turizm', 'gida', 'ith', 'ihr', 'paz', 'hiz', 'ozel', 'grup', 'group', 'gizli', 'firma']);
+const companyKey = (name) => fold(name).replace(/[.,/()\-–]+/g, ' ').split(/\s+/).filter((w) => w.length > 1 && !COMPANY_NOISE.has(w)).slice(0, 2).join(' ');
+const titleKey = (title) => fold(title).replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/** Özel sektör: aynı işverenin aynı unvanlı ilanı farklı sitelerde ya da ilçelerde yinelenir; tek kayıt kalır. */
+function dedupeJobs(items) {
+  const kept = new Map();
+  for (const item of [...items].sort((a, b) => a.priority - b.priority)) {
+    const company = companyKey(item.institution || '');
+    const key = company ? `${company}|${titleKey(item.title)}` : `id|${item.id}`;
+    const twin = kept.get(key);
+    if (!twin) { kept.set(key, { ...item, mergedIds: [item.id] }); continue; }
+    twin.mergedIds.push(item.id);
+    if (!twin.facts?.detail && item.facts?.detail) twin.facts = { ...item.facts, district: twin.facts?.district || item.facts.district };
+    if (!twin.deadline && item.deadline) twin.deadline = item.deadline;
+    if (item.publishedAt && (!twin.publishedAt || item.publishedAt > twin.publishedAt)) twin.publishedAt = item.publishedAt;
+  }
+  return [...kept.values()];
 }
 
 /** Aynı ilanın farklı kaynaklardaki kopyalarını birleştirir (öncelikli kaynak kalır). */
@@ -197,17 +226,65 @@ async function main() {
   const active = SOURCES.filter((s) => !only.length || only.includes(s.id)).map((s, i) => ({ priority: i, ...s }));
   console.log(`Kadro Takip toplayıcı — ${today} — ${active.length} kaynak`);
 
-  const ctx = { today, fetchText, fetchJson, mapLimit, absoluteUrl, cleanText, fold, parseTrDate, findDeadline };
-  const results = await Promise.all(active.map((s) => runSource(s, ctx)));
-  const fetched = dedupe(results.flatMap((r) => r.items));
-
   const previous = await readPrevious();
+  // Özel sektör kaynakları daha önce okunan ilanın şartlarını yeniden okumaz
+  const prevByUrl = new Map(previous.filter((p) => p.url).map((p) => [p.url, p]));
+  const known = (url) => prevByUrl.get(canonicalUrl(url)) || null;
+  const ctx = { today, fetchText, fetchJson, mapLimit, absoluteUrl, cleanText, fold, parseTrDate, findDeadline, known };
+  const results = await Promise.all(active.map((s) => runSource(s, ctx)));
+  const all = results.flatMap((r) => r.items);
+  const fetched = [...dedupe(all.filter((i) => i.sector !== 'ozel')), ...dedupeJobs(all.filter((i) => i.sector === 'ozel'))];
+
   const validSources = new Set(SOURCES.map((s) => s.id));
-  const prevById = new Map(previous.filter((p) => validSources.has(p.source)).map((p) => [p.id, p]));
+  // Taraması bırakılan bir özel sektör kaynağının ilanları hemen silinmez; OZEL_STALE_DAYS sonunda kendiliğinden düşer
+  const prevById = new Map(previous.filter((p) => validSources.has(p.source) || p.sector === 'ozel').map((p) => [p.id, p]));
 
   const listings = [];
   const seenIds = new Set();
   for (const item of fetched) {
+    if (item.sector === 'ozel') {
+      const result = evaluateJob(item, profile, today);
+      for (const id of item.mergedIds) seenIds.add(id);
+      // Hedef dışı ya da şartı tutmayan özel sektör ilanı listeye alınmaz
+      if (result.match.level === 'uygun_degil') continue;
+      const firstSeen = item.mergedIds.map((id) => prevById.get(id)?.firstSeen).filter(Boolean).sort()[0] || today;
+      const f = item.facts || {};
+      listings.push({
+        id: item.id,
+        sector: 'ozel',
+        family: result.family,
+        title: item.title,
+        institution: item.institution,
+        source: item.source,
+        sourceName: item.sourceName,
+        url: item.url,
+        applyUrl: item.applyUrl || item.url,
+        officialUrl: null,
+        publishedAt: item.publishedAt,
+        firstSeen,
+        lastSeen: today,
+        deadline: item.deadline,
+        cities: ['Antalya'],
+        scope: 'antalya',
+        positions: [],
+        roles: [],
+        rolesTotal: 0,
+        rolesNote: null,
+        headcount: null,
+        kind: null,
+        summary: '',
+        facts: {
+          district: f.district || null, work: f.work || null, model: f.model || null, branch: f.branch || null,
+          edu: f.edu || null, eduPref: f.eduPref === true, exp: f.exp || null, expYears: f.expYears || null,
+          lang: f.lang || [], langPref: f.langPref || [], age: f.age || null, male: f.male === true, driving: f.driving === true,
+          office: f.office === true, detail: f.detail === true, multiCity: item.multiCity === true,
+        },
+        match: result.match,
+        tags: result.tags,
+        isNew: firstSeen === today,
+      });
+      continue;
+    }
     let loc = locate(item, profile);
     let result;
     if (item.fixed) {
@@ -234,6 +311,8 @@ async function main() {
     for (const id of item.mergedIds) seenIds.add(id);
     listings.push({
       id: item.id,
+      sector: 'kamu',
+      family: familyOf(`${item.title} ${result.positions.join(' ')} ${tidy.roles.filter((r) => r.fit === 'hedef').map((r) => r.name).join(' ')}`),
       title: item.title,
       institution: item.institution,
       source: item.source,
@@ -260,15 +339,22 @@ async function main() {
   }
 
   // Bugün kaynakta görünmeyen ama süresi dolmamış eski ilanları koru
+  const okSourceIds = new Set(results.filter((r) => r.status.ok).map((r) => r.status.id));
   for (const old of prevById.values()) {
     if (seenIds.has(old.id)) continue;
     if (only.length && !only.includes(old.source)) { listings.push({ ...old, isNew: false }); continue; }
+    // Özel sektör ilanı kaynağından kalktıysa (doldu ya da kapandı) birkaç gün sonra listeden düşer
+    if (old.sector === 'ozel') {
+      const unseen = daysBetween(old.lastSeen || old.firstSeen || today, today);
+      if (unseen > (okSourceIds.has(old.source) ? OZEL_GRACE_DAYS : OZEL_STALE_DAYS)) continue;
+    }
     listings.push({ ...old, isNew: old.firstSeen === today });
   }
 
   const pruned = listings.filter((l) => {
     const age = daysBetween(l.firstSeen || today, today);
-    if (l.deadline) return daysBetween(l.deadline, today) <= 3;
+    if (l.deadline) return daysBetween(l.deadline, today) <= (l.sector === 'ozel' ? 0 : 3);
+    if (l.sector === 'ozel') return true; // kaynağında göründüğü sürece kalır
     if (l.match?.level === 'uygun_degil') return age <= 10;
     return age <= 30;
   });
@@ -290,6 +376,7 @@ async function main() {
       iller: profile.iller,
       belgeler: (profile.belgeler || []).map((b) => BELGE_LABELS[b] || b),
     },
+    families: FAMILIES.map(({ id, label, short }) => ({ id, label, short })),
     sources: results.map((r) => r.status),
     listings: finalList,
   };
@@ -297,8 +384,9 @@ async function main() {
   await writeFile(OUT, JSON.stringify(output, null, 1) + '\n', 'utf8');
 
   const counts = finalList.reduce((acc, l) => ((acc[l.match.level] = (acc[l.match.level] || 0) + 1), acc), {});
+  const nOzel = finalList.filter((l) => l.sector === 'ozel').length;
   const fresh = finalList.filter((l) => l.isNew && l.scope !== 'diger' && l.match.level !== 'uygun_degil');
-  console.log(`Toplam ${finalList.length} ilan — uygun ${counts.uygun || 0}, incele ${counts.incele || 0}, uygun değil ${counts.uygun_degil || 0}; bugün yeni ve ilgili: ${fresh.length}`);
+  console.log(`Toplam ${finalList.length} ilan (kamu ${finalList.length - nOzel}, özel ${nOzel}) — uygun ${counts.uygun || 0}, incele ${counts.incele || 0}, uygun değil ${counts.uygun_degil || 0}; bugün yeni ve ilgili: ${fresh.length}`);
 
   const okSources = results.filter((r) => r.status.ok).length;
   if (!flag('no-notify')) {

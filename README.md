@@ -1,6 +1,6 @@
 # Kadro Takip
 
-KPSS puanına ve mezuniyete uygun kamu personel alım ilanlarını her gün toplayan, profile göre değerlendiren ve telefona bildiren kişisel takip uygulaması.
+KPSS puanına ve mezuniyete uygun kamu personel alım ilanlarını ve Antalya'daki özel sektör büro, sekreterlik, muhasebe ve benzeri iş ilanlarını her gün toplayan, profile göre değerlendiren ve telefona bildiren kişisel takip uygulaması.
 
 - **Uygulama:** https://coniiamca.github.io/kadro-takip/ (telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
 - **Tarama:** her gün ~10.50'de (Türkiye saati) GitHub Actions üzerinde çalışır, bildirim 11.00 civarında gelir
@@ -73,9 +73,18 @@ npm run site
 | `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
 | `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları |
 | `isinolsa`, `kpsshaber` | Haber beslemeleri (yalnızca gerçek ilan haberleri) |
+| `isinolsun`, `secretcv`, `elemannet` | Özel sektör: İşin Olsun, SecretCV ve Eleman.net'teki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası) |
 
 Kariyer Kapısı ilanlarında değerlendirme kadro bazında yapılır: büro kadrosu lise düzeyinde değilse ya da
 lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
+
+### Özel sektör ilanları
+
+- İş alanları `collector/jobs.mjs` içindeki `FAMILIES` listesindedir (ofis/büro ve kâtiplik, sekreter/asistan, tıbbi sekreter ve hasta kabul, muhasebe, insan kaynakları, resepsiyon, müşteri hizmetleri, operasyon/veri giriş). Yeni bir unvan eklemek için ilgili alanın düzenli ifadesini genişletin; `collector/test/jobs.test.mjs` örnekleri gösterir.
+- İlan sayfası bir kez okunur; öğrenim, deneyim, yabancı dil, yaş gibi şartlar çıkarılıp `collector/cache/<kaynak>.json` içinde saklanır. İlan metninin kendisi saklanmaz ve yayımlanmaz.
+- Değerlendirme: lise mezununun başvurabildiği, deneyim/dil şartı olmayan ilan "uygun"; şartı okunamayan ya da bakılması gereken bir şartı olan ilan "incele"; lisans şartı arayan ilan listeye alınmaz.
+- İstekler sırayla ve aralıklı gönderilir, sitelerin `robots.txt` kurallarına uyulur. Bir site isteği reddederse (401/403/429/503) o kaynak o gün durur.
+- Kariyer.net, Indeed, Yenibiris, Jooble ve Careerjet otomatik istekleri engellediği (robot doğrulaması), İŞKUR ilan araması da otomatik sorguyu reddettiği için **taranmaz**; bu engeller aşılmaz. Uygulama bu siteler için seçili iş alanının arama bağlantısını verir.
 
 ### Kariyer Kapısı ayrıntıları ve Türkiye'den tarama
 

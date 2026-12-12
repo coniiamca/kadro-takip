@@ -11,8 +11,10 @@ function trDate(iso) {
 export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
   const open = (l) => !l.deadline || l.deadline >= today;
   const fresh = listings.filter((l) => l.isNew && l.scope !== 'diger' && l.match.level !== 'uygun_degil' && open(l));
-  const strong = fresh.filter((l) => l.match.level === 'uygun');
-  const maybe = fresh.filter((l) => l.match.level === 'incele');
+  // Kamu ilanları önce: sayıları az, başvuru süreleri kısa
+  const kamuFirst = (a, b) => (a.sector === 'ozel') - (b.sector === 'ozel');
+  const strong = fresh.filter((l) => l.match.level === 'uygun').sort(kamuFirst);
+  const maybe = fresh.filter((l) => l.match.level === 'incele').sort(kamuFirst);
   const tomorrow = addDays(today, 1);
   const closing = listings.filter(
     (l) => !l.isNew && l.match.level === 'uygun' && l.scope !== 'diger' && (l.deadline === today || l.deadline === tomorrow),
@@ -30,7 +32,9 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
 
   const lines = [];
   const openRoles = (l) => (l.roles || []).filter((r) => r.fit === 'hedef' || r.fit === 'acik').slice(0, 2).map((r) => r.name).join(', ');
-  const line = (l) => `• ${l.title}${openRoles(l) ? ` — ${openRoles(l)}` : ''}${l.deadline ? ` (son: ${trDate(l.deadline)})` : ''}`;
+  const short = (s, n) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
+  const extra = (l) => (l.sector === 'ozel' ? short(l.institution || '', 38) : openRoles(l));
+  const line = (l) => `• ${l.title}${extra(l) ? ` — ${extra(l)}` : ''}${l.deadline ? ` (son: ${trDate(l.deadline)})` : ''}`;
   const top = [...strong, ...maybe].slice(0, 5);
   for (const l of top) lines.push(line(l));
   if (fresh.length > top.length) lines.push(`+${fresh.length - top.length} ilan daha`);
@@ -41,7 +45,9 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
   }
 
   let title;
-  if (strong.length) title = `${strong.length} yeni uygun ilan${maybe.length ? ` (+${maybe.length} incelenecek)` : ''}`;
+  const nOzel = strong.filter((l) => l.sector === 'ozel').length;
+  const split = nOzel && nOzel < strong.length ? ` · ${strong.length - nOzel} kamu, ${nOzel} özel` : nOzel ? ' · özel sektör' : '';
+  if (strong.length) title = `${strong.length} yeni uygun ilan${split}${maybe.length ? ` (+${maybe.length} incelenecek)` : ''}`;
   else if (maybe.length) title = `${maybe.length} yeni ilan incelemeni bekliyor`;
   else title = `${closing.length} ilanın süresi dolmak üzere`;
 
