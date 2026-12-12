@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T01:01:10.833Z",
+ "generatedAt": "2026-12-12T01:10:55.052Z",
  "profile": {
   "puanTuru": "P94",
   "puan": 76,
@@ -120,10 +120,9 @@
    "name": "KPSS Haber",
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
-   "ok": true,
-   "count": 8,
-   "error": null,
-   "cachedAt": null
+   "ok": false,
+   "count": 0,
+   "error": "Beslemeler okunamadı"
   },
   {
    "id": "isinolsun",
