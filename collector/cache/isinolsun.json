@@ -2,12 +2,12 @@
  "savedAt": "2026-12-12",
  "items": [
   {
-   "idKey": "isinolsun:3DAC7429DEEC4DF2A798F927B09DFF4C",
-   "title": "Ofis Görevlisi",
-   "institution": "TUNCAY EMLAK",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
-   "publishedAt": "2026-12-10",
+   "idKey": "isinolsun:82BF8372DAC941B9AB5B78886E2BC06B",
+   "title": "Ofis Çalışanı",
+   "institution": "SİPER YANGIN GÜVENLİK SİSTEMLERİ LTD.ŞTİ",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
+   "publishedAt": "2026-12-05",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -17,17 +17,17 @@
    "facts": {
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Alanya",
+    "district": "Muratpaşa",
     "branch": null,
     "detail": true
    }
   },
   {
-   "idKey": "isinolsun:9809651B7FAB49738302D8CDDF0714DC",
-   "title": "Ofis Görevlisi",
-   "institution": "Bekir Kocakaya",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
+   "idKey": "isinolsun:1A84F62696BA4122B3760E00F16A7C3C",
+   "title": "Ofis Çalışanı",
+   "institution": "Bilgi Ağacı Yayınları",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
    "publishedAt": "2026-11-27",
    "deadline": null,
    "cities": [
@@ -132,6 +132,27 @@
    }
   },
   {
+   "idKey": "isinolsun:3DAC7429DEEC4DF2A798F927B09DFF4C",
+   "title": "Ofis Görevlisi",
+   "institution": "TUNCAY EMLAK",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tuncay-emlak-0ioj3DAC7429DEEC4DF2A798F927B09DFF4C",
+   "publishedAt": "2026-12-10",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Alanya",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
    "idKey": "isinolsun:541318731CA7402A9E451AC6C2618145",
    "title": "Ofis Çalışanı",
    "institution": "İnnova Grafik Reklam İnşaat San. ve Tic. Ltd. Şti.",
@@ -176,27 +197,6 @@
     "district": "Kepez",
     "branch": null,
     "exp": "var",
-    "detail": true
-   }
-  },
-  {
-   "idKey": "isinolsun:82BF8372DAC941B9AB5B78886E2BC06B",
-   "title": "Ofis Çalışanı",
-   "institution": "SİPER YANGIN GÜVENLİK SİSTEMLERİ LTD.ŞTİ",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
-   "publishedAt": "2026-12-05",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Muratpaşa",
-    "branch": null,
     "detail": true
    }
   },
@@ -309,27 +309,6 @@
    }
   },
   {
-   "idKey": "isinolsun:1A84F62696BA4122B3760E00F16A7C3C",
-   "title": "Ofis Çalışanı",
-   "institution": "Bilgi Ağacı Yayınları",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Muratpaşa",
-    "branch": null,
-    "detail": true
-   }
-  },
-  {
    "idKey": "isinolsun:F9676ABEFCC24FF8A992670FA8AF34B3",
    "title": "Ofis Çalışanı",
    "institution": "serdesin kahvaltı mangal",
@@ -356,6 +335,27 @@
    "institution": "seral turizm",
    "url": "https://isinolsun.com/is-ilani/ofis-calisani-seral-turizm-0iojF00A6ACF49604179AD57B88073CA8F77",
    "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-seral-turizm-0iojF00A6ACF49604179AD57B88073CA8F77",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:9809651B7FAB49738302D8CDDF0714DC",
+   "title": "Ofis Görevlisi",
+   "institution": "Bekir Kocakaya",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-bekir-kocakaya-0ioj9809651B7FAB49738302D8CDDF0714DC",
    "publishedAt": "2026-11-27",
    "deadline": null,
    "cities": [
@@ -507,6 +507,48 @@
    }
   },
   {
+   "idKey": "isinolsun:83958B0446854ADCB253C670FBEDB674",
+   "title": "Muhasebe ve İdari işler Uzmanı",
+   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:C7727CFEF613410695C978BEAC3BA8BB",
+   "title": "İdari Personel",
+   "institution": "Madelyn Marcel Güzellik Merkezleri",
+   "url": "https://isinolsun.com/is-ilani/idari-personel-madelyn-marcel-guzellik-merkezleri-0iojC7727CFEF613410695C978BEAC3BA8BB",
+   "applyUrl": "https://isinolsun.com/is-ilani/idari-personel-madelyn-marcel-guzellik-merkezleri-0iojC7727CFEF613410695C978BEAC3BA8BB",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
    "idKey": "isinolsun:7E1F4034CD524793B9B537AB225FB999",
    "title": "Ön Muhasebe ve İdari İşler Elemanı",
    "institution": "yk medikal kozmetik güzellik ldt şti",
@@ -534,32 +576,11 @@
    }
   },
   {
-   "idKey": "isinolsun:C7727CFEF613410695C978BEAC3BA8BB",
-   "title": "İdari Personel",
-   "institution": "Madelyn Marcel Güzellik Merkezleri",
-   "url": "https://isinolsun.com/is-ilani/idari-personel-madelyn-marcel-guzellik-merkezleri-0iojC7727CFEF613410695C978BEAC3BA8BB",
-   "applyUrl": "https://isinolsun.com/is-ilani/idari-personel-madelyn-marcel-guzellik-merkezleri-0iojC7727CFEF613410695C978BEAC3BA8BB",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Muratpaşa",
-    "branch": null,
-    "detail": true
-   }
-  },
-  {
-   "idKey": "isinolsun:83958B0446854ADCB253C670FBEDB674",
-   "title": "Muhasebe ve İdari işler Uzmanı",
-   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "idKey": "isinolsun:DF838844C6C645789F61D74183DB66D8",
+   "title": "Şantiye Muhasebecisi",
+   "institution": "İlfet Akkuş Takas",
+   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
    "publishedAt": "2026-11-27",
    "deadline": null,
    "cities": [
@@ -576,32 +597,11 @@
    }
   },
   {
-   "idKey": "isinolsun:4F2F2629C73042619DF3ECABB23B2D1E",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "DEDE AKTAŞ",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
-   "publishedAt": "2026-11-28",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Döşemealtı",
-    "branch": null,
-    "detail": true
-   }
-  },
-  {
-   "idKey": "isinolsun:5944921C95474C44964ED567B4ACE1D9",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "TSA ALÜMİNYUM",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "idKey": "isinolsun:9DC68D4C72A14018B04A4E48B22A55CA",
+   "title": "Muhasebe Sorumlusu",
+   "institution": "Gizli Firma",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-sorumlusu-gizli-firma-0ioj9DC68D4C72A14018B04A4E48B22A55CA",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-sorumlusu-gizli-firma-0ioj9DC68D4C72A14018B04A4E48B22A55CA",
    "publishedAt": "2026-11-27",
    "deadline": null,
    "cities": [
@@ -612,8 +612,13 @@
    "facts": {
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Kepez",
+    "district": "Aksu",
     "branch": null,
+    "edu": [
+     "onlisans",
+     "lisans"
+    ],
+    "exp": "var",
     "detail": true
    }
   },
@@ -946,32 +951,6 @@
    }
   },
   {
-   "idKey": "isinolsun:9DC68D4C72A14018B04A4E48B22A55CA",
-   "title": "Muhasebe Sorumlusu",
-   "institution": "Gizli Firma",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-sorumlusu-gizli-firma-0ioj9DC68D4C72A14018B04A4E48B22A55CA",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-sorumlusu-gizli-firma-0ioj9DC68D4C72A14018B04A4E48B22A55CA",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Aksu",
-    "branch": null,
-    "edu": [
-     "onlisans",
-     "lisans"
-    ],
-    "exp": "var",
-    "detail": true
-   }
-  },
-  {
    "idKey": "isinolsun:D16790A5995D443FB00DF0BCD8BC0BC5",
    "title": "Muhasebe Sorumlusu",
    "institution": "Gizli Firma",
@@ -1102,7 +1081,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Konyaaltı",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1122,7 +1102,11 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": null,
-    "branch": null
+    "branch": null,
+    "eduPref": true,
+    "exp": "var",
+    "expYears": 3,
+    "detail": true
    }
   },
   {
@@ -1394,6 +1378,27 @@
    }
   },
   {
+   "idKey": "isinolsun:4F2F2629C73042619DF3ECABB23B2D1E",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "DEDE AKTAŞ",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-dede-aktas-0ioj4F2F2629C73042619DF3ECABB23B2D1E",
+   "publishedAt": "2026-11-28",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Döşemealtı",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
    "idKey": "isinolsun:5DE734A175384236B11A958E62B180D3",
    "title": "Ön Muhasebe Elemanı",
    "institution": "Varuna Gezgin",
@@ -1410,7 +1415,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": null,
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1430,7 +1436,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1450,7 +1457,10 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Muratpaşa",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "expYears": 3,
+    "detail": true
    }
   },
   {
@@ -1470,15 +1480,18 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "expYears": 3,
+    "detail": true
    }
   },
   {
-   "idKey": "isinolsun:852E004A446A4ED1BBFB3BB7426E144C",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "FABA PROJE İNŞAAT",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
+   "idKey": "isinolsun:D4DB949739AF45ABA2490AFB8E7A3979",
+   "title": "Genel Muhasebe Uzmanı",
+   "institution": "İHSAN KÜÇÜKKAHRAMAN",
+   "url": "https://isinolsun.com/is-ilani/genel-muhasebe-uzmani-ihsan-kucukkahraman-0iojD4DB949739AF45ABA2490AFB8E7A3979",
+   "applyUrl": "https://isinolsun.com/is-ilani/genel-muhasebe-uzmani-ihsan-kucukkahraman-0iojD4DB949739AF45ABA2490AFB8E7A3979",
    "publishedAt": "2026-11-27",
    "deadline": null,
    "cities": [
@@ -1490,7 +1503,36 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Muratpaşa",
-    "branch": null
+    "branch": null,
+    "edu": [
+     "lisans"
+    ],
+    "exp": "var",
+    "expYears": 3,
+    "male": true,
+    "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:B33B0093754D47DC8A23852D13BDF0E2",
+   "title": "Ön Muhasebe Personeli",
+   "institution": "TROPİTEK TROPİKAL MEYVE ÜRETİM İTHALAT İHRACAT SANAYİ TİCARET ANONİM ŞİRKETİ",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Serik",
+    "branch": null,
+    "exp": "var",
+    "detail": true
    }
   },
   {
@@ -1510,7 +1552,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1530,7 +1573,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Manavgat",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1570,7 +1614,10 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Konyaaltı",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "expYears": 3,
+    "detail": true
    }
   },
   {
@@ -1590,27 +1637,10 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Döşemealtı",
-    "branch": null
-   }
-  },
-  {
-   "idKey": "isinolsun:B33B0093754D47DC8A23852D13BDF0E2",
-   "title": "Ön Muhasebe Personeli",
-   "institution": "TROPİTEK TROPİKAL MEYVE ÜRETİM İTHALAT İHRACAT SANAYİ TİCARET ANONİM ŞİRKETİ",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tropitek-tropikal-meyve-uretim-ithalat-ihracat-sanayi-ticaret-anonim-sirketi-0iojB33B0093754D47DC8A23852D13BDF0E2",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Serik",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "expYears": 3,
+    "detail": true
    }
   },
   {
@@ -1630,7 +1660,9 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Konyaaltı",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "detail": true
    }
   },
   {
@@ -1672,7 +1704,9 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "exp": "var",
+    "detail": true
    }
   },
   {
@@ -1692,7 +1726,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Muratpaşa",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1712,7 +1747,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1732,7 +1768,54 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Muratpaşa",
-    "branch": null
+    "branch": null,
+    "edu": [
+     "lisans"
+    ],
+    "office": true,
+    "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:5944921C95474C44964ED567B4ACE1D9",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "TSA ALÜMİNYUM",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-tsa-aluminyum-0ioj5944921C95474C44964ED567B4ACE1D9",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:852E004A446A4ED1BBFB3BB7426E144C",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "FABA PROJE İNŞAAT",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-faba-proje-insaat-0ioj852E004A446A4ED1BBFB3BB7426E144C",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1752,7 +1835,8 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Kepez",
-    "branch": null
+    "branch": null,
+    "detail": true
    }
   },
   {
@@ -1816,27 +1900,6 @@
    }
   },
   {
-   "idKey": "isinolsun:268F682B448C48A4BA59D3B6F8A34323",
-   "title": "Resepsiyonist",
-   "institution": "Dora Spa",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
-   "publishedAt": "2026-11-29",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Konyaaltı",
-    "branch": null,
-    "detail": true
-   }
-  },
-  {
    "idKey": "isinolsun:A509E2837A27409F9DB7A57D89AD52D1",
    "title": "Resepsiyonist",
    "institution": "ANALOGİA TURİZM SANAYİ VE TİC. A.Ş.",
@@ -1853,6 +1916,26 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Muratpaşa",
+    "branch": null
+   }
+  },
+  {
+   "idKey": "isinolsun:4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "title": "Resepsiyonist",
+   "institution": "world cities",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kemer",
     "branch": null
    }
   },
@@ -2003,6 +2086,27 @@
    }
   },
   {
+   "idKey": "isinolsun:268F682B448C48A4BA59D3B6F8A34323",
+   "title": "Resepsiyonist",
+   "institution": "Dora Spa",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "publishedAt": "2026-11-29",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Konyaaltı",
+    "branch": null,
+    "detail": true
+   }
+  },
+  {
    "idKey": "isinolsun:41A985832F4349A28A8BDFC867498732",
    "title": "Resepsiyonist",
    "institution": "Nivasole Lara Hotel",
@@ -2064,26 +2168,6 @@
     "work": "Tam Zamanlı",
     "model": null,
     "district": "Konyaaltı",
-    "branch": null
-   }
-  },
-  {
-   "idKey": "isinolsun:4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "title": "Resepsiyonist",
-   "institution": "world cities",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Kemer",
     "branch": null
    }
   },
@@ -2781,6 +2865,28 @@
    }
   },
   {
+   "idKey": "isinolsun:57FEA4FE1FC64207B330A80300952608",
+   "title": "Rezervasyon Sorumlusu",
+   "institution": "BEST SERVICE TRAVEL AGENCY",
+   "url": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
+   "applyUrl": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
+   "publishedAt": "2026-12-09",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "exp": "var",
+    "detail": true
+   }
+  },
+  {
    "idKey": "isinolsun:3AA2F54999C04FC49DABDC30E7D9E6DA",
    "title": "Rezervasyon Sorumlusu",
    "institution": "Noyan Golf Travel",
@@ -2804,28 +2910,6 @@
     "langPref": [
      "Almanca"
     ],
-    "detail": true
-   }
-  },
-  {
-   "idKey": "isinolsun:57FEA4FE1FC64207B330A80300952608",
-   "title": "Rezervasyon Sorumlusu",
-   "institution": "BEST SERVICE TRAVEL AGENCY",
-   "url": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
-   "applyUrl": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
-   "publishedAt": "2026-12-09",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Muratpaşa",
-    "branch": null,
-    "exp": "var",
     "detail": true
    }
   },
@@ -2896,26 +2980,6 @@
    }
   },
   {
-   "idKey": "isinolsun:27BAF37595984E7386439ACF1AEB9900",
-   "title": "Operasyon Görevlisi",
-   "institution": "Şekerler Turizm Taşımacılık Ve Tic. Ltd. Şti.",
-   "url": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
-   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
-   "publishedAt": "2026-11-27",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Muratpaşa",
-    "branch": null
-   }
-  },
-  {
    "idKey": "isinolsun:10283DBCD5B34A0EA11F5A014006AA8F",
    "title": "Gayrimenkul Operasyon Sorumlusu",
    "institution": "ANREVA KURUMSAL GAYRİMENKUL DEĞERLEME VE DANIŞMANLIK ANONİM ŞİRKETİ",
@@ -2934,6 +2998,26 @@
     "district": null,
     "branch": null,
     "detail": true
+   }
+  },
+  {
+   "idKey": "isinolsun:27BAF37595984E7386439ACF1AEB9900",
+   "title": "Operasyon Görevlisi",
+   "institution": "Şekerler Turizm Taşımacılık Ve Tic. Ltd. Şti.",
+   "url": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
+   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-gorevlisi-sekerler-turizm-tasimacilik-ve-tic-ltd-sti-0ioj27BAF37595984E7386439ACF1AEB9900",
+   "publishedAt": "2026-11-27",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null
    }
   },
   {
