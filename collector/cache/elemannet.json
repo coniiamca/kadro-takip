@@ -37,7 +37,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
@@ -71,7 +73,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
@@ -106,7 +110,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
@@ -140,7 +146,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
@@ -174,7 +182,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
@@ -208,7 +218,9 @@
     "driving": false,
     "office": false,
     "detail": true,
-    "multiCity": false
+    "multiCity": false,
+    "remote": false,
+    "local": true
    }
   },
   {
