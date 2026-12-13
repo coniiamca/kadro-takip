@@ -2,9 +2,14 @@ name: Günlük ilan taraması
 
 on:
   schedule:
-    # 07:47 UTC = 10:47 Türkiye saati. GitHub zamanlanmış işleri birkaç dakika gecikebilir;
-    # tarama 2-4 dakika sürer, bildirim 11.00 civarında telefona ulaşır.
+    # GitHub'ın zamanlayıcısı güvenilir değil: tetik saatlerce gecikebiliyor ya da hiç gelmeyebiliyor.
+    # Bu yüzden gün içinde dört deneme var (Türkiye saatiyle 10.47, 13.17, 16.47, 19.17). İlk gelen tarar ve
+    # bildirimi gönderir; sonrakiler günün yapıldığını görüp çıkar (bkz. collector/gunluk.mjs).
+    # Türkiye'deki bilgisayarın 10.15'teki önbellek gönderimi de günün taramasını başlatır.
     - cron: '47 7 * * *'
+    - cron: '17 10 * * *'
+    - cron: '47 13 * * *'
+    - cron: '17 16 * * *'
   workflow_dispatch:
     inputs:
       bildirim:
@@ -36,20 +41,33 @@ jobs:
       url: ${{ steps.yayin.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Tetiğin commit'i değil en güncel main: sırada bekleyen çalışma, öncekinin kaydettiği veriyi ve
+          # "bugün yapıldı" işaretini görmeli
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
           node-version: 24
 
+      - name: Bu tetikte ne yapılacak?
+        id: karar
+        env:
+          ILETI: ${{ github.event.head_commit.message }}
+          BILDIRIM_ISTENDI: ${{ inputs.bildirim }}
+        run: node collector/gunluk.mjs >> "$GITHUB_OUTPUT"
+
       - name: Testler
+        if: steps.karar.outputs.tara == 'true'
         run: node --test "collector/test/*.test.mjs"
 
       - name: İlanları topla
         id: topla
+        if: steps.karar.outputs.tara == 'true'
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          BILDIRIM: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.bildirim) }}
+          BILDIRIM: ${{ steps.karar.outputs.bildir }}
         run: |
           export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
           if [ "$BILDIRIM" = "true" ]; then
@@ -59,6 +77,7 @@ jobs:
           fi
 
       - name: Veriyi depoya kaydet
+        if: steps.karar.outputs.tara == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -69,10 +88,12 @@ jobs:
           git push origin HEAD:main
 
       - uses: actions/upload-pages-artifact@v5
+        if: steps.karar.outputs.tara == 'true'
         with:
           path: site
 
       - id: yayin
+        if: steps.karar.outputs.tara == 'true'
         uses: actions/deploy-pages@v5
 
       - name: Tarama başarısızsa işi başarısız göster

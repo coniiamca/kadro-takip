@@ -7,17 +7,25 @@ function trDate(iso) {
   return `${d}.${m}.${y}`;
 }
 
+/**
+ * İlan daha önce bir bildirimde yer aldı mı?
+ * Durum taramalar arasında taşınır: sessiz bir taramada (kod gönderimi, gece çalışması) bulunan ilan,
+ * bir sonraki bildirime kadar "bekliyor" kalır. Bu alan eklenmeden önceki kayıtlar bildirilmiş sayılır.
+ * @param {object|undefined} prev  ilanın önceki taramadaki kaydı
+ */
+export const wasNotified = (prev, firstSeen, today) => (prev ? prev.notified !== false : firstSeen !== today);
+
 /** Günlük bildirimin içeriğini hazırlar; gönderilecek bir şey yoksa null. */
 export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
   const open = (l) => !l.deadline || l.deadline >= today;
-  const fresh = listings.filter((l) => l.isNew && l.scope !== 'diger' && l.match.level !== 'uygun_degil' && open(l));
+  const fresh = listings.filter((l) => l.notified === false && l.scope !== 'diger' && l.match.level !== 'uygun_degil' && open(l));
   // Kamu ilanları önce: sayıları az, başvuru süreleri kısa
   const kamuFirst = (a, b) => (a.sector === 'ozel') - (b.sector === 'ozel');
   const strong = fresh.filter((l) => l.match.level === 'uygun').sort(kamuFirst);
   const maybe = fresh.filter((l) => l.match.level === 'incele').sort(kamuFirst);
   const tomorrow = addDays(today, 1);
   const closing = listings.filter(
-    (l) => !l.isNew && l.match.level === 'uygun' && l.scope !== 'diger' && (l.deadline === today || l.deadline === tomorrow),
+    (l) => l.notified !== false && l.match.level === 'uygun' && l.scope !== 'diger' && (l.deadline === today || l.deadline === tomorrow),
   );
 
   if (!fresh.length && !closing.length) {

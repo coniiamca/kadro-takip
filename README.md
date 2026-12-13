@@ -3,7 +3,11 @@
 KPSS puanına ve mezuniyete uygun kamu personel alım ilanlarını ve Antalya'daki özel sektör büro, sekreterlik, muhasebe ve benzeri iş ilanlarını her gün toplayan, profile göre değerlendiren ve telefona bildiren kişisel takip uygulaması.
 
 - **Uygulama:** https://coniiamca.github.io/kadro-takip/ (telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
-- **Tarama:** her gün ~10.50'de (Türkiye saati) GitHub Actions üzerinde çalışır, bildirim 11.00 civarında gelir
+- **Tarama:** her gün GitHub Actions üzerinde çalışır; bildirim günde bir kez, 10.20–11.00 arasında gelir.
+  GitHub'ın zamanlayıcısı gecikebildiği için tek tetiğe bağlı değildir: 10.47, 13.17, 16.47 ve 19.17'de (Türkiye saati)
+  dört deneme vardır, Türkiye'deki bilgisayarın 10.15'teki önbellek gönderimi de günün taramasını başlatır.
+  İlk gelen tarar ve bildirir, sonrakiler çıkar; gece gelen tetik telefonu çaldırmaz (`collector/gunluk.mjs`).
+  Sessiz bir taramada bulunan ilan bir sonraki bildirime kadar bekler (`notified` alanı), kaybolmaz
 - **Bildirim:** [ntfy](https://ntfy.sh) uygulaması üzerinden; kanal adı depoda değil, `NTFY_TOPIC` gizli değişkeninde durur
 
 ## Nasıl çalışır?

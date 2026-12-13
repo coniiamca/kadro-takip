@@ -13,7 +13,7 @@ import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, f
 import { evaluate, locate } from './match.mjs';
 import { rolesFromText, headline, tidyRoles } from './roles.mjs';
 import { evaluateJob, familyOf, FAMILIES } from './jobs.mjs';
-import { buildDigest, sendNtfy } from './notify.mjs';
+import { buildDigest, sendNtfy, wasNotified } from './notify.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.KADRO_OUT || path.join(ROOT, 'site', 'data', 'listings.json');
@@ -217,9 +217,9 @@ function dedupe(items) {
 async function readPrevious() {
   try {
     const data = JSON.parse(await readFile(OUT, 'utf8'));
-    return Array.isArray(data.listings) ? data.listings : [];
+    return { listings: Array.isArray(data.listings) ? data.listings : [], digestDate: data.digestDate || null, warnDate: data.warnDate || null };
   } catch {
-    return [];
+    return { listings: [], digestDate: null, warnDate: null };
   }
 }
 
@@ -231,7 +231,7 @@ async function main() {
   const active = SOURCES.filter((s) => !only.length || only.includes(s.id)).map((s, i) => ({ priority: i, ...s }));
   console.log(`Kadro Takip toplayıcı — ${today} — ${active.length} kaynak`);
 
-  const previous = await readPrevious();
+  const { listings: previous, digestDate: prevDigestDate, warnDate: prevWarnDate } = await readPrevious();
   // Özel sektör kaynakları daha önce okunan ilanın şartlarını yeniden okumaz
   const prevByUrl = new Map(previous.filter((p) => p.url).map((p) => [p.url, p]));
   const known = (url) => prevByUrl.get(canonicalUrl(url)) || null;
@@ -374,9 +374,43 @@ async function main() {
       String(a.deadline || '9999').localeCompare(String(b.deadline || '9999')),
   );
   const finalList = pruned.slice(0, MAX_LISTINGS);
+  for (const l of finalList) l.notified = wasNotified(prevById.get(l.id), l.firstSeen, today);
+
+  // Bildirim veriden önce: gönderilen ilanlar "bildirildi" diye işaretlenip öyle kaydedilir.
+  // digestDate = günlük bildirim taramasının tamamlandığı gün; iş akışı aynı gün ikinci kez tarayıp bildirmez.
+  const okSources = results.filter((r) => r.status.ok).length;
+  let digestDate = prevDigestDate;
+  let warnDate = prevWarnDate;
+  if (!flag('no-notify')) {
+    const ntfy = { topic: process.env.NTFY_TOPIC, server: process.env.NTFY_SERVER || undefined, click: process.env.SITE_URL };
+    if (okSources === 0) {
+      // Hiçbir kaynağa ulaşılamadı: gün işaretlenmez, sonraki tetik yeniden dener. Uyarı günde bir kez gider.
+      if (warnDate !== today) {
+        const sent = await sendNtfy({ title: 'İlan kaynaklarına ulaşılamadı', message: 'Tarama başarısız oldu; gün içinde yeniden denenecek.', priority: 3, tags: ['warning'] }, ntfy);
+        console.log(sent.sent ? 'Bildirim gönderildi: kaynaklara ulaşılamadı' : `Bildirim gönderilmedi: ${sent.reason}`);
+        if (sent.sent) warnDate = today;
+      }
+    } else {
+      const digest = buildDigest(finalList, today, { notifyWhenEmpty: profile.bildirim?.yeniIlanYoksaDaHaberVer !== false });
+      let delivered = true;
+      if (digest) {
+        const sent = await sendNtfy(digest, ntfy);
+        delivered = sent.sent;
+        console.log(sent.sent ? `Bildirim gönderildi: ${digest.title}` : `Bildirim gönderilmedi: ${sent.reason}`);
+      } else {
+        console.log('Bildirilecek yeni ilan yok.');
+      }
+      if (delivered) {
+        for (const l of finalList) l.notified = true;
+        digestDate = today;
+      }
+    }
+  }
 
   const output = {
     generatedAt: new Date().toISOString(),
+    digestDate,
+    warnDate,
     profile: {
       puanTuru: profile.puanTuru,
       puan: profile.puan,
@@ -397,19 +431,8 @@ async function main() {
   const fresh = finalList.filter((l) => l.isNew && l.scope !== 'diger' && l.match.level !== 'uygun_degil');
   console.log(`Toplam ${finalList.length} ilan (kamu ${finalList.length - nOzel}, özel ${nOzel}) — uygun ${counts.uygun || 0}, incele ${counts.incele || 0}, uygun değil ${counts.uygun_degil || 0}; bugün yeni ve ilgili: ${fresh.length}`);
 
-  const okSources = results.filter((r) => r.status.ok).length;
-  if (!flag('no-notify')) {
-    let digest = buildDigest(finalList, today, { notifyWhenEmpty: profile.bildirim?.yeniIlanYoksaDaHaberVer !== false });
-    if (okSources === 0) {
-      digest = { title: 'İlan kaynaklarına ulaşılamadı', message: 'Bugünkü tarama başarısız oldu; yarın yeniden denenecek.', priority: 3, tags: ['warning'] };
-    }
-    if (digest) {
-      const sent = await sendNtfy(digest, { topic: process.env.NTFY_TOPIC, server: process.env.NTFY_SERVER || undefined, click: process.env.SITE_URL });
-      console.log(sent.sent ? `Bildirim gönderildi: ${digest.title}` : `Bildirim gönderilmedi: ${sent.reason}`);
-    } else {
-      console.log('Bildirilecek yeni ilan yok.');
-    }
-  }
+  const waiting = finalList.filter((l) => l.notified === false && l.scope !== 'diger' && l.match.level !== 'uygun_degil').length;
+  if (waiting) console.log(`Bildirim bekleyen ilan: ${waiting} (bir sonraki günlük bildirimde yer alacak)`);
   if (okSources === 0) process.exitCode = 1;
 }
 
