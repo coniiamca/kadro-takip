@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:36:07.134Z",
+ "generatedAt": "2026-12-13T02:39:53.212Z",
  "digestDate": null,
  "warnDate": null,
  "profile": {
@@ -138,9 +138,9 @@
    "sector": "ozel",
    "url": "https://isinolsun.com/is-ilanlari/antalya",
    "ok": true,
-   "count": 138,
+   "count": 128,
    "error": null,
-   "cachedAt": "2026-12-12"
+   "cachedAt": "2026-12-13"
   },
   {
    "id": "secretcv",
@@ -278,68 +278,6 @@
    "notified": true
   },
   {
-   "id": "ee32ab5eb170",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Ofis Elemanı",
-   "institution": "Tuse İletisim",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-elemani-tuse-iletisim-0iojB304CDD38A4644AEABAA3B60E7607F9B",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-elemani-tuse-iletisim-0iojB304CDD38A4644AEABAA3B60E7607F9B",
-   "officialUrl": null,
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 66,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Ofis"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "711a52bc9a6a",
    "sector": "ozel",
    "family": "ofis",
@@ -399,6 +337,68 @@
     "warnings": [
      "İlanda yaş aralığı var: 18–30"
     ]
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "ee32ab5eb170",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Elemanı",
+   "institution": "Tuse İletisim",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-elemani-tuse-iletisim-0iojB304CDD38A4644AEABAA3B60E7607F9B",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-elemani-tuse-iletisim-0iojB304CDD38A4644AEABAA3B60E7607F9B",
+   "officialUrl": null,
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 66,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
    },
    "tags": [
     "Ofis"
@@ -1036,17 +1036,17 @@
    "notified": true
   },
   {
-   "id": "6ef07eaebfc5",
+   "id": "45a93a49d980",
    "sector": "ozel",
    "family": "ofis",
    "title": "Ofis Çalışanı",
-   "institution": "SİPER YANGIN GÜVENLİK SİSTEMLERİ LTD.ŞTİ",
+   "institution": "Bilgi Ağacı Yayınları",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
    "officialUrl": null,
-   "publishedAt": "2026-12-05",
+   "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -1098,17 +1098,17 @@
    "notified": true
   },
   {
-   "id": "45a93a49d980",
+   "id": "6ef07eaebfc5",
    "sector": "ozel",
    "family": "ofis",
    "title": "Ofis Çalışanı",
-   "institution": "Bilgi Ağacı Yayınları",
+   "institution": "SİPER YANGIN GÜVENLİK SİSTEMLERİ LTD.ŞTİ",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-siper-yangin-guvenlik-sistemleri-ltdsti-0ioj82BF8372DAC941B9AB5B78886E2BC06B",
    "officialUrl": null,
-   "publishedAt": "2026-11-27",
+   "publishedAt": "2026-12-05",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -1418,7 +1418,7 @@
    "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-esref-ural-smmm-ofisi-0ioj7BD3E869BBD645788C3B2E35433C3A40",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-esref-ural-smmm-ofisi-0ioj7BD3E869BBD645788C3B2E35433C3A40",
    "officialUrl": null,
-   "publishedAt": "2026-12-12",
+   "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -1468,6 +1468,68 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "ec86c081ceb6",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Personeli",
+   "institution": "lion inşaat",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-lion-insaat-0ioj0ABD97BC897C4541A7175518DA5B6941",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-lion-insaat-0ioj0ABD97BC897C4541A7175518DA5B6941",
+   "officialUrl": null,
+   "publishedAt": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "25f1a9239179",
@@ -1594,199 +1656,6 @@
    "notified": true
   },
   {
-   "id": "5910d7fb8ed5",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Personeli",
-   "institution": "mak müşavirlik",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-mak-musavirlik-0ioj4D6602335BD14C2B8074DC1BE35F3AA9",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-mak-musavirlik-0ioj4D6602335BD14C2B8074DC1BE35F3AA9",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "33cb16b063a1",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "Sahil emlak",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-sahil-emlak-0ioj11447FF705F44CCA8F5061888DC2BF07",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-sahil-emlak-0ioj11447FF705F44CCA8F5061888DC2BF07",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": [
-     25,
-     45
-    ],
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "İlanda yaş aralığı var: 25–45"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2846f3a59523",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "brk carrental",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-brk-carrental-0iojF516EFCB8A4E4FECA38A7DFE8F39B53A",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-brk-carrental-0iojF516EFCB8A4E4FECA38A7DFE8F39B53A",
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Aksu",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": true,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Aksu, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Sürücü belgesi istenebilir"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "48a373d368ba",
    "sector": "ozel",
    "family": "musteri",
@@ -1860,15 +1729,15 @@
    "notified": true
   },
   {
-   "id": "559529d2616b",
+   "id": "62e52f3d439c",
    "sector": "ozel",
    "family": "muhasebe",
-   "title": "Şantiye Muhasebecisi",
-   "institution": "İlfet Akkuş Takas",
+   "title": "Muhasebe Personeli",
+   "institution": "Burak çetin",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
-   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-burak-cetin-0iojABC666F3CC014B92833CFD4FCDBF5F9E",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-burak-cetin-0iojABC666F3CC014B92833CFD4FCDBF5F9E",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -1886,7 +1755,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Kepez",
+    "district": "Konyaaltı",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -1909,7 +1778,7 @@
     "level": "uygun",
     "score": 60,
     "reasons": [
-     "Kepez, Antalya",
+     "Konyaaltı, Antalya",
      "İş alanı: Muhasebe",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -2046,6 +1915,68 @@
    "notified": true
   },
   {
+   "id": "5910d7fb8ed5",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Personeli",
+   "institution": "mak müşavirlik",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-mak-musavirlik-0ioj4D6602335BD14C2B8074DC1BE35F3AA9",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-mak-musavirlik-0ioj4D6602335BD14C2B8074DC1BE35F3AA9",
+   "officialUrl": null,
+   "publishedAt": "2026-12-01",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "dacee018a7be",
    "sector": "ozel",
    "family": "muhasebe",
@@ -2117,68 +2048,6 @@
    "sourceName": "İşin Olsun",
    "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-cetin-insaat-tekstil-turizm-uretim-sanayi-ve-ticaret-anonim-sirketi-0ioj7E9BD6B3258F4741B29A17B77594B8F0",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-cetin-insaat-tekstil-turizm-uretim-sanayi-ve-ticaret-anonim-sirketi-0ioj7E9BD6B3258F4741B29A17B77594B8F0",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "62e52f3d439c",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Personeli",
-   "institution": "Burak çetin",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-burak-cetin-0iojABC666F3CC014B92833CFD4FCDBF5F9E",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-burak-cetin-0iojABC666F3CC014B92833CFD4FCDBF5F9E",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -2480,6 +2349,73 @@
    "notified": true
   },
   {
+   "id": "33cb16b063a1",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "Sahil emlak",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-sahil-emlak-0ioj11447FF705F44CCA8F5061888DC2BF07",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-elemani-sahil-emlak-0ioj11447FF705F44CCA8F5061888DC2BF07",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": [
+     25,
+     45
+    ],
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "İlanda yaş aralığı var: 25–45"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "5dcdcc76e6b8",
    "sector": "ozel",
    "family": "muhasebe",
@@ -2530,68 +2466,6 @@
     "score": 60,
     "reasons": [
      "Aksu, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "ed83071a79a6",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "zeynepin mutfağı",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-zeynepin-mutfagi-0iojECD8E4AF1DAB4D6D9BF7B01CA48367BE",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-zeynepin-mutfagi-0iojECD8E4AF1DAB4D6D9BF7B01CA48367BE",
-   "officialUrl": null,
-   "publishedAt": "2026-12-06",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Kepez, Antalya",
      "İş alanı: Muhasebe",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -2976,6 +2850,70 @@
    "notified": true
   },
   {
+   "id": "2846f3a59523",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "brk carrental",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-brk-carrental-0iojF516EFCB8A4E4FECA38A7DFE8F39B53A",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-brk-carrental-0iojF516EFCB8A4E4FECA38A7DFE8F39B53A",
+   "officialUrl": null,
+   "publishedAt": "2026-11-28",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Aksu",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": true,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Aksu, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Sürücü belgesi istenebilir"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "7df2f99e638d",
    "sector": "ozel",
    "family": "muhasebe",
@@ -3162,17 +3100,17 @@
    "notified": true
   },
   {
-   "id": "860b8a16a03f",
+   "id": "2c942db71d34",
    "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "belek emlak inşaat turizm",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "EFLATUN PEYZAJ",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-belek-emlak-insaat-turizm-0ioj2BBC0345395946539C29ACE33C34EA58",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-belek-emlak-insaat-turizm-0ioj2BBC0345395946539C29ACE33C34EA58",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-eflatun-peyzaj-0ioj7E3BADABE9F44B8085F35627D17C8051",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-eflatun-peyzaj-0ioj7E3BADABE9F44B8085F35627D17C8051",
    "officialUrl": null,
-   "publishedAt": "2026-12-09",
+   "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -3188,7 +3126,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Serik",
+    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -3211,7 +3149,193 @@
     "level": "uygun",
     "score": 60,
     "reasons": [
-     "Serik, Antalya",
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "39b7bc2319ab",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "Adalya avm Yapı mağazacılık",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-adalya-avm-yapi-magazacilik-0ioj2C820BEA7FA941D385878D5618EA264A",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-adalya-avm-yapi-magazacilik-0ioj2C820BEA7FA941D385878D5618EA264A",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "59500814bf31",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe ve İdari İşler Elemanı",
+   "institution": "Hapsa Bilişim",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-ve-idari-isler-elemani-hapsa-bilisim-0iojFCAC2F882CF94C1AA20D7A0C39AD33F1",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-ve-idari-isler-elemani-hapsa-bilisim-0iojFCAC2F882CF94C1AA20D7A0C39AD33F1",
+   "officialUrl": null,
+   "publishedAt": "2026-11-28",
+   "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Alanya",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Alanya, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "a734177d5671",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Dora Spa",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "officialUrl": null,
+   "publishedAt": "2026-11-29",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Konyaaltı, Antalya",
      "İş alanı: Resepsiyon & Ön Büro",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -3287,17 +3411,143 @@
    "notified": true
   },
   {
-   "id": "a734177d5671",
+   "id": "38709b63d15b",
    "sector": "ozel",
    "family": "resepsiyon",
    "title": "Resepsiyonist",
-   "institution": "Dora Spa",
+   "institution": "ASSA MOTORLU ARAÇLAR LTF ŞTİ",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-assa-motorlu-araclar-ltf-sti-0ioj89BD16DDAA1A46A88E8EF4D9C7317335",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-assa-motorlu-araclar-ltf-sti-0ioj89BD16DDAA1A46A88E8EF4D9C7317335",
    "officialUrl": null,
-   "publishedAt": "2026-11-29",
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": true,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Tercihen önlisans/lisans mezunu aranıyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "4861e87bb254",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "ANALOGİA TURİZM SANAYİ VE TİC. A.Ş.",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "b59ced547fff",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "The Big Stop",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-the-big-stop-0ioj8AFDDB90252E4F86BE22BCF22F9B6019",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-the-big-stop-0ioj8AFDDB90252E4F86BE22BCF22F9B6019",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -3341,6 +3591,72 @@
      "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": []
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "046ad8539506",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Gece Resepsiyonisti",
+   "institution": "Aqua city",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
+   "applyUrl": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Tercihen İngilizce bilen aranıyor"
+    ]
    },
    "tags": [
     "Resepsiyon"
@@ -3484,6 +3800,192 @@
    "notified": true
   },
   {
+   "id": "559529d2616b",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Şantiye Muhasebecisi",
+   "institution": "İlfet Akkuş Takas",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "ed83071a79a6",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Görevlisi",
+   "institution": "zeynepin mutfağı",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-zeynepin-mutfagi-0iojECD8E4AF1DAB4D6D9BF7B01CA48367BE",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-zeynepin-mutfagi-0iojECD8E4AF1DAB4D6D9BF7B01CA48367BE",
+   "officialUrl": null,
+   "publishedAt": "2026-12-06",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "860b8a16a03f",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "belek emlak inşaat turizm",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-belek-emlak-insaat-turizm-0ioj2BBC0345395946539C29ACE33C34EA58",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-belek-emlak-insaat-turizm-0ioj2BBC0345395946539C29ACE33C34EA58",
+   "officialUrl": null,
+   "publishedAt": "2026-12-09",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Serik",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Serik, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "ff7112dd7925",
    "sector": "ozel",
    "family": "ofis",
@@ -3548,6 +4050,70 @@
    "notified": true
   },
   {
+   "id": "725fc161047c",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Görevlisi",
+   "institution": "TR Tekgül Grup İnşaat",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tr-tekgul-grup-insaat-0ioj1A69BF0413FE42C685B473A620179422",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-tr-tekgul-grup-insaat-0ioj1A69BF0413FE42C685B473A620179422",
+   "officialUrl": null,
+   "publishedAt": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 59,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "e24131d91ce0",
    "sector": "ozel",
    "family": "ofis",
@@ -3607,6 +4173,73 @@
    },
    "tags": [
     "Ofis"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "9be6689edfc4",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Çağrı Merkezi Müşteri Temsilcisi",
+   "institution": "otelara.com / WEDDİNG AND HOLİDAY TURİZM SAN VE TİC LTD ŞTİ",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-otelaracom-wedding-and-holiday-turizm-san-ve-tic-ltd-sti-0iojF4938F08C7DC40A799F9CDD32C9465C5",
+   "applyUrl": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-otelaracom-wedding-and-holiday-turizm-san-ve-tic-ltd-sti-0iojF4938F08C7DC40A799F9CDD32C9465C5",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": [
+     "lise"
+    ],
+    "eduPref": false,
+    "exp": "var",
+    "expYears": 1,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 59,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "En az 1 yıl deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -5406,20 +6039,20 @@
    "notified": true
   },
   {
-   "id": "2c942db71d34",
+   "id": "f263b400869b",
    "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "EFLATUN PEYZAJ",
+   "family": "musteri",
+   "title": "Çağrı Merkezi Müşteri Temsilcisi",
+   "institution": "Mayrex pazarlama anonim Şirketi",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-eflatun-peyzaj-0ioj7E3BADABE9F44B8085F35627D17C8051",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-eflatun-peyzaj-0ioj7E3BADABE9F44B8085F35627D17C8051",
+   "url": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
+   "applyUrl": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
    "officialUrl": null,
-   "publishedAt": "2026-11-27",
+   "publishedAt": null,
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
-   "deadline": null,
+   "deadline": "2026-12-13",
    "cities": [
     "Antalya"
    ],
@@ -5433,7 +6066,7 @@
    "summary": "",
    "facts": {
     "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
+    "work": "Part Time",
     "model": null,
     "branch": null,
     "edu": null,
@@ -5456,77 +6089,15 @@
     "score": 50,
     "reasons": [
      "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
+     "İş alanı: Müşteri Hizmetleri"
     ],
     "warnings": [
      "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
     ]
    },
    "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "39b7bc2319ab",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Görevlisi",
-   "institution": "Adalya avm Yapı mağazacılık",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-adalya-avm-yapi-magazacilik-0ioj2C820BEA7FA941D385878D5618EA264A",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-adalya-avm-yapi-magazacilik-0ioj2C820BEA7FA941D385878D5618EA264A",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
+    "Müşteri hizmetleri",
+    "Part Time"
    ],
    "isNew": false,
    "notified": true
@@ -5594,6 +6165,203 @@
    },
    "tags": [
     "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "97115dc2e2f3",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Sever Otel",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-sever-otel-0ioj3F851C35817E49C6A044558F4EA31218",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-sever-otel-0ioj3F851C35817E49C6A044558F4EA31218",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "073074993260",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Cansu eliçin",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-cansu-elicin-0ioj2C532B555CA948139DA3F0B8202F36D8",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-cansu-elicin-0ioj2C532B555CA948139DA3F0B8202F36D8",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "c50617397ec0",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "city inn family apart",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-city-inn-family-apart-0iojD0BD7112E51A4F24A09F41455616316A",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-city-inn-family-apart-0iojD0BD7112E51A4F24A09F41455616316A",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "yok",
+    "expYears": null,
+    "lang": [
+     "İngilizce"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş",
+     "Deneyim şartı yok"
+    ],
+    "warnings": [
+     "İngilizce bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "Deneyimsiz olur",
+    "İngilizce"
    ],
    "isNew": false,
    "notified": true
@@ -6231,133 +6999,6 @@
    "notified": true
   },
   {
-   "id": "f263b400869b",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Çağrı Merkezi Müşteri Temsilcisi",
-   "institution": "Mayrex pazarlama anonim Şirketi",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
-   "applyUrl": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Part Time",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Müşteri Hizmetleri"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Part Time"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "9be6689edfc4",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Çağrı Merkezi Müşteri Temsilcisi",
-   "institution": "otelara.com / WEDDİNG AND HOLİDAY TURİZM SAN VE TİC LTD ŞTİ",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-otelaracom-wedding-and-holiday-turizm-san-ve-tic-ltd-sti-0iojF4938F08C7DC40A799F9CDD32C9465C5",
-   "applyUrl": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-otelaracom-wedding-and-holiday-turizm-san-ve-tic-ltd-sti-0iojF4938F08C7DC40A799F9CDD32C9465C5",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Müşteri Hizmetleri"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "dcd7829c8e18",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -6432,7 +7073,7 @@
    "url": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
    "applyUrl": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
    "officialUrl": null,
-   "publishedAt": "2026-12-12",
+   "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
@@ -8850,70 +9491,6 @@
    "notified": true
   },
   {
-   "id": "c366ad5bc9c1",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe ve İdari işler Uzmanı",
-   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "0a4332c06869",
    "sector": "ozel",
    "family": "muhasebe",
@@ -8973,6 +9550,70 @@
     "warnings": [
      "En az 5 yıl deneyim isteniyor",
      "İlanda yaş aralığı var: 30–45"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "c366ad5bc9c1",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe ve İdari işler Uzmanı",
+   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
     ]
    },
    "tags": [
@@ -9235,762 +9876,6 @@
    },
    "tags": [
     "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "4861e87bb254",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "ANALOGİA TURİZM SANAYİ VE TİC. A.Ş.",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-analogia-turizm-sanayi-ve-tic-as-0iojA509E2837A27409F9DB7A57D89AD52D1",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "bd881e08f819",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "world cities",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kemer",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Kemer, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "d804fc351486",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "gzn gorup bonniecity hotel",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "97115dc2e2f3",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "Sever Otel",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-sever-otel-0ioj3F851C35817E49C6A044558F4EA31218",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-sever-otel-0ioj3F851C35817E49C6A044558F4EA31218",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "38709b63d15b",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "ASSA MOTORLU ARAÇLAR LTF ŞTİ",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-assa-motorlu-araclar-ltf-sti-0ioj89BD16DDAA1A46A88E8EF4D9C7317335",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-assa-motorlu-araclar-ltf-sti-0ioj89BD16DDAA1A46A88E8EF4D9C7317335",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "8b11168b20c8",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "MammaMia pizza cafe",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-mammamia-pizza-cafe-0ioj82864A1E70C240EE954861B057E28856",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-mammamia-pizza-cafe-0ioj82864A1E70C240EE954861B057E28856",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Alanya",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Alanya, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "073074993260",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "Cansu eliçin",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-cansu-elicin-0ioj2C532B555CA948139DA3F0B8202F36D8",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-cansu-elicin-0ioj2C532B555CA948139DA3F0B8202F36D8",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "c50617397ec0",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "city inn family apart",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-city-inn-family-apart-0iojD0BD7112E51A4F24A09F41455616316A",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-city-inn-family-apart-0iojD0BD7112E51A4F24A09F41455616316A",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "b59ced547fff",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "The Big Stop",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-the-big-stop-0ioj8AFDDB90252E4F86BE22BCF22F9B6019",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-the-big-stop-0ioj8AFDDB90252E4F86BE22BCF22F9B6019",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2c97cf71f311",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "MARTIAL ARTS",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-martial-arts-0iojA4B074A4B9E84E7B8090D53C2882385F",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-martial-arts-0iojA4B074A4B9E84E7B8090D53C2882385F",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "9da5f815d2f0",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "Aqua city",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-aqua-city-0iojED1998EB917E42F8B936B492A501C0EE",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-aqua-city-0iojED1998EB917E42F8B936B492A501C0EE",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "046ad8539506",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Gece Resepsiyonisti",
-   "institution": "Aqua city",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
-   "applyUrl": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
    ],
    "isNew": false,
    "notified": true
@@ -10370,6 +10255,340 @@
    "tags": [
     "Resepsiyon",
     "İngilizce"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "d804fc351486",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "gzn gorup bonniecity hotel",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-gzn-gorup-bonniecity-hotel-0ioj8B0D304662C54E738B7B76454E7800CA",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "İngilizce"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "İngilizce bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "İngilizce"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "bd881e08f819",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "world cities",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kemer",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "Rusça"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Kemer, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Rusça bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "Rusça"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "8b11168b20c8",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "MammaMia pizza cafe",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-mammamia-pizza-cafe-0ioj82864A1E70C240EE954861B057E28856",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-mammamia-pizza-cafe-0ioj82864A1E70C240EE954861B057E28856",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Alanya",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "İngilizce",
+     "Rusça",
+     "Yabancı dil"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Alanya, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "İngilizce, Rusça, Yabancı dil bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "İngilizce"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "2c97cf71f311",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "MARTIAL ARTS",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-martial-arts-0iojA4B074A4B9E84E7B8090D53C2882385F",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-martial-arts-0iojA4B074A4B9E84E7B8090D53C2882385F",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "İngilizce"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "İngilizce bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "İngilizce"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "9da5f815d2f0",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Aqua city",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-aqua-city-0iojED1998EB917E42F8B936B492A501C0EE",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-aqua-city-0iojED1998EB917E42F8B936B492A501C0EE",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": 3,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "En az 3 yıl deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
    ],
    "isNew": false,
    "notified": true
@@ -11016,74 +11235,6 @@
    "notified": true
   },
   {
-   "id": "bf0ac0884a8d",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "Nivasole Lara Hotel",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-nivasole-lara-hotel-0ioj41A985832F4349A28A8BDFC867498732",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-nivasole-lara-hotel-0ioj41A985832F4349A28A8BDFC867498732",
-   "officialUrl": null,
-   "publishedAt": "2026-11-28",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": "var",
-    "expYears": null,
-    "lang": [
-     "İngilizce"
-    ],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 38,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Deneyim isteniyor",
-     "İngilizce bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Resepsiyon",
-    "İngilizce"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "9c5bf78875bb",
    "sector": "ozel",
    "family": "operasyon",
@@ -11271,6 +11422,74 @@
    },
    "tags": [
     "Operasyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "bf0ac0884a8d",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Nivasole Lara Hotel",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-nivasole-lara-hotel-0ioj41A985832F4349A28A8BDFC867498732",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-nivasole-lara-hotel-0ioj41A985832F4349A28A8BDFC867498732",
+   "officialUrl": null,
+   "publishedAt": "2026-11-28",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [
+     "İngilizce"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 38,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Deneyim isteniyor",
+     "İngilizce bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Resepsiyon",
+    "İngilizce"
    ],
    "isNew": false,
    "notified": true
@@ -12192,7 +12411,7 @@
    "url": "https://isinolsun.com/is-ilani/resepsiyonist-is-hotel-0ioj391B847F710E4FE8B839417DFC83D66B",
    "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-is-hotel-0ioj391B847F710E4FE8B839417DFC83D66B",
    "officialUrl": null,
-   "publishedAt": "2026-12-12",
+   "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-13",
    "deadline": null,
