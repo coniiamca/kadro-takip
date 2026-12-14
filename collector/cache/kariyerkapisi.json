@@ -1,248 +1,6 @@
 {
- "savedAt": "2026-12-12",
+ "savedAt": "2026-12-14",
  "items": [
-  {
-   "idKey": "kk:5f3773b0-4c3d-403d-9194-f5878d185959",
-   "title": "Tarım ve Orman Bakanlığı - Doğa Koruma ve Milli Parklar Genel Müdürlüğü- Sözleşmeli Personel Alımı İlanı",
-   "institution": "Tarım ve Orman Bakanlığı – Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
-   "applyUrl": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-04",
-   "deadline": "2026-12-13",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 04.12.2026 · Lise mezunlarına açık görünen kadrolar: Koruma ve Güvenlik Görevlisi, Destek Personeli (Şoför) - B Sınıfı Ehliyet Şartı Olan Birimler, Destek Personeli (Şoför) - D Sınıfı Ehliyet Şartı Olan Birimler, Destek Personeli (Temizlik), Destek Personeli (Aşçı)",
-   "roles": [
-    {
-     "name": "Avukat",
-     "count": 10,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Biolog",
-     "count": 12,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Veteriner Hekim",
-     "count": 25,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Orman Muhafaza Memuru",
-     "count": 86,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Koruma ve Güvenlik Görevlisi",
-     "count": 36,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    },
-    {
-     "name": "Destek Personeli (Şoför)",
-     "count": 98,
-     "level": "lise",
-     "local": 3,
-     "places": [
-      "Muratpaşa",
-      "Kemer",
-      "Antalya"
-     ],
-     "fit": "acik"
-    },
-    {
-     "name": "Destek Personeli (Temizlik)",
-     "count": 66,
-     "level": "lise",
-     "local": 2,
-     "places": [
-      "Muratpaşa",
-      "Antalya"
-     ],
-     "fit": "acik"
-    },
-    {
-     "name": "Destek Personeli (Aşçı)",
-     "count": 2,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    },
-    {
-     "name": "Mühendis (Bilgisayar)",
-     "count": 1,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Harita)",
-     "count": 6,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (İnşaat)",
-     "count": 5,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Elektrik-Elektronik)",
-     "count": 1,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Makine)",
-     "count": 1,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Su Ürünleri)",
-     "count": 1,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Orman)",
-     "count": 42,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Orman Endüstri)",
-     "count": 5,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Mühendis (Gıda)",
-     "count": 1,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Av ve Yaban Hayatı)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Makine)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Elektrik)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Harita)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Bilgisayar)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Tekniker (Gıda)",
-     "count": 1,
-     "level": "onlisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    },
-    {
-     "name": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
-     "count": 1,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    },
-    {
-     "name": "Teknisyen (Elektrik-Elektronik)",
-     "count": 1,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    }
-   ],
-   "headcount": 406,
-   "body": "T.C. TARIM VE ORMAN BAKANLIĞI DOĞA KORUMA VE MİLLÎ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL ALIMI İLANI 1. ALIMA İLİŞKİN GENEL BİLGİLER Doğa Koruma ve Millî Parklar Genel Müdürlüğü merkez ve taşra teşkilatında 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere 06/06/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı'na ekli Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Ek 2'nci maddesinin (b) fıkrası uyarınca sözleşmeli personel pozisyonlarında çalıştırılmak üzere; merkez teşkilatında 1 mühendis, 2 tekniker, 2 teknisyen, 16 destek personeli ile taşra teşkilatında 36 koruma ve güvenlik görevlisi, 150 destek personeli, 86 orman muhafaza memuru, 62 mühendis, 4 tekniker, 25 veteriner hekim, 12 biolog ve 10 avukat olmak üzere toplam 406 personel alımı yapılacaktır. 2. BAŞVURU ŞARTLARI VE KONTENJANLAR A. GENEL ŞARTLAR: 1- 657 sayılı Devlet Memurları Kanunu'nun 48/A maddesinde sayılan genel şartları taşımak. 2- Görevini devamlı yapmasına engel olabilecek hastalığı ya da vücut ve akıl hastalığı engeli bulunmamak. 3- Tercih edilecek pozisyon için aranan nitelikleri taşıyor olmak. 4- Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. 5- Herhangi bir sebeple kamu görevinden çıkarılmamış olmak. 6- Güvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak. 7- İlanda istenilen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olunması gerekmektedir. 8- Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Ek 1'inci maddesinin dördüncü fıkrasında belirtilen şartları taşıyor olmak. 9- 2026 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ'in 7'nci maddesinde belirtilen şartları taşıyor olmak. 10- Adaylar, ilan edilen pozisyon ve hizmet birimlerinden yalnızca birini tercih ederek başvuruda bulunabilecektir. Kariyer Kapısı üzerinden birden fazla tercih yapılmasına izin verilmeyecek olup birden fazla başvuru yapıldığının tespiti hâlinde adayın tüm başvuruları geçersiz sayılacaktır. B. ÖZEL ŞARTLAR: GENEL MÜDÜRLÜK MERKEZ (ANKARA) TEŞKİLATINDA İSTIHDAM EDİLECEK POZİSYONLAR: Destek Personeli (Temizlik) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Ortaöğretim), KPSSP94 puan türünden asgari 50 (elli) ve üzerinde puan almış olmak. c) İlanın yayımlandığı tarihten önce aşağıda yer alan SGK meslek kodlarına ait temizlik işlerinde en az 140 (yüzkırk) gün çalışmış olmak. (Adaylardan tecrübe şartını özel sektördeki çalışmalarından sağlayanların 7133.01, 7133.02, 9112.01, 9112.02, 9112.03, 9112.04, 9112.05, 9112.06, 9112.07, 9112.08, 9112.09, 9112.13, 9112.16, 9112.17, 9112.19, 9121.02, 9123.01, 9312.02, 9332.10, 9412.04, 9622.01, 9622.02, 9613.01, 9613.02, 9613.03, 9613.04, 9613.05 meslek kodlarına ait işlerde çalıştığını gösteren e-Devlet'ten alacakları karekodlu SGK hizmet döküm belgesini sisteme yüklemeleri gerekmektedir. Belge kesinlikle karekodlu ve PDF olarak yüklenecektir; aksi hâlde başvuru geçersiz sayılacaktır. Meslek kodu bulunmayan prim günleri değerlendirmeye alınmayacak olup belgelerdeki eksikliklerin sorumluluğu adaya aittir.) ç) Atamaya hak kazananların, yetkili sağlık kuruluşlarından ilan tarihinden önceki son 6 (altı) ay içerisinde veya ilan tarihinden sonra alınmış, “Bulaşıcı hastalığı ile temizlik görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamaktadır.” ibareli sağlık kurulu raporunu atamaya esas belgelerin teslimi için belirlenen süre içerisinde ibraz etmeleri gerekmektedir. d) Genel Müdürlüğün tüm yerleşkelerinin iç ve dış mekânlarında vardiyalı olarak çalışabilmesine ilişkin herhangi bir engeli bulunmamak. e) Her türlü temizlik, taşıma ve servis hizmeti işlerini yapmaya engeli bulunmamak. Destek Personeli (Şoför) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Ortaöğretim), KPSSP94 puan türünden asgari 50 (elli) ve üzerinde puan almış olmak. c) İlanın yayımlandığı tarihten önce şoförlük işlerinde en az 1 (bir) yıl çalışmış olmak. (Adaylardan tecrübe şartını özel sektördeki çalışmalarından sağlayanların şoför olarak en az 1 yıl çalıştığına dair çalışma belgesi ile bu iş yerlerinde şoför olarak çalıştığını gösteren barkodlu/karekodlu SGK hizmet döküm belgesini [meslek kodu ayrımı yapılmaksızın] sisteme yüklemeleri gerekmektedir. Belge kesinlikle karekodlu ve PDF olarak yüklenecektir; aksi hâlde başvuru geçersiz sayılacaktır. Belgelerdeki eksikliklerin sorumluluğu adaya aittir.) ç) Atamaya hak kazananların, yetkili sağlık kuruluşlarından ilan tarihinden önceki son 6 (altı) ay içerisinde veya ilan tarihinden sonra alınmış, \"Şoförlük görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamaktadır.\" ibareli sağlık kurulu raporunu atamaya esas belgelerin teslimi için belirlenen süre içerisinde ibraz etmeleri gerekmektedir. d) En az D sınıfı sürücü belgesine ve SRC belgesine sahip olmak. Destek Personeli (Aşçı) Pozisyonu İçin: a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Ortaöğretim), KPSSP94 puan türünden asgari 50 (elli) ve üzerinde puan almış olmak. c) İlanın yayımlandığı tarihten önce aşçılık işlerinde en az 1 (bir) yıl çalışmış olmak. (Adaylardan tecrübe şartını özel sektördeki çalışmalarından sağlayanların aşçı olarak en az 1 yıl çalıştığına dair çalışma belgesi ile bu iş yerlerinde aşçı olarak çalıştığını gösteren barkodlu/karekodlu SGK hizmet döküm belgesini [meslek kodu ayrımı yapılmaksızın] sisteme yüklemeleri gerekmektedir. Belge kesinlikle karekodlu ve PDF olarak yüklenecektir; aksi hâlde başvuru geçersiz sayılacaktır. Belgelerdeki eksikliklerin sorumluluğu adaya aittir.) ç) Atamaya hak kazananların, yetkili sağlık kuruluşlarından ilan tarihinden önceki son 6 (altı) ay içerisinde veya ilan tarihinden sonra alınmış, “Bulaşıcı hastalığı ile aşçılık görevini devamlı yapmasına engel olabilecek hastalık ve benzeri engelleri bulunmamaktadır.” ibareli sağlık kurulu raporunu atamaya esas belgelerin teslimi için belirlenen süre içerisinde ibraz etmeleri gerekmektedir. Mühendis (Gıda) Pozisyonu İçin: a) Gıda Mühendisliği veya Gıda İşleme Mühendisliği lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Lisans), KPSSP3 puan türünden asgari 70 (yetmiş) ve üzerinde puan almış olmak. c) Görevini devamlı yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamak. (Adayların sağlık beyan formunu iletmesi yeterli olacaktır.) Tekniker (Gıda) Pozisyonu İçin: a) Gıda Teknolojisi, Gıda Teknikerliği, Fermantasyon, Fermantasyon Teknikerliği, Fermente Ürünler ön lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak. b) 2026 yılı Kamu Personel Seçme Sınavında (KPSS (B) Önlisans), KPSSP93 puan türünden asgari 70 (yetmiş) ve üzerinde puan almış olmak. c) Görevini devamlı yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamak. (Adayların sağlık beyan formunu iletmesi yeterli olacaktır.) Tekniker (Bilgisayar) Pozisyonu İçin: a) Bilgisayar ve Enformasyon Sistemleri, Bilişim Sistemleri ve Teknolojileri, Bilgisayar Teknolojileri ve Yönetimi, Bilgisayar Teknolojisi, Bilgisayar Donanımı, Bilgisayar Teknolojileri ve Bilişim Sistemleri, Muhabere ve Elektronik Bilgi Sistemleri, Bulut Bilişim Operatörlüğü, Bilgisayar Programcılığı, Bilgisayar Programcılığı (İnternet), Bilgisayar Programlama, Bilgisayar Teknolojisi ve Programlama, Web Teknolojileri ve Programlama, Bilgisayar Bilimleri, Arka-Yüz Yazılım Geliştirme, Ön-Yüz Yazılım Geliştirme ön lisans programlarının birinden ya da bunlara denkliği ",
-   "fixed": {
-    "scope": "antalya",
-    "positions": [],
-    "tags": [
-     "Kariyer Kapısı",
-     "Lise"
-    ],
-    "cities": [
-     "Antalya"
-    ],
-    "level": "incele",
-    "score": 48,
-    "reasons": [
-     "Lise mezunlarına açık görünen kadro: Koruma ve Güvenlik Görevlisi, Destek Personeli (Şoför) - B Sınıfı Ehliyet Şartı Olan Birimler, Destek Personeli (Şoför) - D Sınıfı Ehliyet Şartı Olan Birimler, Destek Personeli (Temizlik), Destek Personeli (Aşçı)",
-     "Antalya kontenjanı var: Destek Personeli (Şoför) - B Sınıfı Ehliyet Şartı Olan Birimler (3), Destek Personeli (Temizlik) (2)"
-    ],
-    "warnings": [
-     "Büro/kâtiplik kadrosu yok ya da önlisans–lisans istiyor; lise düzeyinde yalnızca bu kadrolar açık"
-    ]
-   }
-  },
   {
    "idKey": "kk:20b04c08-a1a3-4c86-93e3-f6876db3a74f",
    "title": "Selçuk Üniversitesi Rektörlüğü - Selçuk Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
@@ -736,6 +494,18 @@
      "Bu kadroların Antalya kontenjanı yok"
     ]
    }
+  },
+  {
+   "idKey": "kk:2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 47 Engelli - 20 Eski Hükümlü/tmy Alımı",
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "applyUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
+   "publishedAt": "2026-12-11",
+   "deadline": "2026-12-18",
+   "summary": "Engelli İşçi,Eski Hükümlü İşçi · Başvuru başlangıcı: 14.12.2026",
+   "body": ""
   },
   {
    "idKey": "kk:4799e236-0689-457d-bc93-4f3117dd773f",
@@ -1660,6 +1430,276 @@
    }
   },
   {
+   "idKey": "kk:54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "title": "Siber Güvenlik Başkanlığı - 2026 Yılı Sözleşmeli Personel Alım İlanı",
+   "institution": "Siber Güvenlik Başkanlığı – Yönetim Hizmetleri Genel Müdürlüğü",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "publishedAt": "2026-12-11",
+   "deadline": "2026-12-25",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Teknisyen (İklimlendirme), Teknisyen (Sıhhi Tesisat), Teknisyen (Marangoz), Teknisyen (Kaynak), Teknisyen (Görüntü ve Ses)",
+   "roles": [
+    {
+     "name": "Avukat",
+     "count": 4,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Mühendis (Elektrik)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Mühendis (Makine)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Diyetisyen",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Muhasebe)",
+     "count": 7,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Arşiv)",
+     "count": 8,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (İnsan Kaynakları)",
+     "count": 4,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Büro)",
+     "count": 7,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Muhasebe-Önlisans)",
+     "count": 10,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Halkla İlişkiler)",
+     "count": 3,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Çağrı Merkezi)",
+     "count": 3,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Büro Personeli (Depo)",
+     "count": 1,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Teknisyen (İklimlendirme)",
+     "count": 3,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Sıhhi Tesisat)",
+     "count": 1,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Marangoz)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Kaynak)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Görüntü ve Ses)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Kuvvetli Akım)",
+     "count": 1,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Elektrik)",
+     "count": 3,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Sıva-Boya)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Fayansçı)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Doğrama, Dekorasyon ve Montaj)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Teknisyen (Bilgisayar)",
+     "count": 3,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (I.grup)",
+     "count": 2,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iı.grup)",
+     "count": 15,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iıı.grup)",
+     "count": 4,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iv.grup)",
+     "count": 39,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Destek Personeli (Şoför)",
+     "count": 20,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Destek Personeli (Temizlik)",
+     "count": 98,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Destek Personeli (Aşçı)",
+     "count": 4,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    }
+   ],
+   "headcount": 255,
+   "body": "Başkanlığımız merkez teşkilatı hizmet birimleri ile İstanbul İl Temsilciliğinde istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu’nun 4’üncü maddesinin (B) fıkrası ve 06/06/1978 tarihli ve 7/15754 sayılı Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 2’nci maddesi uyarınca, 2026 yılı Kamu Personeli Seçme Sınavı (KPSS) B grubu puan türleri esas alınarak, aşağıdaki tabloda yer alan her bir pozisyon için pozisyon sayısının üç katına kadar aday sözlü ve/veya uygulamalı sınava çağrılacaktır. Pozisyon dağılım tablosu için [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/071226-SGB-tablo1.pdf] tıklayınız. I- BAŞVURU ŞARTLARI Adayların, son başvuru tarihi itibarıyla aşağıda belirtilen genel ve özel şartları taşımaları gerekmektedir. A- Genel Şartlar 1) Türkiye Cumhuriyeti vatandaşı olmak. 2) 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak. 3) Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak. 4) Sosyal Güvenlik Kurumundan emeklilik, yaşlılık veya malullük aylığı almamak (dul ve yetim aylığı hariç). 5) 2026 yılı Kamu Personeli Seçme Sınavına girmiş ve başvuru yaptığı pozisyon için ilgili puan türünde belirlenen asgari puanı almış olmak. 6) Tercih edilen pozisyon için özel şartlar başlığı altında aranan nitelikleri taşımak. 7) Herhangi bir sebeple kamu görevinden çıkarılmamış olmak. 8) Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1'inci maddesinin dördüncü fıkrasında belirtilen şartları taşıyor olmak. 9) Görevi devamlı yapmaya engel sağlık sorunu bulunmamak. 10) Gece ve gündüz, iç ve dış mekânda 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak. 11) 7/4/2021 tarihli ve 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak güvenlik soruşturması ve arşiv araştırmasının sonucunun atanmaya engel teşkil etmemesi. 12) Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ’in kapsamına giren kurum ve kuruluşlarda çalışan sözleşmeli personelin üç yıllık görev yapmış olma şartını taşıması. 13) Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak. 14) Adaylar, ilan edilen pozisyonlardan yalnızca biri için başvuruda bulunabilecektir. B- Özel Şartlar 1) Avukat pozisyonu için: a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. c) Son başvuru tarihi itibarıyla avukatlık ruhsatnamesine sahip olmak. 2) Mühendis (Elektrik) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 3) Mühendis (Makine) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren Makine Mühendisliği, Makine ve İmalat Mühendisliği veya Makine ve Malzeme Mühendisliği bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 4) Diyetisyen pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren Beslenme ve Diyetetik bölümü ile bu bölüme denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 5) Büro Personeli (Muhasebe) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 6) Büro Personeli (Arşiv) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren Bilgi ve Belge Yönetimi, Dokümantasyon ve Enformasyon, Arşivcilik veya Kütüphanecilik bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 7) Büro Personeli (İnsan Kaynakları) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 8) Büro Personeli (Büro) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Sekreterlik, Ofis Teknolojileri ve Yönetimi, Büro Hizmetleri ve Yönetici Asistanlığı veya Büro Hizmetleri ve Sekreterlik bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 9) Büro Personeli (Muhasebe-Ön Lisans) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Muhasebe, Bilgisayar Destekli Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları, Muhasebe ve Vergi Uygulamaları veya İşletme-Muhasebe bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 10) Büro Personeli (Halkla İlişkiler) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Halkla İlişkiler, Halkla İlişkiler ve Reklamcılık, Halkla İlişkiler ve Tanıtım, İletişim ve Halkla İlişkiler bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 11) Büro Personeli (Çağrı Merkezi) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Çağrı Merkezi Hizmetleri bölümü ile bu bölüme denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 12) Büro Personeli (Depo) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Lojistik Yönetimi bölümü ile bu bölüme denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 13) Teknisyen (İklimlendirme) pozisyonu için: a) Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60 (altmış) puan almış olmak. c) Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. 14) Teknisyen (Sıhhi Tesisat) pozisyonu için: a) Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanının Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri Dallarından herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60 (altmış) puan almış olmak. c) Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. 15) Teknisyen (Marangoz) pozisyonu için: a) Ortaöğretim kurumlarının Ahşap Teknolojisi Alanı ve Dallarının herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60 (altmış) puan almış olmak. c) Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. 16) Teknisyen (Kaynak) pozisyonu için: a) Ortaöğretim kurumlarının Metal Teknolojisi Alanının Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri Dallarından herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60 (altmış) puan almış olmak. c) Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. 17) Teknisyen (Görüntü ve Ses) pozisyonu için: a) Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi Alanının Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleş",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Teknisyen (İklimlendirme), Teknisyen (Sıhhi Tesisat), Teknisyen (Marangoz), Teknisyen (Kaynak), Teknisyen (Görüntü ve Ses)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
    "idKey": "kk:01f35120-635f-49f9-9d46-3dc18e983087",
    "title": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü - Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü’nden Sözleşmeli Personel (657 Sayılı Kanunun 4/b Maddesi) Alım İlanı- Psikolog (Rektörlük)",
    "institution": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
@@ -1808,6 +1848,52 @@
    }
   },
   {
+   "idKey": "kk:6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+   "title": "Atatürk Üniversitesi Rektörlüğü - Sözleşmeli Personel Alım İlanı (2026-2) / Sözleşmeli Personel İlanlar",
+   "institution": "Atatürk Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+   "applyUrl": "https://www.turkiye.gov.tr/ataturk-universitesi-kariyer-kapisi-kamu-ise-alim ",
+   "publishedAt": "2026-12-11",
+   "deadline": "2026-12-28",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Kadın/erkek)",
+   "roles": [
+    {
+     "name": "Psikolog (Kadın/erkek)",
+     "count": 3,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Destek Personeli (Kadın/erkek)",
+     "count": 2,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    }
+   ],
+   "headcount": 5,
+   "body": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4'üncü maddesinin B fıkrasına göre Üniversitemiz emrinde istihdam edilmek ve giderleri Üniversitemiz Özel Bütçesinden karşılanmak üzere 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararına ekli \"Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların” Ek 2'nci maddesinin (b) fıkrasına göre 2026 yılı KPSS (B) grubu puan sıralaması esas alınmak suretiyle, aşağıda belirtilen pozisyonlara 5 sözleşmeli personel alınacaktır. İLAN EDİLEN POZİSYONLARA AİT BİLGİLER İÇİN [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/atauni-101226.pdf]TIKLAYINIZ. 1. GENEL VE ÖZEL ŞARTLAR 1.1. 657 sayılı Devlet Memurları Kanunu’nun 48’ inci maddesinde belirtilen şartları taşımak zorunludur. 1.2. 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak. 1.3. 2026-KPSS lisans mezunları için KPSS P3, ortaöğretim mezunları için ise KPSS P94 puanına sahip olmak. 1.4. Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak. 1.5. Başvuru yapılan kadroya ilişkin hizmetleri ve kurumun vereceği benzeri ve diğer görevleri sürekli yapmasına mani olabilecek hastalık ve benzeri engeli bulunmamak. 1.6. Vazifesini yerine getirmeye engel olabilecek zihinsel ya da fiziksel herhangi bir engele sahip olmadığını kanıtlayan nitelikte bir sağlık belgesine sahip olmak. (Bu belge adaylar yerleştikten sonra işe yerleşmeye hak kazanan adaylardan istenecektir.) 1.7. Nöbet usulü çalışmaya engel bir durumunun bulunmaması. 2. BAŞVURUDA SİSTEME YÜKLENMESİ GEREKEN BELGELER • Diploma veya Geçici Mezuniyet Bilgisi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) • Psikolog pozisyonuna başvuru yapan adayların Klinik Psikoloji Alanında Yüksek Lisans yaptığına dair belgesini “Ek Dosya\" alanına yüklemeleri gerekmektedir. • 2026 KPSS (B) Grubu Sınav Sonuç Bilgisi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) • Erkek adayların terhis veya askerlikten muaf olduğunu gösterir belge (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) • Kimlik Bilgileri (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) • Adli Sicil Kaydı (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) • Başvurulan nitelik kodunun aranılan nitelikler kısmında istenen diğer belgelerin Kariyer Kapısı Platformu’nda başvuru esnasında \"Diğer Belgeleriniz\" sekmesi altında bulunan \"Belgeler\" alanına yüklemeleri gerekmektedir. • Yurt içindeki veya dışındaki öğrenim kurumlarından mezun olup bu ilanda aranılan öğrenim durumuna ilişkin denkliği olan adayların, denklik gösterir belgelerini Kariyer Kapısı Platformu üzerinden yapacakları başvuru esnasında \"Diğer Belgeleriniz\" sekmesi altında bulunan \"Denklik Belgesi\" alanına yüklemeleri gerekmektedir. 3. BAŞVURU ŞEKLİ VE ZAMANI • Başvuru Tarihleri: [14.12.2026] – [28.12.2026] • Başvurular, e-Devlet Kapısı’nda Atatürk Üniversitesi – Kariyer Kapısı Kamu İşe Alım Hizmeti veya Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim) üzerinden 14.12.2026 tarihi Saat 09:00'dan itibaren 28.12.2026 tarihi Saat 13:00'e kadar yapılacaktır. Kariyer Kapısı-Kamu İşe Alım Platformu üzerinde \"İşleminiz başarıyla gerçekleştirilmiştir\" ibaresi görülmeyen hiçbir başvuru değerlendirilmeye alınmayacaktır. Bu nedenle adaylar, başvuru işlemlerinin tamamlanıp tamamlanmadığını dikkatlice kontrol etmelidirler. • Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk riski göz önünde bulundurularak, başvuruların son güne bırakılmaması gerekmektedir. Başvuruların Kariyer Kapısı İşe Alım Platformu üzerinden eksiksiz ve hatasız bir şekilde tamamlanması sorumluluğu tamamen adaya aittir. Sistem genelinde meydana gelebilecek belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacak olup, sistem genelinde meydana gelebilecek ve belgelenen teknik kesintilerde idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilir. • İlan edilen başvuru yöntemi dışında, başka bir yöntem ile yapılan başvurular kesinlikle kabul edilmeyecektir. 4. BAŞVURULARIN DEĞERLENDİRİLMESİ VE YERLEŞTİRME İŞLEMLERİ • 657 sayılı Devlet Memurları Kanunu’nun 4’üncü maddesinin (B) fıkrası ve 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı eki Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar çerçevesinde, yazılı ve sözlü sınav yapılmaksızın, genel şartlar ile pozisyonla ilgili aranan özel şartları taşıyan adaylar arasından 2026 yılına ait KPSS (B) grubu olmak üzere puan sıralaması esas alınmak suretiyle yerleştirme işlemi yapılacaktır. • Adayların puanlarının eşit olması halinde mezuniyet tarihi önce olan, bunun da eşit olması halinde doğum tarihi önce olan adaya öncelik tanınacaktır. • Çeşitli KHK ile kamu görevinden çıkarılanlar başvuruda bulunamazlar. • İlan edilen pozisyon sayısının üç katı kadar yedek aday belirlenecektir. • Asıl olarak atanmaya hak kazanan adayların başvuru yapmadığı, feragat ettiği veya adayın şartları taşımadığının tespit edilmesi halinde yerine ilan edilen yedek adaylardan şartları tutanların sırasıyla ataması yapılacaktır. • KPSS' de yüksek puan almak, ilanda yer alan sözleşmeli pozisyona yerleştirmede tek başına hak kazandırmaz. Pozisyon için belirtilen genel ve özel şartlara sahip olmayan adaylar değerlendirmeye alınmayacaktır. • Eksik evrak, yanlış, yanıltıcı veya yalan beyanda bulunanlar ile bilgilerindeki tutarsızlıklar yüzünden değerlendirmeye alınmayan adaylar bu durumdan dolayı bir hak iddia edemeyecektir. • Gerçeğe aykırı belge verenler ya da beyanda bulunanlar hakkında yasal işlem başlatılacak olup atamaları yapılmış ise de atamaları iptal edilecektir. Bu kişilere kurumumuzca bir ücret ödenmiş ise bu ücret yasal faizi ile birlikte tazmin edilecektir. • Üniversitemiz web sayfasından yapılan tüm duyurular tebligat mahiyetinde olup kişilere ayrıca yazılı tebligat yapılmayacaktır. • İlanda bulunmayan hükümler için genel mevzuat hükümleri uygulanır. • İlan tarihinden sonra alınan sertifika belgeleri geçerli sayılmayacaktır. • Başvuru sonuçları Üniversitemiz Web Sayfasından ve Kariyer Kapısı Platformu üzerinden ilan edilecektir. 5. DİĞER AÇIKLAMALAR VE ÖNEMLİ HUSUSLAR • Adaylarla hizmet sözleşmesi yapılacak olup, sözleşmede belirtilen şartları yerine getirmeyen adayların sözleşmeleri feshedilecektir. • “Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların” Yeniden İşe Alınma başlıklı Ek 1 inci maddesinin (b) fıkrasına eklenen; “Sözleşmeli personelin, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmesinin feshedilmesi veya sözleşme dönemi içinde sözleşmeyi tek taraflı feshetmesi halinde, fesih tarihinden itibaren bir yıl geçmedikçe kamu kurum ve kuruluşlarının sözleşmeli personel pozisyonlarında yeniden istihdam edilemez.” hükmüne aykırı durumu tespit edilenler atanmaya hak kazansalar dahi atamaları yapılmayacaktır. • Adayların herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamaları gerekmektedir. • İdare ihtiyaca bağlı olarak eğitim öğretimin verildiği birimlerimizde kurum içi görevlendirme hakkına sahiptir. • Adaylar aynı ilan dönemi içerisinde özel şartlarını taşıdığı sadece bir ilana (pozisyona) başvurabilecektir. Birden fazla ilana (pozisyona) başvurusu tespit edilen adayların başvuruları iptal edilecektir. • Üniversitemiz gerekli durumlarda ilanın her aşamasında iptal veya değişiklik yapma hakkına sahiptir. • Bilgi İçin: Atatürk Üniversitesi Rektörlüğü Personel Daire Başkanlığı Tel : (0442) 231 1111-1027-1413\nDestek Personeli (Kadın/erkek): • Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak. • 2026 yılı KPSS sınavından (P94) en az 60 puan almış olmak. • Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. • İhtiyaç halinde vardiyalı çalışma düzenine uyum sağlamak. • Üniversitemiz Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü (Hastane) emrinde görevlendirilecektir.",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Destek Personeli (Kadın/erkek)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
    "idKey": "kk:821e19f7-68cb-4a86-ab43-808a1aa7ee69",
    "title": "Bursa Teknik Üniversitesi Rektörlüğü - 2 Sözleşmeli Destek Personeli Alımı",
    "institution": "Bursa Teknik Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
@@ -1839,6 +1925,138 @@
     "score": 18,
     "reasons": [
      "Lise mezunlarına açık görünen kadro: Destek Personeli (2026/3-1)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:324b137e-63a5-49ac-a384-3205bdc9ce21",
+   "title": "Orman Genel Müdürlüğü - 2026 Yılı 76 Adet Sözleşmeli Koruma ve Güvenlik Görevlisi (Silahlı) Alım İlanı",
+   "institution": "Orman Genel Müdürlüğü – Personel Dairesi Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+   "applyUrl": "https://www.turkiye.gov.tr/orman-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-28",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Koruma ve Güvenlik Görevlisi (Erkek- Silahlı), Koruma ve Güvenlik Görevlisi (Kadın- Silahlı)",
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Erkek- Silahlı)",
+     "count": 70,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Kadın- Silahlı)",
+     "count": 6,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    }
+   ],
+   "headcount": 76,
+   "body": "Orman Genel Müdürlüğü hizmet birimlerinde, 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (B) fıkrası kapsamında istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 2'nci maddesinin (b) fıkrası gereğince, yazılı ve/veya sözlü sınav yapılmaksızın, 2026 yılı KPSS (B) grubu puan sıralaması esas alınmak suretiyle, Ankara ilinde istihdam edilmek üzere 70 (yetmiş) erkek ve 6 (altı) kadın olmak üzere toplam 76 (yetmiş altı) sözleşmeli Koruma ve Güvenlik Görevlisi alınacaktır. Ankara ilinde istihdam edilmek üzere Koruma ve Güvenlik Görevlisi pozisyonunda 70 erkek ve 6 kadın olmak üzere toplam 76 asil ve aynı sayıda 76 yedek aday belirlenecektir. BAŞVURU ŞARTLARI A. GENEL ŞARTLAR 1. 657 sayılı Devlet Memurları Kanunu'nun 48'inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde belirtilen şartları taşımak. 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Ortaöğretim Kamu Personeli Seçme Sınavının KPSS (B) grubu KPSSP94 puan türünden en az 70 (yetmiş) puan almış olmak. 3. Adayların, son başvuru tarihi itibarıyla ilanda belirtilen genel ve özel şartların tamamını taşıması gerekmektedir. İlanda belirtilen nitelikleri taşımayan veya bu nitelikleri belgeleyemeyen adayların başvuruları kabul edilmeyecektir. Özel şartlarda istenilen diploma, sertifika ve diğer belgelerin son başvuru tarihi itibarıyla temin edilmiş ve geçerliliklerinin devam ediyor olması gerekmektedir. Başvuru sonrasında belge tamamlama veya yenileme talepleri kabul edilmeyecektir. 4. 657 sayılı Kanun'un 4'üncü maddesinin (B) fıkrası kapsamında sözleşmeli personel olarak görev yapmakta iken hizmet sözleşmesi sona erenler hakkında, aynı Kanun'un ilgili hükümleri ile Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 1'inci maddesinin üçüncü ve dördüncü fıkralarında yer alan hükümler uygulanacaktır. Söz konusu düzenlemelerde belirtilen istisnalar kapsamında bulunmayan adayların, yerleştirmeleri yapılmış olsa dahi atama işlemleri gerçekleştirilmeyecektir. 5. Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak. Bu durumda olduğu tespit edilen adayların, yerleştirmeleri yapılmış olsa dahi atamaları gerçekleştirilmeyecektir. 6. İlgili mevzuat uyarınca yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması gerekmektedir. B. ÖZEL ŞARTLAR 1. Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak. 2. Son başvuru tarihi itibarıyla yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak. 3. Son başvuru tarihi itibarıyla ilanda belirtilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak. 4. 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'un 10'uncu maddesinde belirtilen şartları taşımak. 5. Son başvuru tarihi itibarıyla geçerlilik süresi devam eden, Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak. Son başvuru tarihinden sonra özel güvenlik görevlisi kimlik kartı alan veya süresi dolmuş kimlik kartının geçerliliğini yenileyen adayların başvuruları kabul edilmeyecektir. Geçerli özel güvenlik görevlisi kimlik kartını ibraz edemeyen adayların atama işlemleri gerçekleştirilmeyecektir. 6. Görevin niteliği gereği, 7 gün 24 saat esasına göre vardiyalı çalışma düzeninde, kapalı ve açık alanlarda görev yapmasına engel bir durumu bulunmamak. 7. Koruma ve Güvenlik Görevlisi olarak görev yapmasına engel sağlık sorunu bulunmamak. Atanmaya hak kazanan adaylardan, tam teşekküllü devlet veya üniversite hastanelerinden alınmış sağlık kurulu raporu istenilecektir. Sağlık kurulu raporunun, Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmeliğin 18'inci maddesinde belirtilen hükümler ile aşağıdaki kriterleri karşılaması gerekmektedir. Durum bildirir sağlık kurulu raporu; a) Kulak Burun Boğaz Hastalıkları, b) Göz Hastalıkları, c) Ortopedi ve Travmatoloji, d) Ruh Sağlığı ve Hastalıkları muayenelerini içerir. Sağlık kurulu raporunda adayın boy ve kilo bilgilerinin yer alması gerekmektedir. Söz konusu bilgilerin sağlık kurulu raporunda bulunmaması hâlinde, adaylardan ayrıca aile hekiminden alınacak imzalı ve onaylı boy ve kilo bilgilerini gösterir belgenin ibraz edilmesi istenilecektir. Erkek adaylar için: • Boy uzunluğunun en az 170 cm olması, • Kilosunun, santimetre cinsinden boy uzunluğunun son iki rakamından 20 kilogramdan fazla veya 20 kilogramdan az olmaması gerekmektedir. Örnek: Boy uzunluğu 175 cm olan erkek adayın kilosunun en az 55 kg, en fazla 95 kg olması gerekmektedir. Kadın adaylar için: • Boy uzunluğunun en az 160 cm olması, • Kilosunun, santimetre cinsinden boy uzunluğunun son iki rakamından 20 kilogramdan fazla veya 20 kilogramdan az olmaması gerekmektedir. Örnek: Boy uzunluğu 170 cm olan kadın adayın kilosunun en az 50 kg, en fazla 90 kg olması gerekmektedir. 8. 29/12/1991 ve sonrası doğumlu olmak. İSTİHDAM YERİ VE YER DEĞİŞİKLİĞİNE İLİŞKİN HUSUSLAR Bu ilan kapsamında alınacak sözleşmeli personelin tamamı Ankara ilinde istihdam edilecektir. 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (B) fıkrası uyarınca, sözleşmeli personel sağlık ve can güvenliği sebepleri hariç olmak üzere üç yıl süreyle başka bir yere atanamayacaktır. Üç yıllık çalışma süresini tamamlayarak memur kadrolarına atanan personel, aynı yerde en az bir yıl daha görev yapmakla yükümlüdür. Adayların, Ankara ilinde öngörülen çalışma sürelerini ve yer değişikliğine ilişkin sınırlamaları dikkate alarak başvuruda bulunmaları gerekmektedir. BAŞVURU YERİ, TARİHLERİ VE İSTENEN BELGELER 1. Adaylar, 14/12/2026 – 28/12/2026 tarihleri arasında e-Devlet üzerinden Orman Genel Müdürlüğü – Kariyer Kapısı Kamu İşe Alım hizmeti veya https://kariyerkapisi.gov.tr/isealim adresi aracılığıyla başvurularını elektronik ortamda gerçekleştireceklerdir. 2. Başvuru işlemleri, son başvuru günü saat 23.59'da sona erecek olup başvuru süresi uzatılmayacaktır. 3. Şahsen, posta, dilekçe veya diğer yöntemlerle yapılacak başvurular kabul edilmeyecektir. 4. Bu ilan kapsamında alınacak personelin tamamı Ankara ilinde istihdam edilecektir. Başvurular, erkek ve kadın adaylar için ayrı ayrı belirlenen kontenjanlar üzerinden alınacak olup adaylar yalnızca kendi cinsiyetleri için ilan edilen pozisyona başvurabileceklerdir. 5. Adayların başvurularının geçerli sayılabilmesi için genel ve özel şartların tamamını sağlamaları gerekmektedir. 6. Adayların KPSS puanı, mezuniyet, adli sicil, askerlik ve kimlik bilgileri gibi verileri, e-Devlet üzerinden ilgili kurumların web servisleri aracılığıyla temin edileceğinden, bu belgelerin başvuru sırasında ayrıca yüklenmesi istenilmeyecektir. Söz konusu bilgilerinde hata veya eksiklik bulunan adayların, başvuru yapmadan önce ilgili kurumlara müracaat ederek gerekli düzeltmeleri yaptırmaları gerekmektedir. 7. Mezuniyet bilgileri başvuru sistemine otomatik olarak aktarılmayan adaylar, mezuniyet bilgilerini sisteme manuel olarak girebilecek ve onaylı diploma örneği veya mezuniyet belgelerini PDF formatında yükleyebileceklerdir. 8. Adayların, geçerlilik süresi devam eden Özel Güvenlik Görevlisi Kimlik Kartlarının ön ve arka yüzlerini gösterir belgeyi, “Diğer Belgeleriniz” sekmesi altında yer alan “Belgeler” bölümündeki ilgili alanlara PDF veya JPEG formatında yüklemeleri gerekmektedir. 9. Adayların başvuru işlemlerini tamamladıktan sonra, Kariyer Kapısı platformundaki “Başvurularım” ekranından “Başvuru Alındı” ibaresini kontrol etmeleri gerekmektedir. Bu ibarenin bulunmadığı başvurular geçersiz sayılacaktır. 10. Adayların başvuru işlemlerini tamamladıktan sonra “Aday Başvuru Bilgileri” formunu yazdırmaları gerekmektedir. 11. Adayların başvuru işlemlerine başlamadan önce Kariyer Kapısı platformunda yayımlanan Aday Kılavuzunu dikkatle incelemeleri gerekmektedir. 12. Adayların e-Devlet sisteminde kayıtlı iletişim bilgilerini (telefon numarası, e-posta adresi vb.) güncel tutmaları gerekmektedir. İletişim bilgilerinin güncel olmamasın",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Koruma ve Güvenlik Görevlisi (Erkek- Silahlı), Koruma ve Güvenlik Görevlisi (Kadın- Silahlı)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:445bafe2-59af-4147-8dc8-0c895c85c746",
+   "title": "Gazi Üniversitesi Rektörlüğü - 20 Adet Sözleşmeli Personel Alım İlanı (14.12.2026)",
+   "institution": "Gazi Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+   "applyUrl": "https://www.turkiye.gov.tr/gazi-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-29",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Hastane Temizlik Hizmetleri - Erkek), Destek Personeli (Temizlik Hizmetleri - Erkek)",
+   "roles": [
+    {
+     "name": "Destek Personeli (Hastane Temizlik Hizmetleri",
+     "count": 6,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Destek Personeli (Temizlik Hizmetleri",
+     "count": 3,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Diğer Sağlık Personeli (Perfüzyonist)",
+     "count": 2,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Mühendis (Bilgisayar)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Erkek)",
+     "count": 4,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Tekniker (İnşaat)",
+     "count": 1,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Sağlık Teknikeri (İlk ve Acil Yardım)",
+     "count": 3,
+     "level": "onlisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    }
+   ],
+   "headcount": 20,
+   "body": "SÖZLEŞMELİ PERSONEL (657 SAYILI DEVLET MEMURLARI KANUNU’NUN 4/B MADDESİ) ALIM İLANI Üniversitemiz birimlerinde ve Üniversitemiz Tıp Fakültesi Hastanesinde çalıştırılmak üzere 657 sayılı Devlet Memurları Kanunu’nun 4. maddesinin (B) fıkrasına göre istihdam edilmek üzere 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmî Gazete’de yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’da Değişiklik Yapılmasına Dair Esaslar’da yer alan Ek 2. maddenin (b) bendi uyarınca 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle giderleri özel bütçeden karşılanmak üzere toplam 20 Sözleşmeli Personel alınacaktır. BAŞVURACAK ADAYLARDA ARANACAK ŞARTLAR Genel Şartlar 1) 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinin (A) bendinde belirtilen şartları taşımak. 2) Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak. 3) Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. 4) 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesinin \"Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde fesih tarihinden, sözleşmeyi yenilememeleri halinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.\" hükmüne aykırılık teşkil etmemek. Özel Şartlar 1) Belirtilen öğrenim düzeyinden mezun olmak, aranan nitelikleri taşımak ve belgelendirmek. 2) Başvurulan pozisyon itibari ile gerekli olan 2026 KPSS (B) grubu puan türüne sahip olmak. 3) 657 sayılı Devlet Memurları Kanunu’nun 53. Maddesi hükümleri saklı kalmak kaydıyla ilan edilen sözleşmeli personel pozisyonlarının açıklamasında belirtilen “Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak” ifadesine ilişkin 24 saat esasına dayalı çalışmasına engel olabilecek vücut veya akıl hastalığı bulunmamak. 4) Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığına dair belgeye sahip olmak. 5) Aranan niteliklerde istenilen sertifika, belge ve hizmet süresi şartlarının, ilanın Resmi Gazete’de yayımlanma tarihinden önce sağlanmış olması gerekmektedir. İlan tarihinden sonra alınan belge ve sertifikalar değerlendirmeye alınmayacaktır. BAŞVURU ŞEKLİ, YERİ VE ZAMAN Başvuru Tarihleri: [14.12.2026] – [29.12.2026] Başvurular 14.12.2026 tarihinde saat 09:00’da başlayıp 29.12.2026 tarihinde saat 13:00'te sona erecektir. Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk riski göz önünde bulundurularak, başvuruların son güne bırakılmaması gerekmektedir. Başvuruların Kariyer Kapısı platformu üzerinden eksiksiz ve hatasız bir şekilde tamamlanması sorumluluğu tamamen adaya aittir. Sistem genelinde meydana gelebilecek ve belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacak olup, sistem genelinde meydana gelebilecek ve belgelenen teknik kesintilerde idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilir. Şahsen veya posta yolu ile yapılan müracaatlar kabul edilmeyecektir. BAŞVURULARIN DEĞERLENDİRİLMESİ, SONUÇLARI VE YERLEŞTİRME İŞLEMLERİ İlanda belirtilen tüm şartları sağlayanlar arasından, yazılı ve sözlü sınav yapılmaksızın doğrudan KPSS puan sıralamasına göre en yüksek puanlı adaydan başlamak suretiyle ilan edilen pozisyon sayısı kadar asıl ve ilan edilen pozisyon sayısının 3 katı kadar yedek aday belirlenecektir . Bu şekilde belirlenen adayların puanlarının eşit olması durumunda; mezuniyet tarihi önce olan adaya, eşitliğin devam etmesi halinde doğum tarihi önce olan adaya öncelik tanınacaktır. Bunların da eşit olması durumunda kura usulü ile belirlenecek adayın yerleştirme işlemleri yapılacaktır. KPSS’de yüksek puan almak, ilanda yer alan sözleşmeli pozisyona yerleştirmede tek başına hak kazandırmaz. Pozisyon için belirtilen son başvuru tarihi itibarıyla aranan nitelikler ve genel şartlara sahip olmayan adaylar değerlendirmeye alınmayacaktır. İlan süreci sonunda sözleşme yapmaya hak kazanan adayların isim listesi, işe başlamaları için gerekli belgeler ile bu belgelerin teslim edileceği yer ve zaman, başvuru bitim tarihi itibariyle en geç 15 (on beş) iş günü içerisinde Üniversitemiz Personel Daire Başkanlığının resmî web sayfasında (www.personel.gazi.edu.tr) ve Kariyer Kapısı Kamu İşe Alım Platformu üzerinden ilan edilecektir. BAŞVURUDA SİSTEME YÜKLENMESİ GEREKEN EVRAKLAR - Diploma veya geçici mezuniyet bilgisi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) - 2026 KPSS (B) Grubu Sınav Sonuç Bilgisi (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) - Erkek adayların terhis veya askerlikten muaf olduğunu gösterir belge (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) - Kimlik Bilgileri (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) - Adli Sicil Kaydı (Başvuru sırasında e-Devlet Kapısı’ndan otomatik kaydedilecektir.) - Nüfus Kayıt Örneği (E-Devletten barkodlu belge alınıp başvuru sırasında aday tarafından sisteme yüklenecektir.) - 1 Adet Fotoğraf (Yerleştirmeye hak kazanan adaylardan istenecektir.) - Tam teşekküllü devlet hastanelerinden veya üniversitelerin tıp fakültesi hastanelerinden görevini yapmaya engel teşkil etmediğini gösteren sağlık kurulu raporu. Raporda başvurulan pozisyonda çalışmasına engelin bulunmadığı belirtilecektir. (Yerleştirmeye hak kazanan adaylardan istenecektir.) - Barkodlu SGK Hizmet Dökümü (E-Devletten barkodlu belge alınacaktır.) (Yerleştirmeye hak kazanan adaylardan istenecektir.) İşe başlamak için gerekli evrakları zamanında teslim etmeyen veya aranan şartları taşımadığı tespit edilen asıl kazananların yerine, ilan edilen yedek kazananlar puan sıralamasına göre çağırılacaktır. Sözleşme yapmaya hak kazanan adaylar hakkında arşiv araştırması yapılacak olup, söz konusu sonucun olumlu olması halinde adaylar sözleşme yapmaya davet edilecektir. Tüm pozisyonlar için Rektörlük tarafından gerekli görüldüğü hallerde görev yerlerinde değişiklik yapılabilecektir. Gerçeğe aykırı belge verenler ya da beyanda bulunanlar hakkında yasal işlem yapılacaktır. Atamaları yapılmış ise atamaları iptal edilecek olup idare tarafından kendilerine bir bedel ödenmiş ise bu bedel yasal faizi ile tazmin edilecektir. Üniversitemiz, ilanın herhangi bir aşamasında, ilanda veya ilan edilen her pozisyonda iptal ve değişiklik yapma hakkına sahiptir. Adaylarla hizmet sözleşmesi yapılacak olup, sözleşmede belirtilen şartları yerine getirmeyen adayların sözleşmeleri bir ay içerisinde feshedilecektir. İlana ilişkin bütün süreçler Üniversitemiz Personel Daire Başkanlığının resmî web sayfası (www.personel.gazi.edu.tr) adresinden duyurulacak olup ilgililere ayrıca tebligat yapılmayacaktır. İlanda bulunmayan hükümler için genel mevzuat hükümleri uygulanır. DİĞER AÇIKLAMALAR VE ÖNEMLİ HUSUSLAR Adaylardan sisteme yüklenen belgelerin asılları gerekli görülmesi halinde istenebilecektir. Adayların Kariyer Kapısı-Kamu İşe Alım Platformu üzerinden ilan sürecinde başvurularının durumunu takip etmeleri gerekmektedir. Başvuru işlemi tamamlandıktan sonra Gazi Üniversitesi Personel Daire Başkanlığı tarafından başvuru evrakları kontrole tabi tutulacak ve eksik, yanlış, hatalı veya doğrulaması yapılamayan belge yüklenmiş olduğunun tespit edilmesi halinde başvuru reddedilecektir. Yüklenen belgelerdeki yanlışlıklar ile eksikliklerden; başvurunun tamamlanıp/tamamlanmadığı ve onaylanıp/onaylanmadığından adaylar sorumlu olacaktır. Başvuruyu sonlandırmak verilen bilgilerin eksiksiz ve doğru olduğunu kabul etmek anlamına gelmektedir. Adaylar ilan edilen pozisyonlardan sadece birine başvurabilecek olup birden fazla pozisyona başvuru yapılması halinde tüm başvuruları geçersiz sayılacaktır. Adayların öğrenim durumları, Yükseköğretim Bilgi Sistemi web servisleri aracılığı ile sorgulanacak olup tercih edilen pozisyonda istenen öğrenim/mezuniyet durumu ile uygu",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Destek Personeli (Hastane Temizlik Hizmetleri - Erkek), Destek Personeli (Temizlik Hizmetleri - Erkek)"
     ],
     "warnings": [
      "Bu kadroların Antalya kontenjanı yok"
