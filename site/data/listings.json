@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T04:19:53.358Z",
- "digestDate": null,
+ "generatedAt": "2026-12-14T07:17:08.960Z",
+ "digestDate": "2026-12-14",
  "warnDate": null,
  "profile": {
   "puanTuru": "P94",
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 32,
+   "count": 33,
    "error": null,
    "cachedAt": null
   },
@@ -98,7 +98,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 39,
+   "count": 42,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null,
    "cachedAt": null
   },
@@ -140,7 +140,7 @@
    "ok": true,
    "count": 128,
    "error": null,
-   "cachedAt": "2026-12-13"
+   "cachedAt": "2026-12-14"
   },
   {
    "id": "secretcv",
@@ -164,66 +164,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "1d737193c5d0",
-   "sector": "kamu",
-   "family": "ofis",
-   "title": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak",
-   "institution": "Siber Güvenlik Başkanlığı",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87233",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "deadline": "2026-12-25",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [
-    "Büro Personeli",
-    "Büro İşçisi",
-    "Destek Personeli"
-   ],
-   "roles": [
-    {
-     "name": "Büro Personeli",
-     "count": null,
-     "level": null,
-     "fit": "hedef",
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 255,
-   "kind": "sözleşmeli personel",
-   "summary": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak. Son başvuru tarihi 25 Aralık 2026 İlan metninden: “…Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 5) Büro Personeli (Muhasebe) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebc bölümleri ile bu bölümlere… …bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 13) Teknisyen (İklimlendirme) pozisyonu için: a) Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60…”",
-   "match": {
-    "level": "uygun",
-    "score": 99,
-    "reasons": [
-     "Hedef kadro: Büro Personeli, Büro İşçisi",
-     "Lise mezunları başvurabiliyor",
-     "Büro yönetimi alanı aranıyor (alanınız)",
-     "KPSS en az 60 isteniyor (puanınız 76)"
-    ],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Sürücü belgesi şartı olabilir"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "Sözlü sınav",
-    "Uygulama sınavı",
-    "Lise",
-    "P94 ≥ 60"
-   ],
-   "isNew": true,
-   "notified": false
-  },
   {
    "id": "c89c02540ad1",
    "sector": "kamu",
@@ -338,7 +278,7 @@
     "P94 ≥ 60"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "2ae3eff6db38",
@@ -439,7 +379,7 @@
     "P94 ≥ 60"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "e6525af63753",
@@ -552,7 +492,7 @@
     "P94 ≥ 50"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "8390d68fe109",
@@ -676,20 +616,87 @@
     "Lise"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
-   "id": "711a52bc9a6a",
+   "id": "384ff20b7027",
    "sector": "ozel",
    "family": "ofis",
-   "title": "Ofis Elemanı",
-   "institution": "TEKTAŞ GRUP TURİZM İNŞAAT",
+   "title": "Ofis Görevlisi",
+   "institution": "career shark",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-elemani-tektas-grup-turizm-insaat-0ioj0FEA2E1DC58A47D888AADFB404CF1F9F",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-elemani-tektas-grup-turizm-insaat-0ioj0FEA2E1DC58A47D888AADFB404CF1F9F",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-career-shark-0ioj1018411C996B4AE5A38379F05591BE91",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-career-shark-0ioj1018411C996B4AE5A38379F05591BE91",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": "2026-12-14",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce",
+     "Rusça"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 66,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Tercihen İngilizce, Rusça bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "aee9d370a559",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Görevlisi",
+   "institution": "Beyoğlu tarim",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-beyoglu-tarim-0ioj41E36BD59699473DA7A50C8795CEDEC0",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-beyoglu-tarim-0ioj41E36BD59699473DA7A50C8795CEDEC0",
+   "officialUrl": null,
+   "publishedAt": "2026-12-01",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -705,7 +712,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": null,
+    "district": "Serik",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -715,10 +722,7 @@
     "expYears": null,
     "lang": [],
     "langPref": [],
-    "age": [
-     18,
-     30
-    ],
+    "age": null,
     "male": false,
     "driving": false,
     "office": false,
@@ -731,13 +735,11 @@
     "level": "uygun",
     "score": 66,
     "reasons": [
-     "Antalya ilinde",
+     "Serik, Antalya",
      "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
-    "warnings": [
-     "İlanda yaş aralığı var: 18–30"
-    ]
+    "warnings": []
    },
    "tags": [
     "Ofis"
@@ -800,6 +802,73 @@
      "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": []
+   },
+   "tags": [
+    "Ofis"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "711a52bc9a6a",
+   "sector": "ozel",
+   "family": "ofis",
+   "title": "Ofis Elemanı",
+   "institution": "TEKTAŞ GRUP TURİZM İNŞAAT",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/ofis-elemani-tektas-grup-turizm-insaat-0ioj0FEA2E1DC58A47D888AADFB404CF1F9F",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-elemani-tektas-grup-turizm-insaat-0ioj0FEA2E1DC58A47D888AADFB404CF1F9F",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": [
+     18,
+     30
+    ],
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 66,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "İlanda yaş aralığı var: 18–30"
+    ]
    },
    "tags": [
     "Ofis"
@@ -932,68 +1001,6 @@
    "notified": true
   },
   {
-   "id": "aee9d370a559",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Ofis Görevlisi",
-   "institution": "Beyoğlu tarim",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-beyoglu-tarim-0ioj41E36BD59699473DA7A50C8795CEDEC0",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-beyoglu-tarim-0ioj41E36BD59699473DA7A50C8795CEDEC0",
-   "officialUrl": null,
-   "publishedAt": "2026-12-01",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Serik",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 66,
-    "reasons": [
-     "Serik, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Ofis"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "608325253b06",
    "sector": "ozel",
    "family": "ofis",
@@ -1004,7 +1011,7 @@
    "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-kiyi-turizm-0iojD5E3B279C0274F93A7A52256C5C272E4",
    "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-kiyi-turizm-0iojD5E3B279C0274F93A7A52256C5C272E4",
    "officialUrl": null,
-   "publishedAt": "2026-12-01",
+   "publishedAt": "2026-11-30",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -1242,73 +1249,6 @@
    "notified": true
   },
   {
-   "id": "384ff20b7027",
-   "sector": "ozel",
-   "family": "ofis",
-   "title": "Ofis Görevlisi",
-   "institution": "career shark",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-gorevlisi-career-shark-0ioj1018411C996B4AE5A38379F05591BE91",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-gorevlisi-career-shark-0ioj1018411C996B4AE5A38379F05591BE91",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce",
-     "Rusça"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 66,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Ofis & Büro (büro yönetimi alanınıza uygun)",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Tercihen İngilizce, Rusça bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Ofis"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "c5811d969d65",
    "sector": "ozel",
    "family": "ofis",
@@ -1437,15 +1377,15 @@
    "notified": true
   },
   {
-   "id": "45a93a49d980",
+   "id": "0148da6431bb",
    "sector": "ozel",
    "family": "ofis",
    "title": "Ofis Çalışanı",
-   "institution": "Bilgi Ağacı Yayınları",
+   "institution": "serdesin kahvaltı mangal",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-serdesin-kahvalti-mangal-0iojF9676ABEFCC24FF8A992670FA8AF34B3",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-serdesin-kahvalti-mangal-0iojF9676ABEFCC24FF8A992670FA8AF34B3",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -1623,15 +1563,15 @@
    "notified": true
   },
   {
-   "id": "0148da6431bb",
+   "id": "45a93a49d980",
    "sector": "ozel",
    "family": "ofis",
    "title": "Ofis Çalışanı",
-   "institution": "serdesin kahvaltı mangal",
+   "institution": "Bilgi Ağacı Yayınları",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/ofis-calisani-serdesin-kahvalti-mangal-0iojF9676ABEFCC24FF8A992670FA8AF34B3",
-   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-serdesin-kahvalti-mangal-0iojF9676ABEFCC24FF8A992670FA8AF34B3",
+   "url": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
+   "applyUrl": "https://isinolsun.com/is-ilani/ofis-calisani-bilgi-agaci-yayinlari-0ioj1A84F62696BA4122B3760E00F16A7C3C",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -1819,7 +1759,7 @@
    "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-esref-ural-smmm-ofisi-0ioj7BD3E869BBD645788C3B2E35433C3A40",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-esref-ural-smmm-ofisi-0ioj7BD3E869BBD645788C3B2E35433C3A40",
    "officialUrl": null,
-   "publishedAt": "2026-12-13",
+   "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -1881,7 +1821,7 @@
    "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-lion-insaat-0ioj0ABD97BC897C4541A7175518DA5B6941",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-lion-insaat-0ioj0ABD97BC897C4541A7175518DA5B6941",
    "officialUrl": null,
-   "publishedAt": "2026-12-13",
+   "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-13",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -1930,7 +1870,7 @@
     "Muhasebe"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "25f1a9239179",
@@ -1995,20 +1935,20 @@
    "notified": true
   },
   {
-   "id": "0e68fae2c0d6",
+   "id": "046ad8539506",
    "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Personeli",
-   "institution": "Eşref Ural SMMM ofisi",
+   "family": "resepsiyon",
+   "title": "Gece Resepsiyonisti",
+   "institution": "Aqua city",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-esref-ural-smmm-ofisi-0ioj0A10FA62AF644B6E8249F50ED1F7670D",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-esref-ural-smmm-ofisi-0ioj0A10FA62AF644B6E8249F50ED1F7670D",
+   "url": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
+   "applyUrl": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
    "officialUrl": null,
-   "publishedAt": "2026-12-12",
+   "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
-   "deadline": null,
+   "deadline": "2026-12-14",
    "cities": [
     "Antalya"
    ],
@@ -2021,7 +1961,7 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Muratpaşa",
+    "district": "Konyaaltı",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
@@ -2030,7 +1970,9 @@
     "exp": null,
     "expYears": null,
     "lang": [],
-    "langPref": [],
+    "langPref": [
+     "İngilizce"
+    ],
     "age": null,
     "male": false,
     "driving": false,
@@ -2042,16 +1984,18 @@
    },
    "match": {
     "level": "uygun",
-    "score": 62,
+    "score": 60,
     "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe",
+     "Konyaaltı, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
-    "warnings": []
+    "warnings": [
+     "Tercihen İngilizce bilen aranıyor"
+    ]
    },
    "tags": [
-    "Muhasebe"
+    "Resepsiyon"
    ],
    "isNew": false,
    "notified": true
@@ -2180,6 +2124,68 @@
     "score": 60,
     "reasons": [
      "Konyaaltı, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "0e68fae2c0d6",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Personeli",
+   "institution": "Eşref Ural SMMM ofisi",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-personeli-esref-ural-smmm-ofisi-0ioj0A10FA62AF644B6E8249F50ED1F7670D",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-personeli-esref-ural-smmm-ofisi-0ioj0A10FA62AF644B6E8249F50ED1F7670D",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 60,
+    "reasons": [
+     "Muratpaşa, Antalya",
      "İş alanı: Muhasebe",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
@@ -3684,18 +3690,18 @@
     "Muhasebe"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
-   "id": "a734177d5671",
+   "id": "6dfb01c47b84",
    "sector": "ozel",
    "family": "resepsiyon",
    "title": "Resepsiyonist",
    "institution": "Dora Spa",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0ioj268F682B448C48A4BA59D3B6F8A34323",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0iojB349734E6F364F01AE7E2A16368FC303",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-dora-spa-0iojB349734E6F364F01AE7E2A16368FC303",
    "officialUrl": null,
    "publishedAt": "2026-11-29",
    "firstSeen": "2026-12-12",
@@ -4000,72 +4006,6 @@
    "notified": true
   },
   {
-   "id": "046ad8539506",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Gece Resepsiyonisti",
-   "institution": "Aqua city",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
-   "applyUrl": "https://isinolsun.com/is-ilani/gece-resepsiyonisti-aqua-city-0iojAD2F5AD4D9DB4DCD8B47243ECA258E4F",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Konyaaltı",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Resepsiyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "bda5320b202a",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -4076,7 +4016,7 @@
    "url": "https://isinolsun.com/is-ilani/danisma-gorevlisi-teneffus-garden-sitesi-0iojA972D391E7744455ABE9E46AB35562B6",
    "applyUrl": "https://isinolsun.com/is-ilani/danisma-gorevlisi-teneffus-garden-sitesi-0iojA972D391E7744455ABE9E46AB35562B6",
    "officialUrl": null,
-   "publishedAt": "2026-12-03",
+   "publishedAt": "2026-12-02",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -4196,68 +4136,6 @@
     "Müşteri hizmetleri",
     "Lise",
     "Part Time"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "559529d2616b",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Şantiye Muhasebecisi",
-   "institution": "İlfet Akkuş Takas",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
-   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 60,
-    "reasons": [
-     "Kepez, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": []
-   },
-   "tags": [
-    "Muhasebe"
    ],
    "isNew": false,
    "notified": true
@@ -4397,7 +4275,7 @@
    "url": "https://isinolsun.com/is-ilani/ofis-elemani-dk-group-0iojFB00C7E27CE54AC68D364BB74DB040AC",
    "applyUrl": "https://isinolsun.com/is-ilani/ofis-elemani-dk-group-0iojFB00C7E27CE54AC68D364BB74DB040AC",
    "officialUrl": null,
-   "publishedAt": "2026-12-06",
+   "publishedAt": "2026-12-05",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -4512,7 +4390,7 @@
     "Ofis"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "e24131d91ce0",
@@ -5241,7 +5119,7 @@
    "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-gucluler-gucpa-icecek-ticaret-anonim-sirketi-0ioj489E0CAD302E44568E4FCFA4E6001036",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-gucluler-gucpa-icecek-ticaret-anonim-sirketi-0ioj489E0CAD302E44568E4FCFA4E6001036",
    "officialUrl": null,
-   "publishedAt": "2026-12-04",
+   "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -5305,7 +5183,7 @@
    "url": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-testla-group-0ioj2752CF0FEAC44E858F9EA479D853A53D",
    "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-gorevlisi-testla-group-0ioj2752CF0FEAC44E858F9EA479D853A53D",
    "officialUrl": null,
-   "publishedAt": "2026-11-30",
+   "publishedAt": "2026-11-29",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -6318,66 +6196,6 @@
    "notified": true
   },
   {
-   "id": "f41120e55859",
-   "sector": "kamu",
-   "family": "ofis",
-   "title": "İpekyolu Kalkınma Ajansı 2 Personel Alacak",
-   "institution": "İpekyolu Kalkınma Ajansı",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87232",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "deadline": "2027-01-20",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [
-    "Büro İşçisi",
-    "Destek Personeli"
-   ],
-   "roles": [
-    {
-     "name": "Büro Görevlisi",
-     "count": null,
-     "level": null,
-     "fit": "hedef",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Destek Personeli",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 2,
-   "rolesNote": null,
-   "headcount": 2,
-   "kind": "personel",
-   "summary": "İpekyolu Kalkınma Ajansı 2 Personel Alacak. Son başvuru tarihi 20 Ocak 2027 İlan metninden: “…iletişime açık, yenilikçi, üretken, çözüm odaklı, değişen çalışma koşullarına uyum sağlayabilen ve seyahat engeli olmayan 1 (bir) Uzman ve 1 (bir) Destek personeli (Büro Görevlisi) alımı yapılacaktır. İpekyolu Kalkınma Ajansı'nın merkezi Gaziantep ili olup, Ajans'ın faaliyet alanını Gaziantep, Adıyaman, Kilis…”",
-   "match": {
-    "level": "incele",
-    "score": 53,
-    "reasons": [
-     "Hedef kadro: Büro İşçisi"
-    ],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sözlü sınav"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
    "id": "ac2db6f23a29",
    "sector": "ozel",
    "family": "musteri",
@@ -6497,6 +6315,69 @@
     "Müşteri hizmetleri"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "4ac6cc1c7b16",
+   "sector": "ozel",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "Grand Niki Hotel spa",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-grand-niki-hotel-spa-0ioj83238FB329454F12822AF28032AC3BC2",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-grand-niki-hotel-spa-0ioj83238FB329454F12822AF28032AC3BC2",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": false,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Resepsiyon & Ön Büro"
+    ],
+    "warnings": [
+     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
+    ]
+   },
+   "tags": [
+    "Resepsiyon"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -7460,70 +7341,6 @@
    "notified": true
   },
   {
-   "id": "afbb51bbdd8b",
-   "sector": "ozel",
-   "family": "operasyon",
-   "title": "Gayrimenkul Operasyon Sorumlusu",
-   "institution": "ANREVA KURUMSAL GAYRİMENKUL DEĞERLEME VE DANIŞMANLIK ANONİM ŞİRKETİ",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
-   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
-   "officialUrl": null,
-   "publishedAt": "2026-12-13",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Operasyon & Veri Giriş",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
-    ]
-   },
-   "tags": [
-    "Operasyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "3d229d55ddbf",
    "sector": "ozel",
    "family": "operasyon",
@@ -7578,6 +7395,70 @@
     ],
     "warnings": [
      "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
+    ]
+   },
+   "tags": [
+    "Operasyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "afbb51bbdd8b",
+   "sector": "ozel",
+   "family": "operasyon",
+   "title": "Gayrimenkul Operasyon Sorumlusu",
+   "institution": "ANREVA KURUMSAL GAYRİMENKUL DEĞERLEME VE DANIŞMANLIK ANONİM ŞİRKETİ",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
+   "applyUrl": "https://isinolsun.com/is-ilani/operasyon-sorumlusu-anreva-kurumsal-gayrimenkul-degerleme-ve-danismanlik-anonim-sirketi-0ioj10283DBCD5B34A0EA11F5A014006AA8F",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 50,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Operasyon & Veri Giriş",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
     ]
    },
    "tags": [
@@ -9752,6 +9633,71 @@
    "notified": true
   },
   {
+   "id": "ee4d5bf64ce9",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Elemanı",
+   "institution": "CEYLAN İŞL.İNŞ.TUR.YAT.NAK.GIDA İÇE.SAN.VE TİC.A.Ş / Ceylan İşletme İnşaat Tur. Tic. A.Ş.- Ceysu",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": "2026-12-14",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": true,
+    "exp": "var",
+    "expYears": 3,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "En az 3 yıl deneyim isteniyor",
+     "Tercihen önlisans/lisans mezunu aranıyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "01ddba504c42",
    "sector": "ozel",
    "family": "muhasebe",
@@ -9888,6 +9834,70 @@
    "notified": true
   },
   {
+   "id": "c366ad5bc9c1",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe ve İdari işler Uzmanı",
+   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Kepez",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 46,
+    "reasons": [
+     "Kepez, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "0a4332c06869",
    "sector": "ozel",
    "family": "muhasebe",
@@ -9956,17 +9966,17 @@
    "notified": true
   },
   {
-   "id": "c366ad5bc9c1",
+   "id": "559529d2616b",
    "sector": "ozel",
    "family": "muhasebe",
-   "title": "Muhasebe ve İdari işler Uzmanı",
-   "institution": "BEVERAGE TECHNIC SOLUTIONS MÜH.SOĞUT.SER.HİZ.VE SINAİ GAZI TİC. SAN. LTD. ŞTİ.",
+   "title": "Şantiye Muhasebecisi",
+   "institution": "İlfet Akkuş Takas",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-ve-idari-isler-uzmani-beverage-technic-solutions-muhsogutserhizve-sinai-gazi-tic-san-ltd-sti-0ioj83958B0446854ADCB253C670FBEDB674",
+   "url": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
+   "applyUrl": "https://isinolsun.com/is-ilani/santiye-muhasebecisi-ilfet-akkus-takas-0iojDF838844C6C645789F61D74183DB66D8",
    "officialUrl": null,
-   "publishedAt": "2026-11-27",
+   "publishedAt": "2026-11-29",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -9996,7 +10006,7 @@
     "male": false,
     "driving": false,
     "office": false,
-    "detail": true,
+    "detail": false,
     "multiCity": false,
     "remote": false,
     "local": true
@@ -10006,76 +10016,10 @@
     "score": 46,
     "reasons": [
      "Kepez, Antalya",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
+     "İş alanı: Muhasebe"
     ],
     "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "ee4d5bf64ce9",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "CEYLAN İŞL.İNŞ.TUR.YAT.NAK.GIDA İÇE.SAN.VE TİC.A.Ş / Ceylan İşletme İnşaat Tur. Tic. A.Ş.- Ceysu",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-ceylan-islinsturyatnakgida-icesanve-ticas-ceylan-isletme-insaat-tur-tic-as-ceysu-0ioj20172CD4F035444E993BD89EADDB13AF",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": true,
-    "exp": "var",
-    "expYears": 3,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 46,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "En az 3 yıl deneyim isteniyor",
-     "Tercihen önlisans/lisans mezunu aranıyor"
+     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
     ]
    },
    "tags": [
@@ -10525,15 +10469,15 @@
    "notified": true
   },
   {
-   "id": "50a4af4d7305",
+   "id": "bd881e08f819",
    "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Ön Muhasebe Uzmanı",
-   "institution": "THE OLD BELFAST IRISH PUB - Liman",
+   "family": "resepsiyon",
+   "title": "Resepsiyonist",
+   "institution": "world cities",
    "source": "isinolsun",
    "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
-   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
+   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
+   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
@@ -10551,15 +10495,17 @@
    "kind": null,
    "summary": "",
    "facts": {
-    "district": "Konyaaltı",
+    "district": "Kemer",
     "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
     "edu": null,
     "eduPref": false,
-    "exp": "var",
+    "exp": null,
     "expYears": null,
-    "lang": [],
+    "lang": [
+     "Rusça"
+    ],
     "langPref": [],
     "age": null,
     "male": false,
@@ -10574,17 +10520,17 @@
     "level": "incele",
     "score": 42,
     "reasons": [
-     "Konyaaltı, Antalya",
-     "İş alanı: Muhasebe",
+     "Kemer, Antalya",
+     "İş alanı: Resepsiyon & Ön Büro",
      "İlanda öğrenim şartı belirtilmemiş"
     ],
     "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
-     "Deneyim isteniyor"
+     "Rusça bilgisi isteniyor"
     ]
    },
    "tags": [
-    "Muhasebe"
+    "Resepsiyon",
+    "Rusça"
    ],
    "isNew": false,
    "notified": true
@@ -10719,73 +10665,6 @@
    "tags": [
     "Resepsiyon",
     "İngilizce"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "bd881e08f819",
-   "sector": "ozel",
-   "family": "resepsiyon",
-   "title": "Resepsiyonist",
-   "institution": "world cities",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-world-cities-0ioj4CCE51CB3CFA4BA1BA3E303A1A91BE84",
-   "officialUrl": null,
-   "publishedAt": "2026-11-27",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Kemer",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [
-     "Rusça"
-    ],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 42,
-    "reasons": [
-     "Kemer, Antalya",
-     "İş alanı: Resepsiyon & Ön Büro",
-     "İlanda öğrenim şartı belirtilmemiş"
-    ],
-    "warnings": [
-     "Rusça bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Resepsiyon",
-    "Rusça"
    ],
    "isNew": false,
    "notified": true
@@ -11069,7 +10948,7 @@
    "url": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
    "applyUrl": "https://isinolsun.com/is-ilani/rezervasyon-sorumlusu-best-service-travel-agency-0ioj57FEA4FE1FC64207B330A80300952608",
    "officialUrl": null,
-   "publishedAt": "2026-12-09",
+   "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -11119,6 +10998,71 @@
    },
    "tags": [
     "Operasyon"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "50a4af4d7305",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Ön Muhasebe Uzmanı",
+   "institution": "THE OLD BELFAST IRISH PUB - Liman",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
+   "applyUrl": "https://isinolsun.com/is-ilani/on-muhasebe-uzmani-the-old-belfast-irish-pub-liman-0iojC20053C8243C4B739A409B61B95778D7",
+   "officialUrl": null,
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Konyaaltı",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 42,
+    "reasons": [
+     "Konyaaltı, Antalya",
+     "İş alanı: Muhasebe",
+     "İlanda öğrenim şartı belirtilmemiş"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir",
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
    ],
    "isNew": false,
    "notified": true
@@ -12202,12 +12146,12 @@
    "sector": "kamu",
    "family": null,
    "title": "TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
-   "institution": null,
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87225",
    "applyUrl": "https://esube.iskur.gov.tr/",
-   "officialUrl": null,
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-14",
    "deadline": "2026-12-18",
@@ -12246,7 +12190,7 @@
     "Lise"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "6024fd575067",
@@ -12327,7 +12271,7 @@
    "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
    "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
    "officialUrl": null,
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -12702,7 +12646,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "5c223423b607",
@@ -12791,16 +12735,16 @@
    "notified": true
   },
   {
-   "id": "8a826cc2f646",
+   "id": "c39a54e9e08b",
    "sector": "kamu",
    "family": null,
-   "title": "Siber Güvenlik Başkanlığı - 2026 Yılı Sözleşmeli Personel Alım İlanı",
-   "institution": "Siber Güvenlik Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "title": "Süre Uzatımı İlanı ( İçişleri Bakanlığı )",
+   "institution": "T.c. İçişleri Bakanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324499/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sure-uzatimi-ilani-icisleri-bakanligi-",
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-14",
    "deadline": null,
@@ -12811,8 +12755,8 @@
    "rolesTotal": 0,
    "rolesNote": null,
    "headcount": null,
-   "kind": "sözleşmeli personel",
-   "summary": "Sözleşmeli Personel İlanları",
+   "kind": null,
+   "summary": "",
    "match": {
     "level": "incele",
     "score": 29,
@@ -12827,7 +12771,7 @@
     "4/B Sözleşmeli"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "91028e1d4503",
@@ -12867,7 +12811,7 @@
     "Sözlü sınav"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "6a06538dc792",
@@ -12945,7 +12889,7 @@
    "url": "https://isinolsun.com/is-ilani/resepsiyonist-is-hotel-0ioj391B847F710E4FE8B839417DFC83D66B",
    "applyUrl": "https://isinolsun.com/is-ilani/resepsiyonist-is-hotel-0ioj391B847F710E4FE8B839417DFC83D66B",
    "officialUrl": null,
-   "publishedAt": "2026-12-13",
+   "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-14",
    "deadline": null,
@@ -13001,43 +12945,6 @@
    ],
    "isNew": false,
    "notified": true
-  },
-  {
-   "id": "538e1b37ba11",
-   "sector": "kamu",
-   "family": null,
-   "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 47 Engelli - 20 Eski Hükümlü/tmy Alımı",
-   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 20,
-   "kind": "eski hükümlü/tmy",
-   "summary": "Engelli İşçi,Eski Hükümlü İşçi",
-   "match": {
-    "level": "incele",
-    "score": 25,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": true,
-   "notified": false
   },
   {
    "id": "5966ed560c9b",
@@ -13524,65 +13431,16 @@
    "notified": true
   },
   {
-   "id": "b6d3d4a781a4",
+   "id": "2e09cbae117c",
    "sector": "kamu",
    "family": null,
-   "title": "Atatürk Üniversitesi 5 sözleşmeli personel alacak",
-   "institution": "Atatürk Üniversitesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87226",
+   "title": "OGM Mülakatsız 76 Güvenlik Görevlisi Alacak: Lise Mezunu Olmak Yeterli",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ogm-mulakatsiz-76-guvenlik-gorevlisi-alacak-lise-mezunu-olmak-yeterli",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "deadline": "2026-12-28",
-   "cities": [
-    "Erzurum"
-   ],
-   "scope": "diger",
-   "positions": [
-    "Destek Personeli"
-   ],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 5,
-   "kind": "sözleşmeli personel",
-   "summary": "Atatürk Üniversitesi 5 sözleşmeli personel alacak. Son başvuru tarihi 28 Aralık 2026 İlan metninden: “…ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak. 1.3. 2026-KPSS lisans mezunları için KPSS P3, ortaöğretim mezunları için ise KPSS P94 puanına sahip olmak. 1.4. Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak. 1.5. Başvuru yapılan kadroya…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "Destek Personeli kadrosu var",
-     "Lise mezunları başvurabiliyor",
-     "KPSS en az 70 isteniyor (puanınız 76)"
-    ],
-    "warnings": [
-     "Antalya dışında (Erzurum)",
-     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, hizmetli, şoför)"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "Mülakatsız",
-    "Lise",
-    "P94 ≥ 70"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "ee9ef5ec2e87",
-   "sector": "kamu",
-   "family": null,
-   "title": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak",
-   "institution": "Orman Genel Müdürlüğü",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87224",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
+   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-14",
    "deadline": "2026-12-28",
@@ -13604,8 +13462,8 @@
    "rolesTotal": 1,
    "rolesNote": null,
    "headcount": 76,
-   "kind": "sözleşmeli güvenlik görevlisi",
-   "summary": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak. Son başvuru tarihi 28 Aralık 2026 İlan metninden: “…(5), (6) ve (7) numaralı alt bentlerinde belirtilen şartları taşımak. 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Ortaöğretim Kamu Personeli Seçme Sınavının KPSS (B) grubu KPSSP94 puan türünden en az 70 (yetmiş) puan almış olmak. 3. Adayların, son başvuru tarihi itibarıyla… …personel sağlık ve can güvenliği sebepleri hariç olmak üzere üç yıl süreyle başka bir yere atanamayacaktır. Üç yıllık çalışma süresini tamamlayarak memur kadrolarına atanan personel, aynı yerde en az bir yıl daha görev yapmakla yükümlüdür. Adayların, Ankara ilinde öngörülen çalışma sürelerini ve yer…”",
+   "kind": "güvenlik görevlisi",
+   "summary": "OGM 76 güvenlik görevlisi alacak. Lise mezunu kadın ve erkek adaylar 70 KPSS puanıyla mülakatsız alıma 14-28 Aralık 2026 tarihleri arasında başvurabilecek. İlan metninden: “…Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü (OGM), lise mezunu kadın ve erkek adaylar arasından 76 sözleşmeli koruma ve güvenlik görevlisi alacak. Yazılı ve sözlü sınav yapılmadan gerçekleştirilecek alım için… …sözleşmeli personel, sağlık ve can güvenliği sebepleri dışında üç yıl süreyle başka bir yere atanamayacak. Üç yıllık çalışma süresinin ardından memur kadrosuna atanan personel ise aynı yerde en az bir yıl daha görev yapmakla yükümlü olacak. Yazılı ve sözlü sınav yapılmayacak Orman Genel Müdürlüğü, 76…”",
    "match": {
     "level": "uygun_degil",
     "score": 30,
@@ -13626,89 +13484,7 @@
     "P94 ≥ 70"
    ],
    "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "1b01cbbdc928",
-   "sector": "kamu",
-   "family": null,
-   "title": "Gazi Üniversitesi 20 sözleşmeli personel alacak",
-   "institution": "Gazi Üniversitesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87227",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "deadline": "2026-12-29",
-   "cities": [
-    "Ankara"
-   ],
-   "scope": "diger",
-   "positions": [
-    "Destek Personeli"
-   ],
-   "roles": [
-    {
-     "name": "Temizlik Görevlisi",
-     "count": 9,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Sağlık Teknikeri",
-     "count": 7,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Koruma ve Güvenlik Görevlisi",
-     "count": 5,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Destek Personeli",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 4,
-   "rolesNote": null,
-   "headcount": 20,
-   "kind": "sözleşmeli personel",
-   "summary": "Gazi Üniversitesi 60 KPSS ile mülakatsız 20 personel alacak. Lise, ön lisans ve lisans mezunları 14-29 Aralık 2026 tarihleri arasında başvurabilecek. İlan metninden: “…Üniversite, lise, ön lisans ve lisans mezunu adaylar arasından toplam 20 sözleşmeli personel istihdam edecek. İlan No Pozisyon Cinsiyet Kontenjan 1 Destek personeli (Hastane temizlik hizmetleri) Erkek 6 2 Destek personeli (Temizlik hizmetleri) Erkek 3 3 Diğer sağlık personeli (Perfüzyonist) Kadın/Erkek 2 4… …(İlk ve acil yardım) Kadın/Erkek 3 Toplam 20 Mezuniyete göre kontenjan ve KPSS şartları Eğitim seviyesi KPSS puan türü Asgari puan Kontenjan Lise P94 60 9 Ön lisans P93 60 8 Lisans P3 60 3 Toplam 20 Alımların tamamında 2026 yılı KPSS sonuçları kullanılacak. Personel alımı genel başvuru şartları…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "Destek Personeli kadrosu var",
-     "Lise mezunları başvurabiliyor",
-     "KPSS en az 60 isteniyor (puanınız 76)"
-    ],
-    "warnings": [
-     "Antalya dışında (Ankara)",
-     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, hizmetli)"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "Mülakatsız",
-    "Lise",
-    "P94 ≥ 60"
-   ],
-   "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "62d643ae604c",
@@ -13900,7 +13676,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "ab604ef45300",
@@ -14094,7 +13870,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "61071d7efabd",
@@ -14241,7 +14017,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "c07edb61ce55",
@@ -14290,7 +14066,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "4516c9ad3b2e",
@@ -14535,7 +14311,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "fd14675cc5c8",
@@ -14827,22 +14603,20 @@
    "notified": true
   },
   {
-   "id": "1960f797cd98",
+   "id": "3ac2bc93b2bc",
    "sector": "kamu",
    "family": null,
-   "title": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
-   "institution": "Giresun Üniversitesi Rektörlüğü",
+   "title": "İptal İlanı ( Sağlık Bilimleri Üniversitesi Rektörlüğü )",
+   "institution": "Sağlık Bilimleri Üniversitesi Rektörlüğü",
    "source": "ilangov",
    "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
+   "url": "https://www.ilan.gov.tr/ilan/2322546/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-saglik-bilimleri-universitesi-rektorlugu-",
    "applyUrl": null,
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
-   "publishedAt": "2026-12-08",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2322546/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-saglik-bilimleri-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-11",
    "firstSeen": "2026-12-11",
-   "deadline": "2026-12-18",
-   "cities": [
-    "Giresun"
-   ],
+   "deadline": null,
+   "cities": [],
    "scope": "diger",
    "positions": [],
    "roles": [],
@@ -14856,8 +14630,9 @@
     "score": 20,
     "reasons": [],
     "warnings": [
-     "Antalya dışında (Giresun)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
    },
    "tags": [],
@@ -14904,56 +14679,41 @@
    "notified": true
   },
   {
-   "id": "e63419b99044",
+   "id": "1960f797cd98",
    "sector": "kamu",
    "family": null,
-   "title": "Gerede Belediyesi 1 Zabıta Memuru Alacak",
-   "institution": "Gerede Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
-   "applyUrl": "https://ais.osym.gov.tr/",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "publishedAt": "2026-12-04",
+   "title": "İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
+   "institution": "Giresun Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-11",
-   "deadline": "2027-01-08",
-   "cities": [],
+   "deadline": null,
+   "cities": [
+    "Giresun"
+   ],
    "scope": "diger",
    "positions": [],
-   "roles": [
-    {
-     "name": "Zabıta Memuru",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
+   "roles": [],
+   "rolesTotal": 0,
    "rolesNote": null,
-   "headcount": 1,
-   "kind": "zabıta memuru",
-   "summary": "İlan metninden: “…Sıra No Kadro Unvanı Hizmet Sınıfı Kadro Derecesi Kadro Adedi Niteliği Cinsiyeti KPSS Puan Türü KPSS Taban Puanı 1 Zabıta Memuru GİH 11 1 -Ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Hizmetleri, Kimya Teknolojisi alanlarının herhangi birinden mezun olmak. -En az (B)…”",
+   "headcount": null,
+   "kind": null,
+   "summary": "",
    "match": {
     "level": "uygun_degil",
-    "score": 19,
-    "reasons": [
-     "Lise mezunları başvurabiliyor",
-     "KPSS en az 60 isteniyor (puanınız 76)"
-    ],
+    "score": 20,
+    "reasons": [],
     "warnings": [
-     "Antalya dışında (başka ildeki yerel kurum)",
-     "Sürücü belgesi şartı olabilir",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+     "Antalya dışında (Giresun)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
    },
-   "tags": [
-    "Sözlü sınav",
-    "Uygulama sınavı",
-    "Lise",
-    "P94 ≥ 60"
-   ],
+   "tags": [],
    "isNew": false,
    "notified": true
   },
@@ -15003,7 +14763,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "9b9e31512be7",
@@ -15478,6 +15238,238 @@
    "notified": true
   },
   {
+   "id": "1d737193c5d0",
+   "sector": "kamu",
+   "family": null,
+   "title": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak",
+   "institution": "Siber Güvenlik Başkanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87233",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Temizlik)",
+     "count": 98,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iv.grup)",
+     "count": 39,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Şoför)",
+     "count": 20,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Aşçı)",
+     "count": 4,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iıı.grup)",
+     "count": 4,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Bilgisayar)",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Elektrik)",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (İklimlendirme)",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Doğrama, Dekorasyon ve Montaj)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Fayansçı)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Görüntü ve Ses)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Kaynak)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Marangoz)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Sıva-Boya)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Kuvvetli Akım)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Sıhhi Tesisat)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Iı.grup)",
+     "count": 15,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (Muhasebe-Önlisans)",
+     "count": 10,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (Arşiv)",
+     "count": 8,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (Büro)",
+     "count": 7,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (Muhasebe)",
+     "count": 7,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (İnsan Kaynakları)",
+     "count": 4,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli (Çağrı Merkezi)",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 30,
+   "rolesNote": null,
+   "headcount": 255,
+   "kind": "sözleşmeli personel",
+   "summary": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak. Son başvuru tarihi 25 Aralık 2026 İlan metninden: “…Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 5) Büro Personeli (Muhasebe) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebc bölümleri ile bu bölümlere… …bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 13) Teknisyen (İklimlendirme) pozisyonu için: a) Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Teknisyen (İklimlendirme), Teknisyen (Sıhhi Tesisat), Teknisyen (Marangoz), Teknisyen (Kaynak), Teknisyen (Görüntü ve Ses)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "99932731bc9c",
    "sector": "kamu",
    "family": null,
@@ -15523,6 +15515,118 @@
     "Kariyer Kapısı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "b6d3d4a781a4",
+   "sector": "kamu",
+   "family": null,
+   "title": "Atatürk Üniversitesi 5 sözleşmeli personel alacak",
+   "institution": "Atatürk Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87226",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-28",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Kadın/erkek)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Psikolog (Kadın/erkek)",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Kadın/erkek) İlan metninden: “…ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak. 1.3. 2026-KPSS lisans mezunları için KPSS P3, ortaöğretim mezunları için ise KPSS P94 puanına sahip olmak. 1.4. Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak. 1.5. Başvuru yapılan kadroya… …veya değişiklik yapma hakkına sahiptir. • Bilgi İçin: Atatürk Üniversitesi Rektörlüğü Personel Daire Başkanlığı Tel : (0442) 231 1111-1027-1413 Destek Personeli (Kadın/erkek): • Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak. • 2026 yılı KPSS sınavından (P94) en az 60…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Destek Personeli (Kadın/erkek)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
+   "id": "ee9ef5ec2e87",
+   "sector": "kamu",
+   "family": null,
+   "title": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak",
+   "institution": "Orman Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87224",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-28",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Erkek- Silahlı)",
+     "count": 70,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Kadın- Silahlı)",
+     "count": 6,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 76,
+   "kind": "sözleşmeli güvenlik görevlisi",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Koruma ve Güvenlik Görevlisi (Erkek- Silahlı), Koruma ve Güvenlik Görevlisi (Kadın- Silahlı) İlan metninden: “…(5), (6) ve (7) numaralı alt bentlerinde belirtilen şartları taşımak. 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Ortaöğretim Kamu Personeli Seçme Sınavının KPSS (B) grubu KPSSP94 puan türünden en az 70 (yetmiş) puan almış olmak. 3. Adayların, son başvuru tarihi itibarıyla… …personel sağlık ve can güvenliği sebepleri hariç olmak üzere üç yıl süreyle başka bir yere atanamayacaktır. Üç yıllık çalışma süresini tamamlayarak memur kadrolarına atanan personel, aynı yerde en az bir yıl daha görev yapmakla yükümlüdür. Adayların, Ankara ilinde öngörülen çalışma sürelerini ve yer…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Koruma ve Güvenlik Görevlisi (Erkek- Silahlı), Koruma ve Güvenlik Görevlisi (Kadın- Silahlı)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -15617,6 +15721,102 @@
     "Kariyer Kapısı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "1b01cbbdc928",
+   "sector": "kamu",
+   "family": null,
+   "title": "Gazi Üniversitesi 20 sözleşmeli personel alacak",
+   "institution": "Gazi Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87227",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-29",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Hastane Temizlik Hizmetleri",
+     "count": 6,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Temizlik Hizmetleri",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Erkek)",
+     "count": 4,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri (İlk ve Acil Yardım)",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Diğer Sağlık Personeli (Perfüzyonist)",
+     "count": 2,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis (Bilgisayar)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (İnşaat)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": "sözleşmeli personel",
+   "summary": "Gazi Üniversitesi 60 KPSS ile mülakatsız 20 personel alacak. Lise, ön lisans ve lisans mezunları 14-29 Aralık 2026 tarihleri arasında başvurabilecek. İlan metninden: “…Üniversite, lise, ön lisans ve lisans mezunu adaylar arasından toplam 20 sözleşmeli personel istihdam edecek. İlan No Pozisyon Cinsiyet Kontenjan 1 Destek personeli (Hastane temizlik hizmetleri) Erkek 6 2 Destek personeli (Temizlik hizmetleri) Erkek 3 3 Diğer sağlık personeli (Perfüzyonist) Kadın/Erkek 2 4… …(İlk ve acil yardım) Kadın/Erkek 3 Toplam 20 Mezuniyete göre kontenjan ve KPSS şartları Eğitim seviyesi KPSS puan türü Asgari puan Kontenjan Lise P94 60 9 Ön lisans P93 60 8 Lisans P3 60 3 Toplam 20 Alımların tamamında 2026 yılı KPSS sonuçları kullanılacak. Personel alımı genel başvuru şartları…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Destek Personeli (Hastane Temizlik Hizmetleri - Erkek), Destek Personeli (Temizlik Hizmetleri - Erkek)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -17078,6 +17278,60 @@
    "notified": true
   },
   {
+   "id": "2c1b9ff557fa",
+   "sector": "kamu",
+   "family": null,
+   "title": "Ankara Kalkınma Ajansı - Personel Alımı",
+   "institution": "Ankara Kalkınma Ajansı – Genel Sekreterlik",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "applyUrl": "https://www.turkiye.gov.tr/ankara-kalkinma-ajansi-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "publishedAt": "2026-12-07",
+   "firstSeen": "2026-12-14",
+   "deadline": "2027-01-11",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Büro Görevlisi)",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Uzman Personel (İstatistik, Ekonometri, İstatistik ve Bilgisayar Bilimleri, İşletme, İktis",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 25.12.2026 İlan metninden: “…uyum sağlayabilen, insan ilişkileri, kendini ifade yeteneği ve iletişim becerileri güçlü, organizasyon becerisine sahip 1 (bir) Uzman ve 1 (bir) Destek Personeli (Büro Görevlisi) alımı yapacaktır. Tablo 1 : Başvuru ve Sınav Takvimi…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "9356fb5fa35a",
    "sector": "kamu",
    "family": null,
@@ -17312,6 +17566,67 @@
    "notified": true
   },
   {
+   "id": "f41120e55859",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "İpekyolu Kalkınma Ajansı 2 Personel Alacak",
+   "institution": "İpekyolu Kalkınma Ajansı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87232",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2027-01-20",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Görevlisi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "personel",
+   "summary": "İpekyolu Kalkınma Ajansı 2 Personel Alacak. Son başvuru tarihi 20 Ocak 2027 İlan metninden: “…iletişime açık, yenilikçi, üretken, çözüm odaklı, değişen çalışma koşullarına uyum sağlayabilen ve seyahat engeli olmayan 1 (bir) Uzman ve 1 (bir) Destek personeli (Büro Görevlisi) alımı yapılacaktır. İpekyolu Kalkınma Ajansı'nın merkezi Gaziantep ili olup, Ajans'ın faaliyet alanını Gaziantep, Adıyaman, Kilis…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 3,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "b3c9ce44b4ee",
    "sector": "kamu",
    "family": null,
@@ -17355,7 +17670,7 @@
    },
    "tags": [],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "04b903d067e6",
@@ -17854,6 +18169,59 @@
    "notified": true
   },
   {
+   "id": "e63419b99044",
+   "sector": "kamu",
+   "family": null,
+   "title": "Gerede Belediyesi 1 Zabıta Memuru Alacak",
+   "institution": "Gerede Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-04",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-08",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "zabıta memuru",
+   "summary": "Gerede Belediyesi 1 Zabıta Memuru Alacak. Son başvuru tarihi 8 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "197a3963bc38",
    "sector": "kamu",
    "family": null,
@@ -18287,6 +18655,84 @@
    "notified": true
   },
   {
+   "id": "885ffb460a17",
+   "sector": "kamu",
+   "family": null,
+   "title": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
+   "institution": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2324511/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324511/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Kocaeli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Kocaeli)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "e10b873cbf41",
+   "sector": "kamu",
+   "family": null,
+   "title": "İptal İlanı ( Adnan Menderes Üniversitesi Rektörlüğü )",
+   "institution": "Aydın Adnan Menderes Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2324479/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-adnan-menderes-universitesi-rektorlugu-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2324479/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-adnan-menderes-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Aydın"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Aydın)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "4b1a53ac03a8",
    "sector": "kamu",
    "family": null,
@@ -18315,82 +18761,6 @@
     "reasons": [],
     "warnings": [
      "Antalya dışında (başka ildeki yerel kurum)",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "3ac2bc93b2bc",
-   "sector": "kamu",
-   "family": null,
-   "title": "İptal İlanı ( Sağlık Bilimleri Üniversitesi Rektörlüğü )",
-   "institution": "Sağlık Bilimleri Üniversitesi Rektörlüğü",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2322546/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-saglik-bilimleri-universitesi-rektorlugu-",
-   "applyUrl": null,
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2322546/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-saglik-bilimleri-universitesi-rektorlugu-",
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (başka ildeki yerel kurum)",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "da97b63f85cc",
-   "sector": "kamu",
-   "family": null,
-   "title": "Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
-   "institution": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2322493/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
-   "applyUrl": null,
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2322493/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [
-    "Kocaeli"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Kocaeli)",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
      "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
@@ -18470,6 +18840,102 @@
     "warnings": [
      "Antalya dışında (Ankara)",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "6bc3fe08229a",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kırklareli Üniversitesi öğretim görevlisi alımı: 6 kadro açıldı",
+   "institution": "Kırklareli Üniversitesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/kirklareli-universitesi-ogretim-gorevlisi-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [
+    "Kırklareli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Öğretim Görevlisi",
+     "count": 6,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Kırklareli Üniversitesi 6 öğretim görevlisi alacak. ALES 70 tabanı, 26 Aralık son başvuru ve e-Devlet ile başvuru adımları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Kırklareli)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "903c1862f35d",
+   "sector": "kamu",
+   "family": null,
+   "title": "KSBÜ öğretim görevlisi alımı: 1 kadro ve dil şartı",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/ksbu-ogretim-gorevlisi-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Öğretim Görevlisi",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "KSBÜ öğretim görevlisi alımı için 14 Aralık mesai bitimine kadar başvuru yapılabiliyor.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
      "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
    },
@@ -18609,102 +19075,6 @@
    "tags": [],
    "isNew": false,
    "notified": true
-  },
-  {
-   "id": "6bc3fe08229a",
-   "sector": "kamu",
-   "family": null,
-   "title": "Kırklareli Üniversitesi öğretim görevlisi alımı: 6 kadro açıldı",
-   "institution": "Kırklareli Üniversitesi",
-   "source": "kpsshaber",
-   "sourceName": "KPSS Haber",
-   "url": "https://kpsshaber.net/kirklareli-universitesi-ogretim-gorevlisi-alimi",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Kırklareli"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Öğretim Görevlisi",
-     "count": 6,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "Kırklareli Üniversitesi 6 öğretim görevlisi alacak. ALES 70 tabanı, 26 Aralık son başvuru ve e-Devlet ile başvuru adımları.",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Kırklareli)",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": false
-  },
-  {
-   "id": "903c1862f35d",
-   "sector": "kamu",
-   "family": null,
-   "title": "KSBÜ öğretim görevlisi alımı: 1 kadro ve dil şartı",
-   "institution": null,
-   "source": "kpsshaber",
-   "sourceName": "KPSS Haber",
-   "url": "https://kpsshaber.net/ksbu-ogretim-gorevlisi-alimi",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Öğretim Görevlisi",
-     "count": null,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "KSBÜ öğretim görevlisi alımı için 14 Aralık mesai bitimine kadar başvuru yapılabiliyor.",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": false
   },
   {
    "id": "2febaff90f1a",
