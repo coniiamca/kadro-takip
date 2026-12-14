@@ -1,11 +1,12 @@
 // Bir iş akışı tetiğinde tarama yapılacak mı, telefona bildirim gidecek mi?
 //
-// GitHub'ın zamanlayıcısı güvenilir değil: tetik saatlerce gecikebiliyor (ilk çalışma 10.47 yerine gece 02.22'de
-// geldi) ya da hiç gelmeyebiliyor. Bu yüzden günlük tarama tek tetiğe bağlı değildir:
-//   - gün içinde birkaç zamanlanmış tetik vardır,
-//   - Türkiye'deki bilgisayarın önbellek gönderimi ("Önbellek: …" commit'i) de günün taramasını başlatır.
-// İlk gelen tarar ve bildirimi gönderir; listings.json'daki digestDate o günü "yapıldı" diye işaretler,
-// sonraki tetikler bunu görüp çıkar. Gece gelen tetik telefonu çaldırmaz.
+// GitHub'ın zamanlayıcısı güvenilir değil: bu depoda tetikler yaklaşık 15,5 saat geç geliyor (12–14 Aralık'taki
+// üç çalışmanın üçü de: 10.47 tetiği gece 02.22'de, sonrakiler 02.08 ve 04.55'te). Belirli bir saate kurulmuş
+// tetik bu yüzden işe yaramaz. Tasarım saatten bağımsızdır:
+//   - zamanlanmış tetik her saat dener; ne zaman gelirse gelsin veri bayatsa sessizce tarar,
+//   - bildirim günde bir kez, yalnızca gündüz gider: önce Türkiye'deki bilgisayarın 10.15'teki gönderimi
+//     ("Önbellek: …" commit'i) üstlenir, o gelmezse 11.00'den sonra gelen ilk zamanlanmış tetik,
+//   - listings.json'daki digestDate o günü "bildirildi" diye işaretler; sonraki tetikler yinelemez.
 //
 //   node collector/gunluk.mjs   → GITHUB_OUTPUT için "tara=…" ve "bildir=…" satırlarını yazar
 import { readFile } from 'node:fs/promises';
@@ -16,6 +17,10 @@ import { todayTR } from './normalize.mjs';
 /** Bildirim gönderilebilecek saatler (Türkiye saati, bitiş hariç). */
 export const DAY_START = 9;
 export const DAY_END = 21;
+/** Zamanlanmış tetik bildirimi bu saatten sonra üstlenir: 10.15'teki ev görevi İşin Olsun'u tazeleyip gelsin diye. */
+export const SCHEDULE_START = 11;
+/** Son taramanın üzerinden bu kadar saat geçtiyse zamanlanmış tetik veriyi sessizce tazeler. */
+export const STALE_HOURS = 6;
 
 const trHour = (now) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', hourCycle: 'h23' }).format(now));
 
@@ -25,9 +30,10 @@ const trHour = (now) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Eur
  * @param {string} [o.headMessage]    push olayında en son commit'in iletisi
  * @param {boolean} [o.dispatchNotify] elle başlatmada "bildirim gönderilsin" seçimi
  * @param {string|null} [o.digestDate] günlük bildirim taramasının en son tamamlandığı gün (YYYY-AA-GG, Türkiye)
+ * @param {string|null} [o.lastScan]  son taramanın zamanı (listings.json → generatedAt)
  * @returns {{ scan: boolean, notify: boolean, reason: string }}
  */
-export function decide({ event, headMessage = '', dispatchNotify = false, digestDate = null, now = new Date() }) {
+export function decide({ event, headMessage = '', dispatchNotify = false, digestDate = null, lastScan = null, now = new Date() }) {
   const hour = trHour(now);
   const daytime = hour >= DAY_START && hour < DAY_END;
   const done = digestDate === todayTR(now);
@@ -36,9 +42,15 @@ export function decide({ event, headMessage = '', dispatchNotify = false, digest
     return { scan: true, notify: dispatchNotify === true, reason: 'Elle başlatıldı' };
   }
   if (event === 'schedule') {
-    if (done) return { scan: false, notify: false, reason: 'Bugünün taraması ve bildirimi yapılmış; yedek tetik çıkıyor' };
-    if (!daytime) return { scan: false, notify: false, reason: `Tetik gece geldi (saat ${hour}); gündüz tetiği bekleniyor` };
-    return { scan: true, notify: true, reason: 'Günün taraması' };
+    if (!done && hour >= SCHEDULE_START && hour < DAY_END) return { scan: true, notify: true, reason: 'Günün taraması' };
+    const neden = done ? 'bugünün bildirimi gitmiş' : `bildirim saati değil (saat ${hour})`;
+    const scanned = lastScan ? new Date(lastScan).getTime() : NaN;
+    const age = Number.isNaN(scanned) ? Infinity : (now.getTime() - scanned) / 3600e3;
+    if (age >= STALE_HOURS) {
+      const sure = Number.isFinite(age) ? `son tarama ${Math.floor(age)} saat önce` : 'son tarama bilinmiyor';
+      return { scan: true, notify: false, reason: `Sessiz tazeleme: ${sure}; ${neden}` };
+    }
+    return { scan: false, notify: false, reason: `Veri taze, ${neden}; tetik çıkıyor` };
   }
   // push: kod ya da veri gönderimi her zaman taranıp yayınlanır
   if (/^Önbellek:/.test(headMessage.trim())) {
@@ -49,11 +61,25 @@ export function decide({ event, headMessage = '', dispatchNotify = false, digest
   return { scan: true, notify: false, reason: 'Kod gönderimi: sessiz tarama' };
 }
 
+/**
+ * Evdeki görev (tools/kariyer-kapisi-tazele.mjs) önbellek değişmediği gün de GitHub'daki taramayı başlatmalı mı?
+ * Gündüz çalıştıysa ve bugünün bildirimi henüz gitmediyse evet: görev yalnızca "değişiklik varsa" gönderdiği
+ * gün (13 Aralık) hiçbir tetik gelmedi ve o gün bildirim gitmedi.
+ * @param {{ digestDate?: string|null, now?: Date }} o
+ */
+export function needsHomeTrigger({ digestDate = null, now = new Date() } = {}) {
+  const hour = trHour(now);
+  return hour >= DAY_START && hour < DAY_END && digestDate !== todayTR(now);
+}
+
 async function main() {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   let digestDate = null;
+  let lastScan = null;
   try {
-    digestDate = JSON.parse(await readFile(path.join(root, 'site', 'data', 'listings.json'), 'utf8')).digestDate || null;
+    const data = JSON.parse(await readFile(path.join(root, 'site', 'data', 'listings.json'), 'utf8'));
+    digestDate = data.digestDate || null;
+    lastScan = data.generatedAt || null;
   } catch {
     // Veri dosyası yoksa ilk tarama sayılır
   }
@@ -62,9 +88,10 @@ async function main() {
     headMessage: process.env.ILETI || '',
     dispatchNotify: process.env.BILDIRIM_ISTENDI === 'true',
     digestDate,
+    lastScan,
   });
   // Açıklama günlüğe (stderr), sonuç GITHUB_OUTPUT'a (stdout)
-  console.error(`Karar: ${d.reason} → tarama ${d.scan ? 'var' : 'yok'}, bildirim ${d.notify ? 'var' : 'yok'} (son günlük tarama: ${digestDate || 'yok'})`);
+  console.error(`Karar: ${d.reason} → tarama ${d.scan ? 'var' : 'yok'}, bildirim ${d.notify ? 'var' : 'yok'} (son bildirim günü: ${digestDate || 'yok'}, son tarama: ${lastScan || 'yok'})`);
   console.log(`tara=${d.scan}`);
   console.log(`bildir=${d.notify}`);
 }

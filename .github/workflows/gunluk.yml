@@ -2,14 +2,11 @@ name: Günlük ilan taraması
 
 on:
   schedule:
-    # GitHub'ın zamanlayıcısı güvenilir değil: tetik saatlerce gecikebiliyor ya da hiç gelmeyebiliyor.
-    # Bu yüzden gün içinde dört deneme var (Türkiye saatiyle 10.47, 13.17, 16.47, 19.17). İlk gelen tarar ve
-    # bildirimi gönderir; sonrakiler günün yapıldığını görüp çıkar (bkz. collector/gunluk.mjs).
-    # Türkiye'deki bilgisayarın 10.15'teki önbellek gönderimi de günün taramasını başlatır.
-    - cron: '47 7 * * *'
-    - cron: '17 10 * * *'
-    - cron: '47 13 * * *'
-    - cron: '17 16 * * *'
+    # GitHub'ın zamanlayıcısı güvenilir değil: bu depoda tetikler yaklaşık 15,5 saat geç geliyor. Belirli saate
+    # kurulmuş tetik işe yaramadığı için her saat denenir; ne yapılacağına collector/gunluk.mjs karar verir:
+    # veri 6 saatten eskiyse sessizce tarar, bildirimi günde bir kez 11.00–21.00 (Türkiye) arasında gönderir,
+    # gerisinde birkaç saniyede çıkar. Türkiye'deki bilgisayarın 10.15'teki gönderimi bildirimi daha önce başlatır.
+    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       bildirim:

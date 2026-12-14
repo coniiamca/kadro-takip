@@ -3,10 +3,11 @@
 KPSS puanına ve mezuniyete uygun kamu personel alım ilanlarını ve Antalya'daki özel sektör büro, sekreterlik, muhasebe ve benzeri iş ilanlarını her gün toplayan, profile göre değerlendiren ve telefona bildiren kişisel takip uygulaması.
 
 - **Uygulama:** https://coniiamca.github.io/kadro-takip/ (telefonda "Ana ekrana ekle" ile uygulama gibi açılır)
-- **Tarama:** her gün GitHub Actions üzerinde çalışır; bildirim günde bir kez, 10.20–11.00 arasında gelir.
-  GitHub'ın zamanlayıcısı gecikebildiği için tek tetiğe bağlı değildir: 10.47, 13.17, 16.47 ve 19.17'de (Türkiye saati)
-  dört deneme vardır, Türkiye'deki bilgisayarın 10.15'teki önbellek gönderimi de günün taramasını başlatır.
-  İlk gelen tarar ve bildirir, sonrakiler çıkar; gece gelen tetik telefonu çaldırmaz (`collector/gunluk.mjs`).
+- **Tarama:** GitHub Actions üzerinde çalışır; veri en geç 6–7 saatte bir tazelenir, bildirim günde bir kez gelir.
+  GitHub'ın zamanlayıcısı bu depoda tetikleri yaklaşık 15,5 saat geç gönderdiği için belirli bir saate bağlı değildir:
+  zamanlanmış tetik her saat dener ve ne zaman gelirse gelsin veri 6 saatten eskiyse sessizce tarar.
+  Bildirimi Türkiye'deki bilgisayarın 10.15'teki gönderimi başlatır (önbellek değişmese de küçük bir tetik gönderir);
+  o gelmezse 11.00–21.00 arasında gelen ilk zamanlanmış tetik üstlenir. Gece telefon çalmaz (`collector/gunluk.mjs`).
   Sessiz bir taramada bulunan ilan bir sonraki bildirime kadar bekler (`notified` alanı), kaybolmaz
 - **Bildirim:** [ntfy](https://ntfy.sh) uygulaması üzerinden; kanal adı depoda değil, `NTFY_TOPIC` gizli değişkeninde durur
 
@@ -103,7 +104,9 @@ node tools/kariyer-kapisi-tazele.mjs
 ```
 
 Betik depoyu günceller, yalnızca bu iki kaynağı tarar (bildirim göndermez) ve önbellek değiştiyse
-commit edip gönderir; gönderim GitHub'daki taramayı tetikler. Sonuç `tazele.log` dosyasına yazılır.
+commit edip gönderir; gönderim GitHub'daki taramayı ve günün bildirimini başlatır. Önbellek değişmediyse ama
+gündüzse ve o günün bildirimi henüz gitmediyse `collector/tetik.json` dosyasını güncelleyip onu gönderir:
+günün taraması bu gönderime dayanır. Sonuç `tazele.log` dosyasına yazılır.
 `--dene` hiçbir şey göndermeden servisi ve gönderim yetkisini sınar.
 
 İşin Olsun günde en çok bir kez, aralıklı isteklerle taranır (`--zorla` aynı gün yeniden taratır).

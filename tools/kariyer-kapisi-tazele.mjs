@@ -5,7 +5,10 @@
 // Bu betik o kopyaları yeniler:
 //   1. depoyu günceller,
 //   2. yalnızca bu kaynakları tarar (bildirim göndermez, listings.json'a dokunmaz),
-//   3. önbellek değiştiyse commit edip gönderir; gönderim GitHub'daki taramayı tetikler.
+//   3. önbellek değiştiyse commit edip gönderir; gönderim GitHub'daki taramayı ve günün bildirimini başlatır,
+//   4. önbellek değişmediyse ama gündüzse ve bugünün bildirimi henüz gitmediyse küçük bir tetik dosyası
+//      (collector/tetik.json) gönderir: GitHub'ın kendi zamanlayıcısı saatlerce geciktiği için günün
+//      taraması bu gönderime dayanır, "değişiklik yok" diye atlanamaz.
 //
 //   node tools/kariyer-kapisi-tazele.mjs            → çalışma kopyası temizse çalışır
 //   node tools/kariyer-kapisi-tazele.mjs --sifirla  → yalnızca bu işe ayrılmış kopyada: önce origin/main'e sıfırlar
@@ -20,6 +23,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, appendFileSync, statSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { needsHomeTrigger } from '../collector/gunluk.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCES = [
@@ -29,6 +33,8 @@ const SOURCES = [
 const cacheRel = (id) => `collector/cache/${id}.json`;
 const cachePath = (id) => path.join(ROOT, 'collector', 'cache', `${id}.json`);
 const TMP_OUT = path.join(ROOT, 'collector', '.tmp-tazele.json');
+const TRIGGER_REL = 'collector/tetik.json';
+const LISTINGS = path.join(ROOT, 'site', 'data', 'listings.json');
 const LOG = process.env.KADRO_LOG || path.join(ROOT, 'tazele.log');
 const LOG_LINES = 300;
 
@@ -97,6 +103,15 @@ function readCache(id) {
     };
   } catch {
     return { text: null, items: [], savedAt: null, refused: null, mtime: 0 };
+  }
+}
+
+/** Bugünün bildirimi gitti mi? GitHub'daki tarama bunu listings.json'a yazar. */
+function digestDate() {
+  try {
+    return JSON.parse(readFileSync(LISTINGS, 'utf8')).digestDate || null;
+  } catch {
+    return null;
   }
 }
 
@@ -216,39 +231,44 @@ function main() {
     }
     return true;
   });
-  if (!active.length) {
-    if (DRY) git(['push', '--dry-run', '--quiet', 'origin', 'HEAD:main'], { timeout: 90000, tries: 3 });
-    log(DRY ? 'Deneme: taranacak kaynak yok; gönderim yetkisi tamam' : 'Taranacak kaynak yok');
-    return 0;
+  let results = [];
+  if (active.length) {
+    collect(active.map((s) => s.id));
+    results = active.map((s) => {
+      const after = readCache(s.id);
+      const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : settleJobs(s.id, s.before, after);
+      log(`${s.name}: ${r.note}`);
+      return { ...s, ...r };
+    });
+  } else {
+    log('Taranacak kaynak yok');
   }
-
-  collect(active.map((s) => s.id));
-
-  const results = active.map((s) => {
-    const after = readCache(s.id);
-    const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : settleJobs(s.id, s.before, after);
-    log(`${s.name}: ${r.note}`);
-    return { ...s, ...r };
-  });
   const changed = results.filter((r) => r.changed);
-  const anyOk = results.some((r) => r.ok);
+  const code = !active.length || results.some((r) => r.ok) ? 0 : 3;
+  // Önbellek gönderimi zaten tetikler; değişiklik yoksa günün taraması için ayrıca tetik gerekir
+  const trigger = !changed.length && needsHomeTrigger({ digestDate: digestDate() });
+  const names = changed.map((r) => r.name).join(', ');
 
   if (DRY) {
     for (const s of active) restore(s.id, s.before);
     git(['push', '--dry-run', '--quiet', 'origin', 'HEAD:main'], { timeout: 90000, tries: 3 });
-    log(`Deneme: ${changed.length ? `${changed.map((r) => r.name).join(', ')} önbelleği değişmiş` : 'değişiklik yok'}; gönderim yetkisi tamam`);
-    return anyOk ? 0 : 3;
+    log(`Deneme: ${changed.length ? `${names} önbelleği değişmiş` : 'değişiklik yok'}${trigger ? '; günün taraması için tetik gönderilecekti' : ''}; gönderim yetkisi tamam`);
+    return code;
   }
-  if (!changed.length) {
+  if (!changed.length && !trigger) {
     log('Gönderilecek değişiklik yok');
-    return anyOk ? 0 : 3;
+    return code;
   }
 
+  if (trigger) {
+    writeFileSync(path.join(ROOT, TRIGGER_REL), `${JSON.stringify({ at: stamp() })}\n`, 'utf8');
+    git(['add', TRIGGER_REL]);
+  }
   for (const r of changed) git(['add', cacheRel(r.id)]);
-  git(['commit', '--quiet', '-m', `Önbellek: ${changed.map((r) => r.name).join(', ')} ${today}`]);
+  git(['commit', '--quiet', '-m', `Önbellek: ${changed.length ? names : 'günlük tetik'} ${today}`]);
   push();
-  log(`Gönderildi (${changed.map((r) => r.name).join(', ')})`);
-  return anyOk ? 0 : 3;
+  log(changed.length ? `Gönderildi (${names})` : 'Önbellek değişmedi; günün taraması için tetik gönderildi');
+  return code;
 }
 
 try {

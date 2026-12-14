@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { decide } from '../gunluk.mjs';
+import { decide, needsHomeTrigger } from '../gunluk.mjs';
 import { buildDigest, wasNotified } from '../notify.mjs';
 
 // Türkiye saati = UTC+3
@@ -8,32 +8,66 @@ const at = (iso) => new Date(iso);
 const SABAH = at('2026-12-13T07:47:00Z'); // 10:47
 const GECE = at('2026-12-12T23:22:30Z'); // 13 Aralık 02:22 — 12 Aralık'ın 15,5 saat geciken tetiği
 
-test('zamanlanmış tetik: gün içinde ilk gelen tarar ve bildirir', () => {
-  const d = decide({ event: 'schedule', now: SABAH, digestDate: '2026-12-12' });
-  assert.equal(d.scan, true);
-  assert.equal(d.notify, true);
+// Son taramanın üzerinden geçen süre (saat) → generatedAt
+const once = (now, saat) => new Date(now.getTime() - saat * 3600e3).toISOString();
+const karar = (o) => { const d = decide(o); return [d.scan, d.notify]; };
+
+test('zamanlanmış tetik: bildirim saatinde ilk gelen tarar ve bildirir (veri taze olsa da)', () => {
+  const now = at('2026-12-14T08:37:00Z'); // 11:37
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: '2026-12-13', lastScan: once(now, 1) }), [true, true]);
 });
 
-test('zamanlanmış tetik: günün taraması yapıldıysa yedek tetikler hiçbir şey yapmaz', () => {
-  const d = decide({ event: 'schedule', now: at('2026-12-13T10:17:00Z'), digestDate: '2026-12-13' });
-  assert.equal(d.scan, false);
-  assert.equal(d.notify, false);
+test('zamanlanmış tetik: gece gelen gecikmiş tetik bildirim göndermez ama bayat veriyi tazeler', () => {
+  // 13 Aralık'ın gündüz tetikleri 14 Aralık 02.08 ve 04.55'te geldi; veri 23 saatlikti, yine de taranmadı
+  const now = at('2026-12-13T23:08:01Z');
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: null, lastScan: '2026-12-13T02:39:53.212Z' }), [true, false]);
+  assert.deepEqual(karar({ event: 'schedule', now: GECE, digestDate: '2026-12-11', lastScan: once(GECE, 7) }), [true, false]);
+  // Veri tazeyse gece tetiği hiçbir şey yapmaz
+  assert.deepEqual(karar({ event: 'schedule', now: GECE, digestDate: '2026-12-11', lastScan: once(GECE, 2) }), [false, false]);
 });
 
-test('zamanlanmış tetik: gece gelen gecikmiş tetik telefona bildirim göndermez, taramaz', () => {
-  const d = decide({ event: 'schedule', now: GECE, digestDate: '2026-12-11' });
-  assert.equal(d.scan, false);
-  assert.equal(d.notify, false);
-  // Gün sınırları: 09.00–21.00
-  assert.equal(decide({ event: 'schedule', now: at('2026-12-13T05:59:00Z'), digestDate: null }).scan, false); // 08:59
-  assert.equal(decide({ event: 'schedule', now: at('2026-12-13T06:00:00Z'), digestDate: null }).scan, true); // 09:00
-  assert.equal(decide({ event: 'schedule', now: at('2026-12-13T18:00:00Z'), digestDate: null }).scan, false); // 21:00
+test('zamanlanmış tetik: son tarama bilinmiyorsa veri bayat sayılır', () => {
+  assert.deepEqual(karar({ event: 'schedule', now: GECE, digestDate: null }), [true, false]);
+  assert.deepEqual(karar({ event: 'schedule', now: GECE, digestDate: null, lastScan: 'bozuk' }), [true, false]);
+});
+
+test('zamanlanmış tetik: 11.00 öncesinde bildirimi üstlenmez (10.15 ev görevi öncelikli)', () => {
+  const now = at('2026-12-14T07:37:00Z'); // 10:37
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: '2026-12-13', lastScan: once(now, 1) }), [false, false]);
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: '2026-12-13', lastScan: once(now, 7) }), [true, false]);
+});
+
+test('zamanlanmış tetik: bildirim saatleri 11.00–21.00', () => {
+  const taze = (iso) => karar({ event: 'schedule', now: at(iso), digestDate: null, lastScan: once(at(iso), 1) });
+  assert.deepEqual(taze('2026-12-14T07:59:00Z'), [false, false]); // 10:59
+  assert.deepEqual(taze('2026-12-14T08:00:00Z'), [true, true]); // 11:00
+  assert.deepEqual(taze('2026-12-14T17:59:00Z'), [true, true]); // 20:59
+  assert.deepEqual(taze('2026-12-14T18:00:00Z'), [false, false]); // 21:00
+});
+
+test('zamanlanmış tetik: günün bildirimi gittiyse yinelenmez; veri bayatladıkça sessizce tazelenir', () => {
+  const now = at('2026-12-14T13:37:00Z'); // 16:37
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: '2026-12-14', lastScan: once(now, 3) }), [false, false]);
+  assert.deepEqual(karar({ event: 'schedule', now, digestDate: '2026-12-14', lastScan: once(now, 6.3) }), [true, false]);
+});
+
+test('ev görevi: önbellek değişmediği gün de gündüzse ve bildirim gitmediyse taramayı tetikler', () => {
+  // 13 Aralık 10.15: İşin Olsun sabaha karşı taranmıştı, gönderilecek değişiklik yoktu, o gün bildirim gitmedi
+  assert.equal(needsHomeTrigger({ digestDate: null, now: at('2026-12-13T07:15:19Z') }), true);
+  assert.equal(needsHomeTrigger({ digestDate: '2026-12-12', now: at('2026-12-13T07:15:19Z') }), true);
+  // Bildirim gittiyse ya da gece çalıştıysa tetik göndermez
+  assert.equal(needsHomeTrigger({ digestDate: '2026-12-13', now: at('2026-12-13T07:15:19Z') }), false);
+  assert.equal(needsHomeTrigger({ digestDate: null, now: at('2026-12-13T02:36:50Z') }), false); // 05:36
+  assert.equal(needsHomeTrigger({ digestDate: null, now: at('2026-12-13T18:00:00Z') }), false); // 21:00
 });
 
 test('ev bilgisayarının önbellek gönderimi günün taramasını ve bildirimini başlatır', () => {
   const msg = 'Önbellek: İşin Olsun 2026-12-13';
   const gunduz = decide({ event: 'push', headMessage: msg, now: at('2026-12-13T07:16:00Z'), digestDate: '2026-12-12' });
   assert.deepEqual([gunduz.scan, gunduz.notify], [true, true]);
+  // Önbellek değişmediği gün gönderilen tetik de aynı işi görür
+  const tetik = decide({ event: 'push', headMessage: 'Önbellek: günlük tetik 2026-12-13', now: at('2026-12-13T07:15:19Z'), digestDate: null });
+  assert.deepEqual([tetik.scan, tetik.notify], [true, true]);
   // Gece elle çalıştırılırsa veri tazelenir ama bildirim gitmez
   const gece = decide({ event: 'push', headMessage: msg, now: at('2026-12-13T01:13:00Z'), digestDate: '2026-12-12' });
   assert.deepEqual([gece.scan, gece.notify], [true, false]);
