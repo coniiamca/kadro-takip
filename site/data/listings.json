@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:39:53.212Z",
+ "generatedAt": "2026-12-14T04:19:53.358Z",
  "digestDate": null,
  "warnDate": null,
  "profile": {
@@ -98,7 +98,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 38,
+   "count": 39,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 7,
+   "count": 11,
    "error": null,
    "cachedAt": null
   },
@@ -128,7 +128,7 @@
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null,
    "cachedAt": null
   },
@@ -164,6 +164,182 @@
   }
  ],
  "listings": [
+  {
+   "id": "1d737193c5d0",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak",
+   "institution": "Siber Güvenlik Başkanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87233",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": null,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 255,
+   "kind": "sözleşmeli personel",
+   "summary": "Siber Güvenlik Başkanlığı 255 Sözleşmeli Personel Alacak. Son başvuru tarihi 25 Aralık 2026 İlan metninden: “…Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 5) Büro Personeli (Muhasebe) pozisyonu için: a) Üniversitelerin lisans düzeyinde eğitim veren İşletme, İktisat, Maliye veya Maliye-Muhasebc bölümleri ile bu bölümlere… …bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 13) Teknisyen (İklimlendirme) pozisyonu için: a) Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarının herhangi birinden mezun olmak. b) 2026 yılı KPSS P94 puanı türünden en az 60…”",
+   "match": {
+    "level": "uygun",
+    "score": 99,
+    "reasons": [
+     "Hedef kadro: Büro Personeli, Büro İşçisi",
+     "Lise mezunları başvurabiliyor",
+     "Büro yönetimi alanı aranıyor (alanınız)",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "c89c02540ad1",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Cumhurbaşkanlığı 255 Personel Alımı Yapacak: Lise, Ön Lisans ve Lisansa 60 ve 70 KPSS",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/cumhurbaskanligi-255-personel-alimi-yapacak-lise-on-lisans-ve-lisansa-60-ve-70-kpss",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 1,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 98,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 39,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şoför",
+     "count": 20,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Aşçı",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Diyetisyen",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 255,
+   "kind": "personel",
+   "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 personel alacak. Lise, ön lisans ve lisansa 60 ve 70 KPSS ile 14-25 Aralık 2026 tarihleri arasında başvuru. İlan metninden: “…kontenjanlar şöyle: Alım yapılacak pozisyon Merkez İstanbul Toplam Avukat 4 – 4 Elektrik mühendisi 1 – 1 Makine mühendisi 1 – 1 Diyetisyen 1 – 1 Büro personeli (Muhasebe) 7 – 7 Büro personeli (Arşiv) 8 – 8 Büro personeli (İnsan kaynakları) 4 – 4 Büro personeli (Büro) 7 – 7 Büro personeli (Muhasebe – Ön… …(IV. Grup) 39 – 39 Destek personeli (Şoför) 20 – 20 Destek personeli (Temizlik) 96 2 98 Destek personeli (Aşçı) 4 – 4 Genel toplam 251 4 255 Lise mezunlarına 188 kişilik kontenjan Personel alımında en fazla kontenjan lise mezunlarına ayrıldı. Toplam 255 kişilik alımın 188’i ortaöğretim mezunları…”",
+   "match": {
+    "level": "uygun",
+    "score": 99,
+    "reasons": [
+     "Hedef kadro: Büro Personeli, Büro İşçisi",
+     "Lise mezunları başvurabiliyor",
+     "Büro yönetimi alanı aranıyor (alanınız)",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
+  },
   {
    "id": "2ae3eff6db38",
    "sector": "kamu",
@@ -207,6 +383,176 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "9200737b2c33",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "ASHB 7 Bin Personel Alımı İçin 60 KPSS Yeterli mi? Kadrolar ve Maaş Ne Olacak?",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ashb-7-bin-personel-alimi-icin-60-kpss-yeterli-mi-kadrolar-ve-maas-ne-olacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.aile.gov.tr/media/315931/680_2.pdf",
+   "publishedAt": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": null,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 7,
+   "kind": "bin personel",
+   "summary": "ASHB 7 bin personel alımında 60 KPSS yeterli mi? Lise, ön lisans ve lisans mezunları için kadrolar, başvuru şartları ve 2027 maaş beklentisi. İlan metninden: “…görevlendirilecek personele geniş kontenjan ayrıldığı görülüyor. Yeni alımda yer alması beklenen pozisyonlar arasında şu meslekler bulunuyor. Lise Mezunu Personel Alımı Çocuk bakıcısı Destek personeli Temizlik personeli Şoför Aşçı Teknisyen Koruma ve güvenlik görevlisi Ön Lisans Mezunu Personel Alımı Çocuk bakıcısı Yaşlı bakıcısı Engelli bakıcısı…”",
+   "match": {
+    "level": "uygun",
+    "score": 91,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "e6525af63753",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Tarım ve Orman 128 personel alımı: 14–20 Aralık",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/tarim-ve-orman-128-personel-alimi",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 14,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Veteriner Hekim",
+     "count": 46,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 8,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şoför",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Aşçı",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Biyolog",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kimyager",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 128,
+   "kind": "personel",
+   "summary": "Tarım ve Orman 128 personel alımı: 14–20 Aralık’ta Kariyer Kapısı üzerinden KPSS 50 ile başvuru. 128 kadronun dağılımı, mezuniyete göre puan türü ve tek tercih şartı. İlan metninden: “…14 Aralık’ta başvuru almaya başlayacak. Taşra birimlerine yapılacak 4/B yerleştirmesinde son gün 20 Aralık 2026 saat 23.59. İlanın 15 alt başlığında ortaöğretim, ön lisans ve lisans mezunlarına yönelik ayrı pozisyonlar var. İçindekiler Kadro ve KPSS şartları Kariyer Kapısı’nda başvuru Başvuru ve kaynaklar Tarım ve Orman 128 personel alımı: Kadro ve KPSS şartları 46 veteriner hekim, 18 ziraat mühendisi, 14 büro personeli, 10 harita mühendisi, 8 gıda mühendisi ve 8 avukat alınacak. Ayrıca 5 şoför, 4 silahlı veya silahsız güvenlik görevlisi, 3 aşçı, 3 temizlik…”",
+   "match": {
+    "level": "uygun",
+    "score": 91,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 50 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Lise",
+    "P94 ≥ 50"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "8390d68fe109",
@@ -278,6 +624,61 @@
    "notified": true
   },
   {
+   "id": "639cd57a4c58",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Aile ve Sosyal Hizmetler Bakanlığı 7 Bin Personel Alacak! İlk Etapta 4 Bin Atama",
+   "institution": "Aile ve Sosyal Hizmetler Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/aile-ve-sosyal-hizmetler-bakanligi-7-bin-personel-alacak-ilk-etapta-4-bin-atama",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.aile.gov.tr/pgm/duyurular",
+   "publishedAt": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": null,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 7,
+   "kind": "bin personel",
+   "summary": "Aile ve Sosyal Hizmetler Bakanlığı 2027 yılında 7 bin personel alacak. İlk etapta 4 bin atama yapılacak. Başvurular ne zaman başlayacak? İlan metninden: “…dikkate alındığında adayların yeni ilanda yer almasını beklediği unvanlar arasında şunlar bulunuyor. Çocuk bakıcısı Yaşlı bakıcısı Engelli bakıcısı Destek personeli Büro personeli Koruma ve güvenlik görevlisi Hemşire Psikolog Sosyal çalışmacı Çocuk gelişimcisi Öğretmen Fizyoterapist Söz konusu unvanlar geçmiş…”",
+   "match": {
+    "level": "uygun",
+    "score": 75,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "711a52bc9a6a",
    "sector": "ozel",
    "family": "ofis",
@@ -290,7 +691,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -357,7 +758,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -419,7 +820,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -481,7 +882,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -543,7 +944,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-01",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -605,7 +1006,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-01",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -667,7 +1068,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -729,7 +1130,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -791,7 +1192,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -853,7 +1254,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -920,7 +1321,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -982,7 +1383,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1048,7 +1449,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1110,7 +1511,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-05",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1172,7 +1573,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1234,7 +1635,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1296,7 +1697,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1358,7 +1759,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1420,7 +1821,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1482,7 +1883,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1528,7 +1929,7 @@
    "tags": [
     "Muhasebe"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -1544,7 +1945,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-12",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1606,7 +2007,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-12",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1668,7 +2069,7 @@
    "officialUrl": null,
    "publishedAt": "2026-10-26",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": "2026-12-17",
    "cities": [
     "Antalya"
@@ -1741,7 +2142,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1803,7 +2204,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-02",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1865,7 +2266,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-01",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1927,7 +2328,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-01",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -1989,7 +2390,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2051,7 +2452,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2113,7 +2514,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2175,7 +2576,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2237,7 +2638,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2299,7 +2700,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2361,7 +2762,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2428,7 +2829,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2490,7 +2891,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2552,7 +2953,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2614,7 +3015,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2676,7 +3077,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2738,7 +3139,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2800,7 +3201,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2862,7 +3263,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2926,7 +3327,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2988,7 +3389,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3050,7 +3451,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3112,7 +3513,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3174,7 +3575,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3236,7 +3637,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3282,7 +3683,7 @@
    "tags": [
     "Muhasebe"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -3298,7 +3699,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-29",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3360,7 +3761,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3423,7 +3824,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3487,7 +3888,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3549,7 +3950,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3611,7 +4012,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3677,7 +4078,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3739,7 +4140,7 @@
    "officialUrl": null,
    "publishedAt": "2026-10-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3998,7 +4399,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-06",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4062,7 +4463,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4110,7 +4511,7 @@
    "tags": [
     "Ofis"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -4126,7 +4527,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4190,7 +4591,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4257,7 +4658,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-07",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4398,7 +4799,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-12",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4445,79 +4846,6 @@
    },
    "tags": [
     "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "df93eddcf190",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Almanca Müşteri Temsilcisi Alanya Ofis 59.660 Tl + Prim",
-   "institution": "Asistanik İnsan Kaynakları",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "applyUrl": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Part Time, Tam Zamanlı",
-    "model": null,
-    "branch": "Çağrı Merkezi",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [
-     "Almanca"
-    ],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 58,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Almanca bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise",
-    "Almanca",
-    "Part Time, Tam Zamanlı"
    ],
    "isNew": false,
    "notified": true
@@ -4851,7 +5179,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-12",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4915,7 +5243,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-04",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -4979,7 +5307,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-30",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -5044,7 +5372,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -5108,7 +5436,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -5160,6 +5488,79 @@
    "notified": true
   },
   {
+   "id": "df93eddcf190",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Almanca Müşteri Temsilcisi Alanya Ofis 59.660 Tl + Prim",
+   "institution": "Asistanik İnsan Kaynakları",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
+   "applyUrl": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Part Time, Tam Zamanlı",
+    "model": null,
+    "branch": "Çağrı Merkezi",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "Almanca"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Almanca bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise",
+    "Almanca",
+    "Part Time, Tam Zamanlı"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "2f149d91d215",
    "sector": "ozel",
    "family": "musteri",
@@ -5172,7 +5573,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -5917,6 +6318,66 @@
    "notified": true
   },
   {
+   "id": "f41120e55859",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "İpekyolu Kalkınma Ajansı 2 Personel Alacak",
+   "institution": "İpekyolu Kalkınma Ajansı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87232",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2027-01-20",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Görevlisi",
+     "count": null,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 2,
+   "kind": "personel",
+   "summary": "İpekyolu Kalkınma Ajansı 2 Personel Alacak. Son başvuru tarihi 20 Ocak 2027 İlan metninden: “…iletişime açık, yenilikçi, üretken, çözüm odaklı, değişen çalışma koşullarına uyum sağlayabilen ve seyahat engeli olmayan 1 (bir) Uzman ve 1 (bir) Destek personeli (Büro Görevlisi) alımı yapılacaktır. İpekyolu Kalkınma Ajansı'nın merkezi Gaziantep ili olup, Ajans'ın faaliyet alanını Gaziantep, Adıyaman, Kilis…”",
+   "match": {
+    "level": "incele",
+    "score": 53,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "ac2db6f23a29",
    "sector": "ozel",
    "family": "musteri",
@@ -6039,70 +6500,6 @@
    "notified": true
   },
   {
-   "id": "f263b400869b",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Çağrı Merkezi Müşteri Temsilcisi",
-   "institution": "Mayrex pazarlama anonim Şirketi",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
-   "applyUrl": "https://isinolsun.com/is-ilani/cagri-merkezi-musteri-temsilcisi-mayrex-pazarlama-anonim-sirketi-0ioj3F562EB549994D71B540848367AEC631",
-   "officialUrl": null,
-   "publishedAt": null,
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": "2026-12-13",
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Part Time",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": false,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 50,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Müşteri Hizmetleri"
-    ],
-    "warnings": [
-     "Şartlar henüz okunamadı; ilan sayfasından kontrol edin"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Part Time"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "f2433acc908c",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -6115,7 +6512,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6182,7 +6579,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6246,7 +6643,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6310,7 +6707,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6379,7 +6776,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6443,7 +6840,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6506,7 +6903,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6569,7 +6966,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6633,7 +7030,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6696,7 +7093,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6759,7 +7156,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6822,7 +7219,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6885,7 +7282,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6948,7 +7345,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -7011,7 +7408,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -7075,7 +7472,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -7139,7 +7536,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9056,7 +9453,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9367,7 +9764,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": "2026-12-18",
    "cities": [
     "Antalya"
@@ -9435,7 +9832,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9503,7 +9900,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9571,7 +9968,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9635,7 +10032,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9700,7 +10097,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-12",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9765,7 +10162,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9829,7 +10226,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10071,7 +10468,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-04",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10140,7 +10537,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10205,7 +10602,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10272,7 +10669,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10339,7 +10736,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10406,7 +10803,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10475,7 +10872,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10542,7 +10939,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10606,7 +11003,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10674,7 +11071,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10925,7 +11322,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -11169,72 +11566,6 @@
    "notified": true
   },
   {
-   "id": "3e938580a148",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "oguz kuyumculuk tur inş ltd şti",
-   "source": "isinolsun",
-   "sourceName": "İşin Olsun",
-   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
-   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "onlisans"
-    ],
-    "eduPref": true,
-    "exp": "var",
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 38,
-    "reasons": [
-     "Muratpaşa, Antalya",
-     "İş alanı: Muhasebe"
-    ],
-    "warnings": [
-     "En az önlisans mezuniyeti isteniyor",
-     "Deneyim isteniyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "9c5bf78875bb",
    "sector": "ozel",
    "family": "operasyon",
@@ -11247,7 +11578,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -11311,7 +11642,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -11375,7 +11706,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -11867,6 +12198,57 @@
    "notified": true
   },
   {
+   "id": "78e5db298825",
+   "sector": "kamu",
+   "family": null,
+   "title": "TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87225",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-18",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 67,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "TCDD 67 Engelli ve Eski Hükümlü İşçi Alacak. Son başvuru tarihi 18 Aralık 2026 İlan metninden: “…duyurular bölümünde yayımlanacaktır. Engelli İşgücü Talebimize Başvuru Yapacak Adaylardan istenen Özel Şartlar - İlan tarihi itibarıyla, belirtilen ortaöğretim bölümleri veya meslek yüksekokulu programlarının herhangi birinden mezun olması gerekmektedir. Bu adaylardan üst öğrenimi bitirenler de işgücü…”",
+   "match": {
+    "level": "incele",
+    "score": 37,
+    "reasons": [
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi",
+    "Kura",
+    "Lise"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "6024fd575067",
    "sector": "ozel",
    "family": "resepsiyon",
@@ -11879,7 +12261,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -11935,6 +12317,72 @@
    "notified": true
   },
   {
+   "id": "3e938580a148",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Elemanı",
+   "institution": "oguz kuyumculuk tur inş ltd şti",
+   "source": "isinolsun",
+   "sourceName": "İşin Olsun",
+   "url": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
+   "applyUrl": "https://isinolsun.com/is-ilani/muhasebe-elemani-oguz-kuyumculuk-tur-ins-ltd-sti-0ioj27B292E880AA4DFB9B39BF789D3C025B",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Muratpaşa",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": [
+     "onlisans"
+    ],
+    "eduPref": true,
+    "exp": "var",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 34,
+    "reasons": [
+     "Muratpaşa, Antalya",
+     "İş alanı: Muhasebe"
+    ],
+    "warnings": [
+     "En az önlisans mezuniyeti isteniyor",
+     "Deneyim isteniyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "7e075d401d19",
    "sector": "ozel",
    "family": "muhasebe",
@@ -11947,7 +12395,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -12021,7 +12469,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-03",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -12091,7 +12539,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-27",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -12210,6 +12658,53 @@
    "notified": true
   },
   {
+   "id": "ff4fe2cf2a7e",
+   "sector": "kamu",
+   "family": null,
+   "title": "Başiskele Kentsel Dönüşüm 4 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87216/basiskele-kentsel-donusum-4-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-16",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 4,
+   "kind": "işçi",
+   "summary": "Başiskele Kentsel Dönüşüm 4 İşçi Alacak. Son başvuru tarihi 16 Aralık 2026",
+   "match": {
+    "level": "incele",
+    "score": 29,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "5c223423b607",
    "sector": "kamu",
    "family": null,
@@ -12253,7 +12748,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -12296,6 +12791,45 @@
    "notified": true
   },
   {
+   "id": "8a826cc2f646",
+   "sector": "kamu",
+   "family": null,
+   "title": "Siber Güvenlik Başkanlığı - 2026 Yılı Sözleşmeli Personel Alım İlanı",
+   "institution": "Siber Güvenlik Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları",
+   "match": {
+    "level": "incele",
+    "score": 29,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "91028e1d4503",
    "sector": "kamu",
    "family": null,
@@ -12332,7 +12866,7 @@
     "4/B Sözleşmeli",
     "Sözlü sınav"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -12348,7 +12882,7 @@
    "officialUrl": null,
    "publishedAt": "2026-11-28",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -12413,7 +12947,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-13",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -12467,6 +13001,43 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "538e1b37ba11",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 47 Engelli - 20 Eski Hükümlü/tmy Alımı",
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": "eski hükümlü/tmy",
+   "summary": "Engelli İşçi,Eski Hükümlü İşçi",
+   "match": {
+    "level": "incele",
+    "score": 25,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "5966ed560c9b",
@@ -12953,6 +13524,193 @@
    "notified": true
   },
   {
+   "id": "b6d3d4a781a4",
+   "sector": "kamu",
+   "family": null,
+   "title": "Atatürk Üniversitesi 5 sözleşmeli personel alacak",
+   "institution": "Atatürk Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87226",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-28",
+   "cities": [
+    "Erzurum"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "sözleşmeli personel",
+   "summary": "Atatürk Üniversitesi 5 sözleşmeli personel alacak. Son başvuru tarihi 28 Aralık 2026 İlan metninden: “…ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak. 1.3. 2026-KPSS lisans mezunları için KPSS P3, ortaöğretim mezunları için ise KPSS P94 puanına sahip olmak. 1.4. Erkek adaylar için askerliğini yapmış, muaf veya tecilli olmak. 1.5. Başvuru yapılan kadroya…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Erzurum)",
+     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, hizmetli, şoför)"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise",
+    "P94 ≥ 70"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "ee9ef5ec2e87",
+   "sector": "kamu",
+   "family": null,
+   "title": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak",
+   "institution": "Orman Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87224",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-28",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 76,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 76,
+   "kind": "sözleşmeli güvenlik görevlisi",
+   "summary": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak. Son başvuru tarihi 28 Aralık 2026 İlan metninden: “…(5), (6) ve (7) numaralı alt bentlerinde belirtilen şartları taşımak. 2. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Ortaöğretim Kamu Personeli Seçme Sınavının KPSS (B) grubu KPSSP94 puan türünden en az 70 (yetmiş) puan almış olmak. 3. Adayların, son başvuru tarihi itibarıyla… …personel sağlık ve can güvenliği sebepleri hariç olmak üzere üç yıl süreyle başka bir yere atanamayacaktır. Üç yıllık çalışma süresini tamamlayarak memur kadrolarına atanan personel, aynı yerde en az bir yıl daha görev yapmakla yükümlüdür. Adayların, Ankara ilinde öngörülen çalışma sürelerini ve yer…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Memur kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 70 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise",
+    "P94 ≥ 70"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "1b01cbbdc928",
+   "sector": "kamu",
+   "family": null,
+   "title": "Gazi Üniversitesi 20 sözleşmeli personel alacak",
+   "institution": "Gazi Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87227",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-29",
+   "cities": [
+    "Ankara"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 7,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": "sözleşmeli personel",
+   "summary": "Gazi Üniversitesi 60 KPSS ile mülakatsız 20 personel alacak. Lise, ön lisans ve lisans mezunları 14-29 Aralık 2026 tarihleri arasında başvurabilecek. İlan metninden: “…Üniversite, lise, ön lisans ve lisans mezunu adaylar arasından toplam 20 sözleşmeli personel istihdam edecek. İlan No Pozisyon Cinsiyet Kontenjan 1 Destek personeli (Hastane temizlik hizmetleri) Erkek 6 2 Destek personeli (Temizlik hizmetleri) Erkek 3 3 Diğer sağlık personeli (Perfüzyonist) Kadın/Erkek 2 4… …(İlk ve acil yardım) Kadın/Erkek 3 Toplam 20 Mezuniyete göre kontenjan ve KPSS şartları Eğitim seviyesi KPSS puan türü Asgari puan Kontenjan Lise P94 60 9 Ön lisans P93 60 8 Lisans P3 60 3 Toplam 20 Alımların tamamında 2026 yılı KPSS sonuçları kullanılacak. Personel alımı genel başvuru şartları…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Ankara)",
+     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, hizmetli)"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "62d643ae604c",
    "sector": "kamu",
    "family": null,
@@ -13098,18 +13856,18 @@
    "notified": true
   },
   {
-   "id": "57b1fcc099e1",
+   "id": "23bdc0983f78",
    "sector": "kamu",
    "family": null,
    "title": "KDZ Ereğli Belediyesi 1 İşçi Alacak",
    "institution": "KDZ Ereğli Belediyesi",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87220",
+   "url": "https://ilan.memurlar.net/ilan/87220/kdz-eregli-belediyesi-1-isci-alacak.html",
    "applyUrl": null,
    "officialUrl": null,
    "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-13",
+   "firstSeen": "2026-12-14",
    "deadline": "2026-12-14",
    "cities": [],
    "scope": "diger",
@@ -13142,7 +13900,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": true
+   "notified": false
   },
   {
    "id": "ab604ef45300",
@@ -13243,18 +14001,65 @@
    "notified": true
   },
   {
-   "id": "19bbf0673145",
+   "id": "57b1fcc099e1",
+   "sector": "kamu",
+   "family": null,
+   "title": "KDZ Ereğli Belediyesi 1 İşçi Alacak",
+   "institution": "KDZ Ereğli Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87220",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "işçi",
+   "summary": "KDZ Ereğli Belediyesi 1 İşçi Alacak. Son başvuru tarihi 14 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "cb7f48ac6f0f",
    "sector": "kamu",
    "family": null,
    "title": "Muğla Menteşe Belediyesi 5 İşçi Alacak",
    "institution": "Muğla Menteşe Belediyesi",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87221",
+   "url": "https://ilan.memurlar.net/ilan/87221/mugla-mentese-belediyesi-5-isci-alacak.html",
    "applyUrl": null,
    "officialUrl": null,
    "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-13",
+   "firstSeen": "2026-12-14",
    "deadline": "2026-12-15",
    "cities": [
     "Muğla"
@@ -13289,7 +14094,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": true
+   "notified": false
   },
   {
    "id": "61071d7efabd",
@@ -13341,6 +14146,153 @@
    "notified": true
   },
   {
+   "id": "19bbf0673145",
+   "sector": "kamu",
+   "family": null,
+   "title": "Muğla Menteşe Belediyesi 5 İşçi Alacak",
+   "institution": "Muğla Menteşe Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87221",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "deadline": "2026-12-15",
+   "cities": [
+    "Muğla"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": "işçi",
+   "summary": "Muğla Menteşe Belediyesi 5 İşçi Alacak. Son başvuru tarihi 15 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Muğla)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "2ef62b94c396",
+   "sector": "kamu",
+   "family": null,
+   "title": "Balıkesir Edremit Belediyesi 1 İşçi Alacak",
+   "institution": "Balıkesir Edremit Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87218/balikesir-edremit-belediyesi-1-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-16",
+   "cities": [
+    "Balıkesir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "işçi",
+   "summary": "Balıkesir Edremit Belediyesi 1 İşçi Alacak. Son başvuru tarihi 16 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Balıkesir)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "c07edb61ce55",
+   "sector": "kamu",
+   "family": null,
+   "title": "Çanakkale Kentsel Hizmetler 4 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87217/canakkale-kentsel-hizmetler-4-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-16",
+   "cities": [
+    "Çanakkale"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 4,
+   "kind": "işçi",
+   "summary": "Çanakkale Kentsel Hizmetler 4 İşçi Alacak. Son başvuru tarihi 16 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Çanakkale)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "4516c9ad3b2e",
    "sector": "kamu",
    "family": null,
@@ -13386,7 +14338,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -13435,7 +14387,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -13484,7 +14436,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -13533,8 +14485,57 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
+  },
+  {
+   "id": "d9e3824de7a7",
+   "sector": "kamu",
+   "family": null,
+   "title": "İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak",
+   "institution": null,
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87219/istanbul-hamidiye-kaynak-sulari-1-isci-alacak.html",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-18",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "işçi",
+   "summary": "İstanbul Hamidiye Kaynak Suları 1 İşçi Alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "fd14675cc5c8",
@@ -13582,7 +14583,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -13955,6 +14956,54 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "f9725059dc83",
+   "sector": "kamu",
+   "family": null,
+   "title": "Avrupa Birliği Başkanlığı - Sözleşmeli Destek Personeli (Şoför) İlanı",
+   "institution": "Avrupa Birliği Başkanlığı – Yönetim Hizmetleri Dairesi",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
+   "applyUrl": "https://www.turkiye.gov.tr/avrupa-birligi-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
+   "publishedAt": "2026-11-27",
+   "firstSeen": "2026-12-14",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Sözleşmeli Destek Personeli (Şoför) Başvuru Şartları",
+     "count": 5,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 5,
+   "kind": null,
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 27.11.2026 · Lise mezunlarına açık görünen kadrolar: Sözleşmeli Destek Personeli (Şoför) Başvuru Şartları İlan metninden: “…Esaslar uyarınca Başkanlığımız bünyesinde çalıştırılmak üzere Ek-1 listede unvanı, sayısı ve özel şartları belirtilen toplam 5 adet sözleşmeli destek personeli (şoför) alımı yapılacaktır. 2. BAŞVURU ŞARTLARI a. 657 sayılı Devlet Memurları Kanununun 48/1-A maddesinde belirtilen genel şartları taşımak, b. 657… …SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) TEŞKİLAT: MERKEZ ALIM USULÜ: KPSS PUAN ÜSTÜNLÜĞÜNE GÖRE İL / İLÇE: ANKARA/ ÇANKAYA KONTENJAN: 5 ÖĞRENİM DURUMU: ORTAÖĞRETİM VEYA ÖN LİSANS KPSS PUAN TÜRÜ: P94 / P93 ÖZEL ŞARTLAR: - Ortaöğretim veya ön lisans mezunu olmak. - ÖSYM tarafından 2026 yılında gerçekleştirilen…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Sözleşmeli Destek Personeli (Şoför) Başvuru Şartları"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "9b9e31512be7",
@@ -14486,7 +15535,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87201/bursa-teknik-universitesi-2-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
    "publishedAt": "2026-12-10",
    "firstSeen": "2026-12-12",
    "deadline": "2026-12-28",
@@ -15639,7 +16688,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16121,7 +17170,7 @@
     "Sözlü sınav",
     "KPSS ≥ 70"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16263,6 +17312,52 @@
    "notified": true
   },
   {
+   "id": "b3c9ce44b4ee",
+   "sector": "kamu",
+   "family": null,
+   "title": "DPÜ öğretim görevlisi alımı: 2 kadro, son gün 14 Aralık",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/dpu-ogretim-gorevlisi-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "deadline": "2026-12-14",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Öğretim Görevlisi",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "DPÜ öğretim görevlisi alımı için başvurular pazartesi günü bitiyor. Kütahya Dumlupınar Üniversitesi, 30 Kasım tarihli ilanda İlahiyat Fakültesi ile…",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": false
+  },
+  {
    "id": "04b903d067e6",
    "sector": "kamu",
    "family": null,
@@ -16311,52 +17406,6 @@
    ],
    "isNew": false,
    "notified": true
-  },
-  {
-   "id": "b3c9ce44b4ee",
-   "sector": "kamu",
-   "family": null,
-   "title": "DPÜ öğretim görevlisi alımı: 2 kadro, son gün 14 Aralık",
-   "institution": null,
-   "source": "kpsshaber",
-   "sourceName": "KPSS Haber",
-   "url": "https://kpsshaber.net/dpu-ogretim-gorevlisi-alimi",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "deadline": "2026-12-14",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Öğretim Görevlisi",
-     "count": null,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "DPÜ öğretim görevlisi alımı için başvurular pazartesi günü bitiyor. Kütahya Dumlupınar Üniversitesi, 30 Kasım tarihli ilanda İlahiyat Fakültesi ile…",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
-    ]
-   },
-   "tags": [],
-   "isNew": true,
-   "notified": false
   },
   {
    "id": "697ef28536a0",
@@ -16526,7 +17575,7 @@
     "4/B Sözleşmeli",
     "Sözlü sınav"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16679,6 +17728,43 @@
    "notified": true
   },
   {
+   "id": "d02421e85784",
+   "sector": "kamu",
+   "family": null,
+   "title": "Milli Savunma Bakanlığı - Kara Kuvvetleri Komutanlığı 2026 Yılı (2026/3 Dönem) Sözleşmeli Er Temini",
+   "institution": "Milli Savunma Bakanlığı – Personel Temin Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "applyUrl": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "publishedAt": "2026-12-09",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-29",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Askeri Personel İlanları, · Başvuru başlangıcı: 09.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "62040f73aae3",
    "sector": "kamu",
    "family": null,
@@ -16724,43 +17810,6 @@
     "4/B Sözleşmeli",
     "Sözlü sınav"
    ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "d02421e85784",
-   "sector": "kamu",
-   "family": null,
-   "title": "Milli Savunma Bakanlığı - Kara Kuvvetleri Komutanlığı 2026 Yılı (2026/3 Dönem) Sözleşmeli Er Temini",
-   "institution": "Milli Savunma Bakanlığı – Personel Temin Daire Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
-   "applyUrl": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
-   "publishedAt": "2026-12-09",
-   "firstSeen": "2026-12-11",
-   "deadline": "2026-12-29",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "Askeri Personel İlanları, · Başvuru başlangıcı: 09.12.2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
-    ]
-   },
-   "tags": [],
    "isNew": false,
    "notified": true
   },
@@ -16843,7 +17892,7 @@
    "tags": [
     "Sözlü sınav"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -17607,7 +18656,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -17654,7 +18703,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
