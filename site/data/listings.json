@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:16:09.852Z",
+ "generatedAt": "2026-12-15T15:42:30.973Z",
  "digestDate": "2026-12-15",
  "warnDate": null,
  "profile": {
@@ -78,7 +78,7 @@
    "sector": "kamu",
    "url": "https://ilan.memurlar.net/",
    "ok": true,
-   "count": 40,
+   "count": 38,
    "error": null,
    "cachedAt": null
   },
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 32,
+   "count": 28,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": null,
    "cachedAt": null
   },
@@ -128,7 +128,7 @@
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
    "ok": true,
-   "count": 4,
+   "count": 1,
    "error": null,
    "cachedAt": null
   },
@@ -150,7 +150,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "cachedAt": null
+   "cachedAt": "2026-12-15"
   },
   {
    "id": "elemannet",
@@ -13123,6 +13123,55 @@
    "notified": true
   },
   {
+   "id": "4a52336ea816",
+   "sector": "kamu",
+   "family": null,
+   "title": "Mardin Artuklu Üniversitesi 2 personel alıyor: Telkari ve tespih kadroları",
+   "institution": "Mardin Artuklu Üniversitesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/mardin-artuklu-universitesi-2-personel-alimi",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": null,
+   "cities": [
+    "Mardin"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Mardin Artuklu Üniversitesi 2 personel alımı için biri telkari ustası, diğeri tespihçi destek personeli olmak üzere iki pozisyon açtı. Kariyer Kapısı… İlan metninden: “…Mardin Artuklu Üniversitesi 2 personel alımı için biri telkari ustası, diğeri tespihçi destek personeli olmak üzere iki pozisyon açtı. Kariyer Kapısı başvuruları 15 Aralık saat 09.00’dan 29 Aralık saat 13.00’a kadar alınacak. İçindekiler Mardin Artuklu… …Aday altın ve gümüş işlemeciliğinde en az beş yıllık tecrübeyi belgeliyor ve uygulamalı sınav sürecine giriyor. Tespihçi destek personelinde lise mezuniyeti, 2026 KPSS P94’ten en az 60 ve tespih imalatı veya işleme alanında en az üç yıllık belgeli deneyim gerekiyor. Başvuru iki ayrı adımla bitiyor…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Mardin)",
+     "Büro kadrosu görünmüyor; kadro destek personeli",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Uygulama sınavı",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "a398f0cb5362",
    "sector": "kamu",
    "family": null,
@@ -14724,7 +14773,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87194/sivas-bilim-ve-teknoloji-universitesi-2-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-22",
@@ -15513,17 +15562,17 @@
    "notified": true
   },
   {
-   "id": "9e4cfb891f41",
+   "id": "4e0fe3298aed",
    "sector": "kamu",
    "family": null,
-   "title": "Hacettepe Üniversitesi Rektörlüğü - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
-   "institution": "Hacettepe Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
-   "applyUrl": "https://www.turkiye.gov.tr/hacettepe-universitesi-kariyer-kapisi-kamu-ise-alim",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
-   "publishedAt": "2026-12-14",
+   "title": "Hacettepe Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "institution": "Hacettepe Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "publishedAt": "2026-12-15",
    "firstSeen": "2026-12-15",
    "deadline": "2026-12-30",
    "cities": [],
@@ -15574,7 +15623,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": true
+   "notified": false
   },
   {
    "id": "742058c2cd5b",
@@ -15709,6 +15758,62 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "658fdedf1dcc",
+   "sector": "kamu",
+   "family": null,
+   "title": "Mersin Büyükşehir Belediyesi 40 itfaiye eri alacak",
+   "institution": "Mersin Büyükşehir Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87243",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": "2027-02-19",
+   "cities": [
+    "Mersin"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İtfaiye Eri",
+     "count": 40,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 40,
+   "kind": "itfaiye eri",
+   "summary": "Mersin Büyükşehir Belediyesi, ön lisans mezunu 40 itfaiye eri alacak. Başvurular 15-19 Şubat 2027'de şahsen yapılacak, yazılı sınav 16 Mart'ta. İlan metninden: “…Mersin Büyükşehir Belediyesi bu yıl da bir itfaiye eri alımı yapmıştı. Belediye, 7-11 Eylül 2026 tarihleri arasında başvuru aldığı ilanla en az lise mezunu ve en az 60 KPSS puanına sahip adaylar arasından 50 itfaiye eri alacağını duyurmuştu. O alımda sözlü mülakat yapılmamış, adaylar yazılı sınav…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 13,
+    "reasons": [
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Mersin)",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "Lise",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "88012e240641",
@@ -18259,7 +18364,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87192/kultur-ve-turizm-bakanligi-6-sozlesmeli-restorator-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
+   "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-30",
@@ -18486,6 +18591,54 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "b03fddfeec6c",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 3 Kişilik Müfettiş Yardımcısı Alımı",
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+   "applyUrl": "https://www.tcdd.gov.tr/duyurular/tc-devlet-demiryollari-isletmesi-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-15",
+   "deadline": "2027-01-08",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "kişilik müfettiş yardımcısı",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 08.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "3c8d43e616e1",
@@ -18981,6 +19134,47 @@
    "tags": [],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "cd9e8bd27820",
+   "sector": "kamu",
+   "family": null,
+   "title": "ASELSAN 2027 Personel Alımı: 63 Alanda KPSS’siz Başvuru",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/aselsan-personel-alimi-ilani",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "personel",
+   "summary": "ASELSAN şimdiden 2027 yılı personel alımı ilanlarını yayımladı. 63 farklı olmak üzere KPSS siz personel alımı gerçekleştirilecek. Güncel ilan listesi ve pozisyonların şartları haberde.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS şartı aranmıyor"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "KPSS'siz"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "38472c96ebdc",
