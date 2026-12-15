@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T21:33:42.555Z",
- "digestDate": "2026-12-14",
+ "generatedAt": "2026-12-15T07:16:09.852Z",
+ "digestDate": "2026-12-15",
  "warnDate": null,
  "profile": {
   "puanTuru": "P94",
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 33,
+   "count": 32,
    "error": null,
    "cachedAt": null
   },
@@ -98,7 +98,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 40,
+   "count": 42,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 10,
+   "count": 13,
    "error": null,
    "cachedAt": null
   },
@@ -8901,7 +8901,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya%C2%A0alaaddin%C2%A0keykubat%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-22",
@@ -12841,7 +12841,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "officialUrl": null,
    "publishedAt": "2026-12-05",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-19",
@@ -13015,6 +13015,57 @@
     "Lise",
     "P94 ≥ 60"
    ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "dd4d122bbd74",
+   "sector": "kamu",
+   "family": null,
+   "title": "İlk Defa Atanmak Üzere Memur Alım İlanı (Kırşehir)",
+   "institution": "Mucur Belediye Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-20",
+   "cities": [
+    "Kırşehir"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "memur",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (Kırşehir)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
    "isNew": false,
    "notified": true
   },
@@ -14453,7 +14504,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "fb313e3402e5",
@@ -15366,16 +15417,16 @@
    "notified": true
   },
   {
-   "id": "33bc0e91769d",
+   "id": "c22d2b0aa5d3",
    "sector": "kamu",
    "family": null,
-   "title": "Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak",
-   "institution": "Hacettepe Üniversitesi",
+   "title": "Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak",
+   "institution": "Mardin Artuklu Üniversitesi",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87236",
+   "url": "https://ilan.memurlar.net/ilan/87239",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "publishedAt": "2026-12-15",
    "firstSeen": "2026-12-15",
    "deadline": "2026-12-29",
@@ -15444,7 +15495,7 @@
    "rolesNote": null,
    "headcount": 20,
    "kind": "sözleşmeli personel",
-   "summary": "İlan metninden: “…tarihinden sonra alınan belge ve sertifikalar değerlendirmeye alınmayacaktır. İLAN NO POZİSYON ADI CİNSİYET KPSS PUAN TÜRÜ ARANAN NİTELİKLER ADET 1 Destek Personeli (Hastane Temizlik Hizmetleri) Erkek KPSS/P94 - Ortaöğretim kurumlarından (lise ve dengi) mezun olmak. - Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak. - 01.01.1991 ve sonrasında…”",
+   "summary": "Mardin Artuklu Üniversitesi KPSS şartsız ve 60 KPSS ile 2 sözleşmeli personel alacak. Başvuru şartları ve 15-29 Aralık 2026 başvuru takvimi. İlan metninden: “…Mardin Artuklu Üniversitesi Rektörlüğü sözleşmeli personel alımı ilanı yayımladı. KPSS şartı aranmayan ve lise mezunlarının 60 KPSS puanıyla başvurabileceği iki farklı pozisyon için başvurular 15 Aralık 2026 tarihinde başlıyor. Üniversite bünyesindeki personel… …gerçekleştirilecek. Personel Alımı Kontenjanları Pozisyon Kontenjan KPSS Şartı Alım Yöntemi Telkari Ustası 1 KPSS şartı yok Uygulama sınavı Destek Personeli (Tespihçi) 1 60 KPSS P94 Sınavsız Toplam 2 Başvuru İçin Adaylardan Aranan Genel Şartlar Türkiye Cumhuriyeti vatandaşı olmak, Kamu haklarından mahrum…”",
    "match": {
     "level": "uygun_degil",
     "score": 18,
@@ -15459,7 +15510,71 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
+  },
+  {
+   "id": "9e4cfb891f41",
+   "sector": "kamu",
+   "family": null,
+   "title": "Hacettepe Üniversitesi Rektörlüğü - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
+   "institution": "Hacettepe Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+   "applyUrl": "https://www.turkiye.gov.tr/hacettepe-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-30",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Sistem Uzmanı (1 Kişi, Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 2 Katına Kadar)",
+     "count": 1,
+     "level": null,
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Frontend Yazılım Geliştirme Uzmanı (1 Kişi",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kıdemli Yazılım Geliştirme Uzmanı (Java) (1 Kişi, Tam Zamanlı, Aylık Brüt Sözleşme Ücret T",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": null,
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 15.12.2026 · Lise mezunlarına açık görünen kadrolar: Sistem Uzmanı (1 Kişi, Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 2 Katına Kadar)",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Sistem Uzmanı (1 Kişi, Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 2 Katına Kadar)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
   },
   {
    "id": "742058c2cd5b",
@@ -15903,6 +16018,92 @@
     "Kariyer Kapısı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "4bb450bc2df7",
+   "sector": "kamu",
+   "family": null,
+   "title": "Karayolları Genel Müdürlüğü - Sözleşmeli Personel Alım - 14 Adet",
+   "institution": "Karayolları Genel Müdürlüğü – Personel Dairesi Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+   "applyUrl": "https://www.turkiye.gov.tr/karayollari-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+   "publishedAt": "2026-12-03",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-17",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İnşaat Mühendisi",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Elektrik-Elektronik Mühendisi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Harita Mühendisi",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İnşaat Teknikeri",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Makine Mühendisi",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 14,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 03.12.2026 İlan metninden: “…adaylar için seyahate ve/veya arazide çalışmaya elverişli olmak. 2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak 3) Büro personeli pozisyonu için MEB onaylı bilgisayar sertifikasına sahip olmak veya üniversitede bilgisayar dersi aldığını gösterir transkript belgesi. 4) Tüm…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -16626,6 +16827,146 @@
    "notified": true
   },
   {
+   "id": "1b46ee856dd0",
+   "sector": "kamu",
+   "family": null,
+   "title": "Adalet Bakanlığı 40 Sözleşmeli Personel Alacak",
+   "institution": "Adalet Bakanlığı",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87234",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani",
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-29",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Grup C2 (Sistem Uzmanı, Ağ Uzmanı, Kıdemli Veri Merkezi ve Operasyonları Uzmanı, Kıdemli V",
+     "count": 6,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Grup C1 (Kıdemli Oracle Veri Tabanı Uzmanı, Kıdemli Postgresql Veri Tabanı Uzmanı, Java Ya",
+     "count": 5,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Grup D2 (Ağ Uzmanı, Veri Merkezi ve Operasyonları Uzmanı, Veri Merkezi Uzmanı, Bilgi Güven",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Grup D1 (Oracle Veri Tabanı Uzmanı, Postgresql Veri Tabanı Uzmanı, Yapay Zekâ Geliştirme U",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Grup B1 (Kıdemli Devops Mühendisi, Kıdemli Java Yazılım Geliştirme Uzmanı)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Grup B2 (Kıdemli İçerik Yönetimi ve Sistem Uzmanı)",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 22,
+   "kind": "sözleşmeli personel",
+   "summary": "Adalet Bakanlığı 18 mühendis ve 22 bilişim personeli alacak. KPSS'siz ve 60 KPSS ile başvuru şartları, ücretler ve 29 Aralık 2026 başvuru ekranı.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
+   "id": "c328337a337b",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kültür ve Turizm Bakanlığı - 6 Sözleşmeli Restoratör Alımı Duyurusu",
+   "institution": "Kültür ve Turizm Bakanlığı – Personel Genel Müdürlüğü",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+   "applyUrl": "https://www.turkiye.gov.tr/kultur-ve-turizm-kariyer-kapisi-is-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-30",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Restoratör-1",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Restoratör-2",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 6,
+   "kind": "sözleşmeli restoratör",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 16.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "1ecd63c285d1",
    "sector": "kamu",
    "family": null,
@@ -16776,7 +17117,7 @@
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
    "applyUrl": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-   "publishedAt": "2026-12-01",
+   "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-31",
    "cities": [],
@@ -17685,6 +18026,53 @@
    "notified": true
   },
   {
+   "id": "8878ca4c03ee",
+   "sector": "kamu",
+   "family": null,
+   "title": "Milli Savunma Bakanlığı - Hava Kuvvetleri Komutanlığına En Az Dört Yıl Süreli Fakülte Veya Yüksekokul Mezunlarından 2026 Yılı Pilot Sınıfı Muvazzaf Subay Adayı Temini",
+   "institution": "Milli Savunma Bakanlığı – Personel Temin Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "applyUrl": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=2ad7fa26-4e94-41c5-9022-364c51fd3db8",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-28",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Subay",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Askeri Personel İlanları, · Başvuru başlangıcı: 14.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "8a9bf25f34b3",
    "sector": "kamu",
    "family": null,
@@ -17730,67 +18118,50 @@
    },
    "tags": [],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
-   "id": "1b46ee856dd0",
+   "id": "33bc0e91769d",
    "sector": "kamu",
    "family": null,
-   "title": "Adalet Bakanlığı 40 Sözleşmeli Personel Alacak",
-   "institution": "Adalet Bakanlığı",
+   "title": "Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak",
+   "institution": "Hacettepe Üniversitesi",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87234",
+   "url": "https://ilan.memurlar.net/ilan/87236",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
    "publishedAt": "2026-12-15",
    "firstSeen": "2026-12-15",
    "deadline": "2026-12-29",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Bilişim Personeli",
-     "count": 22,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Mühendis",
-     "count": 18,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
+   "cities": [
+    "Ankara"
    ],
-   "rolesTotal": 2,
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
    "rolesNote": null,
-   "headcount": 40,
+   "headcount": 3,
    "kind": "sözleşmeli personel",
-   "summary": "Adalet Bakanlığı 18 mühendis ve 22 bilişim personeli alacak. KPSS'siz ve 60 KPSS ile başvuru şartları, ücretler ve 29 Aralık 2026 başvuru ekranı.",
+   "summary": "Hacettepe Üniversitesi 3 Sözleşmeli Personel Alacak. Son başvuru tarihi 29 Aralık 2026",
    "match": {
     "level": "uygun_degil",
     "score": 0,
-    "reasons": [
-     "KPSS şartı aranmıyor"
-    ],
+    "reasons": [],
     "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Antalya dışında (Ankara)",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor"
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
     ]
    },
    "tags": [
     "4/B Sözleşmeli",
-    "Sözlü sınav",
-    "KPSS'siz"
+    "Sözlü sınav"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "d02421e85784",
@@ -17916,6 +18287,60 @@
     "Uygulama sınavı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "b52ccd493849",
+   "sector": "kamu",
+   "family": null,
+   "title": "Hacettepe Üniversitesi KPSS ve YDS Şartsız 3 Sözleşmeli Personel Alacak",
+   "institution": "Hacettepe Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/hacettepe-universitesi-kpss-ve-yds-sartsiz-3-sozlesmeli-personel-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": "2026-12-30",
+   "cities": [
+    "Ankara"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Bilişim Personeli",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "sözleşmeli personel",
+   "summary": "Hacettepe Üniversitesi KPSS ve YDS şartsız 3 sözleşmeli bilişim personeli alacak. Kadrolar, başvuru şartları ve 15-30 Aralık 2026 başvuru tarihleri.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS şartı aranmıyor"
+    ],
+    "warnings": [
+     "Antalya dışında (Ankara)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "KPSS'siz"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -18258,59 +18683,6 @@
    "notified": true
   },
   {
-   "id": "dd4d122bbd74",
-   "sector": "kamu",
-   "family": null,
-   "title": "İlk Defa Atanmak Üzere Memur Alım İlanı (Kırşehir)",
-   "institution": "Mucur Belediye Başkanlığı",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
-   "applyUrl": "https://ais.osym.gov.tr/",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
-   "publishedAt": "2026-12-08",
-   "firstSeen": "2026-12-11",
-   "deadline": "2027-01-20",
-   "cities": [
-    "Kırşehir"
-   ],
-   "scope": "diger",
-   "positions": [
-    "Memur"
-   ],
-   "roles": [
-    {
-     "name": "Memur",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": "memur",
-   "summary": "İlan metninden: “…mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 55 BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [
-     "Memur kadrosu var"
-    ],
-    "warnings": [
-     "Antalya dışında (Kırşehir)",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
-     "Sürücü belgesi şartı olabilir"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "7ad2aa8b7af2",
    "sector": "kamu",
    "family": null,
@@ -18402,6 +18774,56 @@
     "Sözlü sınav"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "9b23507202e9",
+   "sector": "kamu",
+   "family": null,
+   "title": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı",
+   "institution": "Adalet Bakanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani",
+   "publishedAt": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Bilişim Personeli",
+     "count": 22,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -18561,192 +18983,6 @@
    "notified": true
   },
   {
-   "id": "8878ca4c03ee",
-   "sector": "kamu",
-   "family": null,
-   "title": "Milli Savunma Bakanlığı - Hava Kuvvetleri Komutanlığına En Az Dört Yıl Süreli Fakülte Veya Yüksekokul Mezunlarından 2026 Yılı Pilot Sınıfı Muvazzaf Subay Adayı Temini",
-   "institution": "Milli Savunma Bakanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-15",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Subay",
-     "count": null,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "Askeri Personel İlanları",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "a26388cb55ef",
-   "sector": "kamu",
-   "family": null,
-   "title": "Adalet Bakanlığı - 22 Sözleşmeli Bilişim Personeli Alımı İlanı",
-   "institution": "Adalet Bakanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-15",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Bilişim Personeli",
-     "count": 22,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 22,
-   "kind": "sözleşmeli bilişim personeli",
-   "summary": "Sözleşmeli Personel İlanları",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "77a75bbce1b5",
-   "sector": "kamu",
-   "family": null,
-   "title": "Adalet Bakanlığı - 18 Sözleşmeli Mühendis Alımı İlanı",
-   "institution": "Adalet Bakanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-15",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Mühendis",
-     "count": 18,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 18,
-   "kind": "sözleşmeli mühendis",
-   "summary": "Sözleşmeli Personel İlanları",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "c328337a337b",
-   "sector": "kamu",
-   "family": null,
-   "title": "Kültür ve Turizm Bakanlığı - 6 Sözleşmeli Restoratör Alımı Duyurusu",
-   "institution": "Kültür ve Turizm Bakanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
-   "publishedAt": "2026-12-16",
-   "firstSeen": "2026-12-15",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 6,
-   "kind": "sözleşmeli restoratör",
-   "summary": "Sözleşmeli Personel İlanları",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
    "id": "38472c96ebdc",
    "sector": "kamu",
    "family": null,
@@ -18793,7 +19029,7 @@
    },
    "tags": [],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "4b1a53ac03a8",
