@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:16:08.247Z",
+ "generatedAt": "2026-12-16T19:08:17.920Z",
  "digestDate": "2026-12-16",
  "warnDate": null,
  "profile": {
@@ -78,7 +78,7 @@
    "sector": "kamu",
    "url": "https://ilan.memurlar.net/",
    "ok": true,
-   "count": 56,
+   "count": 53,
    "error": null,
    "cachedAt": null
   },
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 27,
+   "count": 29,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": null,
    "cachedAt": null
   },
@@ -148,7 +148,7 @@
    "sector": "ozel",
    "url": "https://www.secretcv.com/is-ilanlari/antalya-is-ilanlari",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null,
    "cachedAt": null
   },
@@ -279,6 +279,113 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "b2b7ab8f6ee6",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Sağlık Bakanlığı 1950 Personel Alacak! Diğer Hizmet Sınıfları Hangi Kadroları Kapsıyor?",
+   "institution": "Sağlık Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-1950-personel-alacak-diger-hizmet-siniflari-hangi-kadrolari-kapsiyor",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://ais.osym.gov.tr",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 505,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 290,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 233,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 231,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 122,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 50,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 14,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 1950,
+   "kind": "personel",
+   "summary": "# Sağlık Bakanlığı 1.950 Personel Alacak! Diğer Hizmet Sınıfları Hangi Kadroları Kapsıyor? **Sağlık Bakanlığının 38 bin personel alımında diğer hizmet sınıflarına 1.950 kontenjan ayrıldı. Büro personeli, mühendis, tekniker, teknisyen, avukat ve mimar alımı bekleyen adaylar ÖSYM tercih kılavuzuna odaklandı.** Sağlık Bakanlığı tarafından 16 Aralık 2026 tarihinde açıklanan personel alımı kontenjanlarında sağlık alanı dışındaki mesleklerden mezun olan adayları da yakından ilgilendiren bir kadro grubu yer aldı. Bakanlık, KPSS puanıyla alınacak 29 bin 61 sözleşmeli personelin 1.950'sinin diğer hizme",
+   "match": {
+    "level": "uygun",
+    "score": 97,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Tıbbi sekreter kadroları diplomada \"Tıp Sekreterliği\" dalı ister (nitelik kodu 2101); diplomanızdaki dalı kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "2ae3eff6db38",
@@ -562,6 +669,95 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "720fec98d1da",
+   "sector": "kamu",
+   "family": "saglik",
+   "title": "Sağlık Bakanlığı 9 bin 678 Tekniker ve Teknisyen Alacak!",
+   "institution": "Sağlık Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-9-bin-678-tekniker-ve-teknisyen-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Tıbbi Sekreter"
+   ],
+   "roles": [
+    {
+     "name": "Tıbbi Sekreter",
+     "count": 150,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 678,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 678,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hasta Bakım Elemanı",
+     "count": 28,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 5,
+   "rolesNote": null,
+   "headcount": 678,
+   "kind": "tekniker ve teknisyen",
+   "summary": "Sağlık Bakanlığı 9.678 sağlık teknikeri ve teknisyeni alacak. Tıbbi sekreter, paramedik, anestezi ve diğer branşların geçmiş kontenjanları ve KPSS puanları. İlan metninden: “…Sağlık Bakanlığı 9 bin 678 sağlık teknikeri ve teknisyeni alımını resmen duyurdu. Ön lisans ve lise mezunlarının beklediği alımda toplam kontenjan son yerleştirmeye göre 3 bin 364 kişi arttı. Peki hangi branşa kaç kontenjan ayrılacak? Sağlık Bakanlığının… …henüz açıklanmadı. 9.678 Kişilik Alımda Hangi Branşlar Olacak? Sağlık Bakanlığı toplam kontenjanı duyurdu. Ancak ilk ve acil yardım, tıbbi sekreterlik, anestezi, laboratuvar ve diğer branşlara kaç kişilik kadro ayrılacağı henüz açıklanmadı. İşin Olsa olarak önceki tercih kılavuzunda bulunan 30…”",
+   "match": {
+    "level": "uygun",
+    "score": 83,
+    "reasons": [
+     "Hedef kadro: Tıbbi Sekreter",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Tıbbi sekreter kadroları diplomada \"Tıp Sekreterliği\" dalı ister (nitelik kodu 2101); diplomanızdaki dalı kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "639cd57a4c58",
@@ -5043,6 +5239,73 @@
    "notified": true
   },
   {
+   "id": "2f149d91d215",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
+   "institution": "DHL eCommerce",
+   "source": "elemannet",
+   "sourceName": "Eleman.net",
+   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-16",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Korkuteli",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": [
+     "lise"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Korkuteli, Antalya",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "df93eddcf190",
    "sector": "ozel",
    "family": "musteri",
@@ -5111,73 +5374,6 @@
     "Lise",
     "Almanca",
     "Part Time, Tam Zamanlı"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2f149d91d215",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
-   "institution": "DHL eCommerce",
-   "source": "elemannet",
-   "sourceName": "Eleman.net",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "officialUrl": null,
-   "publishedAt": "2026-12-08",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Korkuteli",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Korkuteli, Antalya",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -12679,6 +12875,55 @@
    "notified": true
   },
   {
+   "id": "73d2d64b6590",
+   "sector": "kamu",
+   "family": null,
+   "title": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak",
+   "institution": "İstanbul Üniversitesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-19",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 59,
+   "kind": "sözleşmeli personel",
+   "summary": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak. Son başvuru tarihi 19 Aralık 2026 İlan metninden: “…birinden mezun olmak, aranan nitelikleri taşımak ve belgelendirmek. 7- Adaylann ilgili 2026 KPSS (B) grubu puan türüne sahip olması gerekmektedir. Ortaöğretim Mezunları için 2026 KPSS-P94, Ön Lisans Mezunlan 2026 KPSS-P93, Lisans Mezunları için 2026 KPSS-P3 puan türü esas alınacaktır. 8-Tüm pozisyonlar… …için görevini tam zamanlı yapmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. 10- Sağlık Birimi erinde,'Hastanelerde Hemşire, Destek Personeli kadrolarına başvuran adayların kan-yara fobisi, alerji ve benzeri engelleri bulunmamak. 11- Teknisyen kadrolarına başvuran adayların yüksek katlı…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Büro kadrosu görünmüyor; kadro destek personeli",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Lise",
+    "P94"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "2e09cbae117c",
    "sector": "kamu",
    "family": null,
@@ -15117,47 +15362,6 @@
    "notified": true
   },
   {
-   "id": "73d2d64b6590",
-   "sector": "kamu",
-   "family": null,
-   "title": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak",
-   "institution": "İstanbul Üniversitesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-05",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [
-    "İstanbul"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 59,
-   "kind": "sözleşmeli personel",
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (İstanbul)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "ed0f4e377796",
    "sector": "kamu",
    "family": null,
@@ -15967,7 +16171,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87200/munzur-universitesi-10-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
    "publishedAt": "2026-12-09",
    "firstSeen": "2026-12-11",
    "deadline": "2026-12-23",
@@ -17660,6 +17864,52 @@
    "notified": true
   },
   {
+   "id": "80157d5f2e6c",
+   "sector": "kamu",
+   "family": null,
+   "title": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak",
+   "institution": "Emniyet Genel Müdürlüğü",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87172/emniyet-genel-mudurlugu-1-ucak-pilotu-alacak.html",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-18",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Sözleşmeli Pilot (Uçak) Alım İlanı",
+     "count": 1,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "ucak pilotu",
+   "summary": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak. Son başvuru tarihi 18 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "3674d84257ca",
    "sector": "kamu",
    "family": null,
@@ -17757,52 +18007,6 @@
     "Kariyer Kapısı"
    ],
    "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "c20498ca40b2",
-   "sector": "kamu",
-   "family": null,
-   "title": "Emniyet Genel Müdürlüğü - Sözleşmeli Pilot (Uçak) Alım İlanı",
-   "institution": "Emniyet Genel Müdürlüğü – Personel Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
-   "applyUrl": "https://www.turkiye.gov.tr/emniyet-kariyer-kapisi-kamu-ise-alim",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
-   "publishedAt": "2026-12-04",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-18",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Sözleşmeli Pilot (Uçak) Alım İlanı",
-     "count": 1,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": null,
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
-    "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
-    ]
-   },
-   "tags": [
-    "Kariyer Kapısı"
-   ],
-   "isNew": true,
    "notified": true
   },
   {
@@ -19022,6 +19226,96 @@
    "notified": true
   },
   {
+   "id": "00fe2c1fbaf9",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
+   "institution": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2026-12-21",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 23,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 3,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi",
+     "Büro yönetimi alanı aranıyor (alanınız)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "ad98f18fa254",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
+   "institution": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2026-12-21",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 9,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 3,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi",
+     "Büro yönetimi alanı aranıyor (alanınız)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "bbcdb2eb59ae",
    "sector": "kamu",
    "family": "ofis",
@@ -19289,6 +19583,135 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "921a88f8edc8",
+   "sector": "kamu",
+   "family": null,
+   "title": "TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
+   "institution": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2026-12-21",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 118,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "be4eff589cf4",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
+   "institution": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2026-12-21",
+   "cities": [
+    "Batman"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro İşçisi"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi",
+     "Büro yönetimi alanı aranıyor (alanınız)"
+    ],
+    "warnings": [
+     "Antalya dışında (Batman)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "9ba5fc159d0f",
+   "sector": "kamu",
+   "family": null,
+   "title": "TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
+   "institution": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2026-12-21",
+   "cities": [
+    "Şırnak"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 14,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Şırnak)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "697ef28536a0",
@@ -20115,6 +20538,61 @@
    "notified": true
   },
   {
+   "id": "e92c18c9924a",
+   "sector": "kamu",
+   "family": null,
+   "title": "İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak",
+   "institution": "İstanbul Zeytinburnu Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-05",
+   "firstSeen": "2026-12-11",
+   "deadline": "2027-01-13",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 30,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 30,
+   "kind": "zabıta memuru",
+   "summary": "İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak. Son başvuru tarihi 13 Ocak 2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "b281a1052fe8",
    "sector": "kamu",
    "family": null,
@@ -20311,91 +20789,78 @@
    "notified": true
   },
   {
-   "id": "80157d5f2e6c",
+   "id": "2b03378de0ed",
    "sector": "kamu",
    "family": null,
-   "title": "Emniyet Genel Müdürlüğü 1 Ucak Pilotu Alacak",
-   "institution": "Emniyet Genel Müdürlüğü",
+   "title": "Konya Büyükşehir Belediyesi 246 memur, mühendis ve itfaiye eri alacak",
+   "institution": "Konya Büyükşehir Belediyesi",
    "source": "memurlar",
    "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87172/emniyet-genel-mudurlugu-1-ucak-pilotu-alacak.html",
+   "url": "https://ilan.memurlar.net/ilan/87269",
    "applyUrl": null,
    "officialUrl": null,
-   "publishedAt": "2026-12-05",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "ucak pilotu",
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "e92c18c9924a",
-   "sector": "kamu",
-   "family": null,
-   "title": "İstanbul Zeytinburnu Belediyesi 30 Zabıta Memuru Alacak",
-   "institution": "İstanbul Zeytinburnu Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-05",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": "2027-01-29",
    "cities": [
-    "İstanbul"
+    "Konya"
    ],
    "scope": "diger",
-   "positions": [],
+   "positions": [
+    "Memur"
+   ],
    "roles": [
     {
-     "name": "Zabıta Memuru",
-     "count": 30,
+     "name": "Memur",
+     "count": 246,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İtfaiye Eri",
+     "count": 100,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": null,
      "level": null,
      "fit": null,
      "local": null,
      "places": []
     }
    ],
-   "rolesTotal": 1,
+   "rolesTotal": 3,
    "rolesNote": null,
-   "headcount": 30,
-   "kind": "zabıta memuru",
-   "summary": "",
+   "headcount": null,
+   "kind": null,
+   "summary": "Konya Büyükşehir Belediyesi 65 KPSS ile 100 itfaiye eri alacak. B ve C sınıfı ehliyet, yaş, boy, kilo, mezuniyet şartları ve başvuru tarihleri açıklandı.",
    "match": {
     "level": "uygun_degil",
     "score": 0,
-    "reasons": [],
+    "reasons": [
+     "Memur kadrosu var"
+    ],
     "warnings": [
-     "Antalya dışında (İstanbul)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+     "Antalya dışında (Konya)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
     ]
    },
-   "tags": [],
-   "isNew": false,
-   "notified": true
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "e63419b99044",
@@ -20481,6 +20946,85 @@
    "tags": [],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "9dc5a76ba700",
+   "sector": "kamu",
+   "family": null,
+   "title": "Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
+   "institution": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": null,
+   "cities": [
+    "Kocaeli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Kocaeli)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Tıbbi sekreter kadroları diplomada \"Tıp Sekreterliği\" dalı ister (nitelik kodu 2101); diplomanızdaki dalı kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "decc4636bfda",
+   "sector": "kamu",
+   "family": null,
+   "title": "İptal İlanı (Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden)",
+   "institution": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2327505/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2327505/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-",
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "deadline": null,
+   "cities": [
+    "Balıkesir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Balıkesir)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "738f1c8585cf",
@@ -20650,82 +21194,57 @@
    "notified": true
   },
   {
-   "id": "eb69008c65e8",
+   "id": "4886403e31e3",
    "sector": "kamu",
    "family": null,
-   "title": "İptal İlanı ( Mersin Üniversitesi Rektörlüğü )",
-   "institution": "Mersin Üniversitesi Rektörlüğü",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
-   "applyUrl": null,
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-11",
+   "title": "Sağlık Bakanlığı 3246 Ebe Alımı Yapacak!",
+   "institution": "Sağlık Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/saglik-bakanligi-3246-ebe-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-16",
+   "firstSeen": "2026-12-16",
    "deadline": null,
-   "cities": [
-    "Mersin"
-   ],
-   "scope": "diger",
+   "cities": [],
+   "scope": "ulusal",
    "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
+   "roles": [
+    {
+     "name": "Ebe",
+     "count": 3246,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
    "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
+   "headcount": 3246,
+   "kind": "ebe",
+   "summary": "Sağlık Bakanlığı 3.246 ebe alacak. Kontenjan son atamanın 4 katını aştı. Ebelik KPSS taban puanları, 4603 nitelik kodu ve tercih takvimi.",
    "match": {
     "level": "uygun_degil",
     "score": 0,
-    "reasons": [],
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
     "warnings": [
-     "Antalya dışında (Mersin)",
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
      "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
     ]
    },
-   "tags": [],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "e70c06f8dcec",
-   "sector": "kamu",
-   "family": null,
-   "title": "İptal İlanı ( Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü )",
-   "institution": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2320899/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-haci-bayram-veli-universitesi-rektorlugu-",
-   "applyUrl": null,
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2320899/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-haci-bayram-veli-universitesi-rektorlugu-",
-   "publishedAt": "2026-12-10",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [
-    "Ankara"
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme"
    ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 0,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Ankara)",
-     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [],
-   "isNew": false,
-   "notified": true
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "cd9e8bd27820",
@@ -20864,6 +21383,84 @@
    },
    "tags": [],
    "isNew": true,
+   "notified": true
+  },
+  {
+   "id": "eb69008c65e8",
+   "sector": "kamu",
+   "family": null,
+   "title": "İptal İlanı ( Mersin Üniversitesi Rektörlüğü )",
+   "institution": "Mersin Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2320904/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Mersin"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Mersin)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "e70c06f8dcec",
+   "sector": "kamu",
+   "family": null,
+   "title": "İptal İlanı ( Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü )",
+   "institution": "Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2320899/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-haci-bayram-veli-universitesi-rektorlugu-",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2320899/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-haci-bayram-veli-universitesi-rektorlugu-",
+   "publishedAt": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Ankara"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Ankara)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [],
+   "isNew": false,
    "notified": true
   },
   {
