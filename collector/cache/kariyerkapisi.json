@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-16",
+ "savedAt": "2026-12-17",
  "items": [
   {
    "idKey": "kk:8b27a0d4-9c23-4999-92f2-90964dfa52f2",
@@ -270,7 +270,7 @@
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
    "applyUrl": "https://www.turkiye.gov.tr/dicle-kalkinma-ajansi-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-02",
+   "publishedAt": "2026-12-04",
    "deadline": "2026-12-18",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 04.12.2026",
    "roles": [
@@ -1070,13 +1070,209 @@
    }
   },
   {
+   "idKey": "kk:6fd982a6-5939-4288-890d-804a87695cba",
+   "title": "Türkiye İstatistik Kurumu (Tüik) - Türkiye İstatistik Kurumu Başkanlığı – Ösym Merkezi Yerleştirme Duyurusu",
+   "institution": "Türkiye İstatistik Kurumu (Tüik) – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
+   "applyUrl": "https://www.turkiye.gov.tr/tuik-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-11-13",
+   "deadline": "2026-12-24",
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026",
+   "body": ""
+  },
+  {
+   "idKey": "kk:8949b5ba-6f26-4db5-add9-926544b07209",
+   "title": "Gümüşhane Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (Sözleşmeli Personel Alımı )",
+   "institution": "Gümüşhane Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8949b5ba-6f26-4db5-add9-926544b07209",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8949b5ba-6f26-4db5-add9-926544b07209",
+   "applyUrl": "https://www.turkiye.gov.tr/gumushane-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-10-28",
+   "deadline": "2026-12-24",
+   "summary": "Merkezi Yerleştirme (ÖSYM), · Başvuru başlangıcı: 17.12.2026",
+   "body": ""
+  },
+  {
+   "idKey": "kk:97f45197-86c1-4dad-9c4a-b6a11663a76a",
+   "title": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü - Ösym Merkezi Yerleştirme Duyurusu (Kpss-2026/2)",
+   "institution": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a",
+   "applyUrl": "https://www.turkiye.gov.tr/dhm-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-17",
+   "deadline": "2026-12-24",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 17.12.2026",
+   "body": ""
+  },
+  {
+   "idKey": "kk:a67b7a23-97ed-4db8-bba5-0b9924869e60",
+   "title": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu Ösym Merkezi Yerleştirme Duyurusu",
+   "institution": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60",
+   "applyUrl": "https://ais.osym.gov.tr",
+   "publishedAt": "2026-10-08",
+   "deadline": "2026-12-24",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 17.12.2026",
+   "body": ""
+  },
+  {
+   "idKey": "kk:01f35120-635f-49f9-9d46-3dc18e983087",
+   "title": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü - Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü’nden Sözleşmeli Personel (657 Sayılı Kanunun 4/b Maddesi) Alım İlanı- Psikolog (Rektörlük)",
+   "institution": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
+   "applyUrl": "https://www.turkiye.gov.tr/om-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-11",
+   "deadline": "2026-12-25",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 11.12.2026",
+   "roles": [
+    {
+     "name": "Psikolog (Rektörlük)",
+     "count": 2,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    }
+   ],
+   "headcount": 2,
+   "body": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ’NDEN SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI Üniversitemiz bünyesinde 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmi Gazetede yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda yer alan Ek 2 nci maddenin (B) fıkrasına göre; Lisans 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle giderleri Özel Bütçeden karşılanmak üzere toplam 2 adet Psikolog (Sözleşmeli Personel 4/B) alınacaktır. KPSS PUAN TÜRÜ : KPSS P3 (LİSANS) ARANAN ŞARTLAR ●Psikoloji lisans programından mezun olmak. ●Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak. ●Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak. ●Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak). KPSS PUAN TÜRÜ : KPSS P3 (LİSANS) GENEL ŞARTLAR ●657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) bendinde belirtilen şartları taşımak. ●657 Sayılı Devlet Memurları Kanunu’nun 53’üncü maddesi hükümleri saklı kalmak kaydıyla, görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak. ●Türk Ceza Kanunu’nun 53. maddesinde belirtilen süreler geçmiş olsa bile kasten işlenen bir suçtan dolayı 1 (bir) yıl veya daha fazla süre ile hapis cezasına ya da affa uğramış olsa bile Devletin güvenliğine karşı suçlar Anayasal düzene ve bu düzenin işleyişine karşı suçlar, Milli Savunmaya karşı suçlar, Devlet sırlarına karşı suçlar ve casusluk, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hile iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak. ●\"7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu\" ile \"Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik\" uyarınca yaptırılacak arşiv araştırması sonucu olumlu olmak. ●KPSS B grubu sınavlarından; Lisans mezunları için 2026 KPSS P3 puan türünden en az 60 puan almış olmak. ÖZEL ŞARTLAR ●Tercih edilecek pozisyonun hizasında yer alan şartları taşıyor olması. ●Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olması. ●Nöbet usulü çalışmaya engel bir durumunun bulunmaması. ●Başvuracak adayların durumunun; 657 Sayılı Devlet Memurları Kanunu’nun 4/B maddesinin \"Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde fesih tarihinden, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.\" hükmü gereğince başvuru yapamazlar. Bu hükme aykırı durumu tespit edilenler yerleşmeye hak kazansalar dahi atamaları yapılmayacaktır. ●Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılanlar başvuruda bulunamazlar. ●Üniversitemiz, yayımlanan ilanı atama yapılıncaya kadar her aşamasında iptal etme ve değişiklik yapma hakkına sahiptir. BAŞVURU ŞEKLİ, YERİ VE ZAMANI Başvuru Tarihleri: 11.12.2026-25.12.2026 ●Başvurular, başlangıç tarihinde saat 09.00 itibarıyla başlayıp bitiş tarihinde saat 13.00'te sona erecektir. Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk riski göz önünde bulundurularak, başvuruların son güne bırakılmaması gerekmektedir. Başvuruların Kariyer Kapısı platformu üzerinden eksiksiz ve hatasız bir şekilde tamamlanması sorumluluğu tamamen adaya aittir. Sistem genelinde meydana gelebilecek ve belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacak olup sistem genelinde meydana gelebilecek ve belgelenen teknik kesintilerde idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilir. ●Başvurular, e-Devlet üzerinden \"Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü- Kariyer Kapısı Kamu İşe Alım\" hizmeti veya \"Kariyer Kapısı\" (https://kariyerkapisi.gov.tr/isealim) internet adresi üzerinden yapılacaktır. ●Adayların mezuniyet/KPSS sınav sonucu/kimlik/fotoğraf bilgileri e-Devlet üzerinde Kariyer Kapısı başvuru ekranında otomatik yüklenecektir. Mezuniyet bilgileri otomatik yüklenmeyen adayların diploma örneği veya mezuniyet belgelerini manuel olarak sistemin ilgili alanına yüklemeleri gerekmektedir. ●Adaylar başvuru işlemlerinin tamamlanıp tamamlanmadığını kontrol etmelidir. ●Gerçeğe aykırı belge verenler ya da beyanda bulunanlar hakkında yasal işlem başlatılacak olup atamaları yapılmış olsa bile iptal edilecektir. Bu kişilere kurumumuzca bir ücret ödenmiş ise bu ücret yasal faizi ile tazmin edilecektir. Eksik ve yanlış evrak verenler de değerlendirmeye alınmayacaktır. ●Yerleşmeye hak kazanan Asıl/Yedek sıralamasına ilişkin bilgilendirme (https://personel.comu.edu.tr/) ve (https://kariyerkapisi.gov.tr/isealim) adresinde yayınlanacaktır. Ayrıca tebligat yapılmayacaktır. ●Başvuru süresi içerisinde ilan edilen pozisyonlar için herhangi bir ön değerlendirme yapılmayacaktır. İlan süresi bitimi itibarıyla her bir pozisyon için KPSS puanı en yüksek adaydan başlanarak başvurular kontrol edilecek ve kontenjan dahilinde ASIL ve YEDEK listesi belirlenecektir. ●Kadro adedinin 2 (iki) katı kadar YEDEK ADAY belirlenecektir. Kontenjan dahilinde belirlenen ASIL ve YEDEK dışında kalan başvurular değerlendirmeye alınmayacaktır. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SONUÇLARI ●Başvuru sonunda yazılı ve/veya sözlü sınav yapılmayacaktır. KPSS (B) grubu puan sıralaması esas alınarak sözleşme yapmaya hak kazananların isim listesi, istenen gerekli belgeler, başvuru zamanı, evrakların teslim edilme şekli ve diğer şartlar Üniversitemiz Personel Daire Başkanlığı’nın (http://personel.comu.edu.tr/) ve (https://kariyerkapisi.gov.tr/isealim) adresinden ilan edilecektir. ●Yerleşmeye hak kazanan adaylardan (göreve başlamaları öncesinde) 3. Basamak Sağlık Kuruluşundan Tam Teşekküllü Sağlık Kurulu Raporu istenecektir. ●Adayların puanlarının eşit olması halinde mezuniyet tarihi önce olan, bunun da eşit olması halinde doğum tarihi büyük olan adaya öncelik tanınacaktır. ●İstenilen şartları taşımayan adayların ataması yapılmayacaktır. ●İlanda bulunmayan hükümler için genel mevzuat hükümleri uygulanır. ●Bu ilan tebliğ mahiyetinde olacağından ilgililere ayrıca tebligat yapılmayacaktır. İLETİŞİM Telefon Numarası: 0 (286) 218 00 18 Dahili: 10122-10119-10120-10121\nPsikolog (Rektörlük): ●Psikoloji lisans programından mezun olmak. ●Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak. ●Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak. ●Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak).",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+   "title": "Marmara Üniversitesi Rektörlüğü - Sözleşmeli Personel Alımı İlanı (11.12.2026)",
+   "institution": "Marmara Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+   "applyUrl": "https://www.turkiye.gov.tr/marmara-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-11",
+   "deadline": "2026-12-25",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 11.12.2026 · Lise mezunlarına açık görünen kadrolar: D01- Destek Personeli (Şoför)",
+   "roles": [
+    {
+     "name": "D01- Destek Personeli (Şoför)",
+     "count": 3,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    }
+   ],
+   "headcount": 3,
+   "body": "T.C. MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ 657 SAYILI DEVLET MEMURLARI KANUNUNUN DEĞİŞİK 4/B MADDESİNE GÖRE SÖZLEŞMELİ PERSONEL ALIMI İLANI Üniversitemiz bünyesinde 657 sayılı Kanunun 4/B maddesi uyarınca istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Ek 2. maddesinin (b) fıkrası gereğince 2026 KPSS (B) grubu puan sıralaması esas alınarak, ilan edilen boş kadro sayısının en fazla üç katına kadar çağrılacak adaylar arasından sözlü sınav yapılmak suretiyle aşağıda belirtilen pozisyonda sözleşmeli personel alınacaktır. BAŞVURU ŞARTLARI A) GENEL ŞARTLAR 1- Başvuracak adayların 657 sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen genel şartları taşıması gerekmektedir. 2- 2026 KPSS (B) grubu sınavına girmiş olmak şarttır. Değerlendirmede ortaöğretim mezunları için 2026 KPSS (P94) puanı esas alınacaktır. 3- Adayların durumunun; 657 sayılı Kanunun 4/B maddesinde yer alan, hizmet sözleşmesi esaslarına aykırı hareket edilmesi sebebiyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içinde istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde, fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemeyeceklerine dair hükme uygun olması gerekir. 4- Erkek adayların askerlikle ilişiğinin bulunmaması (askerlik görevini tamamlamış veya muaf olmak) gerekmektedir. 5- Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak şarttır. 6- Atanmaya hak kazanan adaylar hakkında 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3. maddesi gereğince arşiv araştırması yapılacak olup, sonucun olumlu olması halinde atama işlemleri gerçekleştirilecektir. DESTEK PERSONELİ (D01 - ŞOFÖR) POZİSYONU İÇİN ARANAN ÖZEL ŞARTLAR 1- Üniversitemiz birimlerinin taşıma, ulaşım ve lojistik hizmetlerine ilişkin şoförlük görevlerini trafik kurallarına ve İş Güvenliği Talimatı hükümlerine uygun olarak yerine getirebilecek şartları sağlamak ve idarece verilecek diğer görevleri yapmak. 2- Üniversite birimleri arasındaki ulaşım ve taşıma hizmetlerinde çalışmaya engel sağlık sorunu bulunmamak. Atanmaya hak kazanan adaylar tarafından Üniversitemizin tüm yerleşkelerinde iç ve dış mekânda, gece ve vardiyalı sistemde çalışmaya engel durumunun olmadığına ve görevini devamlı yapmasına engel teşkil edecek sağlık sorunu bulunmadığına dair Sağlık Kurulu Raporu göreve başlamadan önce ibraz edilecektir. MÜRACAAT İÇİN İSTENİLEN BELGELER VE BAŞVURU YERİ VE TARİHİ 1- İlgililerin, ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içerisinde https://kariyerkapisi.gov.tr/isealim adresi üzerinden başvurularını tamamlamaları gerekmektedir. Posta yoluyla yapılacak başvurular kabul edilmeyecektir. Başvuru Tarihleri: 11.12.2026 – 25.12.2026 Sözlü Sınav Tarihi: 30 Aralık 2026 Başvurular, başlangıç tarihinde saat 09:00'da başlayıp bitiş tarihinde saat 13:00'te sona erecektir. Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk ihtimali dikkate alınarak başvuruların son güne bırakılmaması önemlidir. Kariyer Kapısı platformu üzerinden başvurunun eksiksiz ve hatasız tamamlanması sorumluluğu adaya aittir. Sistem genelinde belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacaktır. 2- Elektronik ortamda yapılan başvuru tek başına yeterli olmayıp, sistem üzerinden alınan 'Aday Başvuru Bilgileri' belgesi ile istenilen diğer tüm belgelerin başvuru tarihleri içinde Üniversitemize (Göztepe Yerleşkesi - Personel Daire Başkanlığı) şahsen teslim edilmesi zorunludur. Belgelerini teslim etmeyen adayların başvuruları geçersiz sayılacaktır. 3- Adayların sistem üzerinden yapacakları beyanlar ile ibraz ettikleri belgelerden doğabilecek sorumluluklar kendilerine aittir. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SÖZLÜ SINAVA ÇAĞIRMA 1) Başvurular, ilan edilen pozisyon niteliklerine uygunluk açısından incelenecek ve şartlardan herhangi birini taşımadığı belirlenen adayların başvuruları iptal edilecektir. 2) 2026 KPSS puanı en yüksek adaydan başlanarak ilan edilen kontenjan sayısının 3 (üç) katı aday sözlü sınava çağrılacaktır. 3) Sözlü sınava girmeye hak kazanan son sıradaki aday ile eşit puana sahip birden fazla adayın bulunması durumunda, bu adayların tamamı sözlü sınava davet edilecektir. 4) Adaylar, başvurularına ve sınava dair bilgilere Kariyer Kapısı üzerinden ulaşabileceklerdir. SÖZLÜ SINAVIN ŞEKLİ, KONULARI, YERİ VE TARİHİ 1- Sınav sözlü olarak 30 Aralık 2026 tarihinde Marmara Üniversitesi Göztepe yerleşkesinde gerçekleştirilecektir. 2- Sözlü sınavda adaylar; sınav komisyonu üyelerinin her biri tarafından görevin gerektirdiği mesleki alan bilgisi (40 puan) ile liyakati, temsil kabiliyeti, göreve uygunluğu ve genel kültürü (60 puan) konularından 100 tam puan üzerinden değerlendirilecektir. 3- Komisyon üyelerinin verdiği puanların aritmetik ortalaması alınarak adayın sözlü sınav puanı tespit edilecektir. 4- Sözlü sınava katılmaya hak kazanan adaylar sınav yeri bilgilerini https://pdb.marmara.edu.tr internet adresinden öğrenebileceklerdir. 5- Adayların sözlü sınava gelirken nüfus cüzdanı veya pasaport belgelerinden birini yanlarında bulundurmaları zorunludur. Bu belgeler dışında başka bir kimlik belgesi kabul edilmeyecektir. 6- Sözlü sınava girmeye hak kazandığı halde ilan edilen tarihlerde sınava katılmayan adaylar sınav hakkını kaybetmiş sayılacak ve kendilerine ikinci bir sınav hakkı tanınmayacaktır. 7- Marmara Üniversitesi sözlü sınav yeri ve tarihlerinde değişiklik yapma hakkını saklı tutar. 8- Sözlü sınav esnasında sesli ve/veya görüntülü kayıt alınacaktır. DEĞERLENDİRME VE BAŞARI SIRALAMASI 1- Sözlü sınavda başarılı sayılabilmek için komisyon üyelerinin ayrı ayrı verdikleri puanların aritmetik ortalamasının en az 70 (yetmiş) puan olması şarttır. 2- Başarı sıralaması belirlenirken sözlü sınav puanı esas alınacak; en yüksek puandan başlanarak ilan edilen kontenjan sayısına göre sıralama oluşturulacaktır. 3- İlan edilen pozisyon için en yüksek sözlü sınav puanından başlanarak ilan edilen kadro sayısı (3) kadar asıl ve aynı sayıda yedek aday belirlenecektir. Puan eşitliği halinde sırasıyla 2026 KPSS puanı yüksek olan, mezuniyet tarihi önce olan ve doğum tarihi önce olan adaya öncelik verilecektir. 4- Asıl veya yedek sıralamaya giremeyen adaylar için sözlü sınavdan 70 ve üzerinde puan almış olmak müktesep hak oluşturmayacaktır. 5- Yedek listede yer almak daha sonraki personel alımları için kazanılmış hak teşkil etmeyecektir. 6- Sözlü sınav sonuçlarına itiraz etmek isteyen adayların, sonuçların ilanından itibaren 5 (beş) iş günü içinde ıslak imzalı dilekçe ile Üniversitemiz Personel Daire Başkanlığına şahsen müracaat etmeleri gerekmektedir. 7- Yapılan itirazlar, sürenin bitiminden itibaren sınav komisyonu tarafından 5 (beş) iş günü içinde incelenerek sonuçlandırılacaktır. BAŞVURULARIN DEĞERLENDİRİLMESİ VE YERLEŞTİRME SONUÇLARININ DUYURULMASI 1) Asıl ve yedek kazanan adayların listesi, atanmaya hak kazananlardan istenecek belgeler ve tüm duyurular https://pdb.marmara.edu.tr adresinde yayımlanacak olup adaylara ayrıca yazılı tebligat yapılmayacaktır. 2) İlan edilen boş pozisyon sayısı kadar aday ataması yapılacaktır. Son adayların puanlarının eşit olması durumunda sırasıyla 2026 KPSS puanı yüksek olan, mezuniyet tarihi önce olan ve doğum tarihi önce olan adaya öncelik tanınacaktır. 3) Atanmaya hak kazanıp süresi içinde başvurmayanların veya ataması iptal edilenlerin yerine yedek listedeki adayların puan sırasına göre atama yapılacaktır. 4) Arşiv araştırması olumsuz sonuçlanan veya gerçeğe aykırı beyanda bulunduğu ya da eksik evrak verdiği sonradan anlaşılan adayların başvuruları geçersiz sayılacak, atamaları yapılmış olsa dahi iptal edilecek ve haklarında genel hükümlere göre yasal işlem başlatılacaktır. 5) İlan edilen pozisyona başvuran adaylarca, yükseköğretim kurumlarında örgün (lisans) eğitim öğrencisi kaydı ve lisans mezuniyeti bulunmadığı hususu beyan edilecektir. 6) Üniversitemi",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: D01- Destek Personeli (Şoför)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı - Alan Uzmanı Alım İlanı 2026",
+   "institution": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı – Personel Daire Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "applyUrl": "https://www.turkiye.gov.tr/ytvat-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-01",
+   "deadline": "2026-12-25",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 02.12.2026 · Lise mezunlarına açık görünen kadrolar: Alan Uzmanı",
+   "roles": [
+    {
+     "name": "Alan Uzmanı",
+     "count": 11,
+     "level": "lise",
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    }
+   ],
+   "headcount": 11,
+   "body": "I. GENEL BİLGİLER 1- Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı’nda istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” kapsamında azami 11 Alan Uzmanı alınacaktır. II. SINAVA BAŞVURU ŞARTLARI 1- Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahibi olmak. 2- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartları taşımak. a) Kamu haklarından mahrum bulunmamak. b) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak. c) Erkek adaylar için son başvuru tarihi itibarıyla; askerlikle ilgisi bulunmamak, muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, (Mavi Kartlı adaylar bu şarttan muaftır.). ç) 53. madde hükümleri saklı kalmak kaydı ile görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak. 3- Yurt içi veya yurt dışındaki üniversitelerin lisans düzeyinde eğitim veren bölümlerinden mezun olmak. 4- 01.01.1991 tarihinde ve bu tarihten sonra doğmuş olmak. 5- Başvuru yapılacak pozisyon için Tablo-1’in “Alan Tecrübesine İlişkin Aranan Nitelikler” başlığında belirtilen niteliklere sahip olmak. 6- Başvuru yapılacak pozisyon için Tablo-1’de belirtilen yabancı dillerden birinden; a) Yabancı Dil Bilgisi Seviye Tespit Sınavı’nda (YDS) en az (B) düzeyinde puan almak ya da buna denk kabul edilen yabancı dil bilgisine sahip olmak (YDS denkliğinde, ÖSYM'nin internet sitesinde yer alan güncel tarihli “Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı” baz alınacaktır. Yabancı dil belgesinin geçerlilik süresi 5 yıl olup, sürelerin hesaplanmasında bu ilan kapsamındaki ilk başvuru tarihi esas alınacaktır.) veya b) İlgili dilin resmi dil olarak kabul edildiği ülkede, ilgili dilde eğitim veren eğitim kurumlarından en az lisans veya doktora diploması almış olmak 7- Kamu kurum ve kuruluşlarında 4/B sözleşmeli personel pozisyonlarında; a) Fiilen çalışmıyor olmak, b) Görev yapmakta iken, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmesinin feshedilmesi veya sözleşme dönemi içinde sözleşmeyi tek taraflı feshetmesi halinde, fesih tarihinden itibaren, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıllık bekleme süresini tamamlamış olmak. (Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın ek 1. maddesinin dördüncü fıkrasının (a) ve (c) bentlerine göre sözleşmesini tek taraflı feshedenler söz konusu bir yıllık bekleme süresi şartına tabi değildir.) Tablo-1 Pozisyonlar ve Alan Tecrübesine İlişkin Aranan Nitelikler Alan Tecrübesine İlişkin Aranan Nitelikler a) ABD, Birleşik Krallık, Almanya, Avusturya, Avustralya, Belçika, Danimarka, Finlandiya, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Kanada, Lihtenştayn, Lüksemburg, Norveç ülkelerinden herhangi birinde ortaöğretim, lisans veya lisansüstü öğrenimini tamamlamış olmak ve ilgili ülkede vatandaşlarımıza yönelik faaliyet gösteren uluslararası kuruluş, STK, kamu kurumu, üniversite veya basın kuruluşlarında Başkanlığın çalışma alanları dâhilinde faaliyet göstermiş olmak veya, b) \"a” maddesinde sayılan ülkeler ile Balkanlar, Asya, Kafkasya, Kuzey Afrika, Orta Doğu coğrafyalarındaki vatandaşlarımız, soydaş ve akraba topluluklarımız ile ilgili olarak yurt içi veya yurt dışında faaliyet gösteren uluslararası kuruluş, STK, kamu kurumu, üniversite veya basın kuruluşlarında Başkanlığın görev ve faaliyet alanları dâhilinde en az 2 yıl çalışma tecrübesine sahip olmak veya, c) Medya ve iletişim, istatistik, veri analizi, stratejik yönetim ve planlama alanlarında yurt içi veya yurt dışında faaliyet gösteren kamu kurumu, üniversite, basın kuruluşu ve/veya uluslararası kuruluşlarda en az 3 yıl çalışma tecrübesine sahip olmak. Yabancı Dil Almanca Arapça Arnavutça Boşnakça Bulgarca Danca Felemenkçe Fince Fransızca İngilizce İspanyılca İsveççe Norveççe Rusça Sırpça Yunanca III. BAŞVURU İÇİN GEREKLİ BİLGİ VE BELGELER 1- T.C. kimlik numarası / Mavi Kart numarası 2- Diploma/mezuniyet belgesinin sureti 3- Yabancı dil belgesi (Bu ilanın “Sınava Başvuru Şartları” bölümünün 6. maddesinde belirtilen yabancı dil şartını sağladığını gösterir belge). 4- Adli sicil kaydı belgesi 5- Erkek adaylar için askerlik durum belgesi (Türk Vatandaşı olanlar için) 6- Son 6 ay içerisinde çekilmiş vesikalık fotoğraf. 7- Lisansüstü eğitim diploması (varsa). 8- Mesleki tecrübe belgesi (Tablo-1’in “Alan Tecrübesine İlişkin Aranan Nitelikler” başlığında yer alan tecrübe şartlarına ilişkin kanıtlayıcı belgeler): a) Yurt içinde çalışma tecrübesi olan adaylar için e-Devletten alınan barkodlu SGK Hizmet Dökümü Belgesi ile başvurulan pozisyonla ilgili mesleki tecrübeye sahip olunduğunu gösteren onaylı çalışma belgesi, (Mesleki tecrübe belgesinde ibraz edilen çalışma süreleri ile çalışma yerlerinin SGK Hizmet Dökümü belgesinden teyit edilebilir olması gerekmektedir.) b) Yurt dışında çalışma tecrübesi olan adaylar için görev yapılan; iş yeri, STK, dernek, vakıf, enstitü, kurum veya kuruluştan alınan unvan, göreve başlama ve ayrılış tarihi bilgilerinin yanı sıra başvurulan pozisyonla ilgili mesleki tecrübeye sahip olduğunu gösteren (çalıştığı yerdeki görev ve sorumluluk alanı da net biçimde yazılmış olacak şekilde) belge içerisinde onaylı çalışma belgesi. ([url=https://kariyerkapisi.gov.tr/Ups/Evraklar/ytb-271126-mesleki-tecrube-belgesi.pdf]Örnek belge şablonu için tıklayınız . ) 9- Kompozisyon şeklinde el yazısıyla yazılmış detaylı özgeçmiş. (Türkçe dışında farklı dillerde hazırlanmış olan özgeçmişler değerlendirme sürecinde dikkate alınmayacaktır.) ([url=https://kariyerkapisi.gov.tr/Ups/Evraklar/YTBOzgecmis.pdf] Özgeçmiş Formu için tıklayınız [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/YTBOzgecmis.pdf]. ) Başvuru sırasında, yabancı dilde hazırlanmış olan belgelerin yeminli tercüman tarafından Türkçeye çevrilmiş nüshalarının da sunulması gerekmektedir IV. BAŞVURU ŞEKLİ 1- Adaylar başvurularını, e-Devlet (Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı/Kariyer Kapısı-Kamu İşe Alım) ve Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim) üzerinden çevrim içi olarak gerçekleştirecektir. E-Devlet ve Kariyer Kapısı dışındaki herhangi bir mecradan yapılacak başvurular kabul edilmeyecektir. 2- Sınav başvuruları 02/12/2026 Çarşamba günü saat 09.00’da başlayıp 25/12/2026 Cuma günü saat 18.00’de sona erecektir. 3- Bu ilanda belirtilen tarih ve saatler, Türkiye Cumhuriyeti’nin yer aldığı saat dilimine göre belirlenmiştir. 4- Adayların başvurularını, başvuru sistemi üzerinden hatasız ve eksiksiz bir şekilde tamamlayarak elektronik ortamda iletmeleri gerekmektedir. Başvuru işlemini tamamlamayan adayların başvuruları sisteme kaydedilmeyecek olup, bu durumda olan adaylar herhangi bir hak talebinde bulunamayacaklardır. Bilgilerinde eksiklik veya hata olduğunu fark eden adayların ise başvuru süresinin bitimine kadar başvurularını geri çekerek yeni başvuru yapmaları gerekmektedir. 5- Türkiye’de bir üniversiteden mezun olanlar için, adayların mezuniyet bilgileri başvuru sisteminde Yükseköğretim Kurumu’ndan (YÖK) otomatik olarak sorgulanabilmektedir. Bilgilerinde hata/eksik olan veya YÖK’ten mezuniyet bilgileri gelmeyen veya yurt dışında bir üniversiteden mezun olan adayların güncel bilgilerini manuel olarak girmeleri gerekmekte olup, bu durumda olan adayların onaylı diploma örneğini veya E-Devlet’ten temin edilen mezuniyet belgelerini ",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Alan Uzmanı"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:0e649e12-a1b8-4d2f-a855-540f983ac98e",
+   "title": "Türkiye Su Enstitüsü Başkanlığı - Sözleşmeli Personel Alım İlanı - Bilgisayar Mühendisi (İstanbul)",
+   "institution": "Türkiye Su Enstitüsü Başkanlığı – İdari ve Mali İşler Koordinatörlüğü",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
+   "applyUrl": "https://www.turkiye.gov.tr/turkiye-su-enstitusu-baskanligi-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-11-19",
+   "deadline": "2026-12-25",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 26.11.2026",
+   "roles": [
+    {
+     "name": "Bilgisayar Mühendisi",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    }
+   ],
+   "headcount": 1,
+   "body": "T.C. TARIM VE ORMAN BAKANLIĞI TÜRKİYE SU ENSTİTÜSÜ (İSTANBUL) SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak: a) Türkiye Cumhuriyeti vatandaşı olmak, b) Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak, c) Kamu haklarından mahrum bulunmamak, d) Türk Ceza Kanunu’nun 53’üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak, 2) Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak. 3) Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak. 4) Erkek adaylar için askerlik hizmetini yapmış, muaf veya başvuru tarihi itibarıyla askerliği tecilli olmak. 5) Çeşitli Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak. II. ÖZEL ŞARTLAR 1 (Bir) Mühendis (Bilgisayar Mühendisi) 1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak. 2) KPSS (P3) puan türünden geçerli sonuç belgesi ile en az 70 puan almış olmak. 3) İngilizce dilinden YDS/e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden en az 60 puan almış olmak. III. BAŞVURU TARİHİ, YERİ VE ŞEKLİ Adaylar, ilanın Resmî Gazete’de yayımlandığı tarihten itibaren 30 gün içerisinde e-Devlet Kapısı üzerinden “Türkiye Su Enstitüsü – Kariyer Kapısı Kamu İşe Alım” hizmeti veya Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim) platformu üzerinden başvuru yapabileceklerdir. Başvurular yalnızca elektronik ortamda alınacak olup, posta yolu veya şahsen yapılan müracaatlar kabul edilmeyecektir. Adayların başvuru işlemini tamamladıktan sonra “Başvurularım” ekranından başvurularının tamamlanıp tamamlanmadığını kontrol etmeleri gerekmektedir. “Başvurularım” ekranında “Başvuru Alındı” ibaresi görülmeyen hiçbir başvuru değerlendirmeye alınmayacaktır. IV. İSTENİLEN BELGELER 1) Diploma veya mezuniyet belgesi (sistemden otomatik aktarılacaktır; aktarılmaması durumunda yüklenmesi gerekmektedir). 2) Denklik belgesi (yurt dışındaki yükseköğretim kurumlarından mezun olan adaylar için YÖK tarafından düzenlenen belge). 3) KPSS sonuç belgesi (ÖSYM tarafından yapılan geçerli sınav sonuç belgesi, sistemden otomatik aktarılacaktır). 4) Yabancı dil belgesi (YDS/e-YDS veya ÖSYM tarafından denk kabul edilen geçerli sonuç belgesi). 5) Fotoğraflı detaylı özgeçmiş (başvuru sırasında e-Devlet üzerinden yüklenecektir). 6) Erkek adaylar için askerlik durum bilgisi (sistemden otomatik aktarılacaktır). 7) Vesikalık fotoğraf (son 6 ay içinde çekilmiş, sistemden otomatik aktarılacak; aktarılmaması halinde yüklenmesi gerekmektedir). 8) Mezuniyet bilgileri otomatik aktarılmayan adayların onaylı diploma örneği veya mezuniyet belgesi yüklemeleri zorunludur. 9) Gerekli durumlarda sisteme yüklenen belgelerin asılları istenebilecektir. V. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SONUÇLAR 1) Süresi içerisinde başvuruda bulunan ve gerekli şartları sağlayan adaylar, başvuru süresi bittikten sonra KPSS (P3) puanları esas alınmak suretiyle en yüksek puandan başlanarak sıralamaya tabi tutulacaktır. 2) Giriş sınavına çağrılacak aday sayısı, alım yapılacak her bir pozisyon için ayrı ayrı olmak üzere ilan edilen pozisyon sayısının on (10) katı olacaktır. Son çağrılacak adayla aynı puana sahip adaylar da giriş sınavına çağrılacaktır. 3) Sınava (yazılı/sözlü) girmeye hak kazanan adayların listesi, sınav tarih ve saatleri ile sınav sonuçları Türkiye Su Enstitüsü’nün (www.suen.gov.tr) internet adresinde ve Kariyer Kapısı Kamu İşe Alım Platformundan (https://kariyerkapisi.gov.tr/isealim) ilan edilecek olup adaylara ayrıca yazılı tebligat yapılmayacaktır. 4) Adayların başvuruda belirttikleri bilgilerin doğruluğu kendi sorumluluklarındadır. Eksik, yanlış ve/veya hatalı bilgi veya belge verilmesi nedeniyle doğacak tüm sonuçlardan adayların kendileri sorumludur. Gerçeğe aykırı beyanda bulunduğu veya belge verdiği tespit edilen adayların başvuruları geçersiz sayılacak, sınavı kazanmış olsalar dahi hakları iptal edilecektir. VI. GİRİŞ SINAVI 1) Giriş sınavı, İstanbul’da yazılı ve sözlü olarak yapılacak olup, sınavın yeri ve tarihi Türkiye Su Enstitüsü’nün (www.suen.gov.tr) internet adresinde ve Kariyer Kapısı Kamu İşe Alım Platformundan duyurulacaktır. Adaylara ayrıca yazılı tebligat yapılmayacaktır. 2) Yazılı sınav konuları: 1. İşletim Sistemleri • Windows 10/11 • Windows Server • Linux temel bilgisi • Kullanıcı ve yetki yönetimi 2. Sunucu ve Sistem Yönetimi • Active Directory ve Group Policy • DNS, DHCP • Sunucu rolleri (Dosya ve Yazıcı Sunucuları) 3. Bilgisayar Ağları • TCP/IP protokolü • Switching, Routing ve VLAN • VPN ve Firewall • Ağ güvenliği ve ağ arızalarının tespiti ve giderilmesi 4. Bilgi Güvenliği ve Siber Güvenlik • Zararlı yazılımlar ve korunma yöntemleri (antivirüs, fidye yazılımları) • Kimlik doğrulama ve yetkilendirme • Yedekleme politikaları • KVKK kapsamında temel bilgi güvenliği 5. Teknik Destek ve Donanım • Bilgisayar kurulumu • Format ve imaj alma • Sürücü ve çevre birimleri (yazıcı vb.) kurulumu • Donanım arızalarının tespiti • Kullanıcı destek süreçleri 6. Veritabanı ve Yazılım Temelleri • SQL sorguları • İlişkisel veritabanları ve veritabanı mantığı • Algoritma ve temel programlama 7. Yazılım Geliştirme Süreci • Yazılım geliştirme yaşam döngüsü (SDLC) • UML diyagramları • Gereksinim analizi • Test süreçleri • Versiyon kontrol sistemleri 8. Web Teknolojileri • HTML, CSS, JavaScript • HTTP protokolü, REST API ve Web Servisleri • JSON, XML 9. Bulut Bilişim ve Sanallaştırma • Bulut hizmet modelleri (IaaS, PaaS, SaaS) • Konteyner teknolojileri (Docker, Kubernetes) • Sanallaştırma teknolojileri (Hyper-V, VMware) • Yüksek erişilebilirlik 10. Yapay Zekâ ve Veri Analitiği (Temel) • Makine öğrenmesi temel kavramları • Veri analitiği (veri madenciliği, temel istatistik, veri görselleştirme) • Büyük veri 11. 5651 Sayılı Kanun, E-Devlet ve Kamu Bilişim Mevzuatı • 5651 sayılı Kanun • KVKK'nın bilişim açısından temel hükümleri • Kamu bilgi sistemlerinde temel güvenlik uygulamaları 12. Genel yetenek ve genel kültür 3) Sözlü sınavda değerlendirilecek hususlar: • Mesleki bilgi ve alanına ilişkin kavrayış düzeyi • İfade yeteneği, muhakeme ve analiz becerisi • Liyakat ve görev sorumluluğuna uygunluk • Temsil kabiliyeti, iletişim ve davranış biçimi • Yabancı dili kullanabilme düzeyi • Bilimsel ve teknolojik gelişmelere açıklık • Genel kültür düzeyi 4) Yazılı sınavda başarılı sayılabilmek için en az 70 puan almak gerekir. Yazılı puan üstünlüğüne göre, ilan edilen pozisyon sayısının dört (4) katı aday sözlü sınava çağrılır. 5) Nihai başarı sıralaması yazılı ve sözlü sınav notlarının aritmetik ortalamasına göre belirlenir. Başarı puanlarının eşit olması halinde sırasıyla yazılı sınav puanı, diploma notu ve doğum tarihi önce olan aday dikkate alınır. 6) Yapılan sınavlarda başarılı olmak, adaylar için müktesep hak teşkil etmez. 7) Adaylar, sınav sonuçlarına ilişkin itirazlarını sonuçların açıklanmasından itibaren beş (5) iş günü içinde yazılı olarak yapabilirler. İtirazlar en geç otuz gün içinde incelenir ve yazılı olarak cevapland",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   }
+  },
+  {
    "idKey": "kk:54ca1398-d1f3-4153-b224-432afdb2fbfc",
    "title": "Siber Güvenlik Başkanlığı - 2026 Yılı Sözleşmeli Personel Alım İlanı",
    "institution": "Siber Güvenlik Başkanlığı – Yönetim Hizmetleri Genel Müdürlüğü",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
    "applyUrl": "https://www.turkiye.gov.tr/siber-guvenlik-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-14",
    "deadline": "2026-12-25",
    "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Teknisyen (İklimlendirme), Teknisyen (Sıhhi Tesisat), Teknisyen (Marangoz), Teknisyen (Kaynak), Teknisyen (Görüntü ve Ses)",
    "roles": [
@@ -1340,139 +1536,83 @@
    }
   },
   {
-   "idKey": "kk:01f35120-635f-49f9-9d46-3dc18e983087",
-   "title": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü - Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü’nden Sözleşmeli Personel (657 Sayılı Kanunun 4/b Maddesi) Alım İlanı- Psikolog (Rektörlük)",
-   "institution": "Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
-   "applyUrl": "https://www.turkiye.gov.tr/om-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-11",
-   "deadline": "2026-12-25",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 11.12.2026",
+   "idKey": "kk:5136b022-b233-438f-bba7-6bcfa2c22b13",
+   "title": "Tarım ve Orman Bakanlığı - Doğa Koruma ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "institution": "Tarım ve Orman Bakanlığı – Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
+   "applyUrl": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-14",
+   "deadline": "2026-12-27",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026 · Lise mezunlarına açık görünen kadrolar: Kıdemli Devops Uzmanı ve Sistem Mimarı (1 Kişi), Kalite Güvence (Kg) ve Test Uzmanı (1 Kişi), Yazılım Uzmanı (1 Kişi), Yapay Zekâ Mühendisi (1 Kişi), Yapay Zekâ Çözüm Mühendisi (1 Kişi)",
    "roles": [
     {
-     "name": "Psikolog (Rektörlük)",
-     "count": 2,
-     "level": "lisans",
-     "local": null,
-     "places": [],
-     "fit": "kapali"
-    }
-   ],
-   "headcount": 2,
-   "body": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ’NDEN SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI Üniversitemiz bünyesinde 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmi Gazetede yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda yer alan Ek 2 nci maddenin (B) fıkrasına göre; Lisans 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle giderleri Özel Bütçeden karşılanmak üzere toplam 2 adet Psikolog (Sözleşmeli Personel 4/B) alınacaktır. KPSS PUAN TÜRÜ : KPSS P3 (LİSANS) ARANAN ŞARTLAR ●Psikoloji lisans programından mezun olmak. ●Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak. ●Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak. ●Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak). KPSS PUAN TÜRÜ : KPSS P3 (LİSANS) GENEL ŞARTLAR ●657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) bendinde belirtilen şartları taşımak. ●657 Sayılı Devlet Memurları Kanunu’nun 53’üncü maddesi hükümleri saklı kalmak kaydıyla, görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak. ●Türk Ceza Kanunu’nun 53. maddesinde belirtilen süreler geçmiş olsa bile kasten işlenen bir suçtan dolayı 1 (bir) yıl veya daha fazla süre ile hapis cezasına ya da affa uğramış olsa bile Devletin güvenliğine karşı suçlar Anayasal düzene ve bu düzenin işleyişine karşı suçlar, Milli Savunmaya karşı suçlar, Devlet sırlarına karşı suçlar ve casusluk, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hile iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan mal varlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak. ●\"7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu\" ile \"Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik\" uyarınca yaptırılacak arşiv araştırması sonucu olumlu olmak. ●KPSS B grubu sınavlarından; Lisans mezunları için 2026 KPSS P3 puan türünden en az 60 puan almış olmak. ÖZEL ŞARTLAR ●Tercih edilecek pozisyonun hizasında yer alan şartları taşıyor olması. ●Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olması. ●Nöbet usulü çalışmaya engel bir durumunun bulunmaması. ●Başvuracak adayların durumunun; 657 Sayılı Devlet Memurları Kanunu’nun 4/B maddesinin \"Bu şekilde istihdam edilenler, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içerisinde Cumhurbaşkanı kararı ile belirlenen istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde fesih tarihinden, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemezler.\" hükmü gereğince başvuru yapamazlar. Bu hükme aykırı durumu tespit edilenler yerleşmeye hak kazansalar dahi atamaları yapılmayacaktır. ●Çeşitli Kanun Hükmünde Kararnameler ile kamu görevinden çıkarılanlar başvuruda bulunamazlar. ●Üniversitemiz, yayımlanan ilanı atama yapılıncaya kadar her aşamasında iptal etme ve değişiklik yapma hakkına sahiptir. BAŞVURU ŞEKLİ, YERİ VE ZAMANI Başvuru Tarihleri: 11.12.2026-25.12.2026 ●Başvurular, başlangıç tarihinde saat 09.00 itibarıyla başlayıp bitiş tarihinde saat 13.00'te sona erecektir. Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk riski göz önünde bulundurularak, başvuruların son güne bırakılmaması gerekmektedir. Başvuruların Kariyer Kapısı platformu üzerinden eksiksiz ve hatasız bir şekilde tamamlanması sorumluluğu tamamen adaya aittir. Sistem genelinde meydana gelebilecek ve belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacak olup sistem genelinde meydana gelebilecek ve belgelenen teknik kesintilerde idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilir. ●Başvurular, e-Devlet üzerinden \"Çanakkale Onsekiz Mart Üniversitesi Rektörlüğü- Kariyer Kapısı Kamu İşe Alım\" hizmeti veya \"Kariyer Kapısı\" (https://kariyerkapisi.gov.tr/isealim) internet adresi üzerinden yapılacaktır. ●Adayların mezuniyet/KPSS sınav sonucu/kimlik/fotoğraf bilgileri e-Devlet üzerinde Kariyer Kapısı başvuru ekranında otomatik yüklenecektir. Mezuniyet bilgileri otomatik yüklenmeyen adayların diploma örneği veya mezuniyet belgelerini manuel olarak sistemin ilgili alanına yüklemeleri gerekmektedir. ●Adaylar başvuru işlemlerinin tamamlanıp tamamlanmadığını kontrol etmelidir. ●Gerçeğe aykırı belge verenler ya da beyanda bulunanlar hakkında yasal işlem başlatılacak olup atamaları yapılmış olsa bile iptal edilecektir. Bu kişilere kurumumuzca bir ücret ödenmiş ise bu ücret yasal faizi ile tazmin edilecektir. Eksik ve yanlış evrak verenler de değerlendirmeye alınmayacaktır. ●Yerleşmeye hak kazanan Asıl/Yedek sıralamasına ilişkin bilgilendirme (https://personel.comu.edu.tr/) ve (https://kariyerkapisi.gov.tr/isealim) adresinde yayınlanacaktır. Ayrıca tebligat yapılmayacaktır. ●Başvuru süresi içerisinde ilan edilen pozisyonlar için herhangi bir ön değerlendirme yapılmayacaktır. İlan süresi bitimi itibarıyla her bir pozisyon için KPSS puanı en yüksek adaydan başlanarak başvurular kontrol edilecek ve kontenjan dahilinde ASIL ve YEDEK listesi belirlenecektir. ●Kadro adedinin 2 (iki) katı kadar YEDEK ADAY belirlenecektir. Kontenjan dahilinde belirlenen ASIL ve YEDEK dışında kalan başvurular değerlendirmeye alınmayacaktır. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SONUÇLARI ●Başvuru sonunda yazılı ve/veya sözlü sınav yapılmayacaktır. KPSS (B) grubu puan sıralaması esas alınarak sözleşme yapmaya hak kazananların isim listesi, istenen gerekli belgeler, başvuru zamanı, evrakların teslim edilme şekli ve diğer şartlar Üniversitemiz Personel Daire Başkanlığı’nın (http://personel.comu.edu.tr/) ve (https://kariyerkapisi.gov.tr/isealim) adresinden ilan edilecektir. ●Yerleşmeye hak kazanan adaylardan (göreve başlamaları öncesinde) 3. Basamak Sağlık Kuruluşundan Tam Teşekküllü Sağlık Kurulu Raporu istenecektir. ●Adayların puanlarının eşit olması halinde mezuniyet tarihi önce olan, bunun da eşit olması halinde doğum tarihi büyük olan adaya öncelik tanınacaktır. ●İstenilen şartları taşımayan adayların ataması yapılmayacaktır. ●İlanda bulunmayan hükümler için genel mevzuat hükümleri uygulanır. ●Bu ilan tebliğ mahiyetinde olacağından ilgililere ayrıca tebligat yapılmayacaktır. İLETİŞİM Telefon Numarası: 0 (286) 218 00 18 Dahili: 10122-10119-10120-10121\nPsikolog (Rektörlük): ●Psikoloji lisans programından mezun olmak. ●Belgelendirmek şartıyla Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli olmak. ●Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve benzeri engeli bulunmamak. ●Erkek adaylar için askerlikle ilişiği bulunmamak (yapmış olmak, tecilli olmak veya muaf olmak).",
-   "fixed": {
-    "scope": "ulusal",
-    "positions": [],
-    "tags": [
-     "Kariyer Kapısı"
-    ],
-    "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
-    "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
-    ]
-   }
-  },
-  {
-   "idKey": "kk:a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
-   "title": "Marmara Üniversitesi Rektörlüğü - Sözleşmeli Personel Alımı İlanı (11.12.2026)",
-   "institution": "Marmara Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
-   "applyUrl": "https://www.turkiye.gov.tr/marmara-universitesi-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-11",
-   "deadline": "2026-12-25",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 11.12.2026 · Lise mezunlarına açık görünen kadrolar: D01- Destek Personeli (Şoför)",
-   "roles": [
-    {
-     "name": "D01- Destek Personeli (Şoför)",
-     "count": 3,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    }
-   ],
-   "headcount": 3,
-   "body": "T.C. MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ 657 SAYILI DEVLET MEMURLARI KANUNUNUN DEĞİŞİK 4/B MADDESİNE GÖRE SÖZLEŞMELİ PERSONEL ALIMI İLANI Üniversitemiz bünyesinde 657 sayılı Kanunun 4/B maddesi uyarınca istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Ek 2. maddesinin (b) fıkrası gereğince 2026 KPSS (B) grubu puan sıralaması esas alınarak, ilan edilen boş kadro sayısının en fazla üç katına kadar çağrılacak adaylar arasından sözlü sınav yapılmak suretiyle aşağıda belirtilen pozisyonda sözleşmeli personel alınacaktır. BAŞVURU ŞARTLARI A) GENEL ŞARTLAR 1- Başvuracak adayların 657 sayılı Devlet Memurları Kanununun 48. maddesinde belirtilen genel şartları taşıması gerekmektedir. 2- 2026 KPSS (B) grubu sınavına girmiş olmak şarttır. Değerlendirmede ortaöğretim mezunları için 2026 KPSS (P94) puanı esas alınacaktır. 3- Adayların durumunun; 657 sayılı Kanunun 4/B maddesinde yer alan, hizmet sözleşmesi esaslarına aykırı hareket edilmesi sebebiyle kurumlarınca sözleşmelerinin feshedilmesi veya sözleşme dönemi içinde istisnalar hariç sözleşmeyi tek taraflı feshetmeleri halinde, fesih tarihinden itibaren bir yıl geçmedikçe kurumların sözleşmeli personel pozisyonlarında istihdam edilemeyeceklerine dair hükme uygun olması gerekir. 4- Erkek adayların askerlikle ilişiğinin bulunmaması (askerlik görevini tamamlamış veya muaf olmak) gerekmektedir. 5- Herhangi bir Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı almıyor olmak şarttır. 6- Atanmaya hak kazanan adaylar hakkında 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3. maddesi gereğince arşiv araştırması yapılacak olup, sonucun olumlu olması halinde atama işlemleri gerçekleştirilecektir. DESTEK PERSONELİ (D01 - ŞOFÖR) POZİSYONU İÇİN ARANAN ÖZEL ŞARTLAR 1- Üniversitemiz birimlerinin taşıma, ulaşım ve lojistik hizmetlerine ilişkin şoförlük görevlerini trafik kurallarına ve İş Güvenliği Talimatı hükümlerine uygun olarak yerine getirebilecek şartları sağlamak ve idarece verilecek diğer görevleri yapmak. 2- Üniversite birimleri arasındaki ulaşım ve taşıma hizmetlerinde çalışmaya engel sağlık sorunu bulunmamak. Atanmaya hak kazanan adaylar tarafından Üniversitemizin tüm yerleşkelerinde iç ve dış mekânda, gece ve vardiyalı sistemde çalışmaya engel durumunun olmadığına ve görevini devamlı yapmasına engel teşkil edecek sağlık sorunu bulunmadığına dair Sağlık Kurulu Raporu göreve başlamadan önce ibraz edilecektir. MÜRACAAT İÇİN İSTENİLEN BELGELER VE BAŞVURU YERİ VE TARİHİ 1- İlgililerin, ilanın Resmî Gazete'de yayımlandığı tarihten itibaren 15 gün içerisinde https://kariyerkapisi.gov.tr/isealim adresi üzerinden başvurularını tamamlamaları gerekmektedir. Posta yoluyla yapılacak başvurular kabul edilmeyecektir. Başvuru Tarihleri: 11.12.2026 – 25.12.2026 Sözlü Sınav Tarihi: 30 Aralık 2026 Başvurular, başlangıç tarihinde saat 09:00'da başlayıp bitiş tarihinde saat 13:00'te sona erecektir. Elektronik ortamda yaşanabilecek teknik aksaklıklar ve yoğunluk ihtimali dikkate alınarak başvuruların son güne bırakılmaması önemlidir. Kariyer Kapısı platformu üzerinden başvurunun eksiksiz ve hatasız tamamlanması sorumluluğu adaya aittir. Sistem genelinde belgelenen teknik kesintiler haricinde süre uzatımı yapılmayacaktır. 2- Elektronik ortamda yapılan başvuru tek başına yeterli olmayıp, sistem üzerinden alınan 'Aday Başvuru Bilgileri' belgesi ile istenilen diğer tüm belgelerin başvuru tarihleri içinde Üniversitemize (Göztepe Yerleşkesi - Personel Daire Başkanlığı) şahsen teslim edilmesi zorunludur. Belgelerini teslim etmeyen adayların başvuruları geçersiz sayılacaktır. 3- Adayların sistem üzerinden yapacakları beyanlar ile ibraz ettikleri belgelerden doğabilecek sorumluluklar kendilerine aittir. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SÖZLÜ SINAVA ÇAĞIRMA 1) Başvurular, ilan edilen pozisyon niteliklerine uygunluk açısından incelenecek ve şartlardan herhangi birini taşımadığı belirlenen adayların başvuruları iptal edilecektir. 2) 2026 KPSS puanı en yüksek adaydan başlanarak ilan edilen kontenjan sayısının 3 (üç) katı aday sözlü sınava çağrılacaktır. 3) Sözlü sınava girmeye hak kazanan son sıradaki aday ile eşit puana sahip birden fazla adayın bulunması durumunda, bu adayların tamamı sözlü sınava davet edilecektir. 4) Adaylar, başvurularına ve sınava dair bilgilere Kariyer Kapısı üzerinden ulaşabileceklerdir. SÖZLÜ SINAVIN ŞEKLİ, KONULARI, YERİ VE TARİHİ 1- Sınav sözlü olarak 30 Aralık 2026 tarihinde Marmara Üniversitesi Göztepe yerleşkesinde gerçekleştirilecektir. 2- Sözlü sınavda adaylar; sınav komisyonu üyelerinin her biri tarafından görevin gerektirdiği mesleki alan bilgisi (40 puan) ile liyakati, temsil kabiliyeti, göreve uygunluğu ve genel kültürü (60 puan) konularından 100 tam puan üzerinden değerlendirilecektir. 3- Komisyon üyelerinin verdiği puanların aritmetik ortalaması alınarak adayın sözlü sınav puanı tespit edilecektir. 4- Sözlü sınava katılmaya hak kazanan adaylar sınav yeri bilgilerini https://pdb.marmara.edu.tr internet adresinden öğrenebileceklerdir. 5- Adayların sözlü sınava gelirken nüfus cüzdanı veya pasaport belgelerinden birini yanlarında bulundurmaları zorunludur. Bu belgeler dışında başka bir kimlik belgesi kabul edilmeyecektir. 6- Sözlü sınava girmeye hak kazandığı halde ilan edilen tarihlerde sınava katılmayan adaylar sınav hakkını kaybetmiş sayılacak ve kendilerine ikinci bir sınav hakkı tanınmayacaktır. 7- Marmara Üniversitesi sözlü sınav yeri ve tarihlerinde değişiklik yapma hakkını saklı tutar. 8- Sözlü sınav esnasında sesli ve/veya görüntülü kayıt alınacaktır. DEĞERLENDİRME VE BAŞARI SIRALAMASI 1- Sözlü sınavda başarılı sayılabilmek için komisyon üyelerinin ayrı ayrı verdikleri puanların aritmetik ortalamasının en az 70 (yetmiş) puan olması şarttır. 2- Başarı sıralaması belirlenirken sözlü sınav puanı esas alınacak; en yüksek puandan başlanarak ilan edilen kontenjan sayısına göre sıralama oluşturulacaktır. 3- İlan edilen pozisyon için en yüksek sözlü sınav puanından başlanarak ilan edilen kadro sayısı (3) kadar asıl ve aynı sayıda yedek aday belirlenecektir. Puan eşitliği halinde sırasıyla 2026 KPSS puanı yüksek olan, mezuniyet tarihi önce olan ve doğum tarihi önce olan adaya öncelik verilecektir. 4- Asıl veya yedek sıralamaya giremeyen adaylar için sözlü sınavdan 70 ve üzerinde puan almış olmak müktesep hak oluşturmayacaktır. 5- Yedek listede yer almak daha sonraki personel alımları için kazanılmış hak teşkil etmeyecektir. 6- Sözlü sınav sonuçlarına itiraz etmek isteyen adayların, sonuçların ilanından itibaren 5 (beş) iş günü içinde ıslak imzalı dilekçe ile Üniversitemiz Personel Daire Başkanlığına şahsen müracaat etmeleri gerekmektedir. 7- Yapılan itirazlar, sürenin bitiminden itibaren sınav komisyonu tarafından 5 (beş) iş günü içinde incelenerek sonuçlandırılacaktır. BAŞVURULARIN DEĞERLENDİRİLMESİ VE YERLEŞTİRME SONUÇLARININ DUYURULMASI 1) Asıl ve yedek kazanan adayların listesi, atanmaya hak kazananlardan istenecek belgeler ve tüm duyurular https://pdb.marmara.edu.tr adresinde yayımlanacak olup adaylara ayrıca yazılı tebligat yapılmayacaktır. 2) İlan edilen boş pozisyon sayısı kadar aday ataması yapılacaktır. Son adayların puanlarının eşit olması durumunda sırasıyla 2026 KPSS puanı yüksek olan, mezuniyet tarihi önce olan ve doğum tarihi önce olan adaya öncelik tanınacaktır. 3) Atanmaya hak kazanıp süresi içinde başvurmayanların veya ataması iptal edilenlerin yerine yedek listedeki adayların puan sırasına göre atama yapılacaktır. 4) Arşiv araştırması olumsuz sonuçlanan veya gerçeğe aykırı beyanda bulunduğu ya da eksik evrak verdiği sonradan anlaşılan adayların başvuruları geçersiz sayılacak, atamaları yapılmış olsa dahi iptal edilecek ve haklarında genel hükümlere göre yasal işlem başlatılacaktır. 5) İlan edilen pozisyona başvuran adaylarca, yükseköğretim kurumlarında örgün (lisans) eğitim öğrencisi kaydı ve lisans mezuniyeti bulunmadığı hususu beyan edilecektir. 6) Üniversitemi",
-   "fixed": {
-    "scope": "ulusal",
-    "positions": [],
-    "tags": [
-     "Kariyer Kapısı"
-    ],
-    "level": "uygun_degil",
-    "score": 18,
-    "reasons": [
-     "Lise mezunlarına açık görünen kadro: D01- Destek Personeli (Şoför)"
-    ],
-    "warnings": [
-     "Bu kadroların Antalya kontenjanı yok"
-    ]
-   }
-  },
-  {
-   "idKey": "kk:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-   "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı - Alan Uzmanı Alım İlanı 2026",
-   "institution": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı – Personel Daire Başkanlığı",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-   "applyUrl": "https://www.turkiye.gov.tr/ytvat-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-12-01",
-   "deadline": "2026-12-25",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 02.12.2026 · Lise mezunlarına açık görünen kadrolar: Alan Uzmanı",
-   "roles": [
-    {
-     "name": "Alan Uzmanı",
-     "count": 11,
-     "level": "lise",
-     "local": null,
-     "places": [],
-     "fit": "acik"
-    }
-   ],
-   "headcount": 11,
-   "body": "I. GENEL BİLGİLER 1- Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı’nda istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” kapsamında azami 11 Alan Uzmanı alınacaktır. II. SINAVA BAŞVURU ŞARTLARI 1- Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahibi olmak. 2- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartları taşımak. a) Kamu haklarından mahrum bulunmamak. b) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak. c) Erkek adaylar için son başvuru tarihi itibarıyla; askerlikle ilgisi bulunmamak, muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak, (Mavi Kartlı adaylar bu şarttan muaftır.). ç) 53. madde hükümleri saklı kalmak kaydı ile görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak. 3- Yurt içi veya yurt dışındaki üniversitelerin lisans düzeyinde eğitim veren bölümlerinden mezun olmak. 4- 01.01.1991 tarihinde ve bu tarihten sonra doğmuş olmak. 5- Başvuru yapılacak pozisyon için Tablo-1’in “Alan Tecrübesine İlişkin Aranan Nitelikler” başlığında belirtilen niteliklere sahip olmak. 6- Başvuru yapılacak pozisyon için Tablo-1’de belirtilen yabancı dillerden birinden; a) Yabancı Dil Bilgisi Seviye Tespit Sınavı’nda (YDS) en az (B) düzeyinde puan almak ya da buna denk kabul edilen yabancı dil bilgisine sahip olmak (YDS denkliğinde, ÖSYM'nin internet sitesinde yer alan güncel tarihli “Uluslararası Yabancı Dil Sınavları Eşdeğerlikleri Dokümanı” baz alınacaktır. Yabancı dil belgesinin geçerlilik süresi 5 yıl olup, sürelerin hesaplanmasında bu ilan kapsamındaki ilk başvuru tarihi esas alınacaktır.) veya b) İlgili dilin resmi dil olarak kabul edildiği ülkede, ilgili dilde eğitim veren eğitim kurumlarından en az lisans veya doktora diploması almış olmak 7- Kamu kurum ve kuruluşlarında 4/B sözleşmeli personel pozisyonlarında; a) Fiilen çalışmıyor olmak, b) Görev yapmakta iken, hizmet sözleşmesi esaslarına aykırı hareket etmesi nedeniyle kurumlarınca sözleşmesinin feshedilmesi veya sözleşme dönemi içinde sözleşmeyi tek taraflı feshetmesi halinde, fesih tarihinden itibaren, sözleşmeyi yenilememeleri hâlinde sözleşmenin bitiminden itibaren bir yıllık bekleme süresini tamamlamış olmak. (Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın ek 1. maddesinin dördüncü fıkrasının (a) ve (c) bentlerine göre sözleşmesini tek taraflı feshedenler söz konusu bir yıllık bekleme süresi şartına tabi değildir.) Tablo-1 Pozisyonlar ve Alan Tecrübesine İlişkin Aranan Nitelikler Alan Tecrübesine İlişkin Aranan Nitelikler a) ABD, Birleşik Krallık, Almanya, Avusturya, Avustralya, Belçika, Danimarka, Finlandiya, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Kanada, Lihtenştayn, Lüksemburg, Norveç ülkelerinden herhangi birinde ortaöğretim, lisans veya lisansüstü öğrenimini tamamlamış olmak ve ilgili ülkede vatandaşlarımıza yönelik faaliyet gösteren uluslararası kuruluş, STK, kamu kurumu, üniversite veya basın kuruluşlarında Başkanlığın çalışma alanları dâhilinde faaliyet göstermiş olmak veya, b) \"a” maddesinde sayılan ülkeler ile Balkanlar, Asya, Kafkasya, Kuzey Afrika, Orta Doğu coğrafyalarındaki vatandaşlarımız, soydaş ve akraba topluluklarımız ile ilgili olarak yurt içi veya yurt dışında faaliyet gösteren uluslararası kuruluş, STK, kamu kurumu, üniversite veya basın kuruluşlarında Başkanlığın görev ve faaliyet alanları dâhilinde en az 2 yıl çalışma tecrübesine sahip olmak veya, c) Medya ve iletişim, istatistik, veri analizi, stratejik yönetim ve planlama alanlarında yurt içi veya yurt dışında faaliyet gösteren kamu kurumu, üniversite, basın kuruluşu ve/veya uluslararası kuruluşlarda en az 3 yıl çalışma tecrübesine sahip olmak. Yabancı Dil Almanca Arapça Arnavutça Boşnakça Bulgarca Danca Felemenkçe Fince Fransızca İngilizce İspanyılca İsveççe Norveççe Rusça Sırpça Yunanca III. BAŞVURU İÇİN GEREKLİ BİLGİ VE BELGELER 1- T.C. kimlik numarası / Mavi Kart numarası 2- Diploma/mezuniyet belgesinin sureti 3- Yabancı dil belgesi (Bu ilanın “Sınava Başvuru Şartları” bölümünün 6. maddesinde belirtilen yabancı dil şartını sağladığını gösterir belge). 4- Adli sicil kaydı belgesi 5- Erkek adaylar için askerlik durum belgesi (Türk Vatandaşı olanlar için) 6- Son 6 ay içerisinde çekilmiş vesikalık fotoğraf. 7- Lisansüstü eğitim diploması (varsa). 8- Mesleki tecrübe belgesi (Tablo-1’in “Alan Tecrübesine İlişkin Aranan Nitelikler” başlığında yer alan tecrübe şartlarına ilişkin kanıtlayıcı belgeler): a) Yurt içinde çalışma tecrübesi olan adaylar için e-Devletten alınan barkodlu SGK Hizmet Dökümü Belgesi ile başvurulan pozisyonla ilgili mesleki tecrübeye sahip olunduğunu gösteren onaylı çalışma belgesi, (Mesleki tecrübe belgesinde ibraz edilen çalışma süreleri ile çalışma yerlerinin SGK Hizmet Dökümü belgesinden teyit edilebilir olması gerekmektedir.) b) Yurt dışında çalışma tecrübesi olan adaylar için görev yapılan; iş yeri, STK, dernek, vakıf, enstitü, kurum veya kuruluştan alınan unvan, göreve başlama ve ayrılış tarihi bilgilerinin yanı sıra başvurulan pozisyonla ilgili mesleki tecrübeye sahip olduğunu gösteren (çalıştığı yerdeki görev ve sorumluluk alanı da net biçimde yazılmış olacak şekilde) belge içerisinde onaylı çalışma belgesi. ([url=https://kariyerkapisi.gov.tr/Ups/Evraklar/ytb-271126-mesleki-tecrube-belgesi.pdf]Örnek belge şablonu için tıklayınız . ) 9- Kompozisyon şeklinde el yazısıyla yazılmış detaylı özgeçmiş. (Türkçe dışında farklı dillerde hazırlanmış olan özgeçmişler değerlendirme sürecinde dikkate alınmayacaktır.) ([url=https://kariyerkapisi.gov.tr/Ups/Evraklar/YTBOzgecmis.pdf] Özgeçmiş Formu için tıklayınız [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/YTBOzgecmis.pdf]. ) Başvuru sırasında, yabancı dilde hazırlanmış olan belgelerin yeminli tercüman tarafından Türkçeye çevrilmiş nüshalarının da sunulması gerekmektedir IV. BAŞVURU ŞEKLİ 1- Adaylar başvurularını, e-Devlet (Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı/Kariyer Kapısı-Kamu İşe Alım) ve Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim) üzerinden çevrim içi olarak gerçekleştirecektir. E-Devlet ve Kariyer Kapısı dışındaki herhangi bir mecradan yapılacak başvurular kabul edilmeyecektir. 2- Sınav başvuruları 02/12/2026 Çarşamba günü saat 09.00’da başlayıp 25/12/2026 Cuma günü saat 18.00’de sona erecektir. 3- Bu ilanda belirtilen tarih ve saatler, Türkiye Cumhuriyeti’nin yer aldığı saat dilimine göre belirlenmiştir. 4- Adayların başvurularını, başvuru sistemi üzerinden hatasız ve eksiksiz bir şekilde tamamlayarak elektronik ortamda iletmeleri gerekmektedir. Başvuru işlemini tamamlamayan adayların başvuruları sisteme kaydedilmeyecek olup, bu durumda olan adaylar herhangi bir hak talebinde bulunamayacaklardır. Bilgilerinde eksiklik veya hata olduğunu fark eden adayların ise başvuru süresinin bitimine kadar başvurularını geri çekerek yeni başvuru yapmaları gerekmektedir. 5- Türkiye’de bir üniversiteden mezun olanlar için, adayların mezuniyet bilgileri başvuru sisteminde Yükseköğretim Kurumu’ndan (YÖK) otomatik olarak sorgulanabilmektedir. Bilgilerinde hata/eksik olan veya YÖK’ten mezuniyet bilgileri gelmeyen veya yurt dışında bir üniversiteden mezun olan adayların güncel bilgilerini manuel olarak girmeleri gerekmekte olup, bu durumda olan adayların onaylı diploma örneğini veya E-Devlet’ten temin edilen mezuniyet belgelerini ",
-   "fixed": {
-    "scope": "ulusal",
-    "positions": [],
-    "tags": [
-     "Kariyer Kapısı"
-    ],
-    "level": "uygun_degil",
-    "score": 18,
-    "reasons": [
-     "Lise mezunlarına açık görünen kadro: Alan Uzmanı"
-    ],
-    "warnings": [
-     "Bu kadroların Antalya kontenjanı yok"
-    ]
-   }
-  },
-  {
-   "idKey": "kk:0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "title": "Türkiye Su Enstitüsü Başkanlığı - Sözleşmeli Personel Alım İlanı - Bilgisayar Mühendisi (İstanbul)",
-   "institution": "Türkiye Su Enstitüsü Başkanlığı – İdari ve Mali İşler Koordinatörlüğü",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "applyUrl": "https://www.turkiye.gov.tr/turkiye-su-enstitusu-baskanligi-kariyer-kapisi-kamu-ise-alim",
-   "publishedAt": "2026-11-19",
-   "deadline": "2026-12-25",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 26.11.2026",
-   "roles": [
-    {
-     "name": "Bilgisayar Mühendisi",
+     "name": "Kıdemli Devops Uzmanı ve Sistem Mimarı (1 Kişi)",
      "count": 1,
-     "level": "lisans",
+     "level": null,
      "local": null,
      "places": [],
-     "fit": "kapali"
+     "fit": "acik"
+    },
+    {
+     "name": "Kalite Güvence (Kg) ve Test Uzmanı (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Yazılım Uzmanı (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Yapay Zekâ Mühendisi (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Yapay Zekâ Çözüm Mühendisi (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Jeo-Uzamsal (Geospatıal) Yapay Zekâ Uzmanı (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Saha Teknolojileri ve Iot Uzmanı (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
+    },
+    {
+     "name": "Siber Güvenlik Uzmanı (1 Kişi)",
+     "count": 1,
+     "level": null,
+     "local": null,
+     "places": [],
+     "fit": "acik"
     }
    ],
-   "headcount": 1,
-   "body": "T.C. TARIM VE ORMAN BAKANLIĞI TÜRKİYE SU ENSTİTÜSÜ (İSTANBUL) SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak: a) Türkiye Cumhuriyeti vatandaşı olmak, b) Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak, c) Kamu haklarından mahrum bulunmamak, d) Türk Ceza Kanunu’nun 53’üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak, 2) Görevini devamlı yapmasına engel olabilecek herhangi bir sağlık sorunu bulunmamak. 3) Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak. 4) Erkek adaylar için askerlik hizmetini yapmış, muaf veya başvuru tarihi itibarıyla askerliği tecilli olmak. 5) Çeşitli Kanun Hükmünde Kararnamelerle kamu görevinden çıkarılmamış olmak. II. ÖZEL ŞARTLAR 1 (Bir) Mühendis (Bilgisayar Mühendisi) 1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak. 2) KPSS (P3) puan türünden geçerli sonuç belgesi ile en az 70 puan almış olmak. 3) İngilizce dilinden YDS/e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden en az 60 puan almış olmak. III. BAŞVURU TARİHİ, YERİ VE ŞEKLİ Adaylar, ilanın Resmî Gazete’de yayımlandığı tarihten itibaren 30 gün içerisinde e-Devlet Kapısı üzerinden “Türkiye Su Enstitüsü – Kariyer Kapısı Kamu İşe Alım” hizmeti veya Kariyer Kapısı (https://kariyerkapisi.gov.tr/isealim) platformu üzerinden başvuru yapabileceklerdir. Başvurular yalnızca elektronik ortamda alınacak olup, posta yolu veya şahsen yapılan müracaatlar kabul edilmeyecektir. Adayların başvuru işlemini tamamladıktan sonra “Başvurularım” ekranından başvurularının tamamlanıp tamamlanmadığını kontrol etmeleri gerekmektedir. “Başvurularım” ekranında “Başvuru Alındı” ibaresi görülmeyen hiçbir başvuru değerlendirmeye alınmayacaktır. IV. İSTENİLEN BELGELER 1) Diploma veya mezuniyet belgesi (sistemden otomatik aktarılacaktır; aktarılmaması durumunda yüklenmesi gerekmektedir). 2) Denklik belgesi (yurt dışındaki yükseköğretim kurumlarından mezun olan adaylar için YÖK tarafından düzenlenen belge). 3) KPSS sonuç belgesi (ÖSYM tarafından yapılan geçerli sınav sonuç belgesi, sistemden otomatik aktarılacaktır). 4) Yabancı dil belgesi (YDS/e-YDS veya ÖSYM tarafından denk kabul edilen geçerli sonuç belgesi). 5) Fotoğraflı detaylı özgeçmiş (başvuru sırasında e-Devlet üzerinden yüklenecektir). 6) Erkek adaylar için askerlik durum bilgisi (sistemden otomatik aktarılacaktır). 7) Vesikalık fotoğraf (son 6 ay içinde çekilmiş, sistemden otomatik aktarılacak; aktarılmaması halinde yüklenmesi gerekmektedir). 8) Mezuniyet bilgileri otomatik aktarılmayan adayların onaylı diploma örneği veya mezuniyet belgesi yüklemeleri zorunludur. 9) Gerekli durumlarda sisteme yüklenen belgelerin asılları istenebilecektir. V. BAŞVURULARIN DEĞERLENDİRİLMESİ VE SONUÇLAR 1) Süresi içerisinde başvuruda bulunan ve gerekli şartları sağlayan adaylar, başvuru süresi bittikten sonra KPSS (P3) puanları esas alınmak suretiyle en yüksek puandan başlanarak sıralamaya tabi tutulacaktır. 2) Giriş sınavına çağrılacak aday sayısı, alım yapılacak her bir pozisyon için ayrı ayrı olmak üzere ilan edilen pozisyon sayısının on (10) katı olacaktır. Son çağrılacak adayla aynı puana sahip adaylar da giriş sınavına çağrılacaktır. 3) Sınava (yazılı/sözlü) girmeye hak kazanan adayların listesi, sınav tarih ve saatleri ile sınav sonuçları Türkiye Su Enstitüsü’nün (www.suen.gov.tr) internet adresinde ve Kariyer Kapısı Kamu İşe Alım Platformundan (https://kariyerkapisi.gov.tr/isealim) ilan edilecek olup adaylara ayrıca yazılı tebligat yapılmayacaktır. 4) Adayların başvuruda belirttikleri bilgilerin doğruluğu kendi sorumluluklarındadır. Eksik, yanlış ve/veya hatalı bilgi veya belge verilmesi nedeniyle doğacak tüm sonuçlardan adayların kendileri sorumludur. Gerçeğe aykırı beyanda bulunduğu veya belge verdiği tespit edilen adayların başvuruları geçersiz sayılacak, sınavı kazanmış olsalar dahi hakları iptal edilecektir. VI. GİRİŞ SINAVI 1) Giriş sınavı, İstanbul’da yazılı ve sözlü olarak yapılacak olup, sınavın yeri ve tarihi Türkiye Su Enstitüsü’nün (www.suen.gov.tr) internet adresinde ve Kariyer Kapısı Kamu İşe Alım Platformundan duyurulacaktır. Adaylara ayrıca yazılı tebligat yapılmayacaktır. 2) Yazılı sınav konuları: 1. İşletim Sistemleri • Windows 10/11 • Windows Server • Linux temel bilgisi • Kullanıcı ve yetki yönetimi 2. Sunucu ve Sistem Yönetimi • Active Directory ve Group Policy • DNS, DHCP • Sunucu rolleri (Dosya ve Yazıcı Sunucuları) 3. Bilgisayar Ağları • TCP/IP protokolü • Switching, Routing ve VLAN • VPN ve Firewall • Ağ güvenliği ve ağ arızalarının tespiti ve giderilmesi 4. Bilgi Güvenliği ve Siber Güvenlik • Zararlı yazılımlar ve korunma yöntemleri (antivirüs, fidye yazılımları) • Kimlik doğrulama ve yetkilendirme • Yedekleme politikaları • KVKK kapsamında temel bilgi güvenliği 5. Teknik Destek ve Donanım • Bilgisayar kurulumu • Format ve imaj alma • Sürücü ve çevre birimleri (yazıcı vb.) kurulumu • Donanım arızalarının tespiti • Kullanıcı destek süreçleri 6. Veritabanı ve Yazılım Temelleri • SQL sorguları • İlişkisel veritabanları ve veritabanı mantığı • Algoritma ve temel programlama 7. Yazılım Geliştirme Süreci • Yazılım geliştirme yaşam döngüsü (SDLC) • UML diyagramları • Gereksinim analizi • Test süreçleri • Versiyon kontrol sistemleri 8. Web Teknolojileri • HTML, CSS, JavaScript • HTTP protokolü, REST API ve Web Servisleri • JSON, XML 9. Bulut Bilişim ve Sanallaştırma • Bulut hizmet modelleri (IaaS, PaaS, SaaS) • Konteyner teknolojileri (Docker, Kubernetes) • Sanallaştırma teknolojileri (Hyper-V, VMware) • Yüksek erişilebilirlik 10. Yapay Zekâ ve Veri Analitiği (Temel) • Makine öğrenmesi temel kavramları • Veri analitiği (veri madenciliği, temel istatistik, veri görselleştirme) • Büyük veri 11. 5651 Sayılı Kanun, E-Devlet ve Kamu Bilişim Mevzuatı • 5651 sayılı Kanun • KVKK'nın bilişim açısından temel hükümleri • Kamu bilgi sistemlerinde temel güvenlik uygulamaları 12. Genel yetenek ve genel kültür 3) Sözlü sınavda değerlendirilecek hususlar: • Mesleki bilgi ve alanına ilişkin kavrayış düzeyi • İfade yeteneği, muhakeme ve analiz becerisi • Liyakat ve görev sorumluluğuna uygunluk • Temsil kabiliyeti, iletişim ve davranış biçimi • Yabancı dili kullanabilme düzeyi • Bilimsel ve teknolojik gelişmelere açıklık • Genel kültür düzeyi 4) Yazılı sınavda başarılı sayılabilmek için en az 70 puan almak gerekir. Yazılı puan üstünlüğüne göre, ilan edilen pozisyon sayısının dört (4) katı aday sözlü sınava çağrılır. 5) Nihai başarı sıralaması yazılı ve sözlü sınav notlarının aritmetik ortalamasına göre belirlenir. Başarı puanlarının eşit olması halinde sırasıyla yazılı sınav puanı, diploma notu ve doğum tarihi önce olan aday dikkate alınır. 6) Yapılan sınavlarda başarılı olmak, adaylar için müktesep hak teşkil etmez. 7) Adaylar, sınav sonuçlarına ilişkin itirazlarını sonuçların açıklanmasından itibaren beş (5) iş günü içinde yazılı olarak yapabilirler. İtirazlar en geç otuz gün içinde incelenir ve yazılı olarak cevapland",
+   "headcount": 8,
+   "body": "T.C. TARIM VE ORMAN BAKANLIĞI DOĞA KORUMA VE MİLLİ PARK GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ SINAV İLANI Doğa Koruma ve Milli Parklar Genel Müdürlüğünde istihdam edilmek üzere, 375 sayılı Kanun Hükmünde Kararname’nin Ek 6 ncı maddesine dayanılarak, 31/12/2008 tarih ve 27097 sayılı Resmi Gazete ‘de yayımlanan \"Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik’in 8 inci maddesi uyarınca, sözlü/uygulamalı sınav sonucundaki başarı sırasına göre 8 sözleşmeli bilişim personeli alınacaktır. 1. BAŞVURU ŞARTLARI VE SINAVDA ARANACAK NİTELİKLER A-GENEL ŞARTLAR 1. 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde sayılan genel şartları haiz olmak, 2. Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından mezun olmak, 3. 2 numaralı bentte belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından mezun olmak, 4. Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi konusunda veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 3 (üç) yıl mesleki tecrübeye sahip bulunmak, (Mesleki tecrübenin belirlenmesinde bilişim personeli olarak; 375 sayılı KHK’nin ek 6 ncı maddesi, 657 sayılı Kanuna tabi kadrolu veya aynı Kanunun 4 üncü maddesinin (B) bendi ile 399 sayılı Kanun Hükmünde Kararnameye tabi sözleşmeli statüdeki hizmetler ile özel kesimde sosyal güvenlik kurumlarına prim ödenmek suretiyle işçi statüsünde bilişim personeli olarak geçtiği belgelenen hizmet süreleri dikkate alınır), 5. Bilgisayar çevre birimlerinin donanımı ve kurulan ağ yönetimi güvenliği hakkında bilgi sahibi olması kaydıyla güncel programlama dillerinden en az ikisini bildiğini belgelemek, 6. Erkek adaylar için muvazzaf askerlik çağına gelmemiş veya askerlik çağına gelmiş ise askerlik hizmetini yapmış veya ertelenmiş veya yedek sınıfına geçirilmiş olmak, B- ÖZEL ŞARTLAR Başvuru genel şartlarına ilave olarak başvurulacak pozisyonlar için aşağıdaki özel şartlarda belirtilen niteliklerin taşınması gerekmektedir. KIDEMLİ DEVOPS UZMANI VE SİSTEM MİMARI (1 KİŞİ) 1. Analitik düşünme, sorun çözme, teknik dokümantasyon, disiplinler arası iletişim ve takım çalışması becerilerine sahip olmak. 2. Teknik ekiplerin iş planlaması, görev dağılımı, teknik standartların belirlenmesi ve süreç yönetimi konularında yetkin olmak. 3. Altyapı ve Sanallaştırma: Büyük ölçekli veri merkezleri ve bulut ortamlarında (AWS, Azure, GCP vb.) Linux/Unix sunucu yönetimi, VMware vSphere/vCenter/ESXi sanallaştırma, ağ yönlendirme, DNS, yük dengeleme ve depolama kaynaklarının yönetimi konularında tecrübeli olmak. 4. Konteyner ve Orkestrasyon: Docker ve Kubernetes (Cluster kurulumu, yüksek erişilebilirlik, güvenlik, kaynak optimizasyonu) teknolojilerinde ileri düzeyde bilgi ve tecrübe sahibi olmak. 5. CI/CD ve Otomasyon: Ön uç, arka uç ve veri tabanı bileşenlerinin derleme, test ve dağıtım süreçlerini otomatikleştiren CI/CD işlem hatlarını (GitLab, GitHub Actions, Jenkins vb.) tasarlayıp yönetebilmek. 6. Infrastructure as Code (IaC) ve Betik Oluşturma: Terraform, Ansible veya ARM Templates ile altyapı otomasyonu sağlama; Bash, PowerShell veya Python ile sistem otomasyonu geliştirebilmek. 7. DevSecOps ve Güvenlik: DevSecOps yaklaşımı doğrultusunda konteyner imajı güvenlik taraması, zafiyet yönetimi ve güvenlik kontrollerini CI/CD süreçlerine entegre edebilmek. 8. Gözlemlenebilirlik ve Performans: Prometheus, Grafana, ELK Stack, OpenSearch veya Zabbix ile merkezi izleme, log yönetimi, alarm mekanizmaları, kapasite planlaması ve kök neden analizi (RCA) yürütebilmek. 9. Ağ Servisleri ve Mikroservis Mimarisi: Nginx, Apache, HAProxy yapılandırması; mikroservis mimarileri, API Gateway ve Service Mesh (Istio vb.) çözümlerine hakim olmak. 10. İş Sürekliliği ve Modernizasyon: Yüksek erişilebilirlik (HA), felaket kurtarma (DR), yedekleme/geri yükleme süreçlerini tasarlamak; platform modernizasyonu ve kesintisiz (zero/minimum downtime) geçiş süreçlerini yönetebilmek. Tercih Sebebi Nitelikler · Certified Kubernetes Administrator (CKA), RHCE, RHCA veya dengi uluslararası geçerliliğe sahip sertifikalardan birine sahip olmak. · Terraform ve Ansible altyapı otomasyon araçlarıyla en az 2 (iki) yıl fiili deneyime sahip olmak. · OpenShift veya Rancher gibi kurumsal konteyner platformlarının yönetiminde tecrübeli olmak. · Red Hat Enterprise Linux (RHEL) veya Ubuntu Enterprise sunucu yönetiminde derinlemesine deneyim sahibi olmak. · Spring Boot ve/veya .NET uygulamalarının dağıtım, yapılandırma ve izleme süreçlerine hakim olmak. · NVIDIA GPU altyapıları, GPU kaynak paylaşımı ve yapay zekâ (AI) iş yüklerinin altyapısal yönetimi konusunda bilgi sahibi olmak. KALİTE GÜVENCE (KG) VE TEST UZMANI (1 KİŞİ) 1. Analitik düşünme, detay odaklılık, problem çözme, hata ayıklama (debugging) ve teknik raporlama becerilerine sahip olmak. 2. Yazılım Geliştirme Yaşam Döngüsü (SDLC) ve Çevik (Agile) metodolojilerde test süreçlerinin planlanması, yönetimi ve sürekli iyileştirilmesi konusunda yetkin olmak. 3. Test ekiplerinin iş planlaması, görev dağılımı, teknik standartların belirlenmesi; yazılım geliştirme, veri tabanı ve operasyon ekipleriyle koordinasyon sağlama konusunda tecrübeli olmak. 4. Test Planlama ve Süreç Yönetimi: Ön uç, arka uç ve veri tabanı bileşenleri için risk temelli test stratejileri, test planları, senaryoları ve prosedürleri hazırlamak; sürüm öncesi kabul süreçlerini yürütüp üretim ortamına geçiş için kalite onayı vermek. 5. Fonksiyonel ve Manuel Testler: Fonksiyonel, regresyon, entegrasyon ve kullanıcı kabul testlerini yürütmek; gereksinim doğrulama ve sistem kararlılığını değerlendirmek. 6. Test Otomasyonu ve CI/CD: Selenium, Cypress vb. araçlarla otomatik test senaryoları ve test mimarileri (Test Frameworks) oluşturmak; otomatik testleri CI/CD işlem hatlarına (Continuous Testing) entegre edebilmek. 7. API ve Veri Tabanı Testleri: Postman, SoapUI vb. araçlarla API testleri gerçekleştirmek; veri tabanı testleri, veri bütünlüğü/tutarlılığı kontrolleri ve veri geçişi (Data Migration) doğrulama süreçlerinde tecrübeli olmak. 8. Performans ve Güvenlik Testleri: Uygulamaların farklı yük koşullarındaki hız, yanıt süresi ve ölçeklenebilirliğini değerlendiren performans/yük testlerini yürütmek; OWASP standartlarına uygun temel uygulama güvenliği kontrollerini sağlayabilmek. 9. Hata Yönetimi ve Metrik Raporlama: Yazılım hatalarını tespit edip dokümante etmek, takip süreçlerini yönetmek; test süreçlerini KPI, test kapsamı (test coverage), hata yoğunluğu ve otomasyon oranı gibi ölçülebilir metriklerle raporlayabilmek. Tercih Sebebi Nitelikler · ISTQB Certified Tester (Foundation Level veya üzeri) sertifikasına sahip olmak. · Yazılım testi veya test otomasyonu alanında en az 2 (iki) yıl mesleki deneyim sahibi olmak. · Apache JMeter veya LoadRunner gibi performans/yük testi araçlarında en az 2 (iki) yıl deneyimli olmak. · Jira, TestRail veya benzeri test yönetimi ve hata takip araçlarını en az 2 (iki) yıl aktif kullanmış olmak. · Kurumsal sistem geçişi veya veri geçişi (Data Migration) projelerinde test süreçlerinde görev almış olmak. · Python, JavaScript veya benzeri betik dillerinden en az birine hakim olmak. · Test Odaklı Geliştirme (TDD) veya Davranış Odaklı Geliştirme (BDD) yaklaşımlarında deneyim sahibi olmak. YAZILIM UZMANI (1 KİŞİ) 1. Analitik düşünme, sorun çözme, hata ayıklama (debugging), teknik dokümantasyon ve disiplinler arası (analistler, test/QA, altyapı ve güvenlik e",
    "fixed": {
     "scope": "ulusal",
     "positions": [],
@@ -1480,10 +1620,12 @@
      "Kariyer Kapısı"
     ],
     "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Kıdemli Devops Uzmanı ve Sistem Mimarı (1 Kişi), Kalite Güvence (Kg) ve Test Uzmanı (1 Kişi), Yazılım Uzmanı (1 Kişi), Yapay Zekâ Mühendisi (1 Kişi), Yapay Zekâ Çözüm Mühendisi (1 Kişi)"
+    ],
     "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+     "Bu kadroların Antalya kontenjanı yok"
     ]
    }
   },
@@ -2192,6 +2334,74 @@
    }
   },
   {
+   "idKey": "kk:cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
+   "title": "Sağlık Bakanlığı - Sağlık Bilgi Sistemleri Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı 2026/2027",
+   "institution": "Sağlık Bakanlığı – Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
+   "applyUrl": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-16",
+   "deadline": "2027-01-04",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 17.12.2026",
+   "roles": [
+    {
+     "name": "B.1. Kıdemli Yazılım Uzmanı (Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 3 Katına",
+     "count": 4,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "B.2. Kıdemli Yapay Zekâ Uzmanı (Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 3 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "B.3. Kıdemli Sızma Testi Uzmanı (Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 3 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "B.4. Kıdemli Windows Sistem Uzmanı (Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 3 Katına Kadar)",
+     "count": 1,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "B.5. Linux Sistem Uzmanı (Tam Zamanlı, Aylık Brüt Sözleşme Ücret Tavanının 2 Katına Kadar)",
+     "count": 2,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    }
+   ],
+   "headcount": 9,
+   "body": "Sağlık Bilgi Sistemleri Genel Müdürlüğü emrinde istihdam edilmek üzere 375 sayılı Kanun Hükmünde Kararnamenin Ek 6’ncı maddesi ile 31/12/2008 tarihli ve 27097 sayılı Resmi Gazete'de yayımlanan Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik’in 8’inci maddesi uyarınca, sözlü ve uygulamalı mülakat sonucunda oluşacak başarı sırasına göre 9 (dokuz) sözleşmeli bilişim personeli alınacaktır. 2025 veya 2026 yıllarında yapılan Kamu Personeli Seçme Sınavında (KPSS) alınan KPSSP3 puanının yüzde yetmişi (%70) ile 17/12/2021 tarihi ve sonrasında yapılan İngilizce dilinde Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS) veya buna denkliği Yükseköğretim Kurulunca kabul edilen geçerlilik süresi dolmamış YDS dengi puanın yüzde otuzunun (%30) toplamı esas alınarak yapılacak sıralamaya göre en yüksek puanlıdan başlanarak sözleşmeli bilişim personeli pozisyonunun 5 (beş) katı aday, Sağlık Bilgi Sistemleri Genel Müdürlüğü tarafından 20/01/2027 - 29/01/2027 tarihleri arasında gerçekleştirilecek sözlü ve uygulamalı mülakata çağrılacaktır. KPSSP3 puanı olmayan veya belge ibraz etmeyen adayın KPSSP3 puanı 70 (yetmiş), İngilizce dilinde yabancı dil puanı olmayan veya belge ibraz etmeyen adayın yabancı dil puanı 0 (sıfır) olarak değerlendirilecektir. Mülakat sonucunda oluşacak başarı sırasına göre sözleşmeli bilişim personeli istihdam edilecektir. 1.BAŞVURU ŞARTLARI: A-GENEL ŞARTLAR a) 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde sayılan genel şartları haiz olmak, b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından mezun olmak, c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren bölümleri ile istatistik, matematik ve fizik bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından mezun olmak, (Bu maddede belirtilen yükseköğretim mezunları sadece aylık brüt sözleşme ücret tavanının 2 (iki) katı ödenecek pozisyonlar için başvuru yapabilirler.) d) Yazılım, yazılım tasarımı ve geliştirilmesi ile bu sürecin yönetimi konusunda veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi konusunda en az 5 (beş) yıllık mesleki tecrübeye sahip olmak, (Mesleki tecrübenin belirlenmesinde; bilişim personeli olarak 657 sayılı Kanuna tabi kadrolu veya aynı Kanunun 4 üncü maddesinin (b) bendi ya da 399 sayılı Kanun Hükmünde Kararnameye tabi sözleşmeli statüdeki hizmetler ile özel kesimde sosyal güvenlik kurumlarına prim ödenmek suretiyle işçi statüsünde bilişim personeli olarak geçtiği belgelenen hizmet süreleri dikkate alınır.) e) Bilgisayar çevre birimlerinin donanımı ve kurulan ağ yönetimi güvenliği hakkında bilgi sahibi olmaları kaydıyla güncel programlama dillerinden en az ikisini bildiğini belgelemek, f) \"Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelikte\" belirtilen özlük hakları ve diğer kuralları kabul etmek, g) Erkek adaylar için muvazzaf askerlik çağına gelmemiş, muvazzaf askerlik hizmetini yapmış, erteletmiş veya muvazzaf askerlik hizmetinden muaf ya da yedek sınıfa geçirilmiş olmak, h) Bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme edebilme yeteneğine sahip olmak, i) Tutum ve davranışların göreve uygun olması gibi kriterlere sahip olmak. B-ÖZEL ŞARTLAR B.1. Kıdemli Yazılım Uzmanı (Tam zamanlı, aylık brüt sözleşme ücret tavanının 3 katına kadar) Aşağıda belirtilen kriterlere uygun tam zamanlı çalışacak 4 (dört) kişi sözleşmeli bilişim personeli olarak istihdam edilecektir. a) Genel şartlar (b) bendindeki yükseköğretim kurumlarından mezun olmak, b) Microsoft .NET platformu üzerinde yazılım geliştirme konusunda tecrübe sahibi olmak, c) .NET Core konusunda iyi derecede bilgi ve tecrübe sahibi olmak, d) ORM (Object Relational Mapping), Micro Service Mimarisi, Design Patterns konularında tecrübe sahibi olmak, e) ASP.NET MVC ile yazılım geliştirme konusunda tecrübe sahibi olmak, f) JQUERY, AngularJS, NodeJS konularında yazılım geliştirme tecrübesine sahip olmak, g) Windows Communication Foundation (WCF), SOAP, REST Servisler, Extensible Markup Language (XML) Web servis kullanımı ve yazımı konularında tecrübe sahibi olmak, h) Katmanlı mimari kullanarak yazılım geliştirme tecrübesine sahip olmak, i) Nesne tabanlı yazılım geliştirme metodolojileri konularında tecrübe sahibi olmak, j) Javascript, Hypertext Markup Language (HTML) ve Cascading Style Sheets (CSS) konularında tecrübe sahibi olmak, k) MSSQL, Oracle, PostgreSQL veri tabanlarından en az biri ile entegre uygulama geliştirmiş olmak, l) T-SQL veya PL/SQL, Stored Procedure ve Function konularında tecrübe sahibi olmak, m) ReactJS, VueJS, AngularJS gibi modüler JavaScript framework yapılarını kullanarak yazılım geliştirme konusunda tecrübeye sahip olmak, n) Yazılım yaşam döngüsü ve Çevik (Agile) yazılım geliştirme konusunda tecrübe sahibi olmak, o) KAFKA, RabbitMQ gibi kuyruk yönetimi araçlarının kullanımı ve yönetimi konusunda tecrübe sahibi olmak, p) Dağıtık ön bellek mimarilerinin (Redis, MEMCACHED vb.) kullanımı ve yönetimi konusunda tecrübe sahibi olmak, q) Team Foundation Server (TFS), GIT ve benzeri kaynak yönetim araçları ile proje geliştirme konusunda tecrübe sahibi olmak, r) Yüksek erişilebilirlik ve yüksek performans özelliklerine sahip yazılım sistemlerinin geliştirilmesinde, mimari tasarım faaliyetlerinde görev almış olmak, s) Tercihen NoSQL veri tabanlarından herhangi birinde tecrübe sahibi olmak. B.2. Kıdemli Yapay Zekâ Uzmanı (Tam zamanlı, aylık brüt sözleşme ücret tavanının 3 katına kadar) Aşağıda belirtilen kriterlere uygun tam zamanlı çalışacak 1 (bir) kişi sözleşmeli bilişim personeli olarak istihdam edilecektir. a) Genel şartlar (b) bendindeki yükseköğretim kurumlarından mezun olmak, b) Python programlama dili ile kurumsal düzeyde yazılım ve servis geliştirme konusunda ileri düzeyde tecrübe sahibi olmak, c) FastAPI ve Flask, Django gibi Python web framework yapıları ile yüksek performanslı, asenkron RESTful API servisleri geliştirme konusunda tecrübeli olmak, d) Nesne Yönelimli Programlama (OOP), ORM (SQLAlchemy vb.), Mikroservis Mimarisi ve Tasarım Kalıpları (Design Patterns) konularında tecrübe sahibi olmak, e) Makine Öğrenmesi ve Derin Öğrenme algoritmalarına hâkim olmak; Scikit-learn, TensorFlow veya PyTorch kütüphaneleriyle model geliştirme tecrübesine sahip olmak, f) Veri analitiği ve veri manipülasyonu için NumPy, Pandas gibi temel kütüphaneleri etkin şekilde kullanabilmek, g) Doğal Dil İşleme (NLP), Büyük Dil Modelleri (LLM), RAG (Retrieval-Augmented Generation) mimarisi veya Bilgisayarlı Görü (Computer Vision) alanlarından en az birinde proje geliştirmiş olmak, h) Geliştirilen yapay zekâ ve makine öğrenmesi modellerinin üretim ortamına taşınması, API olarak servis edilmesi ve performans takibi süreçlerinde tecrübe sahibi olmak, i) Katmanlı mimari, temiz kod prensipleri ve birim test (Unit Test / PyTest vb.) yazımı konularında tecrübe sahibi olmak, j) Vektör veri tabanları (ChromaDB, Pinecone, Qdrant, Milvus vb.) veya embedding süreçleri konusunda tecrübe sahibi olmak, k) Temel web teknolojileri hakkında (HTML, CSS, JavaScript) ve model arayüzü prototipleme araçları (Streamlit, Gradio vb.) hakkında tecrübe sahibi olmak, l) İlişkisel veri tabanı sistemleri (PostgreSQL, MSSQL, MySQL, Oracle vb.) ile entegre ileri düzeyde uygulama geliştirme tecrübesine sahip olmak, m) İleri düzey SQL bilgisine sahip olmak, sorgu optimizasyonu ve performans iyileştirme konularında tecrübe sahibi olmak, n) NoSQL (MongoDB, Cassandra vb.) veri t",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   }
+  },
+  {
    "idKey": "kk:1db8aa27-5562-4aba-9392-d02382e84c8f",
    "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 3 Kişilik Müfettiş Yardımcısı Alımı",
    "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
@@ -2285,6 +2495,50 @@
    ],
    "headcount": 4,
    "body": "KUZEY ANADOLU KALKINMA AJANSI PERSONEL ALIM İLANI Kuzey Anadolu Kalkınma Ajansı (KUZKA), 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar İle Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ile Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde, TR82 Bölgesinin (Kastamonu, Çankırı ve Sinop illeri) kalkınmasına ve gelişmesine hizmet etmek ve katkıda bulunmak isteyen, yeniliğe ve gelişime açık, analitik düşünebilen, değişen çalışma koşullarına uyum sağlayabilen, hizmet ve kalkınma bilinciyle ve sorumluluğuyla hareket eden, seyahat engeli olmayan 4 (dört) Uzman Personel alımı gerçekleştirecektir. Kuzey Anadolu Kalkınma Ajansının merkezi Kastamonu ili olup Ajansın faaliyet alanlarını Kastamonu, Çankırı ve Sinop illeri oluşturmaktadır. Sınavda başarılı olanlar, Ajans Genel Sekreterinin uygun göreceği bu illerin birinde çalışmayı kabul ve taahhüt etmiş sayılır. [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/kuzkatablo1-091226.pdf]Tablo 1: Başvuru ve Sınav Takvimi * 1. ADAYLAR İÇİN ARANAN ŞARTLAR 1.1 Uzman Personel İçin Aranan Genel Şartlar a)Türk vatandaşı olmak, b)Kamu haklarından mahrum bulunmamak, c)Affa uğramış olsalar bile Devletin şahsiyetine karşı işlenen suçlarla, zimmet, ihtilas, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı veya şeref ve haysiyeti kırıcı suçtan veya istimal ve istihlak kaçakçılığı hariç kaçakçılık, resmî ihale ve alım satımlara fesat karıştırma, Devlet sırlarını açığa vurma suçlarından dolayı hükümlü bulunmamak, ç)Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak, d)Az tehlikeli işyerlerinde (bürolar, ofisler ve restoranlar) çalışanlar için gerekli işe giriş sağlık raporunu alabiliyor olmak, e)Askerlikle ilgisi bulunmamak, askerlik çağına gelmişse muvazzaf askerlik hizmetini yapmış yahut ertelenmiş veya yedek sınıfa geçirilmiş olmak. 1.2 Uzman Personel İçin Aranan Özel Şartlar a)Başvuruda bulunacak adayların, en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği Yükseköğretim Kurulunca (YÖK) kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından Tablo 2’de belirtilen bölümlerden mezun olmaları, b)Öğrenci Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından son başvuru tarihi itibarıyla geçerliliği bulunan 2025-2026 Kamu Personeli Seçme Sınavından Tablo 2’de gösterilen ilgili puan türlerinden en az 80 (Seksen) puan almış olmak. [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/kuzkatablo2-091226.pdf]Tablo 2: Uzman Personel İçin Alınması Planlanan Bölümler c) Son başvuru tarihinden önceki 5 (Beş) yıl içinde ÖSYM tarafından düzenlenen Yabancı Dil Bilgisi Seviye Tespit Sınavında (YDS/e-YDS) İngilizce dilinden en az C düzeyinde puan almış olmak veya dil yeterliği bakımından ÖSYM tarafından bunlara denkliği kabul edilen ve uluslararası geçerliliği bulunan başka bir sınavdan en az C düzeyine karşılık gelen puanın eşdeğerini sağlayan belgeye son başvuru tarihi itibarıyla sahip olmak, Denklik tablosuna ÖSYM’nin aşağıdaki linkinden ulaşılabilir: https://dokuman.osym.gov.tr/pdfdokuman/2025/GENEL/esdegerlikdokuman_14032025.pdf. [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/kuzkatablo3-091226.pdf]Tablo 3: Uzman Personel Adaylarının Puanlama Kriterleri (Yarışma sınavına girecek adaylar bu kriter setine göre değerlendirilerek belirlenecektir.) 2. BAŞVURU Başvurular, e-Devlet Kapısı üzerinden “Kuzey Anadolu Kalkınma Ajansı - Kariyer Kapısı Kamu İşe Alım” hizmeti aracılığıyla veya Kariyer Kapısı Platformu https://kariyerkapisi.gov.tr/isealim internet adresi üzerinden yapılacaktır. Başvurular, “Başvuru Formu” eksiksiz ve doğru bir şekilde doldurulmak suretiyle elektronik ortamda yapılacaktır. Adayların, yukarıda belirtilen sınav giriş şartlarını ve tercih nedenlerini kanıtlayıcı bilgi ve belgeleri elektronik ortamda başvuru formunun ilgili bölümlerine eklemeleri zorunludur. Sadece elektronik ortamda yapılan başvurular geçerli olup ilanda belirtilen şartlara uygun olmayan başvurular ile elden, e-posta veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. Elektronik ortamda yapılacak başvurularda, adaylar için hazırlanan kontrol listesi şu şekildedir. [url=https://kariyerkapisi.gov.tr/Ups/Evraklar/kuzkatablo4-091226.pdf]Tablo 4: Kontrol Listesi 3. ADAYLARIN BELİRLENMESİ Uzman Personel için başvuruda bulunan adayların sıralaması, Tablo 3’te yer alan “Uzman Personel Adaylarının Puanlama Kriterleri” doğrultusunda yapılacaktır. Yarışma sınavına katılacak adaylar, Ajansın internet sitesinde (www.kuzka.gov.tr) ilan edilecektir. Adaylara ayrıca tebligat yapılmayacaktır. Sınav bilgileri Kariyer Kapısı Platformu üzerinden görüntülenebilecektir. Puan sıralaması listesinden, belirlenen pozisyon sayısının 5 (beş) katı aday çağırılarak yarışma sınavına davet edilecektir. Değerlendirme sonucu puanı, son sıradaki aday ile eşit olan adaylar da yarışma sınavına davet edilecektir. Ancak, sınava katılabileceği tespit edilmiş olup isimleri ilan olunan adaylardan, daha sonra sınava katılma şartlarını taşımadığı tespit edilenler ile gerçeğe aykırı bilgi verdiği veya herhangi bir şekilde gerçeği sakladığı belirlenen kişiler yarışma sınavına alınmayacaktır. Bunlardan sınava girmiş olanların sınavları geçersiz sayılacak ve bunlarla sözleşme yapılmayacaktır. Bu gibi durumları tespit edilenlerle sözleşme yapılmış olsa dahi sözleşmeleri feshedilecektir. Bu kişiler hiçbir hak talep edemezler ve haklarında Cumhuriyet Başsavcılığına suç duyurusunda bulunulacaktır. Sınava başvuran adaylar değerlendirme sonuçlarına, sonuçların ilanından itibaren 5 iş günü içerisinde itiraz edebilirler. Yapılan itirazlar, Genel Sekreter tarafından belirlenecek üç kişilik bir komisyon tarafından en geç 5 iş günü içerisinde sonuçlandırılır. Ayrıca başvuru değerlendirme sonuçlarının ilanından sonra ve sınav tarihinden 3 gün öncesine kadar başvurusunu geri çekmek isteyen adayların bulunması halinde, sınava davet edilecek aday listesi, puan bakımından sıradaki diğer başvurular dikkate alınarak güncellenir ve tekrar duyurulur. 4. YARIŞMA SINAVININ YERİ VE TARİHİ Sözlü şekilde yapılacak yarışma sınavı tarihi ve saati Ajans tarafından bilahare www.kuzka.gov.tr ve https://kariyerkapisi.gov.tr internet sitelerinde ilan edilecektir. Yarışma sınavı, belirlenecek tarihte Kuzey Anadolu Kalkınma Ajansı hizmet binasında (Kuzeykent Mah. Kayın Sk. No:9 Merkez/KASTAMONU) yapılacaktır. Sözlü sınava girmeye hak kazanan adayların Ajansın internet sayfasında belirtilecek tarih ve saatte kimlik kartı veya sürücü belgesi ile sınav yerinde bulunmaları gerekmektedir. 5. YARIŞMA SINAVININ YAPILIŞI Sınav ilanında belirtilen şartları taşıyan ve başvurusunu istenilen belgelerle zamanında yapan adaylar yarışma sınavına alınırlar. Yarışma sınavı, Genel Sekreterin başkanlığında, Yönetim Kurulunca öğretim üyeleri arasından belirlenecek iki asıl ve bir yedek ve Sanayi ve Teknoloji Bakanlığınca görevlendirilen iki asıl ve bir yedek olmak üzere toplam beş kişilik sınav kurulu tarafından yapılır. Sınav kurulu üyeleri, adayın başvurduğu alandaki bilgi düzeyi, yabancı dil bilgisi ve bilinen yabancı dili kullanabilme düzeyi, adayın kavrayış, ifade ve temsil kabiliyeti, muhakeme gücü, görevlendirilecek pozisyona yatkınlık, davranış ve tepkilerinin mesleğe uygunluğu gibi niteliklere sahip olup olmadığını da göz önüne alarak her adaya ayrı ayrı not verir. Sınav Kurulu bu hususları tespit etmek üzere uygun gördüğü bilgi ve belgeleri adaylardan ister. Adaylara, Ajans tarafından “Kişilik Envanteri Testi” uygulanabilir. 6. SINAV SONUÇLARININ DEĞERLENDİRİLMESİ VE İLANI Sınav kurulu üyelerinin verdikleri notların aritmetik ortalaması sınav sonucunu gösterir. Sınav başarı notu 100 (yüz) puan üzerinden 70 (yetmiş)’tir. Ancak, sınavda başarılı olanların sayısı ilan edilen boş pozisyon sayısından fazla ise, en yüksek puan alan adaydan başlamak üzere sıralama yapılarak, boş pozisyon sayısı kadar aday yarışma sınavını kazanmış kabul edilir. Yarışma sınavında yetmişi",
+   "fixed": {
+    "scope": "ulusal",
+    "positions": [],
+    "tags": [
+     "Kariyer Kapısı"
+    ],
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   }
+  },
+  {
+   "idKey": "kk:45d71c25-ba9a-4c3c-ba52-f008548990c9",
+   "title": "Hazine ve Maliye Bakanlığı - Vergi Denetim Kurulu Başkanlığı Vergi Müfettiş Yardımcılığı Giriş Sınav Duyurusu",
+   "institution": "Hazine ve Maliye Bakanlığı – Vergi Denetim Kurulu Başkanlığı",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
+   "applyUrl": "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim",
+   "publishedAt": "2026-12-16",
+   "deadline": "2027-03-12",
+   "summary": "A Grubu Memur (Kariyer Meslek) · Başvuru başlangıcı: 01.03.2027",
+   "roles": [
+    {
+     "name": "Vergi Müfettiş Yardımcılığı Giriş Sınavı (Hukuk-İibf)",
+     "count": 80,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    },
+    {
+     "name": "Vergi Müfettiş Yardımcılığı Giriş Sınavı(Mühendislik)",
+     "count": 20,
+     "level": "lisans",
+     "local": null,
+     "places": [],
+     "fit": "kapali"
+    }
+   ],
+   "headcount": 100,
+   "body": "1- SINAVA İLİŞKİN BİLGİLER: - Sınavı Açan Birim: Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı - Atama Yapılacak Kadro Ünvanı ve Sayısı: Vergi Müfettiş Yardımcısı, 100 (yüz) . (Alımı yapılacak 100 (yüz) Vergi Müfettiş Yardımcısının 80 (seksen)’i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları arasından; 20 (yirmi)’si ise mühendislik fakültelerinin aşağıda isimlerine yer verilen bölümlerinden mezun adaylar arasından seçilecektir.) - KPSS Puan Yılı, Türleri ve Taban Puanı: ÖSYM tarafından 2025 ve 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın; hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları için KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP27, KPSSP28, KPSSP47 ve KPSSP48 puan türlerinin herhangi birinden 80 ve üzeri puan alanlar. ÖSYM tarafından 2025 ve 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın; endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği bölümü mezunları için KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan alanlar. - Yazılı ve Sözlü Sınav Esası: Giriş sınavı; hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları için önce dört oturumda klasik usulde yazılı, ardından sözlü olmak üzere iki aşamalı yapılır. Yazılı sınavda başarılı olamayanlar sözlü sınava çağrılmazlar. Giriş sınavı; endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği bölümü mezunları için önce tek oturumda test usulü(çoktan seçmeli yazılı sınav) ardından sözlü olmak üzere iki aşamalı yapılır. Yazılı sınavda başarılı olamayanlar sözlü sınava çağrılmazlar. - Duyuru, İlan ve Bilgilendirmeler: Giriş sınavı ile ilgili tüm duyuru, ilan ve bilgilendirmeler; Bakanlığımızın (https://www.hmb.gov.tr) web adresi ile Kariyer Kapısı İşe Alım Platformu (https://kariyerkapisi.gov.tr/isealim) üzerinden yapılacaktır. Sınav ile ilgili yayımlanacak duyuru, ilan ve bilgilendirmeler tebligat mahiyetinde olup adaylara ayrıca bir tebligat yapılmayacaktır. 2- SINAV TARİHİ VE YERİ: - Giriş sınavı; hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları için klasik usulde 03-04 Nisan 2027 (Cumartesi ve Pazar Günleri) tarihlerinde Ankara’da öğleden önce ve öğleden sonra olmak üzere toplam dört oturum şeklinde yapılacaktır. - Giriş sınavı; endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği bölümü mezunları için test usulünde 03 Nisan 2027 (Cumartesi Günü) tarihinde Ankara’da öğleden önce olmak üzere tek oturum şeklinde yapılacaktır. Giriş sınavının yazılı bölümüne katılmaya hak kazanan adaylara ilişkin bilgilendirme ile yazılı sınavın yapılacağı yer ve sınav saatleri; yazılı sınav tarihinden en az 10 (on) gün önce Hazine ve Maliye Bakanlığı resmi internet sitesi (https://www.hmb.gov.tr) üzerinden duyurulacak ve Kariyer Kapısı Platformundan (https://kariyerkapisi.gov.tr/isealim) görüntülenebilecektir. Ayrıca sınava girecek adaylar için Kariyer Kapısı Platformu (https://kariyerkapisi.gov.tr/isealim) üzerinden sınava giriş belgesi düzenlenecektir. Sınava katılabilmek için bu belgenin ibrazı şarttır. - Sınav tarihi ve/veya yerinin değiştirilmesi hâlinde durum, Hazine ve Maliye Bakanlığının resmi internet sitesinde (https://www.hmb.gov.tr) ilan edilecek olup bu ilan tebligat hükmündedir. Adaylara ayrıca tebligat yapılmayacaktır. - Yazılı sınavda başarılı olan adaylar Ankara’da sözlü sınava tabi tutulacak olup sözlü sınava katılmaya hak kazanan adaylara ilişkin bilgilendirme ile sözlü sınavın yapılacağı yer ve sınav saatleri; Hazine ve Maliye Bakanlığı resmi internet sitesi (https://www.hmb.gov.tr) üzerinden duyurulacak ve Kariyer Kapısı Platformundan (https://kariyerkapisi.gov.tr/isealim) görüntülenebilecektir. 3- SINAVA BAŞVURU ŞARTLARI: - 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde yazılı nitelikleri haiz olmak. - Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.) - Erkek adaylar için askerlikle ilişiği olmamak. - En az dört yıllık yükseköğretim veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği ve bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yükseköğretim kurumlarından mezun olmak. - Daha önce Vergi Müfettiş Yardımcılığı Giriş Sınavı’na katılmamış veya en fazla iki kez katılmış olmak. - Başvuruyu, (https://kariyerkapisi.gov.tr/isealim) elektronik adresinde Hazine ve Maliye Bakanlığınca yayımlanan giriş sınavı duyurusunda belirtilen şartlara uygun olarak süresi içinde yapmış olmak. - ÖSYM tarafından 2025 ve 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nda hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri için KPSSP17, KPSSP18, KPSSP22, KPSSP23, KPSSP27, KPSSP28, KPSSP47 ve KPSSP48 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak kaydıyla, başvuru yapanlardan en yüksek puan sıralamasına göre ilk 400 (dört yüz) aday arasında bulunmak. Adayların puanlarının virgülden sonraki iki basamağı dikkate alındığında son sıradaki aday sayısının birden fazla olması halinde, bu adayların tümü sınava çağrılacaktır. ÖSYM tarafından 2025 ve 2026 yıllarında yapılan Kamu Personel Seçme Sınavı’nın; endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat mühendisliği, makine mühendisliği, bilgisayar mühendisliği, yazılım mühendisliği, bilişim sistemleri mühendisliği, fizik mühendisliği, kimya mühendisliği, işletme mühendisliği, matematik mühendisliği bölümü mezunları için KPSSP1, KPSSP2 ve KPSSP3 puan türlerinin herhangi birinden 80 ve üzeri puan almış olmak kaydıyla, başvuru yapanlardan en yüksek puan sıralamasına göre ilk 100 (yüz) aday arasında bulunmak. Adayların puanlarının virgülden sonraki iki basamağı dikkate alındığında son sıradaki aday sayısının birden fazla olması halinde, bu adayların tümü sınava çağrılacaktır. - Sağlıkla ilgili olarak görevini devamlı yapmaya engel bir durumu olmamak. - Vergi Müfettişliği mesleğinin gerektirdiği nitelikleri haiz bulunmak. Vergi Denetim Kurulu Yönetmeliği hükümlerinde belirtilen şartları taşımayan veya bu durumu sonradan tespit edilenlerin başvuruları geçersiz sayılacaktır. 4- SINAV BAŞVURUSU: - Başvurular 1 Mart 2027 Pazartesi günü saat 09.00’da başlayıp 12 Mart 2027 Cuma günü saat 17.30’da sona erecektir. - Başvurular, elektronik ortamda e-Devlet Kapısı üzerinden “Hazine ve Maliye Bakanlığı - Kariyer Kapısı Kamu İşe Alım” hizmeti veya Kariyer Kapısı Kamu İşe Alımı (https://kariyerkapisi.gov.tr/isealim) adresi üzerinden alınacaktır. Elden, kargo veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. Başvuru sırasında sisteme son 6 (altı) ay içinde, yüz tamamen görünür şekilde ön cepheden çekilmiş ve adayın kolaylıkla tanınmasına imkân verecek nitelikte 1 (bir) adet vesikalık fotoğraf yüklenecektir. Adaylar tarafından, el yazısı ile yazılmış özgeçmişler taratılarak Kariyer Kapısı Platformu üzerinde yer alan ilgili bölüme yüklenecektir. Ayrı",
    "fixed": {
     "scope": "ulusal",
     "positions": [],
