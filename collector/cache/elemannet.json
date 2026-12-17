@@ -43,42 +43,6 @@
    }
   },
   {
-   "idKey": "elemannet:4819298",
-   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
-   "institution": "DHL eCommerce",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "publishedAt": "2026-12-08",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Korkuteli",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   }
-  },
-  {
    "idKey": "elemannet:4810484",
    "title": "Ön Muhasebe Elemanı",
    "institution": "Segesta Kitap Kırtasiye Dağıtım",
@@ -106,6 +70,42 @@
      18,
      40
     ],
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   }
+  },
+  {
+   "idKey": "elemannet:4819298",
+   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
+   "institution": "DHL eCommerce",
+   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "publishedAt": "2026-12-08",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "district": "Korkuteli",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": [
+     "lise"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
     "male": false,
     "driving": false,
     "office": false,
