@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:52:51.250Z",
+ "generatedAt": "2026-12-18T05:53:44.529Z",
  "digestDate": "2026-12-17",
  "warnDate": null,
  "profile": {
@@ -78,7 +78,7 @@
    "sector": "kamu",
    "url": "https://ilan.memurlar.net/",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": null,
    "cachedAt": null
   },
@@ -107,10 +107,9 @@
    "name": "ÖSYM Duyurular",
    "sector": "kamu",
    "url": "https://www.osym.gov.tr/Duyurular/Index",
-   "ok": true,
-   "count": 2,
-   "error": null,
-   "cachedAt": null
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "id": "isinolsa",
@@ -118,7 +117,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 16,
+   "count": 23,
    "error": null,
    "cachedAt": null
   },
@@ -127,10 +126,9 @@
    "name": "KPSS Haber",
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
-   "ok": true,
-   "count": 2,
-   "error": null,
-   "cachedAt": null
+   "ok": false,
+   "count": 0,
+   "error": "Beslemeler okunamadı"
   },
   {
    "id": "isinolsun",
@@ -163,6 +161,123 @@
   }
  ],
  "listings": [
+  {
+   "id": "70aa50bb972c",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "KPSS 2026/2 İle Çevre Bakanlığı 498 Personel Alımı Yapacak",
+   "institution": "KPSS 2026/2 İle Çevre Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kpss-2026-2-ile-cevre-bakanligi-498-personel-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 140,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 190,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 79,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 27,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şehir Plancısı",
+     "count": 19,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 18,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 16,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 498,
+   "kind": "personel",
+   "summary": "Çevre Bakanlığı KPSS 2026/2 ile 498 personel alacak. Lise, ön lisans ve lisans kontenjanları, nitelik kodları ve başvuru şartları belli oldu. İlan metninden: “…kadro ve pozisyonlar, mezuniyet şartları ve özel nitelik kodları belli oldu. Çevre Bakanlığı, merkezi atamanın en yüksek kontenjanlı kurumu oldu. Lise mezunlarından şoförlük ve destek hizmetleri için, ön lisans mezunlarından büro ve teknik hizmetler için, lisans mezunlarından ise mühendislik, mimarlık ve… …498 kişilik kontenjan dağılımı Bakanlığın 498 pozisyonunun tamamı sözleşmeli personel statüsünde. 110 ön lisans ve 30 lisans olmak üzere 140 büro personeli, 190 mühendis, 79 tekniker, 27 mimar, 19 şehir plancısı, 18 destek personeli, 16 güvenlik görevlisi ve 9 avukat kontenjanı bulunuyor. Öğrenim düzeyi…”",
+   "match": {
+    "level": "uygun",
+    "score": 100,
+    "reasons": [
+     "İlan metninde Antalya geçiyor",
+     "Hedef kadro: Büro Personeli",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
   {
    "id": "c89c02540ad1",
    "sector": "kamu",
@@ -429,6 +544,166 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "cfd701e61bf7",
+   "sector": "kamu",
+   "family": null,
+   "title": "TEİAŞ KPSS 2026/2 İle 174 Memur Alımı Yapacak!",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/teias-kpss-2026-2-ile-174-memur-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 174,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 112,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 6,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 174,
+   "kind": "memur",
+   "summary": "TEİAŞ KPSS 2026/2 ile 174 KİT personeli alacak. Mühendis, memur ve avukat kontenjanları, bölüm kodları ve kurum şartları. İlan metninden: “…50 pozisyonunda vardiya sistemi uygulanırken diğer 62 pozisyonda bu iki vardiya kodu bulunmuyor. Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 0 Ön lisans P93 0 Lisans P3 174 Toplam 174 İstihdam şekli Kontenjan KİT sözleşmeli personel 174 Kadrolara göre nitelik kodları ve mezuniyet şartları…”",
+   "match": {
+    "level": "uygun",
+    "score": 96,
+    "reasons": [
+     "İlan metninde Antalya geçiyor",
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "02955a6b76d1",
+   "sector": "kamu",
+   "family": null,
+   "title": "KPSS 2026/2 İle Tapu ve Kadastro 375 Memur ve Personel Alacak",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kpss-2026-2-ile-tapu-ve-kadastro-375-memur-ve-personel-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 375,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 325,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 45,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 375,
+   "kind": "memur ve personel",
+   "summary": "Tapu ve Kadastro KPSS 2026/2 ile 375 memur ve personel alacak. 325 tekniker, 45 mühendis ve 5 mimar için bölüm şartları ve nitelik kodları. İlan metninden: “…Lisans mezunları için 45 mühendis ve 5 mimar pozisyonu açıldı. Lise düzeyinde kontenjan bulunmuyor. Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 0 Ön lisans P93 325 Lisans P3 50 Toplam 375 İstihdam şekli Kontenjan Kadrolu memur 2 Sözleşmeli personel 373 Kadrolara göre nitelik kodları ve…”",
+   "match": {
+    "level": "uygun",
+    "score": 96,
+    "reasons": [
+     "İlan metninde Antalya geçiyor",
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "9400182e3957",
@@ -800,6 +1075,272 @@
    "notified": true
   },
   {
+   "id": "bfb89adf4862",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "KPSS 2026/2 İle Lisans Mezunu 2180 Memur Alımı Tercih Robotu",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kpss-2026-2-ile-lisans-mezunu-2180-memur-alimi-tercih-robotu",
+   "applyUrl": "https://esube.iskur.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "VHKİ",
+    "Bilgisayar İşletmeni",
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 230,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bilgisayar İşletmeni",
+     "count": 20,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "VHKİ",
+     "count": 5,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Memur",
+     "count": 2180,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hemşire",
+     "count": 816,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 128,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 40,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şehir Plancısı",
+     "count": 30,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ebe",
+     "count": 17,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Veteriner Hekim",
+     "count": 17,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kimyager",
+     "count": 11,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Fizyoterapist",
+     "count": 10,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Programcı",
+     "count": 6,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kütüphaneci",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mütercim",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Psikolog",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tahsildar",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Biyolog",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Diyetisyen",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 20,
+   "rolesNote": null,
+   "headcount": 2180,
+   "kind": "memur",
+   "summary": "KPSS 2026/2 lisans mezunu 2180 memur alımı tercih robotu! 86 kamu kurumunun kontenjanları, kadro dağılımı, KPSS şartları ve tercih tarihleri. İlan metninden: “…2026/2 Lisans Mezunu Kadro Dağılımı Lisans mezunlarına yönelik tercih kılavuzunda en fazla kontenjan mühendis ve hemşire kadrolarına ayrıldı. Memur, büro personeli, avukat ve mimar alımları da kontenjanlarıyla öne çıkıyor. Kadro unvanı Kontenjan Mühendis 816 Hemşire 606 Memur 230 Büro personeli 128 Avukat 80…”",
+   "match": {
+    "level": "uygun",
+    "score": 79,
+    "reasons": [
+     "Hedef kadro: Büro Personeli, VHKİ",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin",
+     "Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "950c4aac3ac8",
+   "sector": "kamu",
+   "family": null,
+   "title": "KPSS 2026/2 Tercih Ücreti Olacak mı? ÖSYM’den 3778 Memur Alımı İçin Ücret Açıklaması",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kpss-2026-2-tercih-ucreti-olacak-mi-osymden-3778-memur-alimi-icin-ucret-aciklamasi",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 3778,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 3778,
+   "kind": "memur",
+   "summary": "KPSS 2026/2 tercih ücreti olacak mı, kaç TL yatırılacak? ÖSYM'nin 3778 memur alımı için tercih ücreti düzenlemesi ve ödeme şartları. İlan metninden: “…toplam 3778 memur ve personel alımı yapılacak. Öğrenim düzeylerine göre kontenjan dağılımı şöyle: Mezuniyet düzeyi Kontenjan KPSS puan türü Lise 568 P94 Ön lisans 1.030 P93 Lisans 2.180 P3 Toplam 3.778 Adaylar mezuniyet durumlarına uygun kadro ve pozisyonları herhangi bir yerleştirme ücreti ödemeden…”",
+   "match": {
+    "level": "uygun",
+    "score": 77,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "639cd57a4c58",
    "sector": "kamu",
    "family": "ofis",
@@ -853,6 +1394,104 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "3371f7972b64",
+   "sector": "kamu",
+   "family": null,
+   "title": "TCDD KPSS 2026/2 İle 338 Personel Alımı Yapacak",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/tcdd-kpss-2026-2-ile-338-personel-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://ais.osym.gov.tr",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 94,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 89,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 34,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 20,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 16,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kimyager",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 338,
+   "kind": "personel",
+   "summary": "TCDD ve TCDD Taşımacılık KPSS 2026/2 ile 43 ilde 338 personel alacak. Kontenjanlar, nitelik kodları, yaş şartı ve tercih tarihleri. İlan metninden: “…mülakat yapılmayacak. 338 personel alımı kontenjanları nasıl dağılıyor? Öğrenim düzeyi KPSS puan türü TCDD Taşımacılık TCDD İşletmesi Toplam Lise P94 54 0 54 Ön lisans P93 96 2 98 Lisans P3 19 167 186 Toplam 169 169 338 Hangi unvanlarda personel alınacak? Unvan TCDD Taşımacılık TCDD İşletmesi…”",
+   "match": {
+    "level": "uygun",
+    "score": 71,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "aee9d370a559",
@@ -12879,6 +13518,288 @@
    "notified": true
   },
   {
+   "id": "668262fab57d",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Aydın Adnan Menderes Üniversitesi KPSS 2026/2 İle 150 Personel Alacak",
+   "institution": "Aydın Adnan Menderes Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/aydin-adnan-menderes-universitesi-kpss-2026-2-ile-150-personel-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Aydın"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro Personeli",
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 6,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hemşire",
+     "count": 82,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 38,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 15,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 7,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": 150,
+   "kind": "personel",
+   "summary": "Aydın Adnan Menderes Üniversitesi KPSS 2026/2 ile 150 personel alacak. Hemşire, destek personeli, güvenlik ve diğer kadroların şartları. İlan metninden: “…Aydın Adnan Menderes Üniversitesi sağlık, temizlik, güvenlik, büro ve teknik hizmetler için üç öğrenim düzeyinden personel alacak. Herhangi bir lise mezunu aday için 38 temizlik, herhangi bir ön lisans mezunu erkek aday için ise 7 güvenlik pozisyonu açıldı. Aydın Adnan Menderes Üniversitesi 150 kişilik kontenjan dağılımı Üniversitenin 150 kontenjanı sözleşmeli personel statüsünde. 82 hemşire, 38 destek personeli, 15 sağlık teknikeri, 7 koruma ve güvenlik görevlisi, 6 büro personeli ve 2 teknisyen alınacak. Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 40…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Hedef kadro: Büro Personeli, Büro İşçisi",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "Büro yönetimi alanı aranıyor (alanınız)",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Aydın)",
+     "Sürücü belgesi şartı olabilir",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "6e9fe05142ed",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Hatay Mustafa Kemal Üniversitesi KPSS 2026/2 İle 223 Personel Alımı Yapacak",
+   "institution": "Hatay Mustafa Kemal Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/hatay-mustafa-kemal-universitesi-kpss-2026-2-ile-223-personel-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Hatay"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": null,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 223,
+   "kind": "personel",
+   "summary": "Hatay Mustafa Kemal Üniversitesi KPSS 2026/2 ile 223 personel alacak. Lise, ön lisans ve lisans kontenjanları ile başvuru şartları. İlan metninden: “…mezuniyet şartları ve özel nitelik kodları belli oldu. Hatay Mustafa Kemal Üniversitesi, sağlık ve destek hizmetleri ağırlıklı personel alacak. Lise mezunlarının tercih edebileceği 63 kontenjanın 58’i herhangi bir lise alanından mezun olan adaylara açık. Hatay Mustafa Kemal Üniversitesi 223 kişilik kontenjan dağılımı 223 sözleşmeli pozisyonun 127’si hemşire, 63’ü destek personeli, 9’u sağlık teknikeri, 8’i koruma ve güvenlik görevlisi, 7’si ebe, 5’i büro personeli, 2’si fizyoterapist, 1’i tekniker ve 1’i mühendis için…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Hatay)",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "f6868130f4ee",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Ege Üniversitesi KPSS 2026/2 İle Lise, Ön Lisans ve Lisans Mezunu 273 Personel Alacak",
+   "institution": "Ege Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ege-universitesi-kpss-2026-2-ile-lise-on-lisans-ve-lisans-mezunu-273-personel-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "İzmir"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 5,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hemşire",
+     "count": 160,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 47,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 25,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 18,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Ebe",
+     "count": 10,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Fizyoterapist",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 273,
+   "kind": "personel",
+   "summary": "Ege Üniversitesi 273 sözleşmeli personel alacak. KPSS 2026/2 lise, ön lisans ve lisans kadroları, bölüm şartları ve nitelik kodları. İlan metninden: “…da büro ve güvenlik pozisyonları açıldı. Ege Üniversitesi 273 kişilik kontenjan dağılımı Üniversitenin tüm kontenjanları sözleşmeli. 160 hemşire, 47 destek personeli, 25 sağlık teknikeri, 18 koruma ve güvenlik görevlisi, 10 ebe, 5 büro personeli, 3 teknisyen, 3 diğer sağlık personeli, 1 fizyoterapist ve 1 sağlık fizikçisi alınacak. Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 50 Ön lisans P93 48 Lisans P3 175 Toplam 273 İstihdam şekli Kontenjan Sözleşmeli personel 273 Kadrolara göre nitelik kodları ve mezuniyet şartları…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İzmir)",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "2e09cbae117c",
    "sector": "kamu",
    "family": null,
@@ -15607,6 +16528,47 @@
    "notified": true
   },
   {
+   "id": "ed0f4e377796",
+   "sector": "kamu",
+   "family": null,
+   "title": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak",
+   "institution": "Bolu Mudurnu Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87022/bolu-mudurnu-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-11-18",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-25",
+   "cities": [
+    "Bolu"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 1,
+   "kind": "sözleşmeli personel",
+   "summary": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak. Son başvuru tarihi 25 Aralık 2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 24,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Bolu)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "ba26f1ea2a69",
    "sector": "kamu",
    "family": null,
@@ -15820,47 +16782,6 @@
    "tags": [
     "4/B Sözleşmeli",
     "Sözlü sınav"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "ed0f4e377796",
-   "sector": "kamu",
-   "family": null,
-   "title": "Bolu Mudurnu Belediyesi 1 sözleşmeli personel alacak",
-   "institution": "Bolu Mudurnu Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87022/bolu-mudurnu-belediyesi-1-sozlesmeli-personel-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-11-18",
-   "firstSeen": "2026-12-11",
-   "deadline": null,
-   "cities": [
-    "Bolu"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "sözleşmeli personel",
-   "summary": "",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Bolu)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
    ],
    "isNew": false,
    "notified": true
@@ -21448,6 +22369,59 @@
    "notified": true
   },
   {
+   "id": "9193fb2e73af",
+   "sector": "kamu",
+   "family": null,
+   "title": "Hazine ve Maliye Bakanlığı 2027 Yılı Müfettiş Yardımcısı Alacak!",
+   "institution": "Hazine ve Maliye Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/hazine-ve-maliye-bakanligi-2027-yili-mufettis-yardimcisi-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim?islem=ilan",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2027-01-15",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": 6,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Hazine ve Maliye Bakanlığı 80 KPSS puanıyla 6 müfettiş yardımcısı alacak. Başvuru tarihleri, mezuniyet şartları, yaş sınırı ve sınav konuları açıklandı.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS en az 80 isteniyor (puanınız 76)",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "fe36adc3a615",
    "sector": "kamu",
    "family": null,
@@ -22075,6 +23049,61 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "6af81d95ecfa",
+   "sector": "kamu",
+   "family": null,
+   "title": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak",
+   "institution": "İstanbul Kadıköy Belediyesi",
+   "source": "memurlar",
+   "sourceName": "Memurlar.net İlan",
+   "url": "https://ilan.memurlar.net/ilan/87279",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2027-03-19",
+   "cities": [
+    "İstanbul"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 31,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 31,
+   "kind": "zabıta memuru",
+   "summary": "İstanbul Kadıköy Belediyesi 31 zabıta memuru alacak. Son başvuru tarihi 19 Mart 2027.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (İstanbul)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Uygulama sınavı",
+    "KPSS ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "d8c0946baf8c",
