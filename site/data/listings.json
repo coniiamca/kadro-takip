@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:16:15.649Z",
+ "generatedAt": "2026-12-18T13:20:40.911Z",
  "digestDate": "2026-12-18",
  "warnDate": null,
  "profile": {
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": null,
    "cachedAt": null
   },
@@ -98,7 +98,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 55,
+   "count": 58,
    "error": null,
    "cachedAt": null
   },
@@ -118,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 14,
+   "count": 23,
    "error": null,
    "cachedAt": null
   },
@@ -146,7 +146,7 @@
    "sector": "ozel",
    "url": "https://www.secretcv.com/is-ilanlari/antalya-is-ilanlari",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null,
    "cachedAt": null
   },
@@ -2186,78 +2186,6 @@
    "notified": true
   },
   {
-   "id": "6a6a599e47ff",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Part Tıme Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
-   "institution": "IKEA",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
-   "applyUrl": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-18",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Part Time",
-    "model": null,
-    "branch": "Mağazacılık / Perakendecilik",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise",
-    "Part Time"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "48a373d368ba",
    "sector": "ozel",
    "family": "musteri",
@@ -2325,6 +2253,78 @@
    "tags": [
     "Müşteri hizmetleri",
     "Lise"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "6a6a599e47ff",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Part Tıme Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
+   "institution": "IKEA",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
+   "applyUrl": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Part Time",
+    "model": null,
+    "branch": "Mağazacılık / Perakendecilik",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Tercihen İngilizce bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise",
+    "Part Time"
    ],
    "isNew": false,
    "notified": true
@@ -5598,6 +5598,73 @@
    "notified": true
   },
   {
+   "id": "2f149d91d215",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
+   "institution": "DHL eCommerce",
+   "source": "elemannet",
+   "sourceName": "Eleman.net",
+   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
+   "officialUrl": null,
+   "publishedAt": "2026-12-08",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": "Korkuteli",
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": null,
+    "edu": [
+     "lise"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Korkuteli, Antalya",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "df93eddcf190",
    "sector": "ozel",
    "family": "musteri",
@@ -5666,73 +5733,6 @@
     "Lise",
     "Almanca",
     "Part Time, Tam Zamanlı"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2f149d91d215",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Müşteri Hizmetleri Sorumlusu - Antalya / Korkuteli",
-   "institution": "DHL eCommerce",
-   "source": "elemannet",
-   "sourceName": "Eleman.net",
-   "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "officialUrl": null,
-   "publishedAt": "2026-12-08",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-18",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": "Korkuteli",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": [
-     "lise"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Korkuteli, Antalya",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Uzman/sorumlu düzeyi bir unvan; deneyim istenebilir"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -10403,7 +10403,7 @@
    "url": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
    "applyUrl": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
    "officialUrl": null,
-   "publishedAt": "2026-12-17",
+   "publishedAt": "2026-12-18",
    "firstSeen": "2026-12-12",
    "lastSeen": "2026-12-18",
    "deadline": null,
@@ -13644,6 +13644,116 @@
    "notified": true
   },
   {
+   "id": "3439a8ea72d2",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Atatürk Üniversitesi 110 Memur Alımı Yapacak! En az lise ve Mülakatsız",
+   "institution": "Atatürk Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ataturk-universitesi-110-memur-alimi-yapacak-en-az-lise-ve-mulakatsiz",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Erzurum"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro Personeli",
+    "Memur",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 9,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kaloriferci",
+     "count": 6297,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bahçıvan",
+     "count": 3101,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Memur",
+     "count": 110,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hemşire",
+     "count": 90,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 7,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Fizyoterapist",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 110,
+   "kind": "memur",
+   "summary": "Atatürk Üniversitesi KPSS 2026/2 ile 110 personel alacak. Kadro kontenjanları, nitelik kodları, mezuniyet şartları ve tercih tarihleri. İlan metninden: “…şartları belli oldu. Atatürk Üniversitesi bünyesinde Erzurum ilinde görevlendirilmek üzere 110 kişilik alım yapılacak. Kılavuzda 90 hemşire, 9 büro personeli, 7 destek personeli kontenjanı bulunuyor. Atatürk Üniversitesi kontenjan dağılımı Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 7 Lisans P3 103 Toplam 110 Kadro unvanı Kontenjan Hemşire 90 Büro Personeli 9 Destek Personeli 7 Diğer Sağlık Personeli 2 Fizyoterapist 2 Toplam 110…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Erzurum)",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "668262fab57d",
    "sector": "kamu",
    "family": "ofis",
@@ -14325,6 +14435,94 @@
    "tags": [],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "c2d4d1076910",
+   "sector": "kamu",
+   "family": null,
+   "title": "Nevşehir Hacı Bektaş Veli Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (Sözleşmeli Personel Alımı )",
+   "institution": "Nevşehir Hacı Bektaş Veli Üniversitesi",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "Nevşehir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Merkezi Yerleştirme (ÖSYM)",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (Nevşehir)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "f7edd3cfbe99",
+   "sector": "kamu",
+   "family": null,
+   "title": "Ege Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (Sözleşmeli Personel Alımı )",
+   "institution": "Ege Üniversitesi",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "İzmir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Merkezi Yerleştirme (ÖSYM)",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (İzmir)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "220a697563df",
@@ -18167,7 +18365,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-16",
    "deadline": "2026-12-28",
@@ -20880,6 +21078,78 @@
    "notified": true
   },
   {
+   "id": "8aebfd21e9a9",
+   "sector": "kamu",
+   "family": null,
+   "title": "TTK 101 KİT Personeli Alacak! KPSS 2026/2 ile",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ttk-101-kit-personeli-alacak-kpss-2026-2-ile",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Mühendis",
+     "count": 44,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Memur",
+     "count": 42,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 101,
+   "kind": "kit personeli",
+   "summary": "ÖSYM KPSS 2026/2 merkezi atama kılavuzunda Türkiye Taşkömürü Kurumu Genel Müdürlüğü için 101 kişilik kontenjan ayrıldı. Ön lisans ve lisans mezunlarına yönelik kadro ve pozisyonların başvuru şartları belli oldu.Türkiye Taşkömürü Kurumu Genel Müdürlüğü bünyesinde Zonguldak ilinde görevlendirilmek üzere 101 kişilik alım yapılacak. Kılavuzda 44 mühendis, 42 memur, 9 tekniker kontenjanı bulunuyor. Türkiye Taşkömürü Kurumu Genel […]",
+   "match": {
+    "level": "uygun_degil",
+    "score": 3,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "bbcdb2eb59ae",
    "sector": "kamu",
    "family": "ofis",
@@ -22435,17 +22705,17 @@
    "notified": true
   },
   {
-   "id": "ac0eda1d4c40",
+   "id": "4287f1db6eb2",
    "sector": "kamu",
    "family": null,
-   "title": "Hazine ve Maliye Bakanlığı - Hazine ve Maliye Müfettiş Yardımcılığı Giriş Sınavı İlanı (2027)",
-   "institution": "Hazine ve Maliye Bakanlığı – Teftiş Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
-   "publishedAt": "2026-12-17",
+   "title": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+   "institution": "T.c. Hazine ve Maliye Bakanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+   "publishedAt": "2026-12-18",
    "firstSeen": "2026-12-18",
    "deadline": "2027-01-15",
    "cities": [],
@@ -22469,16 +22739,22 @@
    "match": {
     "level": "uygun_degil",
     "score": 0,
-    "reasons": [],
+    "reasons": [
+     "KPSS en az 50 isteniyor (puanınız 76)"
+    ],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Sürücü belgesi şartı olabilir",
      "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
     ]
    },
-   "tags": [],
+   "tags": [
+    "Sözlü sınav",
+    "KPSS ≥ 50"
+   ],
    "isNew": true,
-   "notified": true
+   "notified": false
   },
   {
    "id": "9193fb2e73af",
@@ -23397,24 +23673,33 @@
    "id": "ad2ac2f4316d",
    "sector": "kamu",
    "family": null,
-   "title": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
+   "title": "Vergi Denetim Kurulu Başkanlığı 100 Vergi Müfettiş Yardımcısı Alacak",
    "institution": "T.c. Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
    "source": "ilangov",
    "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+   "url": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-vergi-denetim-kurulu-baskanligi-100-vergi-mufettis-yardimcisi-alacak",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-vergi-denetim-kurulu-baskanligi-100-vergi-mufettis-yardimcisi-alacak",
    "publishedAt": "2026-12-17",
    "firstSeen": "2026-12-17",
    "deadline": "2027-04-04",
    "cities": [],
    "scope": "ulusal",
    "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
    "rolesNote": null,
-   "headcount": null,
-   "kind": null,
+   "headcount": 100,
+   "kind": "vergi müfettiş yardımcısı",
    "summary": "",
    "match": {
     "level": "uygun_degil",
@@ -23424,7 +23709,8 @@
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
      "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
      "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
-     "Sürücü belgesi şartı olabilir"
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
     ]
    },
    "tags": [
