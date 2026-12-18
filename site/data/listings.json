@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T05:53:44.529Z",
- "digestDate": "2026-12-17",
+ "generatedAt": "2026-12-18T07:16:15.649Z",
+ "digestDate": "2026-12-18",
  "warnDate": null,
  "profile": {
   "puanTuru": "P94",
@@ -88,7 +88,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": null,
    "cachedAt": null
   },
@@ -98,7 +98,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 54,
+   "count": 55,
    "error": null,
    "cachedAt": null
   },
@@ -107,9 +107,10 @@
    "name": "ÖSYM Duyurular",
    "sector": "kamu",
    "url": "https://www.osym.gov.tr/Duyurular/Index",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 2,
+   "error": null,
+   "cachedAt": null
   },
   {
    "id": "isinolsa",
@@ -117,7 +118,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 23,
+   "count": 14,
    "error": null,
    "cachedAt": null
   },
@@ -145,7 +146,7 @@
    "sector": "ozel",
    "url": "https://www.secretcv.com/is-ilanlari/antalya-is-ilanlari",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null,
    "cachedAt": null
   },
@@ -276,7 +277,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "c89c02540ad1",
@@ -619,7 +620,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "02955a6b76d1",
@@ -703,7 +704,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "9400182e3957",
@@ -744,7 +745,7 @@
     "P94"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "9200737b2c33",
@@ -1283,7 +1284,7 @@
     "Lise"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "950c4aac3ac8",
@@ -1338,7 +1339,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "639cd57a4c58",
@@ -1491,7 +1492,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "aee9d370a559",
@@ -2185,78 +2186,6 @@
    "notified": true
   },
   {
-   "id": "48a373d368ba",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
-   "institution": "IKEA",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-18",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Mağazacılık / Perakendecilik",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": true,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Tercihen önlisans/lisans mezunu aranıyor",
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "6a6a599e47ff",
    "sector": "ozel",
    "family": "musteri",
@@ -2324,6 +2253,78 @@
     "Müşteri hizmetleri",
     "Lise",
     "Part Time"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "48a373d368ba",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
+   "institution": "IKEA",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "Mağazacılık / Perakendecilik",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": true,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Tercihen önlisans/lisans mezunu aranıyor",
+     "Tercihen İngilizce bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -5597,6 +5598,79 @@
    "notified": true
   },
   {
+   "id": "df93eddcf190",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Almanca Müşteri Temsilcisi Alanya Ofis 59.660 Tl + Prim",
+   "institution": "Asistanik İnsan Kaynakları",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
+   "applyUrl": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
+   "officialUrl": null,
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-18",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Part Time, Tam Zamanlı",
+    "model": null,
+    "branch": "Çağrı Merkezi",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [
+     "Almanca"
+    ],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 54,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Almanca bilgisi isteniyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise",
+    "Almanca",
+    "Part Time, Tam Zamanlı"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "2f149d91d215",
    "sector": "ozel",
    "family": "musteri",
@@ -5980,79 +6054,6 @@
    },
    "tags": [
     "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "df93eddcf190",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Almanca Müşteri Temsilcisi Alanya Ofis 59.660 Tl + Prim",
-   "institution": "Asistanik İnsan Kaynakları",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "applyUrl": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Part Time, Tam Zamanlı",
-    "model": null,
-    "branch": "Çağrı Merkezi",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [
-     "Almanca"
-    ],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Almanca bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise",
-    "Almanca",
-    "Part Time, Tam Zamanlı"
    ],
    "isNew": false,
    "notified": true
@@ -11416,6 +11417,47 @@
    "notified": true
   },
   {
+   "id": "1adfa1cf1129",
+   "sector": "kamu",
+   "family": null,
+   "title": "Elektrik Üretim Anonim Şirketi Genel Müdürlüğü - Elektrik Üretim Anonim Şirketi Genel Müdürlüğü - Sözleşmeli Personel Alımı",
+   "institution": "Elektrik Üretim Anonim Şirketi Genel Müdürlüğü – İnsan Kaynakları Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
+   "applyUrl": "https://ais.osym.gov.tr",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026",
+   "match": {
+    "level": "incele",
+    "score": 41,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "5a57a5f32611",
    "sector": "kamu",
    "family": null,
@@ -11455,48 +11497,6 @@
    ],
    "isNew": false,
    "notified": true
-  },
-  {
-   "id": "1adfa1cf1129",
-   "sector": "kamu",
-   "family": null,
-   "title": "Elektrik Üretim Anonim Şirketi Genel Müdürlüğü - Elektrik Üretim Anonim Şirketi Genel Müdürlüğü - Sözleşmeli Personel Alımı",
-   "institution": "Elektrik Üretim Anonim Şirketi Genel Müdürlüğü",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
-   "publishedAt": "2026-12-17",
-   "firstSeen": "2026-12-17",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": "sözleşmeli personel",
-   "summary": "Merkezi Yerleştirme (ÖSYM)",
-   "match": {
-    "level": "incele",
-    "score": 41,
-    "reasons": [
-     "KPSS puanıyla merkezi yerleştirme"
-    ],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "ÖSYM yerleştirme"
-   ],
-   "isNew": false,
-   "notified": false
   },
   {
    "id": "53047d85f1c4",
@@ -12395,15 +12395,15 @@
    "sector": "kamu",
    "family": null,
    "title": "Et ve Süt Kurumu Genel Müdürlüğü - Ösym Merkezi Yerleştirme Duyurusu",
-   "institution": "Et ve Süt Kurumu",
+   "institution": "Et ve Süt Kurumu Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
    "source": "kariyerkapisi",
    "sourceName": "Kariyer Kapısı (e-Devlet)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
+   "applyUrl": "https://www.turkiye.gov.tr/et-ve-sut-kariyer-kapisi-kamu-ise-alim",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
    "publishedAt": "2026-12-17",
    "firstSeen": "2026-12-17",
-   "deadline": null,
+   "deadline": "2026-12-24",
    "cities": [],
    "scope": "ulusal",
    "positions": [],
@@ -12412,7 +12412,7 @@
    "rolesNote": null,
    "headcount": null,
    "kind": null,
-   "summary": "Merkezi Yerleştirme (ÖSYM)",
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026",
    "match": {
     "level": "incele",
     "score": 37,
@@ -12421,30 +12421,29 @@
     ],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
     ]
    },
    "tags": [
     "ÖSYM yerleştirme"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "59edecb87bcf",
    "sector": "kamu",
    "family": null,
    "title": "Sağlık Bakanlığı - Sağlık Bakanlığı - Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü 2026/2 Ösym Merkezi Yerleştirme Duyurusu",
-   "institution": "Sağlık Bakanlığı",
+   "institution": "Sağlık Bakanlığı – Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü",
    "source": "kariyerkapisi",
    "sourceName": "Kariyer Kapısı (e-Devlet)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+   "applyUrl": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
    "publishedAt": "2026-12-17",
    "firstSeen": "2026-12-17",
-   "deadline": null,
+   "deadline": "2026-12-24",
    "cities": [],
    "scope": "ulusal",
    "positions": [],
@@ -12453,7 +12452,7 @@
    "rolesNote": null,
    "headcount": null,
    "kind": null,
-   "summary": "B Grubu Memur",
+   "summary": "B Grubu Memur, · Başvuru başlangıcı: 17.12.2026",
    "match": {
     "level": "incele",
     "score": 37,
@@ -12462,15 +12461,15 @@
     ],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
     ]
    },
    "tags": [
+    "Mülakatsız",
     "ÖSYM yerleştirme"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "6024fd575067",
@@ -13432,6 +13431,90 @@
    "notified": true
   },
   {
+   "id": "a4465cbdd985",
+   "sector": "kamu",
+   "family": null,
+   "title": "Bingöl Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu",
+   "institution": "Bingöl Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
+   "applyUrl": "https://www.turkiye.gov.tr/bingol-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Bingöl"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (Bingöl)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "79aa3a602428",
+   "sector": "kamu",
+   "family": null,
+   "title": "İnönü Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (2026-02)",
+   "institution": "İnönü Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+   "applyUrl": "https://www.turkiye.gov.tr/inonu-universitesi-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Malatya"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Merkezi Yerleştirme (ÖSYM), · Başvuru başlangıcı: 17.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (Malatya)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "9beac9daa8d4",
    "sector": "kamu",
    "family": null,
@@ -13507,6 +13590,49 @@
     ],
     "warnings": [
      "Antalya dışında (Ağrı)",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "1b62307b62ee",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kırşehir Ahi Evran Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (Sözleşmeli Personel Alımı )",
+   "institution": "Kırşehir Ahi Evran Üniversitesi Rektörlüğü – Personel Daire Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+   "applyUrl": "https://ais.osym.gov.tr",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Kırşehir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (Kırşehir)",
      "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
     ]
    },
@@ -13619,7 +13745,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "6e9fe05142ed",
@@ -13680,7 +13806,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "f6868130f4ee",
@@ -13797,7 +13923,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "2e09cbae117c",
@@ -14043,7 +14169,7 @@
     "P94 ≥ 65"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "62d643ae604c",
@@ -14199,136 +14325,6 @@
    "tags": [],
    "isNew": false,
    "notified": true
-  },
-  {
-   "id": "a4465cbdd985",
-   "sector": "kamu",
-   "family": null,
-   "title": "Bingöl Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu",
-   "institution": "Bingöl Üniversitesi",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-   "publishedAt": "2026-12-17",
-   "firstSeen": "2026-12-17",
-   "deadline": null,
-   "cities": [
-    "Bingöl"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "Merkezi Yerleştirme (ÖSYM)",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "KPSS puanıyla merkezi yerleştirme"
-    ],
-    "warnings": [
-     "Antalya dışında (Bingöl)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "ÖSYM yerleştirme"
-   ],
-   "isNew": false,
-   "notified": false
-  },
-  {
-   "id": "79aa3a602428",
-   "sector": "kamu",
-   "family": null,
-   "title": "İnönü Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (2026-02)",
-   "institution": "İnönü Üniversitesi",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
-   "publishedAt": "2026-12-17",
-   "firstSeen": "2026-12-17",
-   "deadline": null,
-   "cities": [
-    "Malatya"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "Merkezi Yerleştirme (ÖSYM)",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "KPSS puanıyla merkezi yerleştirme"
-    ],
-    "warnings": [
-     "Antalya dışında (Malatya)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "ÖSYM yerleştirme"
-   ],
-   "isNew": false,
-   "notified": false
-  },
-  {
-   "id": "1b62307b62ee",
-   "sector": "kamu",
-   "family": null,
-   "title": "Kırşehir Ahi Evran Üniversitesi Rektörlüğü - Ösym Merkezi Yerleştirme Duyurusu (Sözleşmeli Personel Alımı )",
-   "institution": "Kırşehir Ahi Evran Üniversitesi",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
-   "publishedAt": "2026-12-17",
-   "firstSeen": "2026-12-17",
-   "deadline": null,
-   "cities": [
-    "Kırşehir"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": "sözleşmeli personel",
-   "summary": "Merkezi Yerleştirme (ÖSYM)",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "KPSS puanıyla merkezi yerleştirme"
-    ],
-    "warnings": [
-     "Antalya dışında (Kırşehir)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "ÖSYM yerleştirme"
-   ],
-   "isNew": false,
-   "notified": false
   },
   {
    "id": "220a697563df",
@@ -16476,7 +16472,7 @@
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "f13ace433287",
@@ -16704,7 +16700,7 @@
     "Sözlü sınav"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "8af218146637",
@@ -18227,7 +18223,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87224/orman-genel-mudurlugu-76-sozlesmeli-guvenlik-gorevlisi-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-16",
    "deadline": "2026-12-28",
@@ -19412,76 +19408,6 @@
    "notified": true
   },
   {
-   "id": "3fd1e9e1a338",
-   "sector": "kamu",
-   "family": null,
-   "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı",
-   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
-   "source": "ilangov",
-   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
-   "url": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "deadline": "2026-12-23",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Alan Uzmanı 1",
-     "count": 10,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Alan Uzmanı 4",
-     "count": 4,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Alan Uzmanı 2",
-     "count": 3,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Alan Uzmanı 3",
-     "count": 3,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 4,
-   "rolesNote": null,
-   "headcount": 20,
-   "kind": null,
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
-    "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
-    ]
-   },
-   "tags": [
-    "Kariyer Kapısı"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "b07849a65616",
    "sector": "kamu",
    "family": null,
@@ -19584,6 +19510,146 @@
    "notified": true
   },
   {
+   "id": "2024f7412a31",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (Tika) - Sözleşmeli Alan Uzmanı Alım İlanı",
+   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (Tika) – Personel ve Destek Hizmetleri Dairesi Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+   "applyUrl": "https://www.turkiye.gov.tr/tvka-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-18",
+   "deadline": "2026-12-23",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Alan Uzmanı 1",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 4",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 2",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 3",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": null,
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
+   "id": "3fd1e9e1a338",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Sözleşmeli Alan Uzmanı Alım İlanı",
+   "institution": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
+   "publishedAt": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "deadline": "2026-12-23",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Alan Uzmanı 1",
+     "count": 10,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 4",
+     "count": 4,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 2",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Alan Uzmanı 3",
+     "count": 3,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 4,
+   "rolesNote": null,
+   "headcount": 20,
+   "kind": null,
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 14.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "953eedc43081",
    "sector": "kamu",
    "family": null,
@@ -19593,7 +19659,7 @@
    "sourceName": "Memurlar.net İlan",
    "url": "https://ilan.memurlar.net/ilan/87209/marmara-universitesi-3-sozlesmeli-personel-alacak.html",
    "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
    "publishedAt": "2026-12-11",
    "firstSeen": "2026-12-13",
    "deadline": "2026-12-25",
@@ -21621,7 +21687,7 @@
     "Sözlü sınav"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "8a9bf25f34b3",
@@ -22369,6 +22435,52 @@
    "notified": true
   },
   {
+   "id": "ac0eda1d4c40",
+   "sector": "kamu",
+   "family": null,
+   "title": "Hazine ve Maliye Bakanlığı - Hazine ve Maliye Müfettiş Yardımcılığı Giriş Sınavı İlanı (2027)",
+   "institution": "Hazine ve Maliye Bakanlığı – Teftiş Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
+   "publishedAt": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "deadline": "2027-01-15",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "A Grubu Memur (Kariyer Meslek), · Başvuru başlangıcı: 04.01.2027",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "9193fb2e73af",
    "sector": "kamu",
    "family": null,
@@ -22419,7 +22531,7 @@
     "Sözlü sınav"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "fe36adc3a615",
@@ -22569,6 +22681,69 @@
     "Sözlü sınav"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "5809deb11f48",
+   "sector": "kamu",
+   "family": null,
+   "title": "Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+   "institution": "Adıyaman Belediye Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2027-01-27",
+   "cities": [
+    "Adıyaman"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Mimar",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Memur",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "memur",
+   "summary": "İlan metninden: “…En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P3 En az 65 Puan BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1- BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Antalya dışında (Adıyaman)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -22758,7 +22933,7 @@
     "Uygulama sınavı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "c8c31a3c3717",
@@ -22809,7 +22984,7 @@
     "Sözlü sınav"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "2b03378de0ed",
@@ -22935,7 +23110,7 @@
     "Uygulama sınavı"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "548c9d7079b7",
@@ -22998,7 +23173,67 @@
     "Sözlü sınav"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
+  },
+  {
+   "id": "211f08d0ee40",
+   "sector": "kamu",
+   "family": null,
+   "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+   "institution": "Mersin Büyükşehir Belediye Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "deadline": "2027-02-15",
+   "cities": [
+    "Mersin"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 40,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İtfaiye Eri",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 40,
+   "kind": "zabıta memuru",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Mersin)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Uygulama sınavı"
+   ],
+   "isNew": true,
+   "notified": true
   },
   {
    "id": "5077937426f8",
@@ -23103,7 +23338,7 @@
     "KPSS ≥ 60"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "d8c0946baf8c",
@@ -23196,7 +23431,7 @@
     "Sözlü sınav"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "c23ab75ea6d9",
@@ -23643,7 +23878,7 @@
    },
    "tags": [],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "263241583249",
