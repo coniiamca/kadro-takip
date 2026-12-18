@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-18",
+ "savedAt": "2026-12-19",
  "items": [
   {
    "idKey": "elemannet:4821380",
@@ -31,43 +31,6 @@
     "langPref": [],
     "age": [
      23,
-     40
-    ],
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   }
-  },
-  {
-   "idKey": "elemannet:4810484",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "Segesta Kitap Kırtasiye Dağıtım",
-   "url": "https://www.eleman.net/is-ilani/on-muhasebe-elemani-i4810484",
-   "applyUrl": "https://www.eleman.net/is-ilani/on-muhasebe-elemani-i4810484",
-   "publishedAt": "2026-12-09",
-   "deadline": "2026-12-18",
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Muratpaşa",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": null,
-    "edu": null,
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 3,
-    "lang": [],
-    "langPref": [],
-    "age": [
-     18,
      40
     ],
     "male": false,
