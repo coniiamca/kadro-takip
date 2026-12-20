@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T07:04:23.545Z",
- "digestDate": "2026-12-19",
+ "generatedAt": "2026-12-20T07:16:16.182Z",
+ "digestDate": "2026-12-20",
  "warnDate": null,
  "profile": {
   "puanTuru": "P94",
@@ -279,7 +279,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "76a868f6e016",
@@ -382,7 +382,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "93d3be1bc3e6",
@@ -1339,7 +1339,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "2fd01132bc0f",
@@ -1439,7 +1439,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "720fec98d1da",
@@ -1618,7 +1618,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "5bc10d0ac7f4",
@@ -1708,7 +1708,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "bfb89adf4862",
@@ -5576,7 +5576,7 @@
     "KPSS'siz"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "1cf8e6e6e0f1",
@@ -7767,7 +7767,7 @@
     "Lise"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "64a9ef8f4c2c",
@@ -11382,7 +11382,7 @@
     "P94 ≥ 60"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "1b01cbbdc928",
@@ -12034,7 +12034,7 @@
     "ÖSYM yerleştirme"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "64d932cd3f90",
@@ -14800,7 +14800,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "4040f04ec20b",
@@ -14952,7 +14952,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "ff888850e55f",
@@ -15280,7 +15280,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "04a4b421eea6",
@@ -15328,7 +15328,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "99932731bc9c",
@@ -15944,7 +15944,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "923efc31a16b",
@@ -15992,7 +15992,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "4de720848487",
@@ -16304,7 +16304,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "0084d3f959e6",
@@ -16352,7 +16352,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "5de8f9e998af",
@@ -16408,7 +16408,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "5aaed176f3aa",
@@ -16822,7 +16822,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "a9dadc09eb5d",
@@ -18042,7 +18042,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "f786ff866699",
@@ -18632,7 +18632,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "14501b6deef8",
@@ -18854,7 +18854,7 @@
     "Kariyer Kapısı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "8421bb000e71",
@@ -20053,7 +20053,7 @@
     "ÖSYM yerleştirme"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "96f49e1ca9da",
@@ -20296,7 +20296,7 @@
     "KPSS'siz"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "758e08d04e0b",
@@ -20677,7 +20677,7 @@
     "Sözlü sınav"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "d02421e85784",
@@ -20774,7 +20774,7 @@
     "KPSS'siz"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "26c98b0052f2",
@@ -22198,7 +22198,7 @@
     "Uygulama sınavı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "8228f83a9343",
@@ -22252,7 +22252,7 @@
     "Uygulama sınavı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "d7e10bcdfb9b",
@@ -22638,7 +22638,7 @@
     "Uygulama sınavı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "17a30eda52e0",
@@ -22690,7 +22690,7 @@
     "Uygulama sınavı"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "5077937426f8",
