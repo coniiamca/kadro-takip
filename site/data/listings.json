@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:46:39.712Z",
+ "generatedAt": "2026-12-20T22:48:17.131Z",
  "digestDate": "2026-12-20",
  "warnDate": null,
  "profile": {
@@ -97,7 +97,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 52,
+   "count": 54,
    "error": null,
    "cachedAt": null
   },
@@ -117,7 +117,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 25,
+   "count": 27,
    "error": null,
    "cachedAt": null
   },
@@ -127,7 +127,7 @@
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null,
    "cachedAt": null
   },
@@ -278,7 +278,7 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -381,8 +381,158 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
+  },
+  {
+   "id": "bdf24ad54930",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Ulaştırma ve Altyapı Bakanlığı KPSS 2026/2 İle 46 Personel Alımı Yapacak!",
+   "institution": "Ulaştırma ve Altyapı Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/ulastirma-ve-altyapi-bakanligi-kpss-2026-2-ile-46-personel-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://ais.osym.gov.tr",
+   "publishedAt": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-24",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Büro Personeli",
+    "VHKİ",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 2,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "VHKİ",
+     "count": 1,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mütercim",
+     "count": 4082,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 16,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Memur",
+     "count": 14,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 11,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 9,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 6,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kaloriferci",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Aşçı",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 12,
+   "rolesNote": null,
+   "headcount": 46,
+   "kind": "personel",
+   "summary": "Ulaştırma ve Altyapı Bakanlığı KPSS 2026/2 ile 46 personel alacak. Lise, ön lisans ve lisans kontenjanları, nitelik kodları ve başvuru şartları. İlan metninden: “…adayların kadroya ilişkin diğer özel şartları da taşımaları gerekecek. Personel Alımı Kontenjan Dağılımı Eğitim düzeyi KPSS puan türü Kontenjan Lise P94 9 Ön lisans P93 8 Lisans P3 29 Toplam 46 Hangi Kadrolarda Personel Alınacak? Kadro Kontenjan Mühendis 16 Denizcilik Sörvey Mühendisi 11 Destek Personeli 9 Koruma ve Güvenlik Görevlisi 4 Tekniker 2 Büro Personeli 2 Teknisyen 1 Veri Hazırlama ve Kontrol İşletmeni 1 Toplam 46 Lise Mezunu 9 Personel…”",
+   "match": {
+    "level": "uygun",
+    "score": 100,
+    "reasons": [
+     "İlan metninde Antalya geçiyor",
+     "Hedef kadro: Büro Personeli, VHKİ",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Bilgisayar işletmenliği sertifikası istenebilir (sizde yok)"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "93d3be1bc3e6",
@@ -1014,6 +1164,129 @@
    "notified": true
   },
   {
+   "id": "cd48ba22d124",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Kültür Bakanlığı KPSS’li ve KPSS’siz 15 Personel Alacak! Lise Mezunu da Başvurabilecek",
+   "institution": "Kültür Bakanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kultur-bakanligi-kpssli-ve-kpsssiz-15-personel-alacak-lise-mezunu-da-basvurabilecek",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-11",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi"
+   ],
+   "roles": [
+    {
+     "name": "Büro Görevlisi",
+     "count": 70,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 70,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 70,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şehir Plancısı",
+     "count": 70,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şoför",
+     "count": 70,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Aşçı",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "İşçi",
+     "count": 15,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 9,
+   "rolesNote": null,
+   "headcount": 15,
+   "kind": "personel",
+   "summary": "Kültür ve Turizm Bakanlığı 15 sürekli işçi alacak. KPSS'siz ve 60 KPSS ile başvuru imkanı sunulan ilanda lise, ön lisans ve lisans mezunu kadroları açıklandı. İlan metninden: “…sağlayan adayların tamamı Her iki başvuru seçeneğinde de adayların arazi ve şantiye şartlarında çalışmaya engel bir durumunun bulunmaması gerekiyor. Lise Mezunlarına 60 KPSS Puanıyla 3 Farklı Meslekte Alım Başkanlık, lise ve dengi okul mezunları arasından şoför, aşçı ve temizlik görevlisi istihdam edecek.…”",
+   "match": {
+    "level": "uygun",
+    "score": 96,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi",
+     "Lise mezunları başvurabiliyor",
+     "Büro yönetimi alanı aranıyor (alanınız)",
+     "KPSS en az 60 isteniyor (puanınız 76)",
+     "KPSS şartı aranmıyor"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi",
+    "Sözlü sınav",
+    "Lise",
+    "P94 ≥ 60",
+    "KPSS'siz"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "9400182e3957",
    "sector": "kamu",
    "family": null,
@@ -1053,6 +1326,110 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "974a37fd7885",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Cumhurbaşkanlığı Devlet Arşivleri 30 Personel Alımı Yapacak",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/cumhurbaskanligi-devlet-arsivleri-30-personel-alimi-yapacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-31",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro Personeli",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 70,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 70,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Aşçı",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bahçıvan",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 60,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 12,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 30,
+   "kind": "personel",
+   "summary": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 personel alacak. 26 kontenjana 60 KPSS ile başvuru yapılabilecek. Lise, ön lisans ve lisans şartları açıklandı. İlan metninden: “…ve lisans mezunu 30 sözleşmeli personel alımı yapacak. Ankara ve İstanbul’da gerçekleştirilecek alımlarda temizlik personeli, güvenlik görevlisi, büro personeli, teknisyen ve aşçı kadroları bulunuyor. Başvurular 21 Aralık’ta başlıyor. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı personel alımı ilanı… …alımlarda öğrenim seviyesine göre en az 60 veya 70 KPSS puanı aranacak. Kadın ve erkek adayların başvuru yapabileceği ilanda en fazla kontenjan ise lise mezunlarına ayrıldı. Başvurular 21-31 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden gerçekleştirilecek. Devlet Arşivleri Başkanlığı 30 Personel…”",
+   "match": {
+    "level": "uygun",
+    "score": 91,
+    "reasons": [
+     "Hedef kadro: Büro Personeli",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "9200737b2c33",
@@ -1338,7 +1715,7 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -1438,7 +1815,7 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -1617,7 +1994,7 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -1707,7 +2084,7 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -2821,78 +3198,6 @@
    "notified": true
   },
   {
-   "id": "48a373d368ba",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
-   "institution": "IKEA",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Mağazacılık / Perakendecilik",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": true,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Tercihen önlisans/lisans mezunu aranıyor",
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "6a6a599e47ff",
    "sector": "ozel",
    "family": "musteri",
@@ -2905,7 +3210,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -2960,6 +3265,78 @@
     "Müşteri hizmetleri",
     "Lise",
     "Part Time"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "48a373d368ba",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
+   "institution": "IKEA",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "Mağazacılık / Perakendecilik",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": true,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Tercihen önlisans/lisans mezunu aranıyor",
+     "Tercihen İngilizce bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -5575,7 +5952,7 @@
     "Lise",
     "KPSS'siz"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -5591,7 +5968,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-07",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -5966,7 +6343,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6016,79 +6393,6 @@
    "tags": [
     "Müşteri hizmetleri",
     "Lise"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "df93eddcf190",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Almanca Müşteri Temsilcisi Alanya Ofis 59.660 Tl + Prim",
-   "institution": "Asistanik İnsan Kaynakları",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "applyUrl": "https://www.secretcv.com/asistanik-insan-kaynaklari/almanca-musteri-temsilcisi-alanya-ofis-59-660-tl-prim-is-ilanlari-1883984",
-   "officialUrl": null,
-   "publishedAt": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-18",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Part Time, Tam Zamanlı",
-    "model": null,
-    "branch": "Çağrı Merkezi",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [
-     "Almanca"
-    ],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 54,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Almanca bilgisi isteniyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise",
-    "Almanca",
-    "Part Time, Tam Zamanlı"
    ],
    "isNew": false,
    "notified": true
@@ -7766,7 +8070,7 @@
     "Kariyer Kapısı",
     "Lise"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -8444,76 +8748,6 @@
    },
    "tags": [
     "Operasyon"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "b7450c250c45",
-   "sector": "ozel",
-   "family": "muhasebe",
-   "title": "Muhasebe Elemanı",
-   "institution": "Akça Şirketler Topluluğu",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
-   "applyUrl": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
-   "officialUrl": null,
-   "publishedAt": "2026-12-18",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Makine",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": 2,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": true,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "incele",
-    "score": 45,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Muhasebe",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "En az 2 yıl deneyim isteniyor",
-     "İlan erkek aday arıyor görünüyor"
-    ]
-   },
-   "tags": [
-    "Muhasebe",
-    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -9369,6 +9603,76 @@
    "notified": true
   },
   {
+   "id": "b7450c250c45",
+   "sector": "ozel",
+   "family": "muhasebe",
+   "title": "Muhasebe Elemanı",
+   "institution": "Akça Şirketler Topluluğu",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
+   "applyUrl": "https://www.secretcv.com/akca-sirketler-toplulugu/muhasebe-elemani-is-ilanlari-1884308",
+   "officialUrl": null,
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "Makine",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": false,
+    "exp": "var",
+    "expYears": 2,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": true,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "incele",
+    "score": 41,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Muhasebe",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "En az 2 yıl deneyim isteniyor",
+     "İlan erkek aday arıyor görünüyor"
+    ]
+   },
+   "tags": [
+    "Muhasebe",
+    "Lise"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
    "id": "9c5bf78875bb",
    "sector": "ozel",
    "family": "operasyon",
@@ -10212,6 +10516,141 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "dcecf9871302",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 77 Sürekli İşçi Alımı",
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 77,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 77,
+   "kind": "sürekli işçi",
+   "summary": "İşçi İlanları",
+   "match": {
+    "level": "incele",
+    "score": 29,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "12bb608848e8",
+   "sector": "kamu",
+   "family": null,
+   "title": "Devlet Tiyatroları Genel Müdürlüğü - Devlet Tiyatroları Genel Müdürlüğü 4/b Sözleşmeli Personel Alımı İlanı",
+   "institution": "Devlet Tiyatroları Genel Müdürlüğü",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları",
+   "match": {
+    "level": "incele",
+    "score": 29,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "05e98ab73856",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kültür ve Turizm Bakanlığı - Kapadokya Alan Başkanlığı 15 Sürekli İşçi Personel Alım İlanı",
+   "institution": "Kültür ve Turizm Bakanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "publishedAt": null,
+   "firstSeen": "2026-12-21",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "İşçi",
+     "count": 15,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 15,
+   "kind": "sürekli işçi personel",
+   "summary": "İşçi İlanları",
+   "match": {
+    "level": "incele",
+    "score": 29,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sürekli işçi"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "c39a54e9e08b",
@@ -11381,7 +11820,7 @@
     "Lise",
     "P94 ≥ 60"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -12033,7 +12472,7 @@
     "Sözlü sınav",
     "ÖSYM yerleştirme"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -12166,396 +12605,6 @@
     "Uygulama sınavı",
     "Lise",
     "KPSS ≥ 60"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "14446cc0945e",
-   "sector": "kamu",
-   "family": null,
-   "title": "Sinop Belediyesi 20 İşçi Alacak",
-   "institution": "Sinop Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87260/sinop-belediyesi-20-isci-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-17",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Sinop"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 20,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 20,
-   "kind": "işçi",
-   "summary": "Sinop Belediyesi 20 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Sinop)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "907f32b91437",
-   "sector": "kamu",
-   "family": null,
-   "title": "Bilecik Bayırköy Belediyesi 1 İşçi Alacak",
-   "institution": "Bilecik Bayırköy Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87245/bilecik-bayirkoy-belediyesi-1-isci-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-17",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Bilecik"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "işçi",
-   "summary": "Bilecik Bayırköy Belediyesi 1 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Bilecik)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "086a77c94f22",
-   "sector": "kamu",
-   "family": null,
-   "title": "Sinop Belediyesi 20 İşçi Alacak",
-   "institution": "Sinop Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87260",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Sinop"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 20,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 20,
-   "kind": "işçi",
-   "summary": "Sinop Belediyesi 20 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Sinop)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "1ab984d4c086",
-   "sector": "kamu",
-   "family": null,
-   "title": "Nazimiye SYDV Geçici 3 İşçi Alacak",
-   "institution": null,
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87259",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 3,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 3,
-   "kind": "işçi",
-   "summary": "Nazimiye SYDV Geçici 3 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (başka ildeki yerel kurum)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "e3c8914cade6",
-   "sector": "kamu",
-   "family": null,
-   "title": "Mersin Mutlu Mezitli Tarım 1 İşçi Alacak",
-   "institution": null,
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87258",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Mersin"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "işçi",
-   "summary": "Mersin Mutlu Mezitli Tarım 1 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Mersin)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "18528a3c92ea",
-   "sector": "kamu",
-   "family": null,
-   "title": "Bursa Yenişehir Belediyesi Geçici 1 İşçi Alacak",
-   "institution": "Bursa Yenişehir Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87248",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Bursa"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "işçi",
-   "summary": "Bursa Yenişehir Belediyesi 1 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Bursa)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "80451b723ee2",
-   "sector": "kamu",
-   "family": null,
-   "title": "Bilecik Bayırköy Belediyesi 1 İşçi Alacak",
-   "institution": "Bilecik Bayırköy Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87245",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Bilecik"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 1,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 1,
-   "kind": "işçi",
-   "summary": "Bilecik Bayırköy Belediyesi 1 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Bilecik)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "74b90bb60cd2",
-   "sector": "kamu",
-   "family": null,
-   "title": "Kütahya Altıntaş SYDV Geçici 2 İşçi Alacak",
-   "institution": null,
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87244",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-17",
-   "cities": [
-    "Kütahya"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 2,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 2,
-   "kind": "işçi",
-   "summary": "Kütahya Altıntaş SYDV Geçici 2 İşçi Alacak. Son başvuru tarihi 17 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Kütahya)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
    ],
    "isNew": false,
    "notified": true
@@ -14799,7 +14848,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -14951,7 +15000,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -15279,7 +15328,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -15327,7 +15376,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -15943,7 +15992,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -15991,7 +16040,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16303,7 +16352,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16351,7 +16400,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16407,7 +16456,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -16821,7 +16870,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -17264,180 +17313,8 @@
     "Lise",
     "P94"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
-  },
-  {
-   "id": "4bb450bc2df7",
-   "sector": "kamu",
-   "family": null,
-   "title": "Karayolları Genel Müdürlüğü - Sözleşmeli Personel Alım - 14 Adet",
-   "institution": "Karayolları Genel Müdürlüğü – Personel Dairesi Başkanlığı",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-   "applyUrl": "https://www.turkiye.gov.tr/karayollari-kariyer-kapisi-kamu-ise-alim",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-   "publishedAt": "2026-12-03",
-   "firstSeen": "2026-12-15",
-   "deadline": "2026-12-17",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Büro Personeli",
-     "count": 4,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "İnşaat Mühendisi",
-     "count": 4,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Elektrik-Elektronik Mühendisi",
-     "count": 2,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Harita Mühendisi",
-     "count": 2,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "İnşaat Teknikeri",
-     "count": 1,
-     "level": "onlisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Makine Mühendisi",
-     "count": 1,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 6,
-   "rolesNote": null,
-   "headcount": 14,
-   "kind": "sözleşmeli personel",
-   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 03.12.2026 İlan metninden: “…adaylar için seyahate ve/veya arazide çalışmaya elverişli olmak. 2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak 3) Büro personeli pozisyonu için MEB onaylı bilgisayar sertifikasına sahip olmak veya üniversitede bilgisayar dersi aldığını gösterir transkript belgesi. 4) Tüm…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
-    "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
-    ]
-   },
-   "tags": [
-    "Kariyer Kapısı"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "09a7f0cdaced",
-   "sector": "kamu",
-   "family": null,
-   "title": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak",
-   "institution": "Karayolları Genel Müdürlüğü",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87150/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak.html",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-   "publishedAt": "2026-12-03",
-   "firstSeen": "2026-12-11",
-   "deadline": "2026-12-17",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [
-    {
-     "name": "Büro Personeli",
-     "count": 4,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "İnşaat Mühendisi",
-     "count": 4,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Elektrik-Elektronik Mühendisi",
-     "count": 2,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Harita Mühendisi",
-     "count": 2,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "İnşaat Teknikeri",
-     "count": 1,
-     "level": "onlisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    },
-    {
-     "name": "Makine Mühendisi",
-     "count": 1,
-     "level": "lisans",
-     "fit": "kapali",
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 6,
-   "rolesNote": null,
-   "headcount": 14,
-   "kind": "sözleşmeli personel",
-   "summary": "Karayolları Genel Müdürlüğü 14 sözleşmeli personel alacak. Son başvuru tarihi 17 Aralık 2026 İlan metninden: “…adaylar için seyahate ve/veya arazide çalışmaya elverişli olmak. 2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak 3) Büro personeli pozisyonu için MEB onaylı bilgisayar sertifikasına sahip olmak veya üniversitede bilgisayar dersi aldığını gösterir transkript belgesi. 4) Tüm…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 12,
-    "reasons": [],
-    "warnings": [
-     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
-    ]
-   },
-   "tags": [
-    "Kariyer Kapısı"
-   ],
-   "isNew": false,
-   "notified": true
   },
   {
    "id": "3674d84257ca",
@@ -18094,7 +17971,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -18684,7 +18561,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -18906,7 +18783,7 @@
    "tags": [
     "Kariyer Kapısı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -20105,7 +19982,7 @@
     "Sözlü sınav",
     "ÖSYM yerleştirme"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -20348,7 +20225,7 @@
     "Uygulama sınavı",
     "KPSS'siz"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -20534,6 +20411,56 @@
    "tags": [],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "2c6834427937",
+   "sector": "kamu",
+   "family": null,
+   "title": "İSKİ müfettiş yardımcısı alımı: 5 kadro için başvurular 21 Aralık’ta",
+   "institution": null,
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/iski-mufettis-yardimcisi-alimi",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-28",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Müfettiş Yardımcısı",
+     "count": null,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "İSKİ müfettiş yardımcısı alımı için 5 kadro açıldı. 21–28 Aralık 2026 başvuru takvimi, KPSS P48 şartı ve yazılı sınav bilgileri.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "Memur kadrosu var"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "dff408edbb7a",
@@ -20729,7 +20656,7 @@
     "4/B Sözleşmeli",
     "Sözlü sınav"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -20826,7 +20753,7 @@
     "Sözlü sınav",
     "KPSS'siz"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -22250,7 +22177,7 @@
     "Sözlü sınav",
     "Uygulama sınavı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -22304,7 +22231,7 @@
     "Sözlü sınav",
     "Uygulama sınavı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -22690,7 +22617,7 @@
    "tags": [
     "Uygulama sınavı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -22742,7 +22669,7 @@
    "tags": [
     "Uygulama sınavı"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
