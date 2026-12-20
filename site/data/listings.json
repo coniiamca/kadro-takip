@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:16:16.182Z",
+ "generatedAt": "2026-12-20T13:46:39.712Z",
  "digestDate": "2026-12-20",
  "warnDate": null,
  "profile": {
@@ -127,7 +127,7 @@
    "sector": "kamu",
    "url": "https://kpsshaber.net/",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": null,
    "cachedAt": null
   },
@@ -2821,78 +2821,6 @@
    "notified": true
   },
   {
-   "id": "6a6a599e47ff",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Part Tıme Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
-   "institution": "IKEA",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
-   "applyUrl": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-20",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Part Time",
-    "model": null,
-    "branch": "Mağazacılık / Perakendecilik",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise",
-    "Part Time"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "48a373d368ba",
    "sector": "ozel",
    "family": "musteri",
@@ -2960,6 +2888,78 @@
    "tags": [
     "Müşteri hizmetleri",
     "Lise"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "6a6a599e47ff",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Part Tıme Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
+   "institution": "IKEA",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
+   "applyUrl": "https://www.secretcv.com/ikea/part-time-musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1876904",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-20",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Part Time",
+    "model": null,
+    "branch": "Mağazacılık / Perakendecilik",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Tercihen İngilizce bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise",
+    "Part Time"
    ],
    "isNew": false,
    "notified": true
@@ -17213,6 +17213,59 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "68dae7f5e2b8",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kadıköy Belediyesi 31 zabıta alacak: Başvuru martta",
+   "institution": "Kadıköy Belediyesi",
+   "source": "kpsshaber",
+   "sourceName": "KPSS Haber",
+   "url": "https://kpsshaber.net/kadikoy-belediyesi-31-zabita-alimi-2027",
+   "applyUrl": null,
+   "officialUrl": null,
+   "publishedAt": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "deadline": "2027-03-19",
+   "cities": [],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Zabıta Memuru",
+     "count": 31,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 31,
+   "kind": "zabıta",
+   "summary": "Kadıköy Belediyesi 31 zabıta memuru alacak. KPSS tabanı 65; lise, ön lisans ve lisans kontenjanı ile 15–19 Mart 2027 başvuru detayları. İlan metninden: “…kadro grubunda 2026 KPSS taban puanı 65. Mesleki ve teknik Anadolu lisesi ya da teknik ve endüstri meslek lisesi mezunlarına ayrılan 11 kadro için P94 ve en az B sınıfı ehliyet isteniyor. Bu grupta dokuz erkek, iki kadın kadrosu bulunuyor. Herhangi bir ön lisans programından mezun olanlar P93…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 13,
+    "reasons": [
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (başka ildeki yerel kurum)",
+     "Sürücü belgesi şartı olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "Uygulama sınavı",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "4bb450bc2df7",
