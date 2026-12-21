@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T22:48:17.131Z",
- "digestDate": "2026-12-20",
+ "generatedAt": "2026-12-21T07:16:08.718Z",
+ "digestDate": "2026-12-21",
  "warnDate": null,
  "profile": {
   "puanTuru": "P94",
@@ -87,7 +87,7 @@
    "sector": "kamu",
    "url": "https://www.ilan.gov.tr/",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "error": null,
    "cachedAt": null
   },
@@ -97,7 +97,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 54,
+   "count": 57,
    "error": null,
    "cachedAt": null
   },
@@ -532,7 +532,7 @@
     "P94"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "93d3be1bc3e6",
@@ -1284,7 +1284,7 @@
     "KPSS'siz"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "9400182e3957",
@@ -1429,7 +1429,7 @@
     "P94 ≥ 60"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "9200737b2c33",
@@ -2504,6 +2504,50 @@
     "P94"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "d9ad4d2daa71",
+   "sector": "kamu",
+   "family": null,
+   "title": "KGM 30 Personel Alımı Yapacak! KPSS Yok",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kgm-30-personel-alimi-yapacak-kpss-yok",
+   "applyUrl": null,
+   "officialUrl": "https://www.turkiye.gov.tr/ashb-sosyal-hizmetler-kanunu-kapsaminda-ise-yerlestirme-tercih-islemleri",
+   "publishedAt": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-25",
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 30,
+   "kind": "personel",
+   "summary": "2828 Aralık 2026 tercihlerinde Karayolları Genel Müdürlüğü için 30 kontenjan: nitelik kodları, iller, KPSS, maaş ve tercih şartları. İlan metninden: “…göre yapılmış olması. Tercih edilen kadro, sözleşmeli pozisyon veya işçi statüsü için kılavuzda düzenlenen adli sicil koşullarını karşılamak. Memur kadrolarında görevi sürekli yürütmeye engel ruhsal hastalık bulunmaması; pozisyonlarda görevin gerektirdiği sağlık koşullarının karşılanması. Kurumlar…”",
+   "match": {
+    "level": "uygun",
+    "score": 70,
+    "reasons": [
+     "İlan metninde Antalya geçiyor",
+     "Memur kadrosu var",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": []
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Lise"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -5891,6 +5935,71 @@
     "Resepsiyon"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "4b45cced0ee0",
+   "sector": "kamu",
+   "family": null,
+   "title": "Devlet Tiyatroları 60 KPSS ile Mülakatsız Personel Alacak! Lise ve Ön Lisans Mezunu",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/devlet-tiyatrolari-60-kpss-ile-mulakatsiz-personel-alacak-lise-ve-on-lisans-mezunu",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-04",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Şoför",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Temizlik Görevlisi",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 60,
+   "kind": "kpss ile mülakatsız personel",
+   "summary": "Kültür ve Turizm Bakanlığı 60 KPSS ile mülakatsız personel alacak. Lise ve ön lisans mezunu temizlik görevlisi, şoför ve güvenlik görevlisi alımı şartları. İlan metninden: “…KG-1 Koruma ve Güvenlik Görevlisi Merkez Kadın 1 DPT-1 Temizlik Görevlisi Kayseri Erkek 1 DPŞ-1 Şoför İstanbul Erkek 1 Toplam 3 Kontenjanların ikisi lise ve dengi okul mezunlarına, biri ise ön lisans mezunlarına ayrıldı. KPSS’den En Az 60 Puan Almak Gerekiyor Devlet Tiyatroları Genel Müdürlüğü personel… …Mezunu Temizlik Görevlisi Alımı Şartları Kayseri’de bulunan Devlet Tiyatroları hizmet binalarında ve sahnelerinde görevlendirilmek üzere bir erkek destek personeli alınacak. Temizlik görevlisi alımına başvuracak adaylardan aşağıdaki şartlar istenecek. Lise veya dengi okul mezunu olmak. 2026 KPSS P94 puan…”",
+   "match": {
+    "level": "incele",
+    "score": 62,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "Lise mezunları başvurabiliyor",
+     "KPSS en az 60 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, şoför)",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "Lise",
+    "P94 ≥ 60"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -9967,6 +10076,46 @@
    "notified": true
   },
   {
+   "id": "3bd4334ff772",
+   "sector": "kamu",
+   "family": null,
+   "title": "Türkiye Elektrik İletim A.ş. Genel Müdürlüğü (Teiaş) - Ösym Merkezi Yerleştirme",
+   "institution": "Türkiye Elektrik İletim A.ş. Genel Müdürlüğü (Teiaş) – İnsan Kaynakları Dairesi Başkanlığı",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+   "applyUrl": "https://ais.osym.gov.tr",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-24",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 18.12.2026",
+   "match": {
+    "level": "incele",
+    "score": 37,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "d9853596c051",
    "sector": "kamu",
    "family": null,
@@ -10522,15 +10671,15 @@
    "sector": "kamu",
    "family": null,
    "title": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 77 Sürekli İşçi Alımı",
-   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü",
+   "institution": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü – İnsan Kaynakları Dairesi Başkanlığı",
    "source": "kariyerkapisi",
    "sourceName": "Kariyer Kapısı (e-Devlet)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "applyUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
-   "publishedAt": "2026-12-21",
+   "publishedAt": "2026-12-18",
    "firstSeen": "2026-12-21",
-   "deadline": null,
+   "deadline": "2026-12-25",
    "cities": [],
    "scope": "ulusal",
    "positions": [],
@@ -10548,76 +10697,36 @@
    "rolesNote": null,
    "headcount": 77,
    "kind": "sürekli işçi",
-   "summary": "İşçi İlanları",
+   "summary": "İşçi İlanları, · Başvuru başlangıcı: 21.12.2026",
    "match": {
     "level": "incele",
     "score": 29,
     "reasons": [],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
     ]
    },
    "tags": [
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
-  },
-  {
-   "id": "12bb608848e8",
-   "sector": "kamu",
-   "family": null,
-   "title": "Devlet Tiyatroları Genel Müdürlüğü - Devlet Tiyatroları Genel Müdürlüğü 4/b Sözleşmeli Personel Alımı İlanı",
-   "institution": "Devlet Tiyatroları Genel Müdürlüğü",
-   "source": "kariyerkapisi",
-   "sourceName": "Kariyer Kapısı (e-Devlet)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
-   "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
-   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
-   "publishedAt": "2026-12-21",
-   "firstSeen": "2026-12-21",
-   "deadline": null,
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": "sözleşmeli personel",
-   "summary": "Sözleşmeli Personel İlanları",
-   "match": {
-    "level": "incele",
-    "score": 29,
-    "reasons": [],
-    "warnings": [
-     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli"
-   ],
-   "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "05e98ab73856",
    "sector": "kamu",
    "family": null,
    "title": "Kültür ve Turizm Bakanlığı - Kapadokya Alan Başkanlığı 15 Sürekli İşçi Personel Alım İlanı",
-   "institution": "Kültür ve Turizm Bakanlığı",
+   "institution": "Kültür ve Turizm Bakanlığı – Kapadokya Alan Başkanlığı",
    "source": "kariyerkapisi",
    "sourceName": "Kariyer Kapısı (e-Devlet)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
    "applyUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
    "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
-   "publishedAt": null,
+   "publishedAt": "2026-12-18",
    "firstSeen": "2026-12-21",
-   "deadline": null,
+   "deadline": "2027-01-11",
    "cities": [],
    "scope": "ulusal",
    "positions": [],
@@ -10635,22 +10744,21 @@
    "rolesNote": null,
    "headcount": 15,
    "kind": "sürekli işçi personel",
-   "summary": "İşçi İlanları",
+   "summary": "İşçi İlanları · Başvuru başlangıcı: 28.12.2026",
    "match": {
     "level": "incele",
     "score": 29,
     "reasons": [],
     "warnings": [
      "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin",
-     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
     ]
    },
    "tags": [
     "Sürekli işçi"
    ],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "c39a54e9e08b",
@@ -17130,6 +17238,214 @@
    "notified": true
   },
   {
+   "id": "bf773aff953b",
+   "sector": "kamu",
+   "family": null,
+   "title": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak",
+   "institution": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-31",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Temizlik)",
+     "count": 4,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Tesisat)",
+     "count": 4,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (İnşaat)",
+     "count": 3,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Elektrik)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Metal)",
+     "count": 2,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Bahçıvan)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen (Ahşap)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Erkek)",
+     "count": 4,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Aşçı)",
+     "count": 3,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Arşiv Uzmanı",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Büro Personeli",
+     "count": 2,
+     "level": "lisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi (Kadın)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker (İnşaat)",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 13,
+   "rolesNote": null,
+   "headcount": 30,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 21.12.2026 · Lise mezunlarına açık görünen kadrolar: Teknisyen (Ahşap), Teknisyen (Metal), Teknisyen (Elektrik), Teknisyen (İnşaat), Teknisyen (Tesisat) İlan metninden: “…koşulu bulunan pozisyonlara başvuru yapacak adaylar için 2026 yılı KPSS (B) grubu sınavına girmiş olmak. KPSSP93 puanı esas alınacaktır, 9. Ortaöğretim mezuniyet koşulu bulunan pozisyonlara başvuru yapacak adaylar için 2026 yılı KPSS (B) grubu sınavına girmiş olmak. KPSSP94 puanı esas alınacaktır,… …sözleşmeli personel sayısının 3 (üç) katı aday arasına girmek, (En son adayın aldığı puanla aynı puana sahip adaylar da giriş sınavına çağrılır.) 2-BÜRO PERSONELİ: a) En az dört yıllık eğitim veren; İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Teknisyen (Ahşap), Teknisyen (Metal), Teknisyen (Elektrik), Teknisyen (İnşaat), Teknisyen (Tesisat)"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
+   "id": "12bb608848e8",
+   "sector": "kamu",
+   "family": null,
+   "title": "Devlet Tiyatroları Genel Müdürlüğü - Devlet Tiyatroları Genel Müdürlüğü 4/b Sözleşmeli Personel Alımı İlanı",
+   "institution": "Devlet Tiyatroları Genel Müdürlüğü – Personel ve Eğitim Dairesi",
+   "source": "kariyerkapisi",
+   "sourceName": "Kariyer Kapısı (e-Devlet)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "applyUrl": "https://www.turkiye.gov.tr/devlet-tiyatrolari-kariyer-kapisi-kamu-ise-alim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "publishedAt": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-04",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Destek Personeli (Şoför)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli (Temizlik Görevlisi)",
+     "count": 1,
+     "level": "lise",
+     "fit": "acik",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi- Kadın",
+     "count": 1,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 3,
+   "rolesNote": null,
+   "headcount": 3,
+   "kind": "sözleşmeli personel",
+   "summary": "Sözleşmeli Personel İlanları · Başvuru başlangıcı: 21.12.2026 · Lise mezunlarına açık görünen kadrolar: Destek Personeli (Temizlik Görevlisi) - Erkek, Destek Personeli (Şoför) - Erkek İlan metninden: “…ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavının KPSS (B) Grubundan; ön lisans mezunları için KPSSP93, Ortaöğretim (lise ve dengi) mezunları için KPSSP94 puan türünden en az 60 ve daha yukarı puan almak kaydıyla, müracaat edenlerin en yüksek puandan başlanarak…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 18,
+    "reasons": [
+     "Lise mezunlarına açık görünen kadro: Destek Personeli (Temizlik Görevlisi) - Erkek, Destek Personeli (Şoför) - Erkek"
+    ],
+    "warnings": [
+     "Bu kadroların Antalya kontenjanı yok"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "742058c2cd5b",
    "sector": "kamu",
    "family": null,
@@ -17314,7 +17630,7 @@
     "P94"
    ],
    "isNew": false,
-   "notified": false
+   "notified": true
   },
   {
    "id": "3674d84257ca",
@@ -18706,6 +19022,52 @@
     "Kariyer Kapısı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "90734d865319",
+   "sector": "kamu",
+   "family": null,
+   "title": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "institution": "Trabzon Üniversitesi Rektörlüğü",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-04",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi-2026trü201",
+     "count": 4,
+     "level": "onlisans",
+     "fit": "kapali",
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 4,
+   "kind": "sözleşmeli personel",
+   "summary": "B Grubu Memur · Başvuru başlangıcı: 21.12.2026",
+   "match": {
+    "level": "uygun_degil",
+    "score": 12,
+    "reasons": [],
+    "warnings": [
+     "İlandaki kadroların tümü önlisans ya da lisans mezuniyeti istiyor"
+    ]
+   },
+   "tags": [
+    "Kariyer Kapısı"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -20460,7 +20822,7 @@
    },
    "tags": [],
    "isNew": true,
-   "notified": false
+   "notified": true
   },
   {
    "id": "dff408edbb7a",
@@ -21028,6 +21390,45 @@
    "notified": true
   },
   {
+   "id": "427766e2583a",
+   "sector": "kamu",
+   "family": null,
+   "title": "Salihli Ticaret Ve Sanayi Odasından Personel Alım İlanı",
+   "institution": "Salihli Ticaret ve Sanayi Odası",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2331332/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-salihli-ticaret-ve-sanayi-odasindan-personel-alim-ilani",
+   "applyUrl": null,
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2331332/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-salihli-ticaret-ve-sanayi-odasindan-personel-alim-ilani",
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2026-12-31",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Türkiye geneli ya da ili belirsiz ilan: Antalya kontenjanını ilandan kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
+   "notified": true
+  },
+  {
    "id": "efcb1b9cfb83",
    "sector": "kamu",
    "family": null,
@@ -21064,6 +21465,59 @@
    },
    "tags": [],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "3f959537606a",
+   "sector": "kamu",
+   "family": null,
+   "title": "Trabzon Üniversitesi 70 KPSS ile Mülakatsız Güvenlik Görevlisi Alacak!",
+   "institution": "Trabzon Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/trabzon-universitesi-70-kpss-ile-mulakatsiz-guvenlik-gorevlisi-alacak",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": null,
+   "publishedAt": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-04",
+   "cities": [
+    "Trabzon"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Trabzon Üniversitesi 70 KPSS puanıyla mülakatsız 4 güvenlik görevlisi alacak. Bölüm şartı aranmayacak. Yaş, boy, kilo şartları ve başvuru takvimi açıklandı.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Trabzon)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -21692,6 +22146,58 @@
     "KPSS ≥ 60"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "6ccdcaac77fc",
+   "sector": "kamu",
+   "family": null,
+   "title": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "institution": "Emirdağ Belediye Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+   "publishedAt": "2026-12-19",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-01-22",
+   "cities": [
+    "Afyonkarahisar"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Mühendis",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "sözleşmeli personel",
+   "summary": "",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Afyonkarahisar)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Sözlü sınav"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
@@ -22432,6 +22938,102 @@
     "Uygulama sınavı"
    ],
    "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "f9e87b6be2c7",
+   "sector": "kamu",
+   "family": null,
+   "title": "Konya Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
+   "institution": "Konya Büyükşehir Belediye Başkanlığı",
+   "source": "ilangov",
+   "sourceName": "ilan.gov.tr (resmî ilan portalı)",
+   "url": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "publishedAt": "2026-12-19",
+   "firstSeen": "2026-12-21",
+   "deadline": "2027-02-11",
+   "cities": [
+    "Konya"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 22,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 16,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mütercim",
+     "count": 15,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şehir Plancısı",
+     "count": 14,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mimar",
+     "count": 11,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 6,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": "memur",
+   "summary": "İlan metninden: “…mezun olmak, -En az (B) sınıfı sürücü belgesine sahip olmak. Kadın/Erkek P93 60 BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1- BAŞVURU GENEL ŞARTLARI: İlan edilen boş memur kadrolarına…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "Memur kadrosu var",
+     "Büro yönetimi alanı aranıyor (alanınız)"
+    ],
+    "warnings": [
+     "Antalya dışında (Konya)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav"
+   ],
+   "isNew": true,
    "notified": true
   },
   {
