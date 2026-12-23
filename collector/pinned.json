@@ -2,26 +2,83 @@
   {
     "title": "KPSS-2026/2 Merkezi Yerleştirme Tercihleri",
     "institution": "ÖSYM",
-    "url": "https://www.osym.gov.tr/",
+    "url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+    "officialUrl": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
     "applyUrl": "https://ais.osym.gov.tr/",
-    "publishedAt": "2026-12-11",
+    "publishedAt": "2026-12-17",
     "deadline": "2026-12-24",
-    "rolesNote": "Kadrolar tercih kılavuzuyla açıklanacak. Ortaöğretim tablosunda nitelik kodu 2001 ve 2015 olan Antalya kadrolarına bakın.",
-    "summary": "ÖSYM takvimine göre KPSS-2026/2 tercihleri 17–24 Aralık 2026 arasında alınacak. Tercih kılavuzu ve kadro tabloları 11 Aralık itibarıyla henüz yayımlanmadı. Kılavuz çıkınca ortaöğretim tablosunda (Tablo-1) nitelik kodu 2001 (herhangi bir alan) ve 2015 (büro yönetimi alanı) olan, Antalya'daki kadrolara bakın.",
+    "headcount": 4,
+    "roles": [
+      {
+        "name": "Destek Personeli (temizlik) · DSİ",
+        "count": 1,
+        "level": "lise",
+        "fit": "acik",
+        "local": 1,
+        "places": [
+          "Alanya"
+        ],
+        "code": "102010584"
+      },
+      {
+        "name": "Destek Personeli (temizlik) · DSİ",
+        "count": 1,
+        "level": "lise",
+        "fit": "acik",
+        "local": 1,
+        "places": [
+          "Finike"
+        ],
+        "code": "102010591"
+      },
+      {
+        "name": "Destek Personeli (temizlik) · DSİ",
+        "count": 1,
+        "level": "lise",
+        "fit": "acik",
+        "local": 1,
+        "places": [
+          "Manavgat"
+        ],
+        "code": "102010598"
+      },
+      {
+        "name": "Destek Personeli (temizlik) · TÜİK",
+        "count": 1,
+        "level": "lise",
+        "fit": "acik",
+        "local": 1,
+        "places": [
+          "Antalya Merkez"
+        ],
+        "code": "102011277"
+      }
+    ],
+    "rolesNote": "Lise tablosunda (Tablo-1) büro, sekreterlik ya da VHKİ kadrosu yok. Antalya’da yalnızca bu dört kadro var ve öncelikli görev temizlik.",
+    "summary": "Tercihler 24 Aralık 2026 saat 23.59’da kapanıyor (ÖSYM Aday İşlemleri Sistemi). ÖSYM’nin lise tablosunda bu dönem büro kadrosu bulunmuyor. Antalya’daki dört kadro: DSİ Alanya (102010584), DSİ Finike (102010591), DSİ Manavgat (102010598), TÜİK Antalya Merkez (102011277).",
     "fixed": {
       "level": "uygun",
       "score": 96,
-      "scope": "ulusal",
+      "scope": "antalya",
+      "cities": [
+        "Antalya"
+      ],
       "positions": [],
-      "tags": ["ÖSYM yerleştirme", "P94", "Lise"],
+      "tags": [
+        "ÖSYM yerleştirme",
+        "P94",
+        "Lise"
+      ],
       "reasons": [
-        "KPSS P94 puanınızla (76) doğrudan tercih yapılır; sınav ya da mülakat yok",
-        "Ortaöğretim kadroları: nitelik kodu 2001 ve 2015 size uygun"
+        "P94 puanıyla (76) sınavsız ve mülakatsız tercih yapılabiliyor",
+        "Nitelik kodu 2001: lisenin herhangi bir alanından mezunlar tercih edebiliyor",
+        "Antalya’da 4 kadro var: DSİ Alanya, Finike, Manavgat ve TÜİK Antalya Merkez"
       ],
       "warnings": [
-        "Tercih kılavuzu henüz yayımlanmadı; tarihleri ve kadroları ÖSYM'den doğrulayın",
-        "Antalya'daki kadroları kılavuzdaki tablodan seçmeniz gerekir",
-        "Merkezi yerleştirmeyle bir kadroya yerleşmek aynı puanla sonraki yerleştirmeleri etkiler; kılavuzdaki kuralı okuyun"
+        "Bunlar büro kadrosu değil: 6262 koşulu gereği öncelikli görev temizlik",
+        "Bir kadroya yerleşen aday, aynı KPSS puanıyla sonraki alımlara başvuramaz (Kılavuz 1.5)",
+        "DSİ kadrolarında vardiyalı çalışma koşulu da var (7248)",
+        "Kodları tercih ekranında kılavuzdaki Tablo-1 ile karşılaştırın"
       ]
     }
   }
