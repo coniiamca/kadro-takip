@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:16:12.753Z",
+ "generatedAt": "2026-12-23T18:12:51.157Z",
  "digestDate": "2026-12-23",
  "warnDate": null,
  "profile": {
@@ -117,7 +117,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 29,
+   "count": 31,
    "error": null,
    "cachedAt": null
   },
@@ -2503,6 +2503,112 @@
    "notified": true
   },
   {
+   "id": "b0ee9ea59357",
+   "sector": "kamu",
+   "family": null,
+   "title": "Gelir İdaresi Başkanlığı 25 Memur Alımı Yapacak!",
+   "institution": "Gelir İdaresi Başkanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/gelir-idaresi-baskanligi-25-memur-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-22",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 25,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Hizmetli",
+     "count": 11,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 11,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Şoför",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Avukat",
+     "count": 4,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 25,
+   "kind": "memur",
+   "summary": "Gelir İdaresi Başkanlığı KPSS 2026/2 ile 8 ilde 25 memur alacak. 11 bölüm şartsız hizmetli kontenjanı, mezuniyet şartları ve tercih kodları. İlan metninden: “…yerleştirme yöntemiyle gerçekleştirilecek. Gelir İdaresi Başkanlığı memur alımı kontenjan dağılımı Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 12 Ön lisans P93 9 Lisans P3 4 Toplam 25 Alım yapılacak kadrolar Kadro unvanı Kontenjan Hizmetli 11 Koruma ve Güvenlik Görevlisi 5 Şoför 4 Avukat 2…”",
+   "match": {
+    "level": "uygun",
+    "score": 77,
+    "reasons": [
+     "Memur kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin",
+     "Sürücü belgesi şartı olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "639cd57a4c58",
    "sector": "kamu",
    "family": "ofis",
@@ -3391,78 +3497,6 @@
    "notified": true
   },
   {
-   "id": "48a373d368ba",
-   "sector": "ozel",
-   "family": "musteri",
-   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
-   "institution": "IKEA",
-   "source": "secretcv",
-   "sourceName": "SecretCV",
-   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
-   "officialUrl": null,
-   "publishedAt": "2026-12-14",
-   "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-23",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "scope": "antalya",
-   "positions": [],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": null,
-   "kind": null,
-   "summary": "",
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Mağazacılık / Perakendecilik",
-    "edu": [
-     "lise",
-     "onlisans",
-     "lisans"
-    ],
-    "eduPref": true,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [
-     "İngilizce"
-    ],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true
-   },
-   "match": {
-    "level": "uygun",
-    "score": 62,
-    "reasons": [
-     "Antalya ilinde",
-     "İş alanı: Müşteri Hizmetleri",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "Tercihen önlisans/lisans mezunu aranıyor",
-     "Tercihen İngilizce bilen aranıyor"
-    ]
-   },
-   "tags": [
-    "Müşteri hizmetleri",
-    "Lise"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
    "id": "6a6a599e47ff",
    "sector": "ozel",
    "family": "musteri",
@@ -3530,6 +3564,78 @@
     "Müşteri hizmetleri",
     "Lise",
     "Part Time"
+   ],
+   "isNew": false,
+   "notified": true
+  },
+  {
+   "id": "48a373d368ba",
+   "sector": "ozel",
+   "family": "musteri",
+   "title": "Müşteri Hizmetleri Ekip Üyesi - IKEA Antalya",
+   "institution": "IKEA",
+   "source": "secretcv",
+   "sourceName": "SecretCV",
+   "url": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "applyUrl": "https://www.secretcv.com/ikea/musteri-hizmetleri-ekip-uyesi-ikea-antalya-is-ilanlari-1873786",
+   "officialUrl": null,
+   "publishedAt": "2026-12-14",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "scope": "antalya",
+   "positions": [],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "",
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "Mağazacılık / Perakendecilik",
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "eduPref": true,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [
+     "İngilizce"
+    ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true
+   },
+   "match": {
+    "level": "uygun",
+    "score": 62,
+    "reasons": [
+     "Antalya ilinde",
+     "İş alanı: Müşteri Hizmetleri",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "Tercihen önlisans/lisans mezunu aranıyor",
+     "Tercihen İngilizce bilen aranıyor"
+    ]
+   },
+   "tags": [
+    "Müşteri hizmetleri",
+    "Lise"
    ],
    "isNew": false,
    "notified": true
@@ -12422,6 +12528,236 @@
    "notified": true
   },
   {
+   "id": "6410043025d0",
+   "sector": "kamu",
+   "family": null,
+   "title": "Kırşehir Ahi Evran Üniversitesi KPSS 2026/2 İle 21 Personel Alacak",
+   "institution": "Kırşehir Ahi Evran Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/kirsehir-ahi-evran-universitesi-kpss-2026-2-ile-21-personel-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [
+    "Kırşehir"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Şoför",
+     "count": 7302,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kaloriferci",
+     "count": 6297,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bahçıvan",
+     "count": 3101,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 16,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 3,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Diyetisyen",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Mühendis",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 7,
+   "rolesNote": null,
+   "headcount": 21,
+   "kind": "personel",
+   "summary": "Kırşehir Ahi Evran Üniversitesi KPSS 2026/2 ile 21 personel alacak. 16 bölüm şartsız kontenjan, mezuniyet şartları ve ÖSYM tercih kodları. İlan metninden: “…personel alımında 16 kontenjan için bölüm şartı aranmıyor. Kırşehir Ahi Evran Üniversitesi bünyesindeki personel ihtiyacını karşılamak üzere 16 destek personeli, 3 teknisyen, 1 diyetisyen ve 1 mühendis alımı yapılacak. Kontenjanların tamamı sözleşmeli personel statüsünde olup alımlar 2026 KPSS puanına göre mülakatsız merkezi yerleştirme yöntemiyle gerçekleştirilecek. Personel alımı kontenjan dağılımı Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 17 Ön lisans P93 2 Lisans P3 2 Toplam 21 Alım yapılacak kadrolar Kadro unvanı Kontenjan Destek Personeli 16 Teknisyen 3 Diyetisyen 1 Mühendis 1…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Destek Personeli kadrosu var",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Kırşehir)",
+     "Büro kadrosu görünmüyor; kadro destek personeli (temizlik, şoför)",
+     "Sürücü belgesi şartı olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "37eb8b1c4105",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "Ağrı İbrahim Çeçen Üniversitesi KPSS 2026/2 İle 27 Personel Alacak",
+   "institution": "Ağrı İbrahim Çeçen Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/agri-ibrahim-cecen-universitesi-kpss-2026-2-ile-27-personel-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-22",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [
+    "Ağrı"
+   ],
+   "scope": "diger",
+   "positions": [
+    "Büro Personeli",
+    "Büro İşçisi",
+    "Destek Personeli"
+   ],
+   "roles": [
+    {
+     "name": "Büro Personeli",
+     "count": 5,
+     "level": null,
+     "fit": "hedef",
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Destek Personeli",
+     "count": 7348,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kaloriferci",
+     "count": 6297,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Bahçıvan",
+     "count": 3101,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Teknisyen",
+     "count": 10,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Tekniker",
+     "count": 5,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Kütüphaneci",
+     "count": 1,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 8,
+   "rolesNote": null,
+   "headcount": 27,
+   "kind": "personel",
+   "summary": "Ağrı İbrahim Çeçen Üniversitesi KPSS 2026/2 ile 27 personel alacak. 15 bölüm şartsız kontenjan, mezuniyet şartları ve ÖSYM tercih kodları. İlan metninden: “…yönelik personel alımında 15 kontenjan için bölüm şartı aranmıyor. Ağrı İbrahim Çeçen Üniversitesi bünyesindeki personel ihtiyacını karşılamak üzere destek personeli, teknisyen, büro personeli, koruma ve güvenlik görevlisi, tekniker ve kütüphaneci alımı yapılacak. Kontenjanların tamamı sözleşmeli personel… …olup yerleştirmeler KPSS puanına göre mülakatsız gerçekleştirilecek. Personel alımı kontenjan dağılımı Öğrenim düzeyi KPSS puan türü Kontenjan Lise P94 15 Ön lisans P93 10 Lisans P3 2 Toplam 27 Alım yapılacak kadrolar Kadro unvanı Kontenjan Destek Personeli 10 Teknisyen 5 Büro Personeli 5 Koruma ve…”",
+   "match": {
+    "level": "uygun_degil",
+    "score": 30,
+    "reasons": [
+     "Hedef kadro: Büro Personeli, Büro İşçisi",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Lise mezunları başvurabiliyor",
+     "Büro yönetimi alanı aranıyor (alanınız)",
+     "KPSS P94 isteniyor (puanınız 76)"
+    ],
+    "warnings": [
+     "Antalya dışında (Ağrı)",
+     "Sürücü belgesi şartı olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme",
+    "Lise",
+    "P94"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
    "id": "220a697563df",
    "sector": "kamu",
    "family": null,
@@ -12684,6 +13020,65 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "9178860b0072",
+   "sector": "kamu",
+   "family": "ofis",
+   "title": "TÜRKŞEKER KPSS İle 26 Memur Alımı Yapacak!",
+   "institution": null,
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/turkseker-kpss-ile-26-memur-alimi-yapacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-22",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Büro İşçisi",
+    "Memur"
+   ],
+   "roles": [
+    {
+     "name": "Memur",
+     "count": 26,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": 26,
+   "kind": "memur",
+   "summary": "TÜRKŞEKER KPSS 2026/2 ile 8 ilde 26 memur alacak. Ön lisans ve lisans mezunu kontenjanları, nitelik kodları ve özel başvuru şartları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 27,
+    "reasons": [
+     "Hedef kadro: Büro İşçisi",
+     "KPSS puanıyla merkezi yerleştirme",
+     "Büro yönetimi alanı aranıyor (alanınız)"
+    ],
+    "warnings": [
+     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Sürücü belgesi şartı olabilir",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "64d932cd3f90",
@@ -24087,6 +24482,124 @@
    ],
    "isNew": false,
    "notified": true
+  },
+  {
+   "id": "a3d48886f277",
+   "sector": "kamu",
+   "family": null,
+   "title": "Balıkesir Üniversitesi 60 KPSS ile Mülakatsız Güvenlik Görevlisi Alacak! Bölüm Şartı Yok",
+   "institution": "Balıkesir Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/balikesir-universitesi-60-kpss-ile-mulakatsiz-guvenlik-gorevlisi-alacak-bolum-sarti-yok",
+   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "officialUrl": "https://kariyerkapisi.gov.tr/isealim",
+   "publishedAt": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [
+    "Balıkesir"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Koruma ve Güvenlik Görevlisi",
+     "count": 2,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 1,
+   "rolesNote": null,
+   "headcount": null,
+   "kind": null,
+   "summary": "Balıkesir Üniversitesi 60 KPSS ile mülakatsız 2 güvenlik görevlisi alacak. Ön lisans mezunlarına bölüm şartı olmadan başvuru imkanı sunuluyor.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [],
+    "warnings": [
+     "Antalya dışında (Balıkesir)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bazı kadrolar yalnızca erkek adaylar için olabilir",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız"
+   ],
+   "isNew": true,
+   "notified": false
+  },
+  {
+   "id": "b54c926e4de7",
+   "sector": "kamu",
+   "family": null,
+   "title": "Pamukkale Üniversitesi 24 Sağlık Personeli Alacak",
+   "institution": "Pamukkale Üniversitesi",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/pamukkale-universitesi-24-saglik-personeli-alacak",
+   "applyUrl": "https://ais.osym.gov.tr/",
+   "officialUrl": null,
+   "publishedAt": "2026-12-22",
+   "firstSeen": "2026-12-23",
+   "deadline": null,
+   "cities": [
+    "Denizli"
+   ],
+   "scope": "diger",
+   "positions": [],
+   "roles": [
+    {
+     "name": "Hemşire",
+     "count": 15,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    },
+    {
+     "name": "Sağlık Teknikeri",
+     "count": 8,
+     "level": null,
+     "fit": null,
+     "local": null,
+     "places": []
+    }
+   ],
+   "rolesTotal": 2,
+   "rolesNote": null,
+   "headcount": 24,
+   "kind": "sağlık personeli",
+   "summary": "Pamukkale Üniversitesi KPSS 2026/2 ile 24 sağlık personeli alacak. Hemşire, sağlık teknikeri ve sağlık fizikçisi kontenjanları ve tercih şartları.",
+   "match": {
+    "level": "uygun_degil",
+    "score": 0,
+    "reasons": [
+     "KPSS puanıyla merkezi yerleştirme"
+    ],
+    "warnings": [
+     "Antalya dışında (Denizli)",
+     "Öğrenim şartı önlisans/lisans görünüyor; lise kadrosu olup olmadığını kontrol edin",
+     "KPSS puan türü P93/P3 (önlisans/lisans) görünüyor",
+     "Bu ilan farklı bir meslek grubuna yönelik görünüyor",
+     "Son başvuru tarihi belirlenemedi; ilandan kontrol edin"
+    ]
+   },
+   "tags": [
+    "4/B Sözleşmeli",
+    "Mülakatsız",
+    "ÖSYM yerleştirme"
+   ],
+   "isNew": true,
+   "notified": false
   },
   {
    "id": "fe53aeb1de14",
