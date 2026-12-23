@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:13:35.474Z",
+ "generatedAt": "2026-12-23T02:54:19.745Z",
  "digestDate": "2026-12-22",
  "warnDate": null,
  "profile": {
@@ -97,7 +97,7 @@
    "sector": "kamu",
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": true,
-   "count": 57,
+   "count": 54,
    "error": null,
    "cachedAt": null
   },
@@ -117,7 +117,7 @@
    "sector": "kamu",
    "url": "https://www.isinolsa.com/",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": null,
    "cachedAt": null
   },
@@ -2336,7 +2336,7 @@
     "ÖSYM yerleştirme",
     "Lise"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -3295,7 +3295,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -3367,7 +3367,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-14",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6167,7 +6167,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-07",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -6487,49 +6487,6 @@
    "notified": true
   },
   {
-   "id": "dad76d2eb74e",
-   "sector": "kamu",
-   "family": null,
-   "title": "Göç İdaresi Başkanlığı 16 Personel Alımı Yapacak! KPSS Şartı Olmadan",
-   "institution": "Göç İdaresi Başkanlığı",
-   "source": "isinolsa",
-   "sourceName": "İşin Olsa",
-   "url": "https://www.isinolsa.com/goc-idaresi-baskanligi-16-personel-alimi-yapacak-kpss-sarti-olmadan",
-   "applyUrl": null,
-   "officialUrl": "https://www.turkiye.gov.tr/ashb-sosyal-hizmetler-kanunu-kapsaminda-ise-yerlestirme-tercih-islemleri",
-   "publishedAt": "2026-12-22",
-   "firstSeen": "2026-12-22",
-   "deadline": "2026-12-25",
-   "cities": [],
-   "scope": "ulusal",
-   "positions": [
-    "Memur"
-   ],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 16,
-   "kind": "personel",
-   "summary": "2828 Aralık 2026 tercihlerinde Göç İdaresi Başkanlığı için 16 kontenjan: nitelik kodları, iller, KPSS, maaş ve tercih şartları. İlan metninden: “…ve nitelik kodları Öğrenim Unvan Nitelik kodları Kontenjan Lisans Memur 4001 6 Lisans Mütercim 4001, 6963 1 Lisans Mütercim 4001, 7073 1 Ortaöğretim Teknisyen 2023, 2111 1 Önlisans Tekniker 3290 1 İlkokul,Ortaokul,İlköğretim Hizmetli 0999, 1000, 1001 6 Toplam 16 kontenjan bulunuyor. Aynı… …göre yapılmış olması. Tercih edilen kadro, sözleşmeli pozisyon veya işçi statüsü için kılavuzda düzenlenen adli sicil koşullarını karşılamak. Memur kadrolarında görevi sürekli yürütmeye engel ruhsal hastalık bulunmaması; pozisyonlarda görevin gerektirdiği sağlık koşullarının karşılanması. Kurumlar…”",
-   "match": {
-    "level": "incele",
-    "score": 55,
-    "reasons": [
-     "Memur kadrosu var",
-     "Lise mezunları başvurabiliyor"
-    ],
-    "warnings": [
-     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sözlü sınav",
-    "Lise"
-   ],
-   "isNew": true,
-   "notified": false
-  },
-  {
    "id": "7e1cfa297992",
    "sector": "kamu",
    "family": null,
@@ -6590,6 +6547,49 @@
    "notified": true
   },
   {
+   "id": "dad76d2eb74e",
+   "sector": "kamu",
+   "family": null,
+   "title": "Göç İdaresi Başkanlığı 16 Personel Alımı Yapacak! KPSS Şartı Olmadan",
+   "institution": "Göç İdaresi Başkanlığı",
+   "source": "isinolsa",
+   "sourceName": "İşin Olsa",
+   "url": "https://www.isinolsa.com/goc-idaresi-baskanligi-16-personel-alimi-yapacak-kpss-sarti-olmadan",
+   "applyUrl": null,
+   "officialUrl": "https://www.turkiye.gov.tr/ashb-sosyal-hizmetler-kanunu-kapsaminda-ise-yerlestirme-tercih-islemleri",
+   "publishedAt": "2026-12-22",
+   "firstSeen": "2026-12-22",
+   "deadline": "2026-12-25",
+   "cities": [],
+   "scope": "ulusal",
+   "positions": [
+    "Memur"
+   ],
+   "roles": [],
+   "rolesTotal": 0,
+   "rolesNote": null,
+   "headcount": 16,
+   "kind": "personel",
+   "summary": "2828 Aralık 2026 tercihlerinde Göç İdaresi Başkanlığı için 16 kontenjan: nitelik kodları, iller, KPSS, maaş ve tercih şartları. İlan metninden: “…ve nitelik kodları Öğrenim Unvan Nitelik kodları Kontenjan Lisans Memur 4001 6 Lisans Mütercim 4001, 6963 1 Lisans Mütercim 4001, 7073 1 Ortaöğretim Teknisyen 2023, 2111 1 Önlisans Tekniker 3290 1 İlkokul,Ortaokul,İlköğretim Hizmetli 0999, 1000, 1001 6 Toplam 16 kontenjan bulunuyor. Aynı… …göre yapılmış olması. Tercih edilen kadro, sözleşmeli pozisyon veya işçi statüsü için kılavuzda düzenlenen adli sicil koşullarını karşılamak. Memur kadrolarında görevi sürekli yürütmeye engel ruhsal hastalık bulunmaması; pozisyonlarda görevin gerektirdiği sağlık koşullarının karşılanması. Kurumlar…”",
+   "match": {
+    "level": "incele",
+    "score": 55,
+    "reasons": [
+     "Memur kadrosu var",
+     "Lise mezunları başvurabiliyor"
+    ],
+    "warnings": [
+     "İlanda sayılan iller arasında Antalya görünmüyor; kontrol edin"
+    ]
+   },
+   "tags": [
+    "Sözlü sınav",
+    "Lise"
+   ],
+   "isNew": false,
+   "notified": false
+  },
+  {
    "id": "b5f0a502c70b",
    "sector": "kamu",
    "family": null,
@@ -6645,7 +6645,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-08",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -9133,7 +9133,7 @@
    "officialUrl": null,
    "publishedAt": "2026-12-21",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -10029,7 +10029,7 @@
     "4/B Sözleşmeli",
     "ÖSYM yerleştirme"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -10718,7 +10718,7 @@
     "Sürekli işçi",
     "Kura"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -10870,7 +10870,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -11013,55 +11013,6 @@
    },
    "tags": [
     "Muhasebe"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "73d2d64b6590",
-   "sector": "kamu",
-   "family": null,
-   "title": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak",
-   "institution": "İstanbul Üniversitesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
-   "applyUrl": "https://kariyerkapisi.gov.tr/isealim",
-   "officialUrl": null,
-   "publishedAt": "2026-12-05",
-   "firstSeen": "2026-12-11",
-   "deadline": "2026-12-19",
-   "cities": [
-    "İstanbul"
-   ],
-   "scope": "diger",
-   "positions": [
-    "Destek Personeli"
-   ],
-   "roles": [],
-   "rolesTotal": 0,
-   "rolesNote": null,
-   "headcount": 59,
-   "kind": "sözleşmeli personel",
-   "summary": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak. Son başvuru tarihi 19 Aralık 2026 İlan metninden: “…birinden mezun olmak, aranan nitelikleri taşımak ve belgelendirmek. 7- Adaylann ilgili 2026 KPSS (B) grubu puan türüne sahip olması gerekmektedir. Ortaöğretim Mezunları için 2026 KPSS-P94, Ön Lisans Mezunlan 2026 KPSS-P93, Lisans Mezunları için 2026 KPSS-P3 puan türü esas alınacaktır. 8-Tüm pozisyonlar… …için görevini tam zamanlı yapmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. 10- Sağlık Birimi erinde,'Hastanelerde Hemşire, Destek Personeli kadrolarına başvuran adayların kan-yara fobisi, alerji ve benzeri engelleri bulunmamak. 11- Teknisyen kadrolarına başvuran adayların yüksek katlı…”",
-   "match": {
-    "level": "uygun_degil",
-    "score": 30,
-    "reasons": [
-     "Destek Personeli kadrosu var",
-     "Lise mezunları başvurabiliyor",
-     "KPSS P94 isteniyor (puanınız 76)"
-    ],
-    "warnings": [
-     "Antalya dışında (İstanbul)",
-     "Büro kadrosu görünmüyor; kadro destek personeli",
-     "Bazı kadrolar yalnızca erkek adaylar için olabilir"
-    ]
-   },
-   "tags": [
-    "4/B Sözleşmeli",
-    "Lise",
-    "P94"
    ],
    "isNew": false,
    "notified": true
@@ -11918,7 +11869,7 @@
     "Sözlü sınav",
     "Lise"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -12321,7 +12272,7 @@
     "Sürekli işçi",
     "KPSS'siz"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -12805,251 +12756,6 @@
     "Uygulama sınavı",
     "Lise",
     "KPSS ≥ 60"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2f8da432e802",
-   "sector": "kamu",
-   "family": null,
-   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
-   "institution": "Denizli Büyükşehir Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87251/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-17",
-   "deadline": "2026-12-19",
-   "cities": [
-    "Denizli"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 50,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 50,
-   "kind": "işçi",
-   "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Denizli)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "5956db1b0b66",
-   "sector": "kamu",
-   "family": null,
-   "title": "Burdur Alaryakıt Hizmetleri 3 İşçi Alacak",
-   "institution": null,
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87247/burdur-alaryakit-hizmetleri-3-isci-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-17",
-   "deadline": "2026-12-19",
-   "cities": [
-    "Burdur"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 3,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 3,
-   "kind": "işçi",
-   "summary": "Burdur Alaryakıt Hizmetleri 3 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Burdur)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "2f71d8e787b7",
-   "sector": "kamu",
-   "family": null,
-   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
-   "institution": "Denizli Büyükşehir Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-07",
-   "firstSeen": "2026-12-11",
-   "deadline": "2026-12-19",
-   "cities": [
-    "Denizli"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 50,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 50,
-   "kind": "işçi",
-   "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Denizli)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "ce3361a84ea9",
-   "sector": "kamu",
-   "family": null,
-   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
-   "institution": "Denizli Büyükşehir Belediyesi",
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87251",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-19",
-   "cities": [
-    "Denizli"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 50,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 50,
-   "kind": "işçi",
-   "summary": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Denizli)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
-   ],
-   "isNew": false,
-   "notified": true
-  },
-  {
-   "id": "dcb046a58be0",
-   "sector": "kamu",
-   "family": null,
-   "title": "Burdur Alaryakıt Hizmetleri 3 İşçi Alacak",
-   "institution": null,
-   "source": "memurlar",
-   "sourceName": "Memurlar.net İlan",
-   "url": "https://ilan.memurlar.net/ilan/87247",
-   "applyUrl": null,
-   "officialUrl": null,
-   "publishedAt": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "deadline": "2026-12-19",
-   "cities": [
-    "Burdur"
-   ],
-   "scope": "diger",
-   "positions": [],
-   "roles": [
-    {
-     "name": "İşçi",
-     "count": 3,
-     "level": null,
-     "fit": null,
-     "local": null,
-     "places": []
-    }
-   ],
-   "rolesTotal": 1,
-   "rolesNote": null,
-   "headcount": 3,
-   "kind": "işçi",
-   "summary": "Burdur Alaryakıt Hizmetleri 3 İşçi Alacak. Son başvuru tarihi 19 Aralık 2026",
-   "match": {
-    "level": "uygun_degil",
-    "score": 24,
-    "reasons": [],
-    "warnings": [
-     "Antalya dışında (Burdur)",
-     "Öğrenim şartı özetten anlaşılamadı; ilandan kontrol edin"
-    ]
-   },
-   "tags": [
-    "Sürekli işçi"
    ],
    "isNew": false,
    "notified": true
@@ -14151,7 +13857,7 @@
     "Sözlü sınav",
     "Lise"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -19823,7 +19529,7 @@
    "tags": [
     "Sürekli işçi"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -21796,7 +21502,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -22235,7 +21941,7 @@
    "tags": [
     "Sözlü sınav"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -23787,7 +23493,7 @@
     "Sözlü sınav",
     "KPSS ≥ 50"
    ],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
@@ -23929,7 +23635,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -23968,7 +23674,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -24016,7 +23722,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": true
   },
   {
@@ -24322,7 +24028,7 @@
     ]
    },
    "tags": [],
-   "isNew": true,
+   "isNew": false,
    "notified": false
   },
   {
