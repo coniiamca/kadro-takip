@@ -2,12 +2,18 @@
 // Güvenlik ağıdır: başka kaynağın kaçırdığı ilan buradan listeye girer. Liste sayfası kurum, kişi sayısı ve başvuru
 // tarihlerini verir. İlan metinleri (PDF) yalnızca sitenin kendi içinden açıldığı için okunmaz; şartlar "ilandan
 // kontrol edin" diye görünür ve bağlantı sitenin ana sayfasına gider (ilan bağlantıları kalıcı değildir).
+// Site isteği reddederse (401/403/429) collector/cache/kamuilan.json dosyasına "refused" tarihi yazılır ve bir daha
+// istek gönderilmez; yeniden açmak bir insanın kararıdır. 24.12.2026: GitHub sunucusunu reddetti (403).
+import { readFile, writeFile } from 'node:fs/promises';
+
 export const id = 'kamuilan';
 export const name = 'Kamu İlan (Strateji ve Bütçe Bşk.)';
 export const homepage = 'https://kamuilan.sbb.gov.tr/';
 export const tier = 'resmi';
 export const expectItems = true;
 
+const CACHE_URL = new URL('../cache/kamuilan.json', import.meta.url);
+const stopped = (date) => new Error(`Site ${date} tarihinde otomatik isteği reddetti; tarama durduruldu`);
 const MONTHS = { ocak: 1, subat: 2, mart: 3, nisan: 4, mayis: 5, haziran: 6, temmuz: 7, agustos: 8, eylul: 9, ekim: 10, kasim: 11, aralik: 12 };
 // Lise mezununun başvuramayacağı meslekler ve yeni alım olmayan duyurular
 const SKIP_RE = /uzman(?! cavus)|mufettis|kontrolor|denet(?:ci|men)|komiser|subay|sozlesmeli er(?![a-z])|muhendis|bilisim|ogretim (?:uye|gorev|elem)|arastirma gorevli|stajyer|gemi adami|pilot|avukat|hekim|tabip|hakim|savci|kaymakam|sure uzatim|iptal|duzeltme|sonuc/;
@@ -54,4 +60,14 @@ export function parseList(html, ctx) {
   return [...out.values()];
 }
 
-export const fetchListings = async (ctx) => parseList(await ctx.fetchText(homepage, { timeoutMs: 25000, retries: 1 }), ctx);
+export async function fetchListings(ctx, cacheUrl = CACHE_URL) {
+  const refused = await readFile(cacheUrl, 'utf8').then((t) => JSON.parse(t).refused, () => null);
+  if (refused) throw stopped(refused);
+  try {
+    return parseList(await ctx.fetchText(homepage, { timeoutMs: 25000, retries: 0 }), ctx);
+  } catch (err) {
+    if (!/^HTTP (?:401|403|429)$/.test(String(err?.message))) throw err;
+    await writeFile(cacheUrl, `${JSON.stringify({ refused: ctx.today }, null, 1)}\n`, 'utf8');
+    throw stopped(ctx.today);
+  }
+}

@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as N from '../normalize.mjs';
-import { parseList, dateRange } from '../sources/kamuilan.mjs';
+import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { parseList, dateRange, fetchListings } from '../sources/kamuilan.mjs';
 import { coveredBy } from '../olay.mjs';
 import { health } from '../durum.mjs';
 
@@ -50,4 +54,20 @@ test('kaynak durumu: günlük kayıt taze, eskiyen kayıt "son kayıt kullanıld
   assert.equal(state('2026-12-24', { ...kk, cacheDays: undefined }), 'onbellek');
   assert.equal(state(null), 'ok');
   assert.equal(health(kk, { failDays: 2, checked: '2026-12-23', lastOk: '2026-12-21' }, '2026-12-24', { error: 'HTTP 500' }).failDays, 3);
+});
+
+test('kamuilan: site reddederse tarama kalıcı durur, geçici hatada durmaz', async () => {
+  const dir = await mkdtemp(path.join(tmpdir(), 'kamuilan-'));
+  const file = pathToFileURL(path.join(dir, 'k.json'));
+  let calls = 0;
+  const failing = (message) => ({ ...ctx, fetchText: async () => { calls++; throw new Error(message); } });
+  try {
+    await assert.rejects(fetchListings(failing('HTTP 503'), file), /HTTP 503/);
+    await assert.rejects(fetchListings(failing('HTTP 403'), file), /tarama durduruldu/);
+    assert.equal(JSON.parse(await readFile(file, 'utf8')).refused, '2026-12-24');
+    await assert.rejects(fetchListings(failing('HTTP 403'), file), /tarama durduruldu/);
+    assert.equal(calls, 2);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
