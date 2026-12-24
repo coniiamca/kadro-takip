@@ -877,7 +877,7 @@ function markApplied(l) {
 const FOR_NAME = 'Reyhan';
 const IMPORTANT_KIND = { katip: 'Kâtiplik alımı', kpss: 'Antalya KPSS alımı' };
 const importantOf = (open) => open.filter((l) => l.important && !APPLIED.has(statusOf(l.id))).sort((a, b) => a.important.rank - b.important.rank || cmpDeadline(a, b) || b.score - a.score);
-const forLine = () => h('p', { class: 'tk-for' }, icon('star'), `${FOR_NAME}, senin için önemli`);
+const forLine = (text = `${FOR_NAME}, senin için önemli`) => h('p', { class: 'tk-for' }, icon('star'), text);
 /* Önemli ilan olmayan gün: kart yerinde kalır, nereye bakıldığını ve sonucu söyler */
 const KEY_SOURCES = { adalet: 'Adalet Bakanlığı', kariyerkapisi: 'Kariyer Kapısı', osym: 'ÖSYM', ilangov: 'ilan.gov.tr' };
 function calmCard(d) {
@@ -885,13 +885,13 @@ function calmCard(d) {
   const name = (x) => KEY_SOURCES[x.id], keys = d.sources.filter(name), down = keys.filter((x) => x.state !== 'ok'), up = keys.filter((x) => x.state === 'ok');
   const join = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} ve ${a.at(-1)}` : a[0]);
   return h('section', { class: 'tk tk--calm', 'aria-labelledby': 'hero-h' },
-    h('div', { class: 'tk-top' }, forLine(),
-      h('h2', { class: 'tk-title', id: 'hero-h' }, handled ? 'Önemli ilanların hepsi elden geçti' : 'Bugün kâtiplik ya da temizlik dışı Antalya KPSS alımı yok'),
+    h('div', { class: 'tk-top' }, forLine(FOR_NAME),
+      h('h2', { class: 'tk-title', id: 'hero-h' }, handled ? 'Önemli ilanların hepsi elden geçti' : 'Bugün senin için uygun bir şey yok'),
       h('p', { class: 'tk-sub' }, d.generatedAt ? `Son tarama ${relTime(d.generatedAt)}` : '')),
     h('div', { class: 'tk-stub' }, h('ul', { class: 'tk-checks' },
       up.length ? h('li', null, icon('checkCircle'), h('span', null, `${join(up.map(name))} tarandı`)) : null,
       down.length ? h('li', { class: 'is-warn' }, icon('alert'), h('span', null, `${join(down.map(name))} bu taramada okunamadı; sitesinden bakın`)) : null,
-      h('li', null, icon('bell'), h('span', null, 'Çıktığı gün burada en başta görünür, telefona bildirim gelir')))));
+      h('li', null, icon('bell'), h('span', null, 'Kâtiplik ya da Antalya KPSS alımı çıktığı gün burada görünür, telefona bildirim gelir')))));
 }
 /* Kapanış bileti: üstte kalan süre, altta uygunluk ve yapılacak iş; öteki önemli ilanlar koçanda sıralanır */
 function heroCard(l, others = []) {
@@ -926,14 +926,14 @@ function heroCard(l, others = []) {
       others.length ? h('div', { class: 'tk-more' }, h('h3', null, 'Bunlar da önemli'), others.slice(0, 4).map((o) => lrow(o, `${IMPORTANT_KIND[o.important.kind]} · ${display(o).inst}`))) : null));
 }
 /* Ana sayfanın başlığı günün özetidir: ne kapanıyor, ne yeni */
-function headline(open, fresh) {
+function headline(open, fresh, hasKey) {
   const closing = open.filter((l) => daysLeft(l.deadline) === 0 && !APPLIED.has(statusOf(l.id)) && (l.level === 'uygun' || statusOf(l.id) === 'inceliyorum')).length;
   const qty = (n) => (n === 1 ? 'bir ilan' : `${n} ilan`), time = (t) => h('span', { class: 'hl hl--time' }, t), mark = (t) => h('span', { class: 'hl' }, t);
   if (closing && fresh.length) return ['Bugün ', time(qty(closing)), ' kapanıyor, ', mark(`${fresh.length} yeni ilan`), ' var.'];
   if (closing) return ['Bugün ', time(qty(closing)), ' kapanıyor.'];
-  if (fresh.length) return ['Size uyabilecek ', mark(fresh.length === 1 ? 'yeni bir ilan' : `${fresh.length} yeni ilan`), ' var.'];
+  if (fresh.length) return [hasKey ? 'Size uyabilecek ' : 'Bugün ', mark(fresh.length === 1 ? 'yeni bir ilan' : `${fresh.length} yeni ilan`), ' var.'];
   const ok = open.filter((l) => l.level === 'uygun').length;
-  return ok ? ['Yeni ilan yok, ', mark(`${ok} ilan`), ' size açık.'] : ['Bugün yeni ilan yok.'];
+  return ok ? ['Yeni ilan yok, ', mark(`${ok} ilan`), hasKey ? ' size açık.' : ' açık.'] : ['Bugün yeni ilan yok.'];
 }
 /* Yapılacaklar: kullanıcının kendi kayıtlarından ve son günlerden üretilir */
 function buildTodos(open, heroId, fresh, showFresh) {
@@ -1029,9 +1029,12 @@ function renderBugun(root) {
   const kamu = open.filter((l) => !isOzel(l)), ozel = open.filter(isOzel);
   const fresh = open.filter((l) => l.isNew && itemOf(l.id).seen !== true).sort((a, b) => isOzel(a) - isOzel(b) || byScore(a, b));
   const nKamu = kamu.filter((l) => l.level === 'uygun').length, nOzel = ozel.filter((l) => l.level === 'uygun').length;
-  const lead = nKamu || nOzel ? `Şartları size uyan ${[nKamu ? `${nKamu} kamu` : '', nOzel ? `${nOzel} özel sektör` : ''].filter(Boolean).join(' ve ')} ilanı açık.`
+  const [hero, ...others] = importantOf(open);
+  // Kart "uygun bir şey yok" derken üstündeki cümle tersini söylememeli
+  const lead = !hero && open.length ? `Aşağıda bakabileceğiniz ${open.length} açık ilan var.`
+    : nKamu || nOzel ? `Şartları size uyan ${[nKamu ? `${nKamu} kamu` : '', nOzel ? `${nOzel} özel sektör` : ''].filter(Boolean).join(' ve ')} ilanı açık.`
     : open.length ? `${open.length} açık ilanın şartlarına bakmanız gerekiyor.` : 'Bugün açık ilan yok.';
-  const head = viewHead('bugun', headline(open, fresh), `${greeting(now)}, ${fmtDay.format(now)}`, lead);
+  const head = viewHead('bugun', headline(open, fresh, Boolean(hero)), `${greeting(now)}, ${fmtDay.format(now)}`, lead);
   head.classList.add('view-head--home');
   // Geniş ekranda takvim ve yapılacaklar sağ sütuna geçer; telefonda her şey tek sıra akar
   const wide = WIDE.matches, main = h('div', { class: 'home-main' }), side = wide ? h('div', { class: 'home-side' }) : main;
@@ -1050,7 +1053,6 @@ function renderBugun(root) {
     main.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
   }
-  const [hero, ...others] = importantOf(open);
   main.append(hero ? heroCard(hero, others) : calmCard(d));
 
   const todos = buildTodos(open, hero && hero.id, fresh, showAll({}, 'yeni'));
