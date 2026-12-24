@@ -184,6 +184,24 @@ test('centralPeriod: Kariyer Kapısı ilan türünden de anlaşılır', () => {
   assert.equal(centralPeriod('Elektrik Üretim Anonim Şirketi – Sözleşmeli Personel Alımı', 'Merkezi Yerleştirme (ÖSYM) · Başvuru başlangıcı: 17.12.2026'), 'belirsiz');
 });
 
+test('memurlar: site reddederse durulur, bir daha istek gitmez', async () => {
+  const { fetchListings } = await import('../sources/memurlar.mjs');
+  const { mkdtemp, rm } = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const path = await import('node:path');
+  const dir = await mkdtemp(path.join((await import('node:os')).tmpdir(), 'memurlar-'));
+  const file = pathToFileURL(path.join(dir, 'memurlar.json'));
+  let calls = 0;
+  const fake = { ...ctx, today: '2026-12-24', fetchText: async () => { calls++; throw new Error('HTTP 403'); } };
+  try {
+    await assert.rejects(fetchListings(fake, file), /tarama durduruldu/);
+    await assert.rejects(fetchListings({ ...fake, today: '2026-12-25' }, file), /2026-12-24 .*tarama durduruldu/);
+    assert.equal(calls, 1);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test('memurlar: ilgili ilanlar bölümü ilan metnine karışmaz', async () => {
   const { articleText } = await import('../sources/memurlar.mjs');
   const { cleanText } = await import('../normalize.mjs');

@@ -1,6 +1,10 @@
 // memurlar.net — resmî ilanların tam metnini yayımlayan ilan arşivi.
 // Site herkese açık ilan sayfalarının okunmasına izin veriyor (robots.txt, llms.txt); içeriğin birebir kopyalanmasını
 // istemiyor. Bu yüzden metin yalnızca şartları anlamak için okunur, yayımlanan şey çıkarılan bilgiler ve bağlantıdır.
+// Site isteği reddederse (401/403/429) collector/cache/memurlar.json dosyasına "refused" tarihi yazılır ve bir daha
+// istek gönderilmez; yeniden açmak bir insanın kararıdır (dosyadaki "refused" alanını silmek).
+import { readFile, writeFile } from 'node:fs/promises';
+
 export const id = 'memurlar';
 export const name = 'Memurlar.net İlan';
 export const homepage = 'https://www.memurlar.net/ilan';
@@ -8,6 +12,8 @@ export const tier = 'arsiv';
 export const expectItems = true;
 
 const BASE = 'https://www.memurlar.net';
+const CACHE_URL = new URL('../cache/memurlar.json', import.meta.url);
+const stopped = (date) => new Error(`Site ${date} tarihinde otomatik isteği reddetti; tarama durduruldu`);
 const PAGES = [
   '/son-dakika-ilanlar', '/ilankategori/kpss-b-ilanlari', '/ilankategori/4b-ilanlari',
   '/ilankategori/daimi-isci-ilanlari', '/ilankategori/mahalli-ilanlari', '/ilankategori/genel-ilanlar',
@@ -47,7 +53,9 @@ export function articleText(html, ctx) {
   return (end > 0 ? text.slice(0, end) : text).trim().slice(0, 30000);
 }
 
-export async function fetchListings(ctx) {
+export async function fetchListings(ctx, cacheUrl = CACHE_URL) {
+  const refused = await readFile(cacheUrl, 'utf8').then((t) => JSON.parse(t).refused, () => null);
+  if (refused) throw stopped(refused);
   // İlk sayfa tek başına istenir: site erişimi reddederse öbür sayfalara hiç istek gitmez
   const get = (p, retries) => ctx.fetchText(BASE + p, { timeoutMs: 20000, retries });
   let first;
@@ -55,7 +63,9 @@ export async function fetchListings(ctx) {
     first = await get(PAGES[0], 0);
   } catch (err) {
     console.log(`    memurlar: ${err.message}`);
-    throw new Error(/HTTP (?:401|403|429)/.test(err.message) ? 'Site, GitHub üzerinden yapılan taramaya izin vermiyor' : 'Siteye ulaşılamadı');
+    if (!/HTTP (?:401|403|429)/.test(err.message)) throw new Error('Siteye ulaşılamadı');
+    await writeFile(cacheUrl, `${JSON.stringify({ refused: ctx.today }, null, 1)}\n`, 'utf8');
+    throw stopped(ctx.today);
   }
   const pages = [first, ...await ctx.mapLimit(PAGES.slice(1), 2, (p) => get(p, 1))];
   const found = new Map();

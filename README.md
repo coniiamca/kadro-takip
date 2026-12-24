@@ -77,7 +77,7 @@ npm run site
 | Kaynak | Ne getirir |
 |---|---|
 | `pinned` | `collector/pinned.json` içindeki elle eklenen kayıtlar |
-| `memurlar` | memurlar.net/ilan: resmî ilanlar. Metin yalnızca şartları anlamak için okunur, yayımlanmaz |
+| `memurlar` | memurlar.net/ilan: resmî ilanlar. Metin yalnızca şartları anlamak için okunur, yayımlanmaz. **24 Aralık 2026'da durduruldu:** site GitHub'dan gelen isteği reddediyor (403) |
 | `ilangov` | ilan.gov.tr (Basın İlan Kurumu): Resmî Gazete personel alımı ilanları, tam metin |
 | `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
 | `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları. Tercih kılavuzunun kadro tablosu (PDF) okunur, seçili ildeki kadrolar tercih kodlarıyla çıkarılır (`pdf.mjs`) |
