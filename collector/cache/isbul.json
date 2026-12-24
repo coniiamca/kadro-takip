@@ -15,16 +15,28 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Kepez",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Kepez",
     "branch": "Hizmet",
-    "salary": "45.000–50.000 TL",
     "edu": [
      "onlisans"
     ],
+    "eduPref": false,
     "exp": "var",
-    "detail": true
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true,
+    "salary": "45.000–50.000 TL",
+    "count": null
    }
   },
   {
@@ -41,15 +53,28 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Muratpaşa",
     "branch": "Hizmet",
-    "salary": null,
     "edu": [
      "ilk"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -66,15 +91,28 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Muratpaşa",
     "branch": "Hizmet",
-    "salary": null,
     "edu": [
      "onlisans"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -91,18 +129,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Tam Zamanlı",
     "model": null,
-    "district": null,
     "branch": "İnsan Kaynakları",
-    "salary": null,
-    "remote": true,
-    "local": true,
     "edu": [
      "ilk"
     ],
-    "count": 3,
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": true,
+    "local": true,
+    "salary": null,
+    "count": 3
    }
   },
   {
@@ -119,17 +167,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Tam Zamanlı",
     "model": null,
-    "district": null,
     "branch": "Çağrı Merkezi",
-    "salary": "30.000–35.000 TL",
-    "remote": true,
-    "local": true,
     "edu": [
      "ilk"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": true,
+    "local": true,
+    "salary": "30.000–35.000 TL",
+    "count": null
    }
   },
   {
@@ -146,15 +205,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Part Time",
     "model": null,
-    "district": null,
     "branch": "Eğitim",
-    "salary": "15.000–20.000 TL",
     "edu": [
      "onlisans"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": false,
+    "local": true,
+    "salary": "15.000–20.000 TL",
+    "count": null
    }
   },
   {
@@ -171,15 +243,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Tam Zamanlı",
     "model": null,
-    "district": null,
     "branch": "Hizmet",
-    "salary": "35.000–40.000 TL",
     "edu": [
      "onlisans"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": false,
+    "local": true,
+    "salary": "35.000–40.000 TL",
+    "count": null
    }
   },
   {
@@ -196,15 +281,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Part Time",
     "model": null,
-    "district": null,
     "branch": "Eğlence - Sanat",
-    "salary": null,
     "edu": [
      "onlisans"
     ],
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -221,18 +319,28 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Sözleşmeli",
     "model": null,
-    "district": null,
     "branch": "Su Arıtma",
-    "salary": null,
-    "remote": true,
-    "local": true,
     "edu": [
      "onlisans"
     ],
-    "count": 10,
-    "detail": true
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "remote": true,
+    "local": true,
+    "salary": null,
+    "count": 10
    }
   },
   {
@@ -249,13 +357,26 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Muratpaşa",
     "work": null,
     "model": null,
-    "district": "Muratpaşa",
     "branch": null,
-    "salary": "50.000 TL",
+    "edu": null,
+    "eduPref": false,
     "exp": "var",
-    "detail": true
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true,
+    "salary": "50.000 TL",
+    "count": null
    }
   },
   {
@@ -272,13 +393,26 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Kepez",
     "work": null,
     "model": null,
-    "district": "Kepez",
     "branch": null,
-    "salary": "36.000 TL",
+    "edu": null,
+    "eduPref": false,
     "exp": "var",
-    "detail": true
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": false,
+    "remote": false,
+    "local": true,
+    "salary": "36.000 TL",
+    "count": null
    }
   }
  ]
