@@ -15,18 +15,33 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Kepez",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Kepez",
     "branch": null,
-    "salary": null,
     "edu": [
      "lise"
     ],
+    "eduPref": false,
     "exp": "var",
     "expYears": 3,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
-    "v": 3
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": null,
+    "v": 3,
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -43,17 +58,34 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Tam Zamanlı",
     "model": "Remote",
-    "district": null,
     "branch": null,
-    "salary": "30.000 TL",
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
     "age": [
      25,
      41
     ],
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
-    "v": 3
+    "multiCity": true,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": null,
+    "v": 3,
+    "remote": true,
+    "local": true,
+    "salary": "30.000 TL",
+    "count": null
    }
   },
   {
@@ -70,11 +102,14 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Serik",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Serik",
     "branch": null,
-    "salary": null,
+    "edu": null,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
     "lang": [
      "İngilizce"
     ],
@@ -83,8 +118,21 @@
      "Almanca",
      "Yabancı dil"
     ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
-    "v": 3
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": null,
+    "v": 3,
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -129,18 +177,34 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Freelance",
     "model": "Remote",
-    "district": null,
     "branch": null,
-    "salary": null,
+    "edu": null,
+    "eduPref": false,
     "exp": "yok",
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
     "age": [
      18,
      57
     ],
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
-    "v": 3
+    "multiCity": true,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": null,
+    "v": 3,
+    "remote": true,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
