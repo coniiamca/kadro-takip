@@ -15,20 +15,34 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Muratpaşa",
     "branch": null,
-    "salary": null,
+    "edu": null,
+    "eduPref": false,
     "exp": "var",
     "expYears": 3,
+    "lang": [],
+    "langPref": [],
     "age": [
      18,
      40
     ],
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": "2027-01-23",
     "v": 2,
-    "until": "2027-01-23"
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -45,25 +59,38 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Muratpaşa",
     "branch": null,
-    "salary": null,
     "edu": [
      "lise",
      "onlisans",
      "lisans"
     ],
+    "eduPref": false,
     "exp": "var",
     "expYears": 1,
+    "lang": [],
+    "langPref": [],
     "age": [
      23,
      40
     ],
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": "2027-01-06",
     "v": 2,
-    "until": "2027-01-06"
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
@@ -80,17 +107,33 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Korkuteli",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Korkuteli",
     "branch": null,
-    "salary": null,
     "edu": [
      "lise"
     ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": "2027-12-03",
     "v": 2,
-    "until": "2027-12-03"
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
