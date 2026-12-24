@@ -7,7 +7,7 @@
 //     "refused" tarihi yazılır ve o siteye bir daha istek gönderilmez. Engel aşılmaya çalışılmaz; taramayı
 //     yeniden açmak bir insanın kararıdır (önbellek dosyasındaki "refused" alanını silmek).
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { classify, relDate, isRemote, analyzeText } from '../jobs.mjs';
+import { classify, relDate, isRemote, analyzeText, FACTS_V } from '../jobs.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const cacheUrl = (id) => new URL(`../cache/${id}.json`, import.meta.url);
@@ -173,27 +173,30 @@ export async function collectJobs(ctx, def) {
     const before = prev?.facts?.detail ? prev : cached?.facts?.detail ? cached : prev || cached;
     // "15+ gün" gibi üst sınırlı tarihte ilk görülen tarih korunur; yoksa ilan hep 15 günlük görünür
     if (dates.capped && before?.publishedAt && before.publishedAt < item.publishedAt) item.publishedAt = before.publishedAt;
+    const own = { ...item.facts, ...(card.remote ? { remote: true, local: card.antalya === true } : {}) };
     if (before?.facts?.detail) {
       item.facts = { ...before.facts, ...Object.fromEntries(Object.entries(item.facts).filter(([, v]) => v)) };
       if (!item.deadline && before.deadline && before.deadline >= ctx.today) item.deadline = before.deadline;
       if (!item.publishedAt && before.publishedAt) item.publishedAt = before.publishedAt;
-    } else {
-      pending.push({ card, item });
     }
+    // Hiç okunmamış ya da eski kurallarla okunmuş ilan yeniden okunur; okunamazsa eldeki bilgi kalır
+    if (before?.facts?.detail !== true || before.facts.v !== FACTS_V) pending.push({ card, item, own });
     if (card.remote) { item.facts.remote = true; item.facts.local = card.antalya === true; }
     items.push(item);
   }
   pending.sort((a, b) => String(b.item.publishedAt || '').localeCompare(String(a.item.publishedAt || '')));
   const gone = new Set();
   let read = 0;
-  for (const { card, item } of refusedAt ? [] : pending.slice(0, def.maxDetails ?? 40)) {
+  for (const { card, item, own } of refusedAt ? [] : pending.slice(0, def.maxDetails ?? 40)) {
     if (Date.now() - started > budgetMs) break;
     try {
       const html = await ctx.fetchText(def.detailUrl ? def.detailUrl(card) : card.url, { timeoutMs: 20000, retries: 0 });
       const detail = def.parseDetail(html, card, ctx);
       if (detail?.gone) gone.add(item.idKey);
       else if (detail) {
-        item.facts = { ...item.facts, ...Object.fromEntries(Object.entries(detail.facts || {}).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length))), detail: true };
+        item.facts = { ...own, ...Object.fromEntries(Object.entries(detail.facts || {}).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length))), detail: true, v: FACTS_V };
+        const until = detail.until ? ctx.parseTrDate(String(detail.until)) : null;
+        if (until) item.facts.until = until;
         if (detail.deadline) item.deadline = detail.deadline;
         if (detail.publishedAt) item.publishedAt = detail.publishedAt;
         read++;
@@ -204,6 +207,8 @@ export async function collectJobs(ctx, def) {
     }
     await sleep(gapMs);
   }
+  // İlanın yazdığı kapanış günü yaklaştıkça son gün olarak görünür
+  for (const it of items) if (!it.deadline && it.facts.until) it.deadline = nearDeadline(it.facts.until, ctx.today, ctx);
   let out = items.filter((it) => !gone.has(it.idKey));
   if (refusedAt === 'liste') {
     // Arama sayfaları yarıda kesildi: görülemeyen ilanlar taze önbellekten tamamlanır, önbellek tarihi yenilenmez

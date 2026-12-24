@@ -60,10 +60,14 @@ export function parseDetail(text, card, ctx) {
   if (edu) facts.edu = edu;
   const exp = expField(d.experience_level);
   if (exp.exp) { facts.exp = exp.exp; facts.expYears = exp.expYears; }
+  // Sitenin kendi unvan alanı başlıktan güvenilirdir ("Ofis Personeli" → "Çay Servis ve Temizlik Elemanı")
+  const pos = ctx.fold(d.position || '');
+  if (/(?<![a-z])cay(?![a-z])|temizlik|ocakci/.test(pos)) facts.service = true;
+  if (/satis|pazarlama/.test(pos)) facts.sales = true;
   const salary = salaryText(d.salary) || card?.salary;
   if (salary) facts.salary = salary;
   if (d.vacancy_count > 1) facts.count = d.vacancy_count;
-  return { facts, publishedAt: d.published_at ? String(d.published_at).slice(0, 10) : null, deadline: nearDeadline(d.expires_at, ctx.today, ctx) };
+  return { facts, until: d.expires_at || null, publishedAt: d.published_at ? String(d.published_at).slice(0, 10) : null, deadline: nearDeadline(d.expires_at, ctx.today, ctx) };
 }
 
 export const fetchListings = (ctx) =>

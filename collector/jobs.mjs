@@ -137,8 +137,17 @@ const EDU_RE = {
 const LANGS = [
   ['İngilizce', /ingilizce|english/], ['Rusça', /rusca|russian/], ['Almanca', /almanca|german/], ['Arapça', /arapca/],
   ['Fransızca', /fransizca|french/], ['Flemenkçe', /flemenkce|hollandaca|dutch/], ['İspanyolca', /ispanyolca/], ['İtalyanca', /italyanca/],
-  ['Lehçe', /lehce|polonyaca/], ['Yabancı dil', /yabanci dil/],
+  ['Lehçe', /lehce|polonyaca/], ['Çince', /(?<![a-z])cince(?![a-z])/], ['Japonca', /japonca/], ['Korece', /(?<![a-z])korece/], ['Farsça', /farsca/],
+  ['Ukraynaca', /ukraynaca/], ['Portekizce', /portekizce/], ['Yunanca', /yunanca/], ['İbranice', /ibranice/], ['Yabancı dil', /yabanci dil/],
 ];
+
+// Başlığın söylemediği iş: telefonla satış, prim usulü kazanç, çay servisi ve temizlik
+const SALES_RE = /satis temsilci|satis(?:lar)?(?:dan|tan)? (?:ekstra |ek )?prim|(?:paket|urun)[a-z]* satis|satis ve tanitim|telefonla satis|satis hedef/;
+const COMMISSION_RE = /performans[a-z]* dayali|kendi ekibini|ekibini (?:olustur|buyut|kur)|sadece prim|prim usulu|komisyon usulu|ek gelir elde/;
+const BASE_PAY_RE = /asgari ucret|sabit (?:maas|ucret)|maas \+|(?<![a-z])sgk(?![a-z])|sigorta/;
+const SERVICE_RE = /cay[- ]?(?:servis|kahve|ve kahve|ocag)|bulasik|ofis temizli/;
+/** Kurallar değişince artırılır: eski kurallarla okunmuş ilan sayfası bir kez yeniden okunur. */
+export const FACTS_V = 2;
 
 /**
  * Serbest ilan metninden şartları çıkarır.
@@ -147,8 +156,11 @@ const LANGS = [
  */
 export function analyzeText(text) {
   const f = fold(text);
-  const out = { edu: null, eduPref: false, exp: null, expYears: null, lang: [], langPref: [], age: null, male: false, driving: false, office: false };
+  const out = { edu: null, eduPref: false, exp: null, expYears: null, lang: [], langPref: [], age: null, male: false, driving: false, office: false, sales: false, commission: false, service: false };
   if (!f) return out;
+  out.sales = SALES_RE.test(f);
+  out.commission = COMMISSION_RE.test(f) && !BASE_PAY_RE.test(f);
+  out.service = SERVICE_RE.test(f);
 
   // Öğrenim: şart olarak geçen düzeyler; yalnızca "tercihen" geçenler eduPref olur
   const required = [];
@@ -212,6 +224,19 @@ export function expField(text) {
 
 /* ---------- Değerlendirme ---------- */
 
+// İlan kaynağında görünmez olduktan sonra listede kalacağı en uzun süre (gün). Siteye geçici olarak ulaşılamıyorsa biraz
+// beklenir; taraması durdurulan sitenin ilanları doğrulanamadığı için hiç tutulmaz.
+const KEEP_DAYS = { ok: 2, onbellek: 2, hata: 3, durduruldu: 0 };
+
+/** Bugün görülmeyen özel sektör ilanı listede kalsın mı? */
+export function jobStillListed(old, sourceState, today) {
+  const unseen = daysBetween(old.lastSeen || old.firstSeen || today, today);
+  return unseen <= (KEEP_DAYS[sourceState] ?? 0);
+}
+
+const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+export const dayMonth = (iso) => `${Number(iso.slice(8, 10))} ${MONTHS[Number(iso.slice(5, 7)) - 1]}`;
+
 const minLevel = (edu) => (Array.isArray(edu) && edu.length ? LEVEL_ORDER.find((l) => edu.includes(l)) || null : null);
 
 /**
@@ -238,7 +263,9 @@ export function evaluateJob(listing, profile, today) {
   // Evden çalışma: şehir fark etmez, ama yabancı dil isteyen ilan alınmaz
   const remote = facts.remote === true || isRemote(`${listing.title} ${facts.model || ''}`);
   // Başlıkta geçen dil ("Almanca Bilen …") şarttır
-  const langs = [...new Set([...(facts.lang || []), ...analyzeText(listing.title).lang, ...analyzeText(listing.title).langPref])];
+  const inTitle = analyzeText(listing.title);
+  const titleLangs = [...inTitle.lang, ...inTitle.langPref];
+  const langs = [...new Set([...(facts.lang || []), ...titleLangs])];
 
   // Konum
   if (remote) {
@@ -290,10 +317,14 @@ export function evaluateJob(listing, profile, today) {
   if (langs.length) {
     score -= 12; tags.push(langs[0]);
     blockers.push(`${langs.join(', ')} bilgisi isteniyor`);
-    if (remote) hardFail = true; // home ofis ilanlarında yabancı dil şartı istenmiyor
+    if (remote || titleLangs.length) hardFail = true; // home ofiste ya da başlıkta dil şartı varsa ilan alınmaz
   } else if ((facts.langPref || []).length) {
     notes.push(`Tercihen ${facts.langPref.join(', ')} bilen aranıyor`);
   }
+  // Başlığın söylemediği iş
+  if (facts.service) { score -= 14; blockers.push('İşin içinde çay servisi ve temizlik var'); }
+  if (facts.sales) { score -= 8; blockers.push('İlan metnine göre iş satış ağırlıklı'); }
+  if (facts.commission) { score -= 14; blockers.push('Sabit maaş yazmıyor; kazanç satış primine bağlı'); }
   if (Array.isArray(facts.age)) notes.push(`İlanda yaş aralığı var: ${facts.age[0]}–${facts.age[1]}`);
   if (facts.male) { score -= 20; blockers.push('İlan erkek aday arıyor görünüyor'); }
   if (facts.driving && !(profile.belgeler || []).includes('ehliyet')) notes.push('Sürücü belgesi istenebilir');
@@ -302,6 +333,7 @@ export function evaluateJob(listing, profile, today) {
   // Tazelik ve son gün
   let expired = false;
   if (listing.deadline && daysBetween(today, listing.deadline) < 0) { expired = true; blockers.push('Başvuru süresi dolmuş'); }
+  else if (facts.until && facts.until < today) { score -= 10; blockers.push(`İlanda yazan son gün (${dayMonth(facts.until)}) geçmiş; hâlâ açık mı sorun`); }
   if (listing.publishedAt) {
     const age = daysBetween(listing.publishedAt, today);
     if (age <= 2) score += 4;

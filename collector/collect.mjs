@@ -12,8 +12,8 @@ import { fetchText, fetchJson, fetchBytes, mapLimit, absoluteUrl } from './http.
 import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, findDeadline, titleTokens, jaccard } from './normalize.mjs';
 import { evaluate, locate } from './match.mjs';
 import { rolesFromText, headline, plausibleCounts, tidyRoles } from './roles.mjs';
-import { evaluateJob, familyOf, FAMILIES } from './jobs.mjs';
-import { centralPeriod, groupCentral, sameNotice, tidyTitle } from './olay.mjs';
+import { evaluateJob, familyOf, FAMILIES, jobStillListed } from './jobs.mjs';
+import { centralPeriod, groupCentral, sameNotice, tidyTitle, applyFromBody } from './olay.mjs';
 import { kamuChecks, jobChecks } from './checks.mjs';
 import { buildDigest, sendNtfy, wasNotified } from './notify.mjs';
 
@@ -25,10 +25,6 @@ const MAX_LISTINGS = 700;
 const RULES = 2;
 // Resmî karşılığı bulunmayan haber en çok bu kadar gün listede kalır
 const HABER_DAYS = 10;
-// Özel sektör ilanı kaynağında görünmez olduktan sonra bu kadar gün daha listede kalır
-const OZEL_GRACE_DAYS = 2;
-// Kaynağa hiç ulaşılamıyorsa eldeki özel sektör ilanları en çok bu kadar gün tutulur
-const OZEL_STALE_DAYS = 7;
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
@@ -167,6 +163,8 @@ async function runSource(source, ctx, prev) {
     const cachedAt = items?.cachedAt || null; // site yanıt vermedi, depodaki önbellek kullanıldı
     const list = (items || []).map((raw) => normalizeItem(raw, source, ctx.today)).filter(Boolean);
     const kept = source.needsFilter ? list.filter((l) => RELEVANT_RE.test(fold(`${l.title} ${l.summary}`))) : list;
+    // Önbellekten gelen ilan bugün görülmüş sayılmaz
+    if (cachedAt && source.sector === 'ozel') for (const it of kept) it.seenAt = cachedAt;
     // Her gün onlarca ilan veren kaynak birden boş dönerse bu "ilan yok" değil, bozulmuş okuma demektir
     if (source.expectItems && !kept.length && (prev?.count || 0) >= 5) throw new Error('Hiç ilan okunamadı (sayfa yapısı değişmiş olabilir)');
     console.log(`  ✓ ${source.name}: ${kept.length} ilan (${Date.now() - started} ms)`);
@@ -194,6 +192,7 @@ function dedupeJobs(items) {
     const twin = kept.get(key);
     if (!twin) { kept.set(key, { ...item, mergedIds: [item.id] }); continue; }
     twin.mergedIds.push(item.id);
+    if (!item.seenAt) twin.seenAt = null; // kopyalardan biri bugün görüldü
     if (!twin.facts?.detail && item.facts?.detail) twin.facts = { ...item.facts, district: twin.facts?.district || item.facts.district };
     if (!twin.deadline && item.deadline) twin.deadline = item.deadline;
     if (item.publishedAt && (!twin.publishedAt || item.publishedAt > twin.publishedAt)) twin.publishedAt = item.publishedAt;
@@ -239,12 +238,14 @@ function dedupe(items) {
       if (!twin.roles && item.roles) { twin.roles = item.roles; twin.headcount = item.headcount || twin.headcount; }
       if (!twin.rolesNote && item.rolesNote) twin.rolesNote = item.rolesNote;
       if (item.tier === 'resmi' && (item.summary || '').length > (twin.summary || '').length) twin.summary = item.summary;
-      if (item.body && item.body.length > (twin.body || '').length) twin.body = item.body;
+      // Resmî metin varken haber metni kullanılmaz
+      const official = item.tier === 'resmi';
+      if (item.body && (official === twin.bodyOfficial ? item.body.length > (twin.body || '').length : official || !twin.body)) { twin.body = item.body; twin.bodyOfficial = official; }
       if (!twin.deadlineTime && item.deadlineTime && item.deadline === twin.deadline) twin.deadlineTime = item.deadlineTime;
       if (!twin.headcount && item.headcount) twin.headcount = item.headcount;
       if (item.source !== twin.source && !twin.also.some((x) => x.name === item.sourceName)) twin.also.push({ name: item.sourceName, url: item.url });
     } else {
-      kept.push({ ...item, tokens, also: [], mergedIds: item.mergedIds || [item.id] });
+      kept.push({ ...item, tokens, bodyOfficial: item.tier === 'resmi' && Boolean(item.body), also: [], mergedIds: item.mergedIds || [item.id] });
     }
   }
   return kept;
@@ -279,7 +280,7 @@ async function main() {
   const fetched = [...dedupe(kamu), ...dedupeJobs(all.filter((i) => i.sector === 'ozel'))];
 
   const validSources = new Set(SOURCES.map((s) => s.id));
-  // Taraması bırakılan bir özel sektör kaynağının ilanları hemen silinmez; OZEL_STALE_DAYS sonunda kendiliğinden düşer
+  // Kaynak listesinden çıkarılan bir özel sektör sitesinin ilanları jobStillListed kuralıyla düşer
   const prevById = new Map(previous.filter((p) => validSources.has(p.source) || p.sector === 'ozel').map((p) => [p.id, p]));
 
   const listings = [];
@@ -308,7 +309,7 @@ async function main() {
         officialUrl: null,
         publishedAt: item.publishedAt,
         firstSeen,
-        lastSeen: today,
+        lastSeen: item.seenAt || today,
         deadline: item.deadline,
         cities: ['Antalya'],
         scope: 'antalya',
@@ -324,9 +325,10 @@ async function main() {
           edu: f.edu || null, eduPref: f.eduPref === true, exp: f.exp || null, expYears: f.expYears || null,
           lang: f.lang || [], langPref: f.langPref || [], age: f.age || null, male: f.male === true, driving: f.driving === true,
           office: f.office === true, detail: f.detail === true, multiCity: item.multiCity === true,
+          sales: f.sales === true, commission: f.commission === true, service: f.service === true, until: f.until || null, v: f.v || 1,
           remote: result.remote === true, local: f.local !== false, salary: f.salary || null, count: f.count || null,
         },
-        match: { ...result.match, checks: jobChecks({ facts: { ...f, remote: result.remote }, family: result.family === 'evden' ? familyOf(item.title) : result.family, multiCity: item.multiCity }, profile) },
+        match: { ...result.match, checks: jobChecks({ facts: { ...f, remote: result.remote }, family: result.family === 'evden' ? familyOf(item.title) : result.family, multiCity: item.multiCity }, profile, today) },
         ...(aka.length ? { aka } : {}),
         tags: result.tags,
         isNew: firstSeen === today,
@@ -387,7 +389,7 @@ async function main() {
     listings.push({
       ...base,
       family: familyOf(`${item.title} ${result.positions.join(' ')} ${tidy.roles.filter((r) => r.fit === 'hedef').map((r) => r.name).join(' ')}`),
-      applyUrl: item.applyUrl,
+      applyUrl: (item.bodyOfficial && applyFromBody(item.body)) || item.applyUrl,
       officialUrl: item.officialUrl || null,
       ...(item.deadlineTime ? { deadlineTime: item.deadlineTime } : {}),
       ...(item.related ? { related: item.related } : {}),
@@ -403,7 +405,7 @@ async function main() {
   }
 
   // Bugün kaynakta görünmeyen ama süresi dolmamış eski ilanları koru
-  const okSourceIds = new Set(results.filter((r) => r.status.ok).map((r) => r.status.id));
+  const sourceState = new Map(results.map((r) => [r.status.id, r.status.state]));
   const liveJobKeys = new Set(listings.filter((l) => l.sector === 'ozel').map(jobKey).filter(Boolean));
   for (const old of prevById.values()) {
     if (seenIds.has(old.id)) continue;
@@ -419,8 +421,7 @@ async function main() {
     if (old.sector === 'ozel') {
       const key = jobKey(old);
       if (key && liveJobKeys.has(key)) continue; // aynı ilan bugün başka bir kaynaktan geldi
-      const unseen = daysBetween(old.lastSeen || old.firstSeen || today, today);
-      if (unseen > (okSourceIds.has(old.source) ? OZEL_GRACE_DAYS : OZEL_STALE_DAYS)) continue;
+      if (!jobStillListed(old, sourceState.get(old.source), today)) continue;
     }
     listings.push({ ...old, isNew: old.firstSeen === today });
   }

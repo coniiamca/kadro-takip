@@ -282,7 +282,7 @@ function normRoles(v) {
   }
   return out;
 }
-const CHECK_LABEL = { konum: 'Konum', kadro: 'Kadro', ogrenim: 'Öğrenim', puan: 'KPSS puanı', belge: 'Belge ve koşul', deneyim: 'Deneyim', dil: 'Yabancı dil' };
+const CHECK_LABEL = { konum: 'Konum', kadro: 'Kadro', ogrenim: 'Öğrenim', puan: 'KPSS puanı', belge: 'Belge ve koşul', deneyim: 'Deneyim', dil: 'Yabancı dil', sure: 'Süre' };
 const CHECK_STATE = { ok: ['checkCircle', 'Uyuyor: '], uyari: ['alert', 'Dikkat: '], yok: ['xCircle', 'Uymuyor: '], soru: ['help', 'İlandan bakın: '] };
 /** Şart listesi: { k: konu, s: ok | uyari | yok | soru, t: açıklama } */
 const normChecks = (v) => (Array.isArray(v) ? v : []).filter((c) => isObj(c) && Object.hasOwn(CHECK_LABEL, c.k) && Object.hasOwn(CHECK_STATE, c.s) && str(c.t))
@@ -493,7 +493,7 @@ const mineRoles = (l) => l.roles.filter((r) => r.fit === 'hedef' || r.fit === 'a
 const ROLE_SR = { hedef: 'Hedef kadro: ', acik: 'Lise mezununa açık: ', kapali: 'Önlisans ya da lisans ister: ' };
 /* Kadro türü: simge + renk. Ad, Türkçe harfleri sadeleştirilmiş (fold) metinle eşleştirilir; ilk uyan kazanır. */
 const JOBS = [
-  [/tibbi sekreter|saglik|hemsire|hasta|eczane|laborant|hekim|doktor|veteriner/, 'cross', 'red'],
+  [/tibbi sekreter|saglik|klinik|hemsire|hasta|eczane|laborant|hekim|doktor|veteriner/, 'cross', 'red'],
   [/zabit|mubasir|icra|infaz|avukat|hukuk/, 'scale', 'purple'],
   [/guvenlik|koruma|bekci|muhafaza|gardiyan|zabita|itfaiye/, 'shield', 'indigo'],
   [/ogretmen|egitmen|ogretici/, 'cap', 'indigo'],

@@ -60,6 +60,7 @@ export function parseDetail(html, card, ctx) {
   return {
     facts,
     publishedAt: job?.datePosted ? ctx.parseTrDate(String(job.datePosted)) : null,
+    until: job?.validThrough || null,
     deadline: nearDeadline(job?.validThrough, ctx.today, ctx),
   };
 }

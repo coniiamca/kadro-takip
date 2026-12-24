@@ -115,3 +115,9 @@ export function groupCentral(items) {
   }
   return out;
 }
+
+/** Resmî ilan metni başvurunun İŞKUR'dan yapılacağını söylüyorsa o adres; yoksa null. */
+export function applyFromBody(body) {
+  const f = fold(body || '');
+  return /iskur[^.]{0,40}(?:\.[a-z][^.]{0,60}){0,4}[^.]{0,200}basvuru[a-z]* (?:yap|alin)/.test(f) && /esube\.iskur\.gov\.tr/.test(f) ? 'https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx' : null;
+}

@@ -1,7 +1,7 @@
 /* Kadro Takip — service worker
  * Kabuk dosyaları: stale-while-revalidate. data/listings.json: önce ağ, olmazsa önbellek.
  * Kabukta değişiklik yaptığınızda VERSION değerini artırın. */
-const VERSION = 'v12-20261224b';
+const VERSION = 'v13-20261224';
 const SHELL_CACHE = `kadro-shell-${VERSION}`;
 const DATA_CACHE = 'kadro-data-v1';
 const DATA_TIMEOUT_MS = 9000;

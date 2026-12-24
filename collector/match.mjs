@@ -40,7 +40,7 @@ const RE = {
   kpssFree: /kpss (?:sarti |puani |puan sarti )?(?:aranmaz|aranmayacak|aranmaksizin|aranmamakta|sartsiz|sarti yok|istenmez)|kpss'?siz|kpss sartsiz/,
   contract: /sozlesmeli personel|4\/b(?![a-z])|4-b(?![a-z])/,
   worker: /surekli isci|isci alim|isci alacak|isci alinacak|kamu iscisi/,
-  lottery: /(?<![a-z])kura(?![a-z])|kura cekimi|kurayla|kura ile/,
+  lottery: /(?<![a-z])kura(?![a-z])|kura cekimi|kurayla|kura ile|noter kura/,
   oral: /(?:sozlu sinav|mulakat)(?!a? ?(?:yapilmaksizin|yapilmadan|olmaksizin))(?!siz)/,
   noExam: /sinav yapilmaksizin|sinavsiz|mulakatsiz|mulakat yapilmaksizin/,
   practical: /uygulama(?:li)? sinav/,
@@ -358,7 +358,7 @@ export function evaluate(listing, profile, today) {
     expired,
     criteria: {
       edu, orta, targets, support: filtered.filter((p) => !p.target).map((p) => p.label),
-      min: minApplies ? min : null, p94, kpssFree: RE.kpssFree.test(f), keyboard: RE.keyboard.test(f), computerCert: RE.computerCert.test(f),
+      min: minApplies ? min : null, p94, kpssFree: RE.kpssFree.test(f), byLot: RE.worker.test(f) && RE.lottery.test(f) && f.length > 1200 && !RE.kpss.test(f), byProvince: /il duzeyinde/.test(f) && /adrese dayali|ikamet/.test(f), keyboard: RE.keyboard.test(f), computerCert: RE.computerCert.test(f),
     },
   };
 }

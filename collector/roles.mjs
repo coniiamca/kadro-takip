@@ -112,11 +112,23 @@ function scan(folded, onHit) {
   return text;
 }
 
+const JOB_WORD = /(?:eleman|gorevli|isci|personel|memur|operator|teknisyen|tekniker|sofor|asci|usta|bekci|katib|sekreter|hemsire|garson)[a-z]*/;
+/** "…ihtiyaç duyduğu A, B ve C mesleklerinde" cümlesindeki adları olduğu gibi alır; liste değilse null. */
+function listedJobs(body) {
+  const m = /ihtiyaç duyduğu\s+([^.;:|]{5,220}?)\s+mesle[kğ]/iu.exec(String(body || ''));
+  if (!m) return null;
+  const names = m[1].split(/\s*,\s*|\s+ve\s+/).map((s) => s.trim()).filter(Boolean);
+  if (!names.length || names.some((n) => n.length > 60 || !JOB_WORD.test(fold(n)))) return null;
+  return names.map((name) => ({ name, count: null, level: null, fit: ROLE_DEFS.some(([, re, flag]) => flag === 't' && new RegExp(re).test(fold(name))) ? 'hedef' : null }));
+}
+
 /**
  * Başlık ve ilan metninden kadroları çıkarır.
  * Hedef (büro) kadrolar metinde geçmesiyle; diğerleri başlıkta geçiyorsa ya da başında kişi sayısı varsa alınır.
  */
 export function rolesFromText(title, body) {
+  const listed = listedJobs(body);
+  if (listed) return listed;
   const found = new Map();
   const note = (source) => (def, count, row) => {
     const cur = found.get(def.label) || { name: def.label, count: null, flag: def.flag, inTitle: false, counted: false };
@@ -158,7 +170,8 @@ export function headline(title) {
     if (count > 0 && !isYear(count) && kind.length >= 3) return { count, kind };
   }
   const k = /(sözleşmeli personel|sürekli işçi|geçici işçi|işçi|memur|personel)\s+al(?:acak|ınacak|ım)/iu.exec(t);
-  return { count: null, kind: k ? k[1].toLocaleLowerCase('tr') : null };
+  const n = Number(/\((\d{1,4})\s*kişilik\)/iu.exec(t)?.[1] || 0);
+  return { count: n || null, kind: k ? k[1].toLocaleLowerCase('tr') : null };
 }
 
 const FIT_ORDER = { hedef: 0, acik: 1, kapali: 3 };
