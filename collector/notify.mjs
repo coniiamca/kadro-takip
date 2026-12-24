@@ -31,8 +31,8 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true, site = ''
     .sort((a, b) => a.deadline.localeCompare(b.deadline) || order(a, b));
   const closingIds = new Set(closing.map((l) => l.id));
   const fresh = listings.filter((l) => live(l) && l.notified === false && !closingIds.has(l.id));
-  // Kâtiplik ve Antalya KPSS alımları (onem.mjs) her zaman başta yazılır
-  const key = fresh.filter((l) => l.important).sort((a, b) => a.important.rank - b.important.rank || order(a, b));
+  // Karttaki önemli ilanlar (onem.mjs) bildirimde de önce yazılır; son günü yakın olan üstte
+  const key = fresh.filter((l) => l.important).sort((a, b) => (a.deadline || '9').localeCompare(b.deadline || '9') || order(a, b));
   const strong = fresh.filter((l) => !l.important && l.match.level === 'uygun').sort(order);
   const maybe = fresh.filter((l) => !l.important && l.match.level === 'incele').sort(order);
   const link = (l) => (site ? `${site}#ilan/${l.id}` : undefined);
@@ -58,7 +58,7 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true, site = ''
 
   const closingToday = closing.filter((l) => l.deadline === today).length;
   const parts = [];
-  if (key.length) parts.push(key[0].important.kind === 'katip' ? 'Kâtiplik alımı çıktı' : 'Antalya KPSS alımı çıktı');
+  if (key.length) parts.push(key.some((l) => l.important.kind === 'katip') ? 'Kâtiplik alımı çıktı' : 'Antalya KPSS alımı çıktı');
   if (closingToday) parts.push(`Bugün son gün: ${closingToday} başvuru`);
   else if (closing.length) parts.push(`Yarın son gün: ${closing.length} başvuru`);
   if (strong.length) parts.push(`${strong.length} yeni uygun ilan`);

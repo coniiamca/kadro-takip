@@ -30,7 +30,7 @@ Arayüz (`site/`) derleme gerektirmeyen düz HTML/CSS/JS'tir. Başvuru durumu, n
 
 Tasarım: en acil ilan, kalkış saati gibi son başvuru saatini gösteren bir "kapanış bileti"dir. Yeşil size uyanı, turuncu zamanı anlatır; iş türleri aynı açıklıkta soluk tonlarla ayrılır (`styles.css` başındaki değişkenler). Yazı tipi Instrument Sans, `site/fonts/` içinden gelir (SIL Open Font License, `OFL.txt`); dışarıya istek yapılmaz. Kabuk dosyalarından biri değişince `site/sw.js` içindeki `VERSION` artırılmalıdır.
 
-**En baştaki kart** yalnızca önemli ilanlara ayrılmıştır (`collector/onem.mjs`): önce kâtiplik, sonra Antalya’daki KPSS alımları. Temizlik kadroları bu karta girmez, listelerde durur. Böyle bir ilan yoksa kart bunu ve hangi kaynakların tarandığını yazar.
+**En baştaki kart** yalnızca önemli ilanlara ayrılmıştır (`collector/onem.mjs`): Antalya’da KPSS ile alınan, liseye uygun kadrolar ve kâtiplik. Son günü yakın olan üstte durur. Temizlik kadroları bu karta girmez, listelerde durur. Böyle bir ilan yoksa kart bunu ve hangi kaynakların tarandığını yazar.
 
 ## Profili değiştirmek
 

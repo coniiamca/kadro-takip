@@ -325,7 +325,7 @@ function normListing(raw) {
     score: Number.isFinite(score) ? Math.max(0, Math.min(100, score)) : 0,
     reasons: list(m.reasons), warnings: list(m.warnings), tags: list(raw.tags), isNew: raw.isNew === true,
     important: isObj(raw.important) && ['katip', 'kpss'].includes(raw.important.kind)
-      ? { kind: raw.important.kind, rank: Number(raw.important.rank) || 0, roles: list(raw.important.roles).slice(0, 3) } : null,
+      ? { kind: raw.important.kind, roles: list(raw.important.roles).slice(0, 3) } : null,
     checks: normChecks(m.checks), tier: str(raw.tier), aka: list(raw.aka).filter((x) => !BAD_KEYS.has(x)).slice(0, 12),
     deadlineTime: /^([01]\d|2[0-3]):[0-5]\d$/.test(str(raw.deadlineTime)) ? str(raw.deadlineTime) : '',
     also: (Array.isArray(raw.also) ? raw.also : []).filter(isObj).map((x) => ({ name: str(x.name).slice(0, 60), url: safeUrl(x.url) })).filter((x) => x.name && x.url).slice(0, 3),
@@ -872,11 +872,12 @@ function markApplied(l) {
   if (dlg.open && state.detailId === l.id) buildDetail(l);
   renderCurrent();
 }
-/* En baştaki kart yalnızca önemli ilanlara ayrılmıştır: önce kâtiplik, sonra Antalya KPSS alımları.
+/* Bu kart yalnızca önemli ilanlara ayrılmıştır: Antalya'da KPSS ile alınan, liseye uygun kadrolar ve kâtiplik.
+ * Aralarında öncelik yoktur; son günü yakın olan üstte durur.
  * Seçim taramada yapılır (collector/onem.mjs); temizlik kadroları bu karta girmez, listelerde durur. */
 const FOR_NAME = 'Reyhan';
 const IMPORTANT_KIND = { katip: 'Kâtiplik alımı', kpss: 'Antalya KPSS alımı' };
-const importantOf = (open) => open.filter((l) => l.important && !APPLIED.has(statusOf(l.id))).sort((a, b) => a.important.rank - b.important.rank || cmpDeadline(a, b) || b.score - a.score);
+const importantOf = (open) => open.filter((l) => l.important && !APPLIED.has(statusOf(l.id))).sort((a, b) => cmpDeadline(a, b) || b.score - a.score);
 const forLine = (text = `${FOR_NAME}, senin için önemli`) => h('p', { class: 'tk-for' }, icon('star'), text);
 /* Önemli ilan olmayan gün: kart yerinde kalır, nereye bakıldığını ve sonucu söyler */
 const KEY_SOURCES = { adalet: 'Adalet Bakanlığı', kariyerkapisi: 'Kariyer Kapısı', osym: 'ÖSYM', ilangov: 'ilan.gov.tr' };
@@ -896,7 +897,9 @@ function calmCard(d) {
 /* Kapanış bileti: üstte kalan süre, altta uygunluk ve yapılacak iş; öteki önemli ilanlar koçanda sıralanır */
 function heroCard(l, others = []) {
   const v = display(l), n = daysLeft(l.deadline), near = n != null && n <= 3, end = endOf(l);
-  const ok = l.checks.filter((c) => c.s === 'ok').length, warn = l.checks.find((c) => c.s === 'uyari' || c.s === 'yok') || l.checks.find((c) => c.k === 'konum' && c.s === 'soru');
+  const ok = l.checks.filter((c) => c.s === 'ok').length, warn = l.checks.find((c) => c.s === 'uyari' || c.s === 'yok') || l.checks.find((c) => (c.k === 'konum' || c.k === 'ogrenim') && c.s === 'soru');
+  // Bakanlık başlıkları çok uzun olabilir: "… Üzere Sözleşmeli Personel Alımı İlanı [Zabıt Kâtibi, Mübaşir, …]"
+  const names = l.important.roles.join(', '), long = v.title.length > 80 && names;
   const place = isOzel(l) ? ozelPlace(l) : locText(l);
   const link = { href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id };
   let route = null;
@@ -913,8 +916,8 @@ function heroCard(l, others = []) {
     h('div', { class: 'tk-top' }, forLine(),
       h('div', { class: 'tk-head' }, h('span', { class: 'tk-kicker' }, IMPORTANT_KIND[l.important.kind]), h('span', { class: 'tk-org' }, v.inst)),
       end ? h('p', { class: 'tk-clock' }, countdown(l), h('span', { class: 'sr-only' }, ' kaldı')) : null,
-      h('h2', { class: 'tk-title', id: 'hero-h' }, h('a', link, v.title)),
-      h('p', { class: 'tk-sub' }, [l.important.roles.join(', '), place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
+      h('h2', { class: 'tk-title', id: 'hero-h' }, h('a', link, long ? `${names} alımı` : v.title)),
+      h('p', { class: 'tk-sub' }, [long ? '' : names, place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
       route),
     h('div', { class: 'tk-stub' },
       ok || warn ? h('ul', { class: 'tk-checks' },

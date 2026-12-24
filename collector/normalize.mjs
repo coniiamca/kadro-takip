@@ -15,6 +15,13 @@ export function fold(input) {
     .trim();
 }
 
+// Kamu sitelerinin metninde geçen adlı karakterler ("K&acirc;tibi", "S&Ouml;ZLEŞMELİ"); büyük-küçük harf ayrımı önemlidir
+const ENTITIES = {
+  Ccedil: 'Ç', ccedil: 'ç', Ouml: 'Ö', ouml: 'ö', Uuml: 'Ü', uuml: 'ü', Acirc: 'Â', acirc: 'â', Icirc: 'Î', icirc: 'î', Ucirc: 'Û', ucirc: 'û',
+  Gbreve: 'Ğ', gbreve: 'ğ', Scedil: 'Ş', scedil: 'ş', Idot: 'İ', imath: 'ı', inodot: 'ı', eacute: 'é',
+  ldquo: '“', rdquo: '”', laquo: '«', raquo: '»', ndash: '–', mdash: '—', hellip: '…', bull: '•', middot: '·', deg: '°', sect: '§', shy: '',
+};
+
 export function cleanText(input) {
   if (!input) return '';
   return String(input)
@@ -27,6 +34,7 @@ export function cleanText(input) {
     .replace(/&#0?39;|&apos;|&rsquo;|&lsquo;/gi, "'")
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
+    .replace(/&([A-Za-z]{3,7});/g, (all, name) => (Object.hasOwn(ENTITIES, name) ? ENTITIES[name] : all))
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
     .replace(/\s+/g, ' ')

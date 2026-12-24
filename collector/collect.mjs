@@ -387,7 +387,7 @@ async function main() {
       continue;
     }
     const checks = item.fixed?.checks || kamuChecks({ scope: loc.scope, cities: loc.cities, locationNote: loc.note, roles: tidy.roles }, result.criteria, profile);
-    const important = importance({ title: item.title, tier: item.tier, scope: loc.scope, locationNote: loc.note, level: result.match.level, roles: tidy.roles }, result.criteria, profile);
+    const important = importance({ title: item.title, tier: item.tier, scope: loc.scope, locationNote: loc.note, level: result.match.level, roles: tidy.roles }, result.criteria);
     listings.push({
       ...base,
       ...(important ? { important } : {}),
