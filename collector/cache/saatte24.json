@@ -22,7 +22,9 @@
     "salary": null,
     "exp": "var",
     "expYears": 1,
-    "detail": true
+    "detail": true,
+    "v": 2,
+    "until": "2027-03-17"
    }
   }
  ]

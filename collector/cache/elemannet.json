@@ -26,7 +26,9 @@
      18,
      40
     ],
-    "detail": true
+    "detail": true,
+    "v": 2,
+    "until": "2027-01-23"
    }
   },
   {
@@ -35,41 +37,33 @@
    "institution": "Özel Renk Eğitim Kurumları",
    "url": "https://www.eleman.net/is-ilani/on-buro-halkla-iliskiler-gorevlisi-i4821380",
    "applyUrl": "https://www.eleman.net/is-ilani/on-buro-halkla-iliskiler-gorevlisi-i4821380",
-   "publishedAt": "2026-12-07",
-   "deadline": null,
+   "publishedAt": "2026-12-17",
+   "deadline": "2027-01-06",
    "cities": [
     "Antalya"
    ],
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
+    "district": "Muratpaşa",
     "branch": null,
+    "salary": null,
     "edu": [
      "lise",
      "onlisans",
      "lisans"
     ],
-    "eduPref": false,
     "exp": "var",
     "expYears": 1,
-    "lang": [],
-    "langPref": [],
     "age": [
      23,
      40
     ],
-    "male": false,
-    "driving": false,
-    "office": false,
     "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true,
-    "salary": null,
-    "count": null
+    "v": 2,
+    "until": "2027-01-06"
    }
   },
   {
@@ -78,7 +72,7 @@
    "institution": "DHL eCommerce",
    "url": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
    "applyUrl": "https://www.eleman.net/is-ilani/musteri-hizmetleri-sorumlusu-antalya-korkuteli-i4819298",
-   "publishedAt": "2026-12-08",
+   "publishedAt": "2026-12-18",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -86,28 +80,17 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "district": "Korkuteli",
     "work": "Tam Zamanlı",
     "model": null,
+    "district": "Korkuteli",
     "branch": null,
+    "salary": null,
     "edu": [
      "lise"
     ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
     "detail": true,
-    "multiCity": false,
-    "remote": false,
-    "local": true,
-    "salary": null,
-    "count": null
+    "v": 2,
+    "until": "2027-12-03"
    }
   },
   {
@@ -116,7 +99,7 @@
    "institution": "Concentrix",
    "url": "https://www.eleman.net/is-ilani/home-office-musteri-temsilcisi-muhasebe-tecrubeli-i4823837",
    "applyUrl": "https://www.eleman.net/is-ilani/home-office-musteri-temsilcisi-muhasebe-tecrubeli-i4823837",
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-21",
    "deadline": null,
    "cities": [
     "Antalya"
@@ -128,6 +111,7 @@
     "model": null,
     "district": "Beşiktaş",
     "branch": null,
+    "salary": null,
     "remote": true,
     "local": false,
     "edu": [
@@ -135,8 +119,14 @@
     ],
     "exp": "var",
     "expYears": 2,
+    "age": [
+     18,
+     35
+    ],
     "male": true,
-    "detail": true
+    "detail": true,
+    "v": 2,
+    "until": "2027-12-11"
    }
   }
  ]
