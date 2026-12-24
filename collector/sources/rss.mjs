@@ -26,9 +26,13 @@ export async function readFeed(ctx, url) {
 }
 
 async function readFeeds(ctx, urls) {
-  const lists = await ctx.mapLimit(urls, 3, (u) => readFeed(ctx, u));
+  const errors = [];
+  const lists = await ctx.mapLimit(urls, 3, (u) => readFeed(ctx, u).catch((err) => { errors.push(err.message); return null; }));
   const ok = lists.filter(Boolean);
-  if (!ok.length) throw new Error('Beslemeler okunamadı');
+  if (!ok.length) {
+    console.log(`    rss: ${[...new Set(errors)].join(' | ')}`);
+    throw new Error('Beslemeler okunamadı');
+  }
   const byUrl = new Map();
   for (const item of ok.flat()) if (item.url && !byUrl.has(item.url)) byUrl.set(item.url, item);
   return [...byUrl.values()];

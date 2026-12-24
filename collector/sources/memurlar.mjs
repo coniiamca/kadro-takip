@@ -48,8 +48,16 @@ export function articleText(html, ctx) {
 }
 
 export async function fetchListings(ctx) {
-  const pages = await ctx.mapLimit(PAGES, 2, (p) => ctx.fetchText(BASE + p, { timeoutMs: 20000, retries: 1 }));
-  if (!pages.some(Boolean)) throw new Error('Siteye ulaşılamadı');
+  // İlk sayfa tek başına istenir: site erişimi reddederse öbür sayfalara hiç istek gitmez
+  const get = (p, retries) => ctx.fetchText(BASE + p, { timeoutMs: 20000, retries });
+  let first;
+  try {
+    first = await get(PAGES[0], 0);
+  } catch (err) {
+    console.log(`    memurlar: ${err.message}`);
+    throw new Error(/HTTP (?:401|403|429)/.test(err.message) ? 'Site, GitHub üzerinden yapılan taramaya izin vermiyor' : 'Siteye ulaşılamadı');
+  }
+  const pages = [first, ...await ctx.mapLimit(PAGES.slice(1), 2, (p) => get(p, 1))];
   const found = new Map();
   for (const html of pages) for (const c of html ? parseCards(html, ctx) : []) if (!found.has(c.no)) found.set(c.no, c);
   if (!found.size) throw new Error('İlan bulunamadı (sayfa yapısı değişmiş olabilir)');
