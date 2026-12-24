@@ -22,6 +22,7 @@ export function kamuChecks(l, c, profile) {
   else if (l.scope === 'antalya') out.push(l.locationNote === 'govde' ? { k: 'konum', s: 'uyari', t: `İlan metninde ${il} geçiyor; hangi kadro için olduğuna bakın` } : { k: 'konum', s: 'ok', t: `${il} ilinde` });
   else if (l.scope === 'diger') out.push({ k: 'konum', s: 'yok', t: `${il} dışında${l.cities?.length ? `: ${list(l.cities)}` : ''}` });
   else if (c?.byProvince) out.push({ k: 'konum', s: 'soru', t: `İl bazında alım: adresi ${il} olanlar ${il} kadrolarına başvuruyor; kişi sayısına İŞKUR'dan bakın` });
+  else if (l.locationNote === 'liste-disi') out.push({ k: 'konum', s: 'uyari', t: `İlanda sayılan iller arasında ${il} görünmüyor; ilandan kontrol edin` });
   else out.push({ k: 'konum', s: 'soru', t: `Türkiye geneli; ${il} kontenjanını ilandan kontrol edin` });
 
   // Kadro

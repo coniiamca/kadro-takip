@@ -124,7 +124,7 @@ h1:focus-visible { outline: none; }
 .notice--info .icon { color: var(--brand-ink); }
 .view > .notice, .home-main > .notice { margin-bottom: 14px; }
 
-/* ---------- Bilet: günün en önemli işi ---------- */
+/* ---------- Bilet: önemli ilanlar ---------- */
 .tk { position: relative; color: var(--ink); filter: drop-shadow(0 1px 1px rgba(6, 30, 28, .08)) drop-shadow(0 20px 22px rgba(6, 40, 37, .2)); animation: card-in .6s var(--ease) both; }
 .tk-top {
   --cut: 11px; position: relative; padding: 20px 22px 24px; border-radius: 26px 26px 0 0; color: #fff; overflow: hidden;
@@ -133,6 +133,9 @@ h1:focus-visible { outline: none; }
   mask: radial-gradient(circle var(--cut) at 0 100%, #0000 96%, #000) 0 0 / 51% 100% no-repeat, radial-gradient(circle var(--cut) at 100% 100%, #0000 96%, #000) 100% 0 / 51% 100% no-repeat;
 }
 .tk--near .tk-top { background: var(--waves) 50% 100% / cover no-repeat, radial-gradient(70% 88% at 106% 114%, rgba(255, 128, 64, .72), rgba(242, 107, 43, .2) 48%, transparent 74%), linear-gradient(160deg, #13615A 0%, #0B3D3A 54%, #072725 100%); }
+.tk-for { display: flex; align-items: center; gap: 9px; font-size: 18px; font-weight: 700; letter-spacing: -.02em; line-height: 1.25; }
+.tk-for .icon { width: 20px; height: 20px; color: #FFB27F; fill: currentColor; flex: none; }
+.tk-for + .tk-head { margin-top: 14px; }
 .tk-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; font-size: 14px; }
 .tk-kicker { display: inline-flex; align-items: center; gap: 9px; font-weight: 700; white-space: nowrap; }
 .tk-kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #8FE3CF; }
@@ -143,6 +146,7 @@ h1:focus-visible { outline: none; }
 .tk-clock small { font-size: 21px; font-weight: 400; letter-spacing: -.01em; margin: 0 9px 0 4px; color: #D5E7E3; }
 .tk-title { margin-top: 18px; font-size: 21px; font-weight: 700; line-height: 1.2; letter-spacing: -.022em; overflow-wrap: anywhere; text-wrap: balance; }
 .tk:not(.has-clock) .tk-title { margin-top: 26px; font-size: 26px; letter-spacing: -.03em; }
+.tk.tk--calm .tk-title { margin-top: 20px; font-size: 22px; }
 .tk-title a { color: inherit; }
 .tk-sub { margin-top: 5px; font-size: 15px; line-height: 1.4; color: #C3DBD6; }
 .tk-route { margin-top: 24px; }
@@ -163,6 +167,9 @@ h1:focus-visible { outline: none; }
 .tk-checks .is-warn .icon { color: var(--ochre-ink); }
 .tk-actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; margin-top: 18px; }
 .tk-actions .btn { padding: 0 10px; font-size: 15.5px; white-space: nowrap; }
+.tk-more { margin: 20px -22px -14px; padding-top: 16px; border-top: 1px solid var(--line); }
+.tk-more h3 { padding: 0 22px 4px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.tk-more .lrow { padding-left: 22px; padding-right: 18px; }
 
 /* ---------- Yapılacaklar ve sıkışık satırlar ---------- */
 .todo { display: flex; align-items: center; gap: 8px; padding-right: 14px; }
@@ -728,6 +735,8 @@ details.group > .card-grid { margin-top: 10px; }
   .tk-stub::before { left: -1px; right: auto; top: 20px; bottom: 20px; border-top: 0; border-left: 2px dashed var(--line-2); }
   .tk-clock b { font-size: 68px; } .tk-clock small { font-size: 24px; } .tk-title { font-size: 23px; }
   .tk-actions { grid-auto-flow: row; }
+  .tk-more { margin: 20px -24px -16px -26px; } .tk-more h3 { padding-left: 26px; } .tk-more .lrow { padding-left: 26px; gap: 10px; }
+  .tk-more .glyph--row, .tk-more .lrow-go { display: none; }
   /* Ayrıntı sağdan açılan panel olur */
   .sheet { inset: 14px 14px 14px auto; width: min(600px, calc(100vw - 28px)); height: auto; border-radius: 28px; }
   .sheet[open] { animation-name: sheet-side; }

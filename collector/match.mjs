@@ -358,7 +358,10 @@ export function evaluate(listing, profile, today) {
     expired,
     criteria: {
       edu, orta, targets, support: filtered.filter((p) => !p.target).map((p) => p.label),
-      min: minApplies ? min : null, p94, kpssFree: RE.kpssFree.test(f), byLot: RE.worker.test(f) && RE.lottery.test(f) && f.length > 1200 && !RE.kpss.test(f), byProvince: /il duzeyinde/.test(f) && /adrese dayali|ikamet/.test(f), keyboard: RE.keyboard.test(f), computerCert: RE.computerCert.test(f),
+      min: minApplies ? min : null, p94, kpssFree: RE.kpssFree.test(f),
+      // 4/B ve ilk defa atama alımları mevzuat gereği KPSS puanıyla yapılır
+      kpss: !RE.kpssFree.test(f) && (RE.kpss.test(f) || p94 || RE.central.test(f) || RE.contract.test(f) || /ilk defa atan/.test(f)),
+      byLot: RE.worker.test(f) && RE.lottery.test(f) && f.length > 1200 && !RE.kpss.test(f), byProvince: /il duzeyinde/.test(f) && /adrese dayali|ikamet/.test(f), keyboard: RE.keyboard.test(f), computerCert: RE.computerCert.test(f),
     },
   };
 }

@@ -15,6 +15,7 @@ import { rolesFromText, headline, plausibleCounts, tidyRoles } from './roles.mjs
 import { evaluateJob, familyOf, FAMILIES, jobStillListed } from './jobs.mjs';
 import { centralPeriod, groupCentral, sameNotice, tidyTitle, applyFromBody } from './olay.mjs';
 import { kamuChecks, jobChecks } from './checks.mjs';
+import { importance } from './onem.mjs';
 import { buildDigest, sendNtfy, wasNotified } from './notify.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -386,8 +387,10 @@ async function main() {
       continue;
     }
     const checks = item.fixed?.checks || kamuChecks({ scope: loc.scope, cities: loc.cities, locationNote: loc.note, roles: tidy.roles }, result.criteria, profile);
+    const important = importance({ title: item.title, tier: item.tier, scope: loc.scope, locationNote: loc.note, level: result.match.level, roles: tidy.roles }, result.criteria, profile);
     listings.push({
       ...base,
+      ...(important ? { important } : {}),
       family: familyOf(`${item.title} ${result.positions.join(' ')} ${tidy.roles.filter((r) => r.fit === 'hedef').map((r) => r.name).join(' ')}`),
       applyUrl: (item.bodyOfficial && applyFromBody(item.body)) || item.applyUrl,
       officialUrl: item.officialUrl || null,

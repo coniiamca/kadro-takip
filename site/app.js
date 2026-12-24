@@ -324,6 +324,8 @@ function normListing(raw) {
     level: LEVELS[m.level] ? m.level : 'incele',
     score: Number.isFinite(score) ? Math.max(0, Math.min(100, score)) : 0,
     reasons: list(m.reasons), warnings: list(m.warnings), tags: list(raw.tags), isNew: raw.isNew === true,
+    important: isObj(raw.important) && ['katip', 'kpss'].includes(raw.important.kind)
+      ? { kind: raw.important.kind, rank: Number(raw.important.rank) || 0, roles: list(raw.important.roles).slice(0, 3) } : null,
     checks: normChecks(m.checks), tier: str(raw.tier), aka: list(raw.aka).filter((x) => !BAD_KEYS.has(x)).slice(0, 12),
     deadlineTime: /^([01]\d|2[0-3]):[0-5]\d$/.test(str(raw.deadlineTime)) ? str(raw.deadlineTime) : '',
     also: (Array.isArray(raw.also) ? raw.also : []).filter(isObj).map((x) => ({ name: str(x.name).slice(0, 60), url: safeUrl(x.url) })).filter((x) => x.name && x.url).slice(0, 3),
@@ -345,7 +347,7 @@ function normData(json) {
   }
   const sources = (Array.isArray(j.sources) ? j.sources : []).filter(isObj).map((s) => ({
     state: ['ok', 'onbellek', 'hata', 'durduruldu'].includes(s.state) ? s.state : s.ok === true ? 'ok' : 'hata', lastOk: ymd(s.lastOk),
-    name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true, sector: s.sector === 'ozel' ? 'ozel' : 'kamu',
+    id: str(s.id), name: str(s.name) || str(s.id) || 'Kaynak', url: safeUrl(s.url), ok: s.ok === true, sector: s.sector === 'ozel' ? 'ozel' : 'kamu',
     count: Number.isFinite(Number(s.count)) ? Number(s.count) : 0, error: str(s.error),
     cachedAt: /^\d{4}-\d{2}-\d{2}$/.test(s.cachedAt) ? s.cachedAt : null, // site yanıt vermedi, bu tarihli tarama kullanıldı
   }));
@@ -870,19 +872,31 @@ function markApplied(l) {
   if (dlg.open && state.detailId === l.id) buildDetail(l);
   renderCurrent();
 }
-/* Günün en önemli işi: önce süresi dolan başvuru, yoksa henüz bakılmamış en uygun ilan */
-function pickHero(open) {
-  const rows = open.filter((l) => !APPLIED.has(statusOf(l.id)));
-  const near = (l) => { const n = daysLeft(l.deadline); return n != null && n <= 3; };
-  const closing = rows.filter((l) => near(l) && (l.level === 'uygun' || statusOf(l.id) === 'inceliyorum')).sort((a, b) => endOf(a) - endOf(b) || b.score - a.score);
-  if (closing.length) return closing[0];
-  return rows.filter((l) => l.level === 'uygun' && itemOf(l.id).seen !== true).sort((a, b) => isOzel(a) - isOzel(b) || b.isNew - a.isNew || byScore(a, b))[0] || null;
+/* En baştaki kart yalnızca önemli ilanlara ayrılmıştır: önce kâtiplik, sonra Antalya KPSS alımları.
+ * Seçim taramada yapılır (collector/onem.mjs); temizlik kadroları bu karta girmez, listelerde durur. */
+const FOR_NAME = 'Reyhan';
+const IMPORTANT_KIND = { katip: 'Kâtiplik alımı', kpss: 'Antalya KPSS alımı' };
+const importantOf = (open) => open.filter((l) => l.important && !APPLIED.has(statusOf(l.id))).sort((a, b) => a.important.rank - b.important.rank || cmpDeadline(a, b) || b.score - a.score);
+const forLine = () => h('p', { class: 'tk-for' }, icon('star'), `${FOR_NAME}, senin için önemli`);
+/* Önemli ilan olmayan gün: kart yerinde kalır, nereye bakıldığını ve sonucu söyler */
+const KEY_SOURCES = { adalet: 'Adalet Bakanlığı', kariyerkapisi: 'Kariyer Kapısı', osym: 'ÖSYM', ilangov: 'ilan.gov.tr' };
+function calmCard(d) {
+  const handled = d.listings.some((l) => l.important && !isExpired(l));
+  const name = (x) => KEY_SOURCES[x.id], keys = d.sources.filter(name), down = keys.filter((x) => x.state !== 'ok'), up = keys.filter((x) => x.state === 'ok');
+  const join = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} ve ${a.at(-1)}` : a[0]);
+  return h('section', { class: 'tk tk--calm', 'aria-labelledby': 'hero-h' },
+    h('div', { class: 'tk-top' }, forLine(),
+      h('h2', { class: 'tk-title', id: 'hero-h' }, handled ? 'Önemli ilanların hepsi elden geçti' : 'Bugün kâtiplik ya da temizlik dışı Antalya KPSS alımı yok'),
+      h('p', { class: 'tk-sub' }, d.generatedAt ? `Son tarama ${relTime(d.generatedAt)}` : '')),
+    h('div', { class: 'tk-stub' }, h('ul', { class: 'tk-checks' },
+      up.length ? h('li', null, icon('checkCircle'), h('span', null, `${join(up.map(name))} tarandı`)) : null,
+      down.length ? h('li', { class: 'is-warn' }, icon('alert'), h('span', null, `${join(down.map(name))} bu taramada okunamadı; sitesinden bakın`)) : null,
+      h('li', null, icon('bell'), h('span', null, 'Çıktığı gün burada en başta görünür, telefona bildirim gelir')))));
 }
-/* Kapanış bileti: üstte kalan süre, altta uygunluk ve yapılacak iş */
-function heroCard(l) {
+/* Kapanış bileti: üstte kalan süre, altta uygunluk ve yapılacak iş; öteki önemli ilanlar koçanda sıralanır */
+function heroCard(l, others = []) {
   const v = display(l), n = daysLeft(l.deadline), near = n != null && n <= 3, end = endOf(l);
-  const ok = l.checks.filter((c) => c.s === 'ok').length, warn = l.checks.find((c) => c.s === 'uyari' || c.s === 'yok');
-  const kicker = n === 0 ? 'Bugün son gün' : n === 1 ? 'Yarın son gün' : near ? `Son ${n} gün` : l.isNew ? 'Yeni ve size uygun' : 'Size en uygun ilan';
+  const ok = l.checks.filter((c) => c.s === 'ok').length, warn = l.checks.find((c) => c.s === 'uyari' || c.s === 'yok') || l.checks.find((c) => c.k === 'konum' && c.s === 'soru');
   const place = isOzel(l) ? ozelPlace(l) : locText(l);
   const link = { href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id };
   let route = null;
@@ -896,11 +910,11 @@ function heroCard(l) {
         h('span', null, `Kapanış ${n === 0 ? 'bugün' : fmtYmd(l.deadline, fmtDayMonth)} ${clockText(l)}`.trim())));
   }
   return h('section', { class: 'tk' + (near ? ' tk--near' : '') + (end ? ' has-clock' : ''), 'aria-labelledby': 'hero-h' },
-    h('div', { class: 'tk-top' },
-      h('div', { class: 'tk-head' }, h('span', { class: 'tk-kicker' }, kicker), h('span', { class: 'tk-org' }, v.inst)),
+    h('div', { class: 'tk-top' }, forLine(),
+      h('div', { class: 'tk-head' }, h('span', { class: 'tk-kicker' }, IMPORTANT_KIND[l.important.kind]), h('span', { class: 'tk-org' }, v.inst)),
       end ? h('p', { class: 'tk-clock' }, countdown(l), h('span', { class: 'sr-only' }, ' kaldı')) : null,
       h('h2', { class: 'tk-title', id: 'hero-h' }, h('a', link, v.title)),
-      h('p', { class: 'tk-sub' }, [place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
+      h('p', { class: 'tk-sub' }, [l.important.roles.join(', '), place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
       route),
     h('div', { class: 'tk-stub' },
       ok || warn ? h('ul', { class: 'tk-checks' },
@@ -908,7 +922,8 @@ function heroCard(l) {
         warn ? h('li', { class: 'is-warn' }, icon('alert'), h('span', null, warn.t)) : null) : null,
       h('div', { class: 'tk-actions' },
         h('a', { class: 'btn btn--primary', ...link }, 'Ayrıntılar'),
-        applyTarget(l) ? applyLink(l, 'btn btn--secondary', isOzel(l) ? 'İlanı aç' : 'Başvuruya git', icon('external')) : null)));
+        applyTarget(l) ? applyLink(l, 'btn btn--secondary', isOzel(l) ? 'İlanı aç' : 'Başvuruya git', icon('external')) : null),
+      others.length ? h('div', { class: 'tk-more' }, h('h3', null, 'Bunlar da önemli'), others.slice(0, 4).map((o) => lrow(o, `${IMPORTANT_KIND[o.important.kind]} · ${display(o).inst}`))) : null));
 }
 /* Ana sayfanın başlığı günün özetidir: ne kapanıyor, ne yeni */
 function headline(open, fresh) {
@@ -1035,8 +1050,8 @@ function renderBugun(root) {
     main.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
   }
-  const hero = pickHero(open);
-  if (hero) main.append(heroCard(hero));
+  const [hero, ...others] = importantOf(open);
+  main.append(hero ? heroCard(hero, others) : calmCard(d));
 
   const todos = buildTodos(open, hero && hero.id, fresh, showAll({}, 'yeni'));
   if (todos.length) side.append(section('sec-yap', 'Yapılacaklar', 0, h('ul', { class: 'panel todos' }, todos.map(todoRow))));

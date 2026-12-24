@@ -31,8 +31,10 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true, site = ''
     .sort((a, b) => a.deadline.localeCompare(b.deadline) || order(a, b));
   const closingIds = new Set(closing.map((l) => l.id));
   const fresh = listings.filter((l) => live(l) && l.notified === false && !closingIds.has(l.id));
-  const strong = fresh.filter((l) => l.match.level === 'uygun').sort(order);
-  const maybe = fresh.filter((l) => l.match.level === 'incele').sort(order);
+  // Kâtiplik ve Antalya KPSS alımları (onem.mjs) her zaman başta yazılır
+  const key = fresh.filter((l) => l.important).sort((a, b) => a.important.rank - b.important.rank || order(a, b));
+  const strong = fresh.filter((l) => !l.important && l.match.level === 'uygun').sort(order);
+  const maybe = fresh.filter((l) => !l.important && l.match.level === 'incele').sort(order);
   const link = (l) => (site ? `${site}#ilan/${l.id}` : undefined);
 
   if (!fresh.length && !closing.length) {
@@ -49,25 +51,26 @@ export function buildDigest(listings, today, { notifyWhenEmpty = true, site = ''
   for (const l of closing.slice(0, 3)) {
     lines.push(`⏰ ${l.deadline === today ? `Bugün${l.deadlineTime ? ` ${l.deadlineTime}` : ''}` : 'Yarın'} kapanıyor: ${short(nameOf(l), 70)}`);
   }
-  const top = [...strong.slice(0, 5), ...maybe.slice(0, Math.max(0, Math.min(2, 5 - strong.length)))];
+  const top = [...key.slice(0, 3), ...strong.slice(0, 5 - Math.min(3, key.length)), ...maybe.slice(0, Math.max(0, Math.min(2, 5 - strong.length - key.length)))];
   if (top.length && lines.length) lines.push('');
   for (const l of top) lines.push(line(l));
   if (fresh.length > top.length) lines.push(`+${fresh.length - top.length} ilan daha`);
 
   const closingToday = closing.filter((l) => l.deadline === today).length;
   const parts = [];
+  if (key.length) parts.push(key[0].important.kind === 'katip' ? 'Kâtiplik alımı çıktı' : 'Antalya KPSS alımı çıktı');
   if (closingToday) parts.push(`Bugün son gün: ${closingToday} başvuru`);
   else if (closing.length) parts.push(`Yarın son gün: ${closing.length} başvuru`);
   if (strong.length) parts.push(`${strong.length} yeni uygun ilan`);
   if (!parts.length) parts.push(`${maybe.length} yeni ilana göz at`);
 
-  const first = [...closing, ...strong, ...maybe];
+  const first = [...key, ...closing, ...strong, ...maybe];
   return {
     title: parts.join(' · '),
     message: lines.join('\n'),
-    priority: closingToday ? 5 : strong.length || closing.length ? 4 : 3,
-    tags: closing.length ? ['alarm_clock'] : strong.length ? ['briefcase'] : ['mag'],
-    click: first.length === 1 || closing.length ? link(first[0]) : site || undefined,
+    priority: closingToday ? 5 : key.length || strong.length || closing.length ? 4 : 3,
+    tags: closing.length ? ['alarm_clock'] : key.length || strong.length ? ['briefcase'] : ['mag'],
+    click: first.length === 1 || key.length || closing.length ? link(first[0]) : site || undefined,
     actions: site ? first.slice(0, 3).map((l) => ({ action: 'view', label: short(nameOf(l), 30), url: link(l) })) : [],
   };
 }
