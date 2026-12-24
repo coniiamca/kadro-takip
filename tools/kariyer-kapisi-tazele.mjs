@@ -1,12 +1,12 @@
 // Yalnızca Türkiye'den açılan kaynakların önbelleğini bu bilgisayardan tazeler ve depoya gönderir.
 //
-// Kariyer Kapısı'nın ayrıntı servisi ve İşin Olsun yurt dışındaki sunuculara yanıt vermiyor; GitHub'daki
-// günlük tarama bu kaynaklar için collector/cache/<kaynak>.json dosyasındaki kopyayı kullanıyor.
+// Kariyer Kapısı'nın ayrıntı servisi, resmî kamu ilan listesi (kamuilan.sbb.gov.tr) ve İşin Olsun yurt dışındaki
+// sunuculara yanıt vermiyor. Görev günde üç kez (10.15, 14.15, 18.15) çalışır; GitHub'daki tarama bu kaynaklar için collector/cache/<kaynak>.json dosyasındaki kopyayı kullanıyor.
 // Bu betik o kopyaları yeniler:
 //   1. depoyu günceller,
 //   2. yalnızca bu kaynakları tarar (bildirim göndermez, listings.json'a dokunmaz),
 //   3. önbellek değiştiyse commit edip gönderir; gönderim GitHub'daki taramayı ve günün bildirimini başlatır,
-//   4. önbellek değişmediyse ama gündüzse ve bugünün bildirimi henüz gitmediyse küçük bir tetik dosyası
+//   4. önbellek değişmediyse ama gündüzse ve bugünün bildirimi gitmediyse ya da son tarama 2 saatten eskiyse küçük bir tetik dosyası
 //      (collector/tetik.json) gönderir: GitHub'ın kendi zamanlayıcısı saatlerce geciktiği için günün
 //      taraması bu gönderime dayanır, "değişiklik yok" diye atlanamaz.
 //
@@ -27,7 +27,8 @@ import { needsHomeTrigger } from '../collector/gunluk.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCES = [
-  { id: 'kariyerkapisi', name: 'Kariyer Kapısı' },
+  { id: 'kariyerkapisi', name: 'Kariyer Kapısı', kpss: true },
+  { id: 'kamuilan', name: 'Kamu İlan', kpss: true },
   { id: 'isinolsun', name: 'İşin Olsun', oncePerDay: true },
 ];
 const cacheRel = (id) => `collector/cache/${id}.json`;
@@ -106,12 +107,13 @@ function readCache(id) {
   }
 }
 
-/** Bugünün bildirimi gitti mi? GitHub'daki tarama bunu listings.json'a yazar. */
-function digestDate() {
+/** Bugünün bildirimi gitti mi, son tarama ne zaman? GitHub'daki tarama bunları listings.json'a yazar. */
+function published() {
   try {
-    return JSON.parse(readFileSync(LISTINGS, 'utf8')).digestDate || null;
+    const data = JSON.parse(readFileSync(LISTINGS, 'utf8'));
+    return { digestDate: data.digestDate || null, lastScan: data.generatedAt || null };
   } catch {
-    return null;
+    return { digestDate: null, lastScan: null };
   }
 }
 
@@ -184,6 +186,14 @@ function settleKariyerKapisi(id, before, after) {
   return { ok: true, changed, note: changed ? note : `değişiklik yok (${note})` };
 }
 
+/** Resmî kamu ilan listesi: önbelleği toplayıcı yazar; boş ya da okunamayan listede toplayıcı eski kaydı korur. */
+function settleList(before, after) {
+  if (after.mtime === before.mtime) return { ok: false, changed: false, note: 'siteye ulaşılamadı; önbellek olduğu gibi kaldı' };
+  if (after.refused) return { ok: false, changed: true, note: 'site otomatik isteği reddetti; tarama kalıcı olarak durduruldu' };
+  const changed = after.text !== before.text;
+  return { ok: true, changed, note: `${changed ? '' : 'değişiklik yok, '}${after.items.length} ilan` };
+}
+
 /** Özel sektör kaynağı: önbelleği toplayıcı yazar; burada yalnızca sonucu değerlendirilir. */
 function settleJobs(id, before, after) {
   if (after.mtime === before.mtime) return { ok: false, changed: false, note: 'siteye ulaşılamadı; önbellek olduğu gibi kaldı' };
@@ -239,17 +249,18 @@ function main() {
   let results = [];
   if (active.length) {
     collect(active.map((s) => s.id));
-    // Bilgisayar yeni açıldıysa ağ hazır olmayabilir (24 Aralık 2026): Kariyer Kapısı okunamadıysa bekleyip yeniden dene
-    const kk = active.find((s) => s.id === 'kariyerkapisi');
+    // Bilgisayar yeni açıldıysa ağ hazır olmayabilir (24 Aralık 2026): okunamayan KPSS kaynağı bekleyip yeniden denenir.
+    // Reddeden site denenmez: ret önbelleğe yazıldığı için dosyası değişmiş olur.
     for (const wait of [45e3, 90e3]) {
-      if (!kk || readCache(kk.id).mtime !== kk.before.mtime || Date.now() - STARTED > RETRY_UNTIL_MS) break;
-      log(`Kariyer Kapısı: servise ulaşılamadı; ${wait / 1000} sn sonra yeniden denenecek`);
+      const missed = active.filter((s) => s.kpss && readCache(s.id).mtime === s.before.mtime);
+      if (!missed.length || Date.now() - STARTED > RETRY_UNTIL_MS) break;
+      log(`${missed.map((s) => s.name).join(', ')}: ulaşılamadı; ${wait / 1000} sn sonra yeniden denenecek`);
       sleep(wait);
-      collect([kk.id]);
+      collect(missed.map((s) => s.id));
     }
     results = active.map((s) => {
       const after = readCache(s.id);
-      const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : settleJobs(s.id, s.before, after);
+      const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : s.id === 'kamuilan' ? settleList(s.before, after) : settleJobs(s.id, s.before, after);
       log(`${s.name}: ${r.note}`);
       return { ...s, ...r };
     });
@@ -259,7 +270,7 @@ function main() {
   const changed = results.filter((r) => r.changed);
   const code = !active.length || results.some((r) => r.ok) ? 0 : 3;
   // Önbellek gönderimi zaten tetikler; değişiklik yoksa günün taraması için ayrıca tetik gerekir
-  const trigger = !changed.length && needsHomeTrigger({ digestDate: digestDate() });
+  const trigger = !changed.length && needsHomeTrigger(published());
   const names = changed.map((r) => r.name).join(', ');
 
   if (DRY) {

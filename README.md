@@ -83,7 +83,7 @@ npm run site
 | `ilangov` | ilan.gov.tr (Basın İlan Kurumu): Resmî Gazete personel alımı ilanları, tam metin |
 | `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
 | `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları. Tercih kılavuzunun kadro tablosu (PDF) okunur, seçili ildeki kadrolar tercih kodlarıyla çıkarılır (`pdf.mjs`) |
-| `kamuilan` | kamuilan.sbb.gov.tr (Strateji ve Bütçe Başkanlığı): bütün kamu alımlarının resmî listesi. Güvenlik ağıdır; yalnızca başka kaynakta olmayan ilan eklenir (kurum, kişi sayısı, başvuru tarihleri). **24 Aralık 2026'da durduruldu:** site GitHub'dan gelen isteği reddediyor (403) |
+| `kamuilan` | kamuilan.sbb.gov.tr (Strateji ve Bütçe Başkanlığı): bütün kamu alımlarının resmî listesi. Güvenlik ağıdır; yalnızca başka kaynakta olmayan ilan eklenir (kurum, kişi sayısı, başvuru tarihleri). Site GitHub'ı reddettiği için (403) yalnızca Türkiye'deki bilgisayardan okunur; GitHub o kaydı kullanır |
 | `adalet` | Adalet Bakanlığı Personel Genel Müdürlüğü: zabıt kâtibi ve benzeri alım duyuruları |
 | `isinolsa`, `kpsshaber` | Haber beslemeleri (yalnızca gerçek ilan haberleri) |
 | `isbul`, `saatte24`, `secretcv`, `elemannet`, `elemanonline`, `isinolsun` | Özel sektör: isbul.net, 24 Saatte İş, SecretCV, Eleman.net, Eleman Online ve İşin Olsun'daki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası). İşin Olsun 14 Aralık 2026'da otomatik isteği reddettiği için durduruldu |
@@ -115,9 +115,9 @@ GitHub'daki günlük tarama bu yüzden `collector/cache/kariyerkapisi.json` ve `
 node tools/kariyer-kapisi-tazele.mjs
 ```
 
-Betik depoyu günceller, yalnızca bu iki kaynağı tarar (bildirim göndermez) ve önbellek değiştiyse
+Betik depoyu günceller, yalnızca Kariyer Kapısı'nı, resmî kamu ilan listesini ve (durdurulmadıysa) İşin Olsun'u tarar (bildirim göndermez) ve önbellek değiştiyse
 commit edip gönderir; gönderim GitHub'daki taramayı ve günün bildirimini başlatır. Önbellek değişmediyse ama
-gündüzse ve o günün bildirimi henüz gitmediyse `collector/tetik.json` dosyasını güncelleyip onu gönderir:
+gündüzse ve o günün bildirimi henüz gitmediyse ya da son tarama 2 saatten eskiyse `collector/tetik.json` dosyasını güncelleyip onu gönderir:
 günün taraması bu gönderime dayanır. Sonuç `tazele.log` dosyasına yazılır.
 `--dene` hiçbir şey göndermeden servisi ve gönderim yetkisini sınar.
 

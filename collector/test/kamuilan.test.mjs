@@ -56,17 +56,30 @@ test('kaynak durumu: günlük kayıt taze, eskiyen kayıt "son kayıt kullanıld
   assert.equal(health(kk, { failDays: 2, checked: '2026-12-23', lastOk: '2026-12-21' }, '2026-12-24', { error: 'HTTP 500' }).failDays, 3);
 });
 
-test('kamuilan: site reddederse tarama kalıcı durur, geçici hatada durmaz', async () => {
+test('kamuilan: ev bilgisayarı okur ve kaydeder, GitHub istek göndermeden kaydı kullanır, ret kalıcıdır', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'kamuilan-'));
-  const file = pathToFileURL(path.join(dir, 'k.json'));
+  const cacheUrl = pathToFileURL(path.join(dir, 'k.json'));
+  const html = card('AKDENİZ ÜNİVERSİTESİ', '40 SÖZLEŞMELİ PERSONEL ALACAK', '24 Aralık - 7 Ocak');
   let calls = 0;
-  const failing = (message) => ({ ...ctx, fetchText: async () => { calls++; throw new Error(message); } });
+  const run = (answer, remote, today = '2026-12-24') => fetchListings({ ...ctx, today, fetchText: async () => { calls++; if (answer instanceof Error) throw answer; return answer; } }, { cacheUrl, remote });
+  const saved = async () => JSON.parse(await readFile(cacheUrl, 'utf8'));
   try {
-    await assert.rejects(fetchListings(failing('HTTP 503'), file), /HTTP 503/);
-    await assert.rejects(fetchListings(failing('HTTP 403'), file), /tarama durduruldu/);
-    assert.equal(JSON.parse(await readFile(file, 'utf8')).refused, '2026-12-24');
-    await assert.rejects(fetchListings(failing('HTTP 403'), file), /tarama durduruldu/);
-    assert.equal(calls, 2);
+    await assert.rejects(run(html, true), /kayıt yok/); // GitHub, kayıt gelmeden
+    assert.equal(calls, 0);
+    assert.equal((await run(html, false)).length, 1);
+    const cached = await run(html, true, '2026-12-25');
+    assert.deepEqual([calls, cached.length, cached.cachedAt], [1, 1, '2026-12-24']);
+    assert.equal((await run(html, true, '2027-01-08')).length, 0); // süresi dolan ilan kayıttan gelmez
+    // Geçici hata ve boş sayfa eldeki kaydı bozmaz
+    assert.equal((await run(new Error('HTTP 503'), false)).cachedAt, '2026-12-24');
+    assert.equal((await run('<html></html>', false)).length, 1);
+    assert.equal((await saved()).items.length, 1);
+    await assert.rejects(run(new Error('HTTP 403'), false), /tarama durduruldu/);
+    assert.equal((await saved()).refused, '2026-12-24');
+    const before = calls;
+    await assert.rejects(run(html, false), /tarama durduruldu/);
+    await assert.rejects(run(html, true), /tarama durduruldu/);
+    assert.equal(calls, before);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

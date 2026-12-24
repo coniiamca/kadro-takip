@@ -21,6 +21,8 @@ export const DAY_END = 21;
 export const SCHEDULE_START = 11;
 /** Son taramanın üzerinden bu kadar saat geçtiyse zamanlanmış tetik veriyi sessizce tazeler. */
 export const STALE_HOURS = 4;
+/** Ev görevi (10.15, 14.15, 18.15) çalıştığında son tarama bu kadar saatten eskiyse yeni tarama başlatır. */
+export const HOME_STALE_HOURS = 2;
 
 const trHour = (now) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', hourCycle: 'h23' }).format(now));
 
@@ -64,12 +66,15 @@ export function decide({ event, headMessage = '', dispatchNotify = false, digest
 /**
  * Evdeki görev (tools/kariyer-kapisi-tazele.mjs) önbellek değişmediği gün de GitHub'daki taramayı başlatmalı mı?
  * Gündüz çalıştıysa ve bugünün bildirimi henüz gitmediyse evet: görev yalnızca "değişiklik varsa" gönderdiği
- * gün (13 Aralık) hiçbir tetik gelmedi ve o gün bildirim gitmedi.
- * @param {{ digestDate?: string|null, now?: Date }} o
+ * gün (13 Aralık) hiçbir tetik gelmedi ve o gün bildirim gitmedi. Bildirim gittiyse de son tarama eskidiyse evet:
+ * GitHub'ın zamanlayıcısı aksasa bile gündüz taramaları belli saatlerde yapılır.
+ * @param {{ digestDate?: string|null, lastScan?: string|null, now?: Date }} o
  */
-export function needsHomeTrigger({ digestDate = null, now = new Date() } = {}) {
+export function needsHomeTrigger({ digestDate = null, lastScan = null, now = new Date() } = {}) {
   const hour = trHour(now);
-  return hour >= DAY_START && hour < DAY_END && digestDate !== todayTR(now);
+  if (hour < DAY_START || hour >= DAY_END) return false;
+  const age = lastScan ? (now.getTime() - new Date(lastScan).getTime()) / 3600e3 : 0;
+  return digestDate !== todayTR(now) || age >= HOME_STALE_HOURS;
 }
 
 async function main() {

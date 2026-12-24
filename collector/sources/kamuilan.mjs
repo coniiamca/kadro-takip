@@ -2,8 +2,9 @@
 // Güvenlik ağıdır: başka kaynağın kaçırdığı ilan buradan listeye girer. Liste sayfası kurum, kişi sayısı ve başvuru
 // tarihlerini verir. İlan metinleri (PDF) yalnızca sitenin kendi içinden açıldığı için okunmaz; şartlar "ilandan
 // kontrol edin" diye görünür ve bağlantı sitenin ana sayfasına gider (ilan bağlantıları kalıcı değildir).
-// Site isteği reddederse (401/403/429) collector/cache/kamuilan.json dosyasına "refused" tarihi yazılır ve bir daha
-// istek gönderilmez; yeniden açmak bir insanın kararıdır. 24.12.2026: GitHub sunucusunu reddetti (403).
+// Site GitHub sunucusunu reddediyor (403, 24.12.2026). Kullanıcının onayıyla sayfa yalnızca Türkiye'deki ev
+// bilgisayarından, günde üç kez okunur ve collector/cache/kamuilan.json dosyasına yazılır; GitHub bu kaydı kullanır.
+// Site ev bilgisayarını da reddederse (401/403/429) dosyaya "refused" tarihi yazılır ve bir daha istek gönderilmez.
 import { readFile, writeFile } from 'node:fs/promises';
 
 export const id = 'kamuilan';
@@ -11,6 +12,8 @@ export const name = 'Kamu İlan (Strateji ve Bütçe Bşk.)';
 export const homepage = 'https://kamuilan.sbb.gov.tr/';
 export const tier = 'resmi';
 export const expectItems = true;
+/** Ev bilgisayarının kaydı en çok bu kadar günlükse kaynak "çalışıyor" sayılır. */
+export const cacheDays = 1;
 
 const CACHE_URL = new URL('../cache/kamuilan.json', import.meta.url);
 const stopped = (date) => new Error(`Site ${date} tarihinde otomatik isteği reddetti; tarama durduruldu`);
@@ -60,14 +63,40 @@ export function parseList(html, ctx) {
   return [...out.values()];
 }
 
-export async function fetchListings(ctx, cacheUrl = CACHE_URL) {
-  const refused = await readFile(cacheUrl, 'utf8').then((t) => JSON.parse(t).refused, () => null);
-  if (refused) throw stopped(refused);
+async function readCache(cacheUrl) {
   try {
-    return parseList(await ctx.fetchText(homepage, { timeoutMs: 25000, retries: 0 }), ctx);
+    const data = JSON.parse(await readFile(cacheUrl, 'utf8'));
+    return { savedAt: data.savedAt || null, items: Array.isArray(data.items) ? data.items : [], refused: data.refused || null };
+  } catch {
+    return { savedAt: null, items: [], refused: null };
+  }
+}
+const writeCache = (cacheUrl, data) => writeFile(cacheUrl, `${JSON.stringify(data, null, 1)}\n`, 'utf8');
+
+export async function fetchListings(ctx, { cacheUrl = CACHE_URL, remote = process.env.GITHUB_ACTIONS === 'true' } = {}) {
+  const cache = await readCache(cacheUrl);
+  if (cache.refused) throw stopped(cache.refused);
+  const fromCache = () => {
+    const items = cache.items.filter((it) => it?.idKey && it.deadline >= ctx.today);
+    items.cachedAt = cache.savedAt;
+    return items;
+  };
+  // Site GitHub sunucusunu reddediyor: oradan hiç istek gönderilmez, ev bilgisayarının getirdiği kayıt kullanılır
+  if (remote) {
+    if (!cache.savedAt) throw new Error('Ev bilgisayarından gelen kayıt yok');
+    return fromCache();
+  }
+  try {
+    const items = parseList(await ctx.fetchText(homepage, { timeoutMs: 25000, retries: 0 }), ctx);
+    if (!items.length) throw new Error('Listede ilan bulunamadı (sayfa yapısı değişmiş olabilir)');
+    await writeCache(cacheUrl, { savedAt: ctx.today, items });
+    return items;
   } catch (err) {
-    if (!/^HTTP (?:401|403|429)$/.test(String(err?.message))) throw err;
-    await writeFile(cacheUrl, `${JSON.stringify({ refused: ctx.today }, null, 1)}\n`, 'utf8');
-    throw stopped(ctx.today);
+    if (/^HTTP (?:401|403|429)$/.test(String(err?.message))) {
+      await writeCache(cacheUrl, { savedAt: cache.savedAt, items: cache.items, refused: ctx.today });
+      throw stopped(ctx.today);
+    }
+    if (cache.savedAt) return fromCache();
+    throw err;
   }
 }

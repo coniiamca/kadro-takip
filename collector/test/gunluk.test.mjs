@@ -121,3 +121,10 @@ test('zamanlanmış tetik: 4 saatten eski veri sessizce tazelenir', () => {
   assert.equal(at4('2026-12-14T10:55:00Z').scan, true);
   assert.equal(at4('2026-12-14T11:30:00Z').scan, false);
 });
+
+test('ev görevi: bildirim gitmiş olsa da son tarama 2 saatten eskiyse taramayı başlatır', () => {
+  const need = (now, lastScan) => needsHomeTrigger({ digestDate: '2026-12-25', lastScan, now: new Date(now) });
+  assert.equal(need('2026-12-25T11:15:00Z', '2026-12-25T07:16:00Z'), true); // 14:15, son tarama 10:16
+  assert.equal(need('2026-12-25T11:15:00Z', '2026-12-25T10:00:00Z'), false); // 14:15, son tarama 13:00
+  assert.equal(need('2026-12-25T19:15:00Z', '2026-12-25T07:16:00Z'), false); // 22:15: gece başlatmaz
+});
