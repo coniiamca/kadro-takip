@@ -15,6 +15,8 @@ const SLUGS = [
 ];
 const PAGES = [
   ...SLUGS.map((s) => `${BASE}/is-ilanlari/antalya${s ? `/${s}` : ''}`),
+  // Genel Antalya listesinin sonraki sayfaları (30'ar ilan)
+  ...[2, 3, 4].map((p) => `${BASE}/is-ilanlari/antalya?sy=${p}`),
   { url: `${BASE}/is-ilanlari/home-office`, remote: true },
 ];
 

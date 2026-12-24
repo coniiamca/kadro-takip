@@ -9,6 +9,7 @@ import { cleanText, fold, parseTrDate } from '../normalize.mjs';
 import * as isinolsun from '../sources/isinolsun.mjs';
 import * as secretcv from '../sources/secretcv.mjs';
 import * as elemannet from '../sources/elemannet.mjs';
+import * as elemanonline from '../sources/elemanonline.mjs';
 
 const TODAY = '2026-12-12';
 const ctx = { cleanText, fold, parseTrDate, today: TODAY };
@@ -241,4 +242,27 @@ test('home ofis: ayrı kategori, şehir aranmaz, yabancı dil isteyen alınmaz',
   assert.equal(yerinde.match.level, 'incele');
   assert.equal(yerinde.family, 'resepsiyon');
   assert.equal(classify('Home Office Yazılım Geliştirici'), null);
+});
+
+test('elemanonline: liste ve ilan sayfası', () => {
+  const page = (props) => `<html><script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: props } })}</script></html>`;
+  const job = (o) => ({ _id: '6b23', slug: '/is-ilani/on-muhasebe-personeli/6b23', position: 'Ön Muhasebe Personeli ', workingTypeText: 'Tam Zamanlı', publishDate: '2026-12-17T14:22:32.986Z', salary: null, location: [{ provinceText: 'Antalya', townText: 'Kepez' }], company: { title: 'Örnek Ltd. Şti. ' }, ...o });
+  const cards = elemanonline.parseList(page({ jobs: { jobs: [job({}), job({ _id: 'b', location: [{ provinceText: 'Türkiye Geneli', townText: 'Türkiye Geneli' }], salary: 60000 }), job({ _id: 'c', location: [{ provinceText: 'İzmir', townText: 'Bornova' }] })] } }), '', ctx);
+  assert.deepEqual([cards[0].title, cards[0].company, cards[0].district, cards[0].antalya, cards[0].multiCity, cards[0].publishedAt], ['Ön Muhasebe Personeli', 'Örnek Ltd. Şti.', 'Kepez', true, false, '2026-12-17']);
+  assert.deepEqual([cards[1].antalya, cards[1].multiCity, cards[1].district, cards[1].salary], [true, true, null, '60.000 TL']);
+  assert.equal(cards[2].antalya, false);
+  const d = elemanonline.parseDetail(page({ job: { ...job({}), status: 'APPROVE', content: 'Genel Nitelikler\nEn az Lise mezunu\nEn az 3, en fazla 5 yıl deneyim', genderText: 'Erkek' } }), cards[0], ctx);
+  assert.ok(d.facts.edu.includes('lise'));
+  assert.equal(d.facts.male, true);
+  assert.equal(elemanonline.parseDetail(page({ job: null }), cards[0], ctx).gone, true);
+  assert.equal(elemanonline.parseDetail('<html></html>', cards[0], ctx), null);
+  assert.deepEqual(elemanonline.parseList('<html></html>', '', ctx), []);
+});
+
+test('deneyim: yıl aralığı ve "öğrenmeye açık" doğru okunur', () => {
+  const exp = (s) => { const f = analyzeText(s); return [f.exp, f.expYears]; };
+  assert.deepEqual(exp('En az 3, en fazla 5 yıl Ön Muhasebe Elemanı pozisyonunda deneyim'), ['var', 3]);
+  assert.deepEqual(exp('Tecrübeli veya öğrenmeye açık'), ['yok', null]);
+  assert.deepEqual(exp('En az 2-5 yıl deneyimli'), ['var', 2]);
+  assert.deepEqual(exp('Tercihen döviz bürosu, banka veya benzer alanlarda deneyimli'), [null, null]);
 });

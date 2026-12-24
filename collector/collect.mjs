@@ -13,7 +13,8 @@ import { cleanText, fold, shortId, todayTR, addDays, daysBetween, parseTrDate, f
 import { evaluate, locate } from './match.mjs';
 import { rolesFromText, headline, plausibleCounts, tidyRoles } from './roles.mjs';
 import { evaluateJob, familyOf, FAMILIES, jobStillListed } from './jobs.mjs';
-import { centralPeriod, groupCentral, sameNotice, tidyTitle, applyFromBody } from './olay.mjs';
+import { health } from './durum.mjs';
+import { centralPeriod, groupCentral, sameNotice, coveredBy, tidyTitle, applyFromBody } from './olay.mjs';
 import { kamuChecks, jobChecks } from './checks.mjs';
 import { importance } from './onem.mjs';
 import { buildDigest, sendNtfy, wasNotified } from './notify.mjs';
@@ -143,20 +144,6 @@ function normalizeItem(raw, source, today) {
   };
 }
 
-/** Kaynağın sağlık bilgisi: bugün okundu mu, okunmadıysa kaç gündür okunamıyor? */
-function health(source, prev, today, { count = 0, error = null, cachedAt = null }) {
-  const stopped = /tarama durduruldu/.test(error || '');
-  const ok = !error;
-  return {
-    id: source.id, name: source.name, sector: source.sector === 'ozel' ? 'ozel' : 'kamu', tier: source.tier || null, url: source.homepage,
-    ok, state: stopped ? 'durduruldu' : !ok ? 'hata' : cachedAt ? 'onbellek' : 'ok',
-    count, error, cachedAt,
-    lastOk: ok ? cachedAt || today : prev?.lastOk || null,
-    failDays: ok ? 0 : (prev?.failDays || 0) + (prev?.checked === today && prev?.ok === false ? 0 : 1),
-    checked: today,
-  };
-}
-
 async function runSource(source, ctx, prev) {
   const started = Date.now();
   try {
@@ -209,6 +196,7 @@ function dedupe(items) {
     const tokens = titleTokens(item.title);
     const twin = kept.find((k) => {
       if (k.id === item.id) return true;
+      if (item.source === 'kamuilan' && coveredBy(k, item)) return true;
       // ÖSYM yerleştirme kaydı kendi başınadır
       if (k.centralEvent || item.centralEvent) return false;
       if (k.source !== item.source && sameNotice(k, item)) return true;
@@ -229,7 +217,8 @@ function dedupe(items) {
     });
     if (twin) {
       twin.mergedIds.push(item.id);
-      if (!twin.deadline && item.deadline) twin.deadline = item.deadline;
+      // Resmî liste kaydı metinsizdir: tarihi ancak kişi sayısı da tutuyorsa başka ilana aktarılır
+      if (!twin.deadline && item.deadline && (item.source !== 'kamuilan' || (item.headcount && item.headcount === twin.headcount))) twin.deadline = item.deadline;
       if (!twin.publishedAt && item.publishedAt) twin.publishedAt = item.publishedAt;
       if (!twin.applyUrl && item.applyUrl) twin.applyUrl = item.applyUrl;
       if (!twin.officialUrl && item.officialUrl) twin.officialUrl = item.officialUrl;

@@ -115,3 +115,9 @@ test('bildirim durumu taramalar arasında taşınır', () => {
   // Kimliği değişmiş eski ilan (birleştirme) yeniden bildirilmez
   assert.equal(wasNotified(undefined, '2026-12-10', '2026-12-13'), true);
 });
+
+test('zamanlanmış tetik: 4 saatten eski veri sessizce tazelenir', () => {
+  const at4 = (lastScan) => decide({ event: 'schedule', now: new Date('2026-12-14T15:00:00Z'), digestDate: '2026-12-14', lastScan });
+  assert.equal(at4('2026-12-14T10:55:00Z').scan, true);
+  assert.equal(at4('2026-12-14T11:30:00Z').scan, false);
+});

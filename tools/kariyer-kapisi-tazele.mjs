@@ -139,9 +139,13 @@ function syncRepo() {
   }
 }
 
+// Görev 15 dakikada kesilir; yeniden deneme ancak bu süre dolmadan başlar
+const RETRY_UNTIL_MS = 8 * 60e3;
+const STARTED = Date.now();
+
 function collect(ids) {
   const run = spawnSync(process.execPath, ['collector/collect.mjs', '--no-notify', `--only=${ids.join(',')}`], {
-    cwd: ROOT, env: { ...process.env, KADRO_OUT: TMP_OUT }, encoding: 'utf8', timeout: 420000, windowsHide: true,
+    cwd: ROOT, env: { ...process.env, KADRO_OUT: TMP_OUT }, encoding: 'utf8', timeout: 240000, windowsHide: true,
   });
   rmSync(TMP_OUT, { force: true });
   if (run.status !== 0) {
@@ -172,7 +176,8 @@ function settleKariyerKapisi(id, before, after) {
   }
   const { items, kept } = keepDetails(after.items, before.items);
   const withRoles = items.filter((it) => it.roles?.length).length;
-  const changed = JSON.stringify(items) !== JSON.stringify(before.items);
+  // Kaydın günü de yenilenir: "bugün okundu, değişiklik yok" ile "günlerdir okunamıyor" birbirinden ayrılsın
+  const changed = after.savedAt !== before.savedAt || JSON.stringify(items) !== JSON.stringify(before.items);
   const note = `${items.length} ilan, ${withRoles} tanesinde kadro dökümü${kept ? `, ${kept} ilanda eski ayrıntı korundu` : ''}`;
   if (changed) writeFileSync(cachePath(id), `${JSON.stringify({ savedAt: after.savedAt, items }, null, 1)}\n`, 'utf8');
   else restore(id, before);
@@ -234,6 +239,14 @@ function main() {
   let results = [];
   if (active.length) {
     collect(active.map((s) => s.id));
+    // Bilgisayar yeni açıldıysa ağ hazır olmayabilir (24 Aralık 2026): Kariyer Kapısı okunamadıysa bekleyip yeniden dene
+    const kk = active.find((s) => s.id === 'kariyerkapisi');
+    for (const wait of [45e3, 90e3]) {
+      if (!kk || readCache(kk.id).mtime !== kk.before.mtime || Date.now() - STARTED > RETRY_UNTIL_MS) break;
+      log(`Kariyer Kapısı: servise ulaşılamadı; ${wait / 1000} sn sonra yeniden denenecek`);
+      sleep(wait);
+      collect([kk.id]);
+    }
     results = active.map((s) => {
       const after = readCache(s.id);
       const r = s.id === 'kariyerkapisi' ? settleKariyerKapisi(s.id, s.before, after) : settleJobs(s.id, s.before, after);

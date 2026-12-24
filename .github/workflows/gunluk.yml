@@ -2,11 +2,11 @@ name: Günlük ilan taraması
 
 on:
   schedule:
-    # GitHub'ın zamanlayıcısı güvenilir değil: bu depoda tetikler yaklaşık 15,5 saat geç geliyor. Belirli saate
-    # kurulmuş tetik işe yaramadığı için her saat denenir; ne yapılacağına collector/gunluk.mjs karar verir:
-    # veri 6 saatten eskiyse sessizce tarar, bildirimi günde bir kez 11.00–21.00 (Türkiye) arasında gönderir,
-    # gerisinde birkaç saniyede çıkar. Türkiye'deki bilgisayarın 10.15'teki gönderimi bildirimi daha önce başlatır.
-    - cron: '37 * * * *'
+    # GitHub'ın zamanlayıcısı güvenilir değil: tetiklerin çoğu düşüyor ya da saatlerce gecikiyor (saatte bir
+    # denemeden günde 3–5'i geliyor, 14–24 Aralık 2026'da iki tarama arası 15,6 saate çıktı). Bu yüzden saatte üç
+    # kez denenir; ne yapılacağına collector/gunluk.mjs karar verir: veri 4 saatten eskiyse sessizce tarar,
+    # bildirimi günde bir kez 11.00–21.00 (Türkiye) arasında gönderir, gerisinde birkaç saniyede çıkar. Türkiye'deki bilgisayarın 10.15'teki gönderimi bildirimi daha önce başlatır.
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
     inputs:
       bildirim:
@@ -56,6 +56,10 @@ jobs:
 
       - name: Testler
         if: steps.karar.outputs.tara == 'true'
+        # Zamanlanmış taramada kod değişmemiştir: kalan bir test (ör. tarihe bağlı) günün taramasını durdurmasın.
+        # Kod gönderiminde ise bozuk kod yayına çıkmaz.
+        id: testler
+        continue-on-error: ${{ github.event_name == 'schedule' }}
         run: node --test "collector/test/*.test.mjs"
 
       - name: İlanları topla
@@ -81,8 +85,13 @@ jobs:
           # Özel sektör kaynaklarının önbelleği de saklanır: okunan ilan sayfaları ertesi gün yeniden istenmez
           git add site/data/listings.json collector/cache
           git diff --cached --quiet || git commit -m "Veri: $(TZ=Europe/Istanbul date +%F) taraması"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Aynı anda ev bilgisayarı da gönderebilir: çakışmada bu taramanın verisi kalır, gönderim birkaç kez denenir
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          exit 1
 
       - uses: actions/upload-pages-artifact@v5
         if: steps.karar.outputs.tara == 'true'
@@ -105,5 +114,5 @@ jobs:
         uses: actions/deploy-pages@v5
 
       - name: Tarama başarısızsa işi başarısız göster
-        if: steps.topla.outcome == 'failure'
+        if: steps.topla.outcome == 'failure' || steps.testler.outcome == 'failure'
         run: exit 1

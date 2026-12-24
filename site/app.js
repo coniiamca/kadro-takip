@@ -3,7 +3,7 @@
 
 const DATA_URL = 'data/listings.json';
 const STORE_KEY = 'kadro-takip:v1';
-const STALE_HOURS = 36;
+const STALE_HOURS = 20;
 const PAGE_SIZE = 40;
 const TABS = ['bugun', 'ilanlar', 'basvurularim', 'belgeler', 'ayarlar'];
 const TAB_TITLES = { bugun: 'Bugün', ilanlar: 'İlanlar', basvurularim: 'Başvurularım', belgeler: 'Belgeler', ayarlar: 'Ayarlar' };
@@ -1013,13 +1013,22 @@ function calendarStrip(items) {
 }
 const SRC_STATE = { ok: ['', 'Çalışıyor'], onbellek: [' dot--warn', 'Son kayıt kullanıldı'], hata: [' dot--bad', 'Hata'], durduruldu: [' dot--off', 'Durduruldu'] };
 function healthCard(d) {
-  const good = d.sources.filter((x) => x.state === 'ok').length, bad = d.sources.filter((x) => x.state !== 'ok');
-  if (!d.sources.length) return null;
+  // KPSS (kamu) kaynakları; taraması bilinçli olarak durdurulan site eksik sayılmaz, Ayarlar'da yazar
+  const kamu = d.sources.filter((x) => x.sector !== 'ozel' && x.state !== 'durduruldu' && x.id !== 'sabit');
+  const good = kamu.filter((x) => x.state === 'ok').length, bad = kamu.filter((x) => x.state !== 'ok');
+  if (!kamu.length) return null;
   return h('button', { class: 'health', type: 'button', onclick: () => { goTab('ayarlar'); document.getElementById('h-kaynak')?.scrollIntoView({ block: 'start' }); } },
     h('span', { class: 'dot' + (bad.length ? ' dot--warn' : ''), 'aria-hidden': 'true' }),
-    h('span', { class: 'health-text' }, h('strong', null, bad.length ? `${d.sources.length} kaynaktan ${good} tanesi okundu` : `${good} kaynağın tamamı okundu`),
+    h('span', { class: 'health-text' }, h('strong', null, bad.length ? `${kamu.length} KPSS kaynağından ${good} tanesi okundu` : `${good} KPSS kaynağının tamamı okundu`),
       h('span', null, [d.generatedAt ? `Son tarama ${relTime(d.generatedAt)}` : '', bad.length ? `eksik: ${bad.map((x) => x.name.replace(/\s*\(.*\)\s*$/, '')).join(', ')}` : ''].filter(Boolean).join(' · '))),
     icon('chevronRight', 'icon--sm lrow-go'));
+}
+/* Özel sektör listesinin tazeliği: kaç site ne zaman okundu, bugün kaç ilan eklendi */
+function freshNote(d, ozel) {
+  const sites = d.sources.filter((x) => x.sector === 'ozel' && x.state !== 'durduruldu'), ok = sites.filter((x) => x.state === 'ok').length;
+  if (!ok || !d.generatedAt) return null;
+  const n = ozel.filter((l) => l.isNew).length;
+  return h('p', { class: 'fresh-note' }, icon('refresh', 'icon--sm'), h('span', null, `${ok === sites.length ? `${ok} site` : `${sites.length} siteden ${ok} tanesi`} ${relTime(d.generatedAt)} tarandı · ${n ? `bugün ${n} yeni ilan` : 'bugün yeni ilan yok'}`));
 }
 const WIDE = window.matchMedia('(min-width: 1080px)');
 WIDE.addEventListener('change', () => { if (state.tab === 'bugun' && state.data) renderCurrent(); });
@@ -1054,7 +1063,7 @@ function renderBugun(root) {
 
   if (d.generatedAt && (Date.now() - d.generatedAt.getTime()) / 36e5 > STALE_HOURS) {
     main.append(h('p', { class: 'notice notice--warn' }, icon('info'),
-      h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
+      h('span', null, `Liste ${relTime(d.generatedAt)} güncellendi; tarama aksamış olabilir. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.`)));
   }
   main.append(hero ? heroCard(hero, others) : calmCard(d));
 
@@ -1110,7 +1119,7 @@ function renderBugun(root) {
       onclick: () => { state.homeFam = id; paint(); announce(`${label}: ${count} ilan`); } }, label, h('span', { class: 'fam-n' }, String(count)));
     chipRow.append(famChip('', 'Tümü', ozel.length), ...fams.map((f) => famChip(f.id, f.short, f.items.length)));
     paint();
-    main.append(section('sec-ozel', 'Özel sektör', ozel.length, h('div', null, chipRow, grid, allBtn, sites)));
+    main.append(section('sec-ozel', 'Özel sektör', ozel.length, h('div', null, freshNote(d, ozel), chipRow, grid, allBtn, sites)));
   }
 
   // Kesinleşmeyen kamu ilanları: her satırda ilanda neye bakılacağı yazar

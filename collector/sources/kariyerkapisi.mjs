@@ -14,6 +14,8 @@ export const name = 'Kariyer Kapısı (e-Devlet)';
 export const homepage = 'https://kariyerkapisi.gov.tr/isealim';
 export const tier = 'resmi';
 export const expectItems = true;
+/** Ayrıntı servisi yurt dışından açılmaz; ev görevi her gün tazeler. Kayıt en çok bu kadar günlükse kaynak "çalışıyor" sayılır. */
+export const cacheDays = 1;
 
 const API = process.env.KK_API_BASE || 'https://api.kariyerkapisi.gov.tr/api';
 const CACHE_URL = new URL('../cache/kariyerkapisi.json', import.meta.url);
@@ -21,9 +23,9 @@ const CACHE_URL = new URL('../cache/kariyerkapisi.json', import.meta.url);
 async function readCache(ctx) {
   try {
     const data = JSON.parse(await readFile(CACHE_URL, 'utf8'));
-    return (data.items || []).filter((it) => it?.idKey && (!it.deadline || it.deadline >= ctx.today));
+    return { savedAt: data.savedAt || null, items: (data.items || []).filter((it) => it?.idKey && (!it.deadline || it.deadline >= ctx.today)) };
   } catch {
-    return [];
+    return { savedAt: null, items: [] };
   }
 }
 
@@ -107,10 +109,12 @@ export async function fetchListings(ctx) {
     list = await post(ctx, '/ilan/SearchIlanPublic', { krM_ID: 0, searchText: '', il: '0', ilanTuru: '0' });
     if (!Array.isArray(list)) throw new Error('Beklenmeyen yanıt');
   } catch {
-    const [cached, feed] = await Promise.all([readCache(ctx), fromRss(ctx).catch(() => [])]);
+    const [{ savedAt, items: cached }, feed] = await Promise.all([readCache(ctx), fromRss(ctx).catch(() => [])]);
     if (!cached.length && !feed.length) throw new Error('Servise ve RSS beslemesine ulaşılamadı');
     const known = new Set(cached.map((it) => it.idKey));
-    return [...cached, ...feed.filter((it) => !known.has(it.idKey))];
+    const merged = [...cached, ...feed.filter((it) => !known.has(it.idKey))];
+    merged.cachedAt = savedAt || '1970-01-01';
+    return merged;
   }
 
   const items = [];

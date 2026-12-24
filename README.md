@@ -83,9 +83,10 @@ npm run site
 | `ilangov` | ilan.gov.tr (Basın İlan Kurumu): Resmî Gazete personel alımı ilanları, tam metin |
 | `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
 | `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları. Tercih kılavuzunun kadro tablosu (PDF) okunur, seçili ildeki kadrolar tercih kodlarıyla çıkarılır (`pdf.mjs`) |
+| `kamuilan` | kamuilan.sbb.gov.tr (Strateji ve Bütçe Başkanlığı): bütün kamu alımlarının resmî listesi. Güvenlik ağıdır; yalnızca başka kaynakta olmayan ilan eklenir (kurum, kişi sayısı, başvuru tarihleri) |
 | `adalet` | Adalet Bakanlığı Personel Genel Müdürlüğü: zabıt kâtibi ve benzeri alım duyuruları |
 | `isinolsa`, `kpsshaber` | Haber beslemeleri (yalnızca gerçek ilan haberleri) |
-| `isbul`, `saatte24`, `secretcv`, `elemannet`, `isinolsun` | Özel sektör: isbul.net, 24 Saatte İş, SecretCV, Eleman.net ve İşin Olsun'daki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası). İşin Olsun 14 Aralık 2026'da otomatik isteği reddettiği için durduruldu |
+| `isbul`, `saatte24`, `secretcv`, `elemannet`, `elemanonline`, `isinolsun` | Özel sektör: isbul.net, 24 Saatte İş, SecretCV, Eleman.net, Eleman Online ve İşin Olsun'daki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası). İşin Olsun 14 Aralık 2026'da otomatik isteği reddettiği için durduruldu |
 
 Kariyer Kapısı ilanlarında değerlendirme kadro bazında yapılır: büro kadrosu lise düzeyinde değilse ya da
 lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.

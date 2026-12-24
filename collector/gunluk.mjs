@@ -20,7 +20,7 @@ export const DAY_END = 21;
 /** Zamanlanmış tetik bildirimi bu saatten sonra üstlenir: 10.15'teki ev görevi İşin Olsun'u tazeleyip gelsin diye. */
 export const SCHEDULE_START = 11;
 /** Son taramanın üzerinden bu kadar saat geçtiyse zamanlanmış tetik veriyi sessizce tazeler. */
-export const STALE_HOURS = 6;
+export const STALE_HOURS = 4;
 
 const trHour = (now) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', hourCycle: 'h23' }).format(now));
 

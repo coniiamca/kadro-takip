@@ -29,7 +29,7 @@ export const FAMILIES = [
   },
   {
     id: 'ofis', label: 'Ofis & Büro', short: 'Ofis', core: true,
-    re: /ofis (?:elemani|personeli|gorevlisi|asistani|sorumlusu|calisani|destek|memuru)|buro (?:elemani|personeli|gorevlisi|memuru|iscisi|asistani|sorumlusu|ve dokumantasyon)|idari (?:isler|personel|asistan|destek)|dokumantasyon|arsiv (?:elemani|gorevlisi|personeli|sorumlusu)|evrak|muhaberat|back ?office|office (?:assistant|staff)|(?<![a-z])katip(?![a-z])|katib[ie]|katiplik/,
+    re: /ofis (?:elemani|personeli|gorevlisi|asistani|sorumlusu|calisani|destek|memuru)|buro (?:elemani|personeli|gorevlisi|memuru|iscisi|asistani|sorumlusu|ve dokumantasyon)|gise (?:gorevlisi|elemani|personeli|memuru)|idari (?:isler|personel|asistan|destek)|dokumantasyon|arsiv (?:elemani|gorevlisi|personeli|sorumlusu)|evrak|muhaberat|back ?office|office (?:assistant|staff)|(?<![a-z])katip(?![a-z])|katib[ie]|katiplik/,
   },
   {
     id: 'operasyon', label: 'Operasyon & Veri Giriş', short: 'Operasyon',
@@ -147,7 +147,7 @@ const COMMISSION_RE = /performans[a-z]* dayali|kendi ekibini|ekibini (?:olustur|
 const BASE_PAY_RE = /asgari ucret|sabit (?:maas|ucret)|maas \+|(?<![a-z])sgk(?![a-z])|sigorta/;
 const SERVICE_RE = /cay[- ]?(?:servis|kahve|ve kahve|ocag)|bulasik|ofis temizli/;
 /** Kurallar değişince artırılır: eski kurallarla okunmuş ilan sayfası bir kez yeniden okunur. */
-export const FACTS_V = 2;
+export const FACTS_V = 3;
 
 /**
  * Serbest ilan metninden şartları çıkarır.
@@ -172,8 +172,8 @@ export function analyzeText(text) {
   if (required.length) out.edu = required;
 
   // Deneyim
-  const years = /(?:en az|minimum|min\.?|asgari)\s*(\d{1,2})\s*(?:-\s*\d{1,2}\s*)?(?:yil|sene)(?:lik)?/.exec(f) || /(\d{1,2})\s*(?:\+\s*)?(?:yil|sene)(?:lik)?\s*(?:ve uzeri\s*)?(?:is\s*)?(?:deneyim|tecrube)/.exec(f);
-  const none = /deneyimsiz|tecrubesiz|(?:deneyim|tecrube)(?: sarti)? (?:aranmamaktadir|aranmaz|aranmiyor|gerekmez|gerekmiyor|sart degil|onemli degil)|yetistirilmek uzere/.test(f);
+  const years = /(?:en az|minimum|min\.?|asgari)\s*(\d{1,2})\s*(?:(?:-|,?\s*en (?:fazla|cok))\s*\d{1,2}\s*)?(?:yil|sene)(?:lik)?/.exec(f) || /(\d{1,2})\s*(?:\+\s*)?(?:yil|sene)(?:lik)?\s*(?:ve uzeri\s*)?(?:is\s*)?(?:deneyim|tecrube)/.exec(f);
+  const none = /deneyimsiz|tecrubesiz|(?:deneyim|tecrube)(?: sarti)? (?:aranmamaktadir|aranmaz|aranmiyor|gerekmez|gerekmiyor|sart degil|onemli degil)|yetistirilmek uzere|(?:deneyimli|tecrubeli)[a-z ]{0,20} (?:veya|ya da|yada) (?:ogrenmeye|yetismeye|yetistirilmeye)/.test(f);
   const some = mentions(f, /deneyimli|tecrubeli|(?:deneyim|tecrube) sahibi|deneyimi olan|tecrubesi olan|calismis/);
   if (years && Number(years[1]) > 0 && Number(years[1]) <= 20 && !isPreference(f, years.index, years[0].length)) {
     out.exp = 'var';

@@ -63,6 +63,20 @@ function institutionTokens(title) {
   return new Set(head.replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length >= 3 && !GENERIC.has(w)));
 }
 
+/**
+ * Resmî listedeki (kamuilan) kayıt, ayrıntılı bir kaynaktan gelen ilanda zaten var mı? Liste bir ilanı kadro türüne göre
+ * bölebilir (12 kişilik ilan → "10 işçi" + "2 işçi"); kişi sayısı daha büyükse ayrı ilandır ve gizlenmez.
+ */
+export function coveredBy(known, item) {
+  const a = institutionTokens(known.title);
+  const b = institutionTokens(item.title);
+  const [small, large] = a.size <= b.size ? [a, b] : [b, a];
+  if (!small.size || small.size / large.size < 0.5 || ![...small].every((t) => large.has(t))) return false;
+  if (known.deadline && item.deadline && known.deadline !== item.deadline) return false;
+  const n = known.headcount || headline(known.title).count;
+  return !n || !item.headcount || item.headcount <= n;
+}
+
 /** İki kamu kaydı aynı ilan mı? Kurum + kişi sayısı + son gün birlikte değerlendirilir. */
 export function sameNotice(a, b) {
   const ta = institutionTokens(a.title);
