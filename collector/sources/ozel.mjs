@@ -166,7 +166,7 @@ export async function collectJobs(ctx, def) {
       cities: ['Antalya'],
       sector: 'ozel',
       multiCity: card.multiCity === true,
-      facts: { work: card.work || null, model: card.model || null, district: card.district || null, branch: card.branch || null },
+      facts: { work: card.work || null, model: card.model || null, district: card.district || null, branch: card.branch || null, salary: card.salary || null },
     };
     const prev = ctx.known?.(card.url) || null;
     const cached = cachedByUrl.get(card.url) || null;
@@ -189,7 +189,7 @@ export async function collectJobs(ctx, def) {
   for (const { card, item } of refusedAt ? [] : pending.slice(0, def.maxDetails ?? 40)) {
     if (Date.now() - started > budgetMs) break;
     try {
-      const html = await ctx.fetchText(card.url, { timeoutMs: 20000, retries: 0 });
+      const html = await ctx.fetchText(def.detailUrl ? def.detailUrl(card) : card.url, { timeoutMs: 20000, retries: 0 });
       const detail = def.parseDetail(html, card, ctx);
       if (detail?.gone) gone.add(item.idKey);
       else if (detail) {

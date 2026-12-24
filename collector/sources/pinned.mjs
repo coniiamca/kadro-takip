@@ -7,6 +7,7 @@ import path from 'node:path';
 export const id = 'sabit';
 export const name = 'Elle eklenen';
 export const homepage = 'https://www.osym.gov.tr/';
+export const tier = 'resmi';
 
 const FILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'pinned.json');
 

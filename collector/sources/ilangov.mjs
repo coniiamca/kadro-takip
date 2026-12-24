@@ -3,6 +3,8 @@
 export const id = 'ilangov';
 export const name = 'ilan.gov.tr (resmî ilan portalı)';
 export const homepage = 'https://www.ilan.gov.tr/';
+export const tier = 'resmi';
+export const expectItems = true;
 
 const API = 'https://www.ilan.gov.tr/api/api/services/app';
 // İki özel başlık da zorunlu; biri eksikse sunucu 403 döndürür.

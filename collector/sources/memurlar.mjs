@@ -1,84 +1,71 @@
-// ilan.memurlar.net — resmî ilanların tam metnini yayımlayan ilan arşivi.
-// Giriş noktaları: iş ilanı site haritası (son ~2 gün) + kategori sayfaları (geriye dönük).
+// memurlar.net — resmî ilanların tam metnini yayımlayan ilan arşivi.
+// Site herkese açık ilan sayfalarının okunmasına izin veriyor (robots.txt, llms.txt); içeriğin birebir kopyalanmasını
+// istemiyor. Bu yüzden metin yalnızca şartları anlamak için okunur, yayımlanan şey çıkarılan bilgiler ve bağlantıdır.
 export const id = 'memurlar';
 export const name = 'Memurlar.net İlan';
-export const homepage = 'https://ilan.memurlar.net/';
+export const homepage = 'https://www.memurlar.net/ilan';
+export const tier = 'arsiv';
+export const expectItems = true;
 
-const SITEMAP = 'https://www.memurlar.net/sitemap-job.xml';
-const CATEGORIES = [
-  'https://ilan.memurlar.net/kategori/4b-ilanlari/?Expire=false',
-  'https://ilan.memurlar.net/kategori/kpss-b-ilanlari/?Expire=false',
-  'https://ilan.memurlar.net/kategori/daimi-isci-ilanlari/?Expire=false',
-  'https://ilan.memurlar.net/kategori/genel-ilanlar/?Expire=false',
+const BASE = 'https://www.memurlar.net';
+const PAGES = [
+  '/son-dakika-ilanlar', '/ilankategori/kpss-b-ilanlari', '/ilankategori/4b-ilanlari',
+  '/ilankategori/daimi-isci-ilanlari', '/ilankategori/mahalli-ilanlari', '/ilankategori/genel-ilanlar',
 ];
-const MAX_DETAILS = 45;
-const SKIP_TITLE_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel|ogrenci al/;
+const MAX_DETAILS = 80;
+const MAX_AGE_DAYS = 45; // son günü yazmayan eski ilan kapanmış sayılır (kategori sayfaları geçen yılın ilanlarını da gösteriyor)
+const SKIP_TITLE_RE = /ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik personel|ogrenci al|(?<![a-z])avukat|muhendis alacak|itfaiye eri|(?<![a-z])mimar/;
 
-function ilanId(url) {
-  return /\/ilan\/(\d+)/.exec(url)?.[1] || null;
+/** Liste sayfasındaki ilan kartları. */
+export function parseCards(html, ctx) {
+  const out = [];
+  for (const chunk of String(html).split(/<article[\s>]/).slice(1)) {
+    const a = /<a[^>]+href="(\/ilan\/(\d+)\/[^"]*)"[^>]*title="([^"]+)"/.exec(chunk);
+    if (!a) continue;
+    out.push({
+      no: a[2],
+      title: ctx.cleanText(a[3]),
+      url: BASE + a[1],
+      publishedAt: /datetime="(\d{4}-\d{2}-\d{2})/.exec(chunk)?.[1] || null,
+      deadline: ctx.findDeadline(ctx.cleanText(/<p[^>]*>([\s\S]*?)<\/p>/.exec(chunk)?.[1] || ''))?.date || null,
+    });
+  }
+  return out;
 }
 
-function tag(block, name) {
-  const m = new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`).exec(block);
-  return m ? m[1].replace(/<!\[CDATA\[|\]\]>/g, '').trim() : '';
+/** İlan sayfasının yalnızca ilan metni: paylaşım düğmeleri, forum ve "ilgili ilanlar" bölümü atılır. */
+export function articleText(html, ctx) {
+  const a0 = html.indexOf('data-name="article"');
+  const a1 = html.indexOf('</article', a0);
+  if (a0 < 0 || a1 < 0) return null;
+  const article = html.slice(a0, a1);
+  const h = article.indexOf('</header>');
+  let text = ctx.cleanText(h > 0 ? article.slice(h) : article);
+  const start = text.indexOf('Kaynak Olarak Ekleyin');
+  if (start >= 0 && start < 600) text = text.slice(start + 'Kaynak Olarak Ekleyin'.length);
+  const end = text.search(/Haberlerimizi Google'da Takip Edin|Daha Fazlasını Bul :|Forumda Bu Konuda|Bu İlanlar Tam Sana Göre|İlgili İlanlar/);
+  return (end > 0 ? text.slice(0, end) : text).trim().slice(0, 30000);
 }
 
 export async function fetchListings(ctx) {
-  const found = new Map(); // ilan no → kayıt
-
-  // 1) Site haritası: başlık, yayın tarihi ve anahtar sözcüklerde son başvuru tarihi
-  try {
-    const xml = await ctx.fetchText(SITEMAP);
-    for (const block of xml.split('<url>').slice(1)) {
-      const url = tag(block, 'loc');
-      const no = ilanId(url);
-      if (!no) continue;
-      const keywords = tag(block, 'news:keywords');
-      found.set(no, {
-        title: tag(block, 'news:title'),
-        url,
-        publishedAt: tag(block, 'news:publication_date').slice(0, 10),
-        deadline: ctx.findDeadline(keywords)?.date || null,
-      });
-    }
-  } catch (err) {
-    if (!CATEGORIES.length) throw err;
-  }
-
-  // 2) Kategori sayfaları: son haftaların açık ilanları
-  const pages = await ctx.mapLimit(CATEGORIES, 2, (u) => ctx.fetchText(u));
-  for (const html of pages) {
-    if (!html) continue;
-    // Sayfa sonundaki "tüm kategorilerden son ilanlar" bloğu da gelir; kimlikle tekilleştirilir.
-    const re = /<a[^>]+href="(\/ilan\/(\d+)\/[^"]*)"[^>]*title="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
-    let m;
-    while ((m = re.exec(html))) {
-      const [, href, no, title, inner] = m;
-      if (found.has(no)) continue;
-      const stamp = /datetime="(\d{4}-\d{2}-\d{2})/.exec(inner)?.[1] || null;
-      found.set(no, { title, url: ctx.absoluteUrl(href, homepage), publishedAt: stamp, deadline: null });
-    }
-  }
+  const pages = await ctx.mapLimit(PAGES, 2, (p) => ctx.fetchText(BASE + p, { timeoutMs: 20000, retries: 1 }));
+  if (!pages.some(Boolean)) throw new Error('Siteye ulaşılamadı');
+  const found = new Map();
+  for (const html of pages) for (const c of html ? parseCards(html, ctx) : []) if (!found.has(c.no)) found.set(c.no, c);
   if (!found.size) throw new Error('İlan bulunamadı (sayfa yapısı değişmiş olabilir)');
 
-  // 3) Ayrıntı sayfası: resmî ilan metni (öğrenim, puan türü, kadrolar burada)
-  const candidates = [...found.values()]
-    .filter((it) => !SKIP_TITLE_RE.test(ctx.fold(it.title)))
-    .sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')))
-    .slice(0, MAX_DETAILS);
-  await ctx.mapLimit(candidates, 4, async (it) => {
+  const oldest = ctx.addDays(ctx.today, -MAX_AGE_DAYS);
+  const open = [...found.values()]
+    .filter((it) => it.deadline || !it.publishedAt || it.publishedAt >= oldest)
+    .filter((it) => !SKIP_TITLE_RE.test(ctx.fold(it.title)) && !(it.deadline && it.deadline < ctx.today))
+    .sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')));
+  const picked = open.slice(0, MAX_DETAILS);
+  await ctx.mapLimit(picked, 3, async (it) => {
     const html = await ctx.fetchText(it.url, { timeoutMs: 20000, retries: 0 });
-    const desc = /<meta[^>]+name="description"[^>]+content="([^"]*)"/i.exec(html)?.[1] || '';
-    // Yalnızca ilan metni: <article> içi, ayrıntı bloğundan sonrası (menü ve yan sütun hariç)
-    const a0 = html.search(/<article[\s>]/i);
-    const a1 = a0 >= 0 ? html.indexOf('</article', a0) : -1;
-    if (a0 < 0 || a1 < 0) return;
-    const article = html.slice(a0, a1);
-    const d0 = article.search(/<[a-z]+[^>]*class="[^"]*detail/i);
-    it.body = ctx.cleanText(d0 >= 0 ? article.slice(d0) : article).slice(0, 30000);
-    it.summary = ctx.cleanText(desc);
-    if (!it.deadline) it.deadline = ctx.findDeadline(desc)?.date || null;
+    const text = html && articleText(html, ctx);
+    if (text) it.body = text;
+    // Bazı kartlarda tarih yok; ilan sayfasındaki yayın tarihi esastır
+    if (html && !it.publishedAt) it.publishedAt = /"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})/.exec(html)?.[1] || null;
   });
-
-  return [...found.values()].filter((it) => !SKIP_TITLE_RE.test(ctx.fold(it.title)));
+  return open.filter((it) => it.deadline || !it.publishedAt || it.publishedAt >= oldest).map(({ no, ...rest }) => ({ ...rest, idKey: `memurlar:${no}` }));
 }

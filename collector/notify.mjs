@@ -1,11 +1,12 @@
 // ntfy üzerinden telefon bildirimi.
 import { addDays } from './normalize.mjs';
 
-function trDate(iso) {
-  if (!iso) return null;
-  const [y, m, d] = iso.split('-');
-  return `${d}.${m}.${y}`;
-}
+const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+const shortDate = (iso) => { const [, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]}`; };
+const short = (s, n) => { const t = String(s || '').trim(); return t.length > n ? `${t.slice(0, n - 1).replace(/[\s.,;:–-]+$/, '')}…` : t; };
+// Uzun resmî başlık yerine: "Sağlık Bakanlığı: 8.939 sürekli işçi alımı"
+const nameOf = (l) => (l.sector !== 'ozel' && String(l.title).length > 70 && l.headcount && l.kind && l.institution
+  ? `${l.institution.split(' – ')[0]}: ${l.headcount.toLocaleString('tr-TR')} ${l.kind} alımı` : l.title);
 
 /**
  * İlan daha önce bir bildirimde yer aldı mı?
@@ -15,60 +16,65 @@ function trDate(iso) {
  */
 export const wasNotified = (prev, firstSeen, today) => (prev ? prev.notified !== false : firstSeen !== today);
 
-/** Günlük bildirimin içeriğini hazırlar; gönderilecek bir şey yoksa null. */
-export function buildDigest(listings, today, { notifyWhenEmpty = true } = {}) {
-  const open = (l) => !l.deadline || l.deadline >= today;
-  const fresh = listings.filter((l) => l.notified === false && l.scope !== 'diger' && l.match.level !== 'uygun_degil' && open(l));
-  // Kamu ilanları önce: sayıları az, başvuru süreleri kısa
-  const kamuFirst = (a, b) => (a.sector === 'ozel') - (b.sector === 'ozel');
-  const strong = fresh.filter((l) => l.match.level === 'uygun').sort(kamuFirst);
-  const maybe = fresh.filter((l) => l.match.level === 'incele').sort(kamuFirst);
+/**
+ * Günlük bildirimin içeriğini hazırlar; gönderilecek bir şey yoksa null.
+ * Öncelik sırası: bugün kapanan → yarın kapanan → yeni uygun → kontrol edilecek.
+ * Bildirime dokununca en önemli ilan, düğmelerle de sıradaki iki ilan açılır.
+ */
+export function buildDigest(listings, today, { notifyWhenEmpty = true, site = '' } = {}) {
+  const live = (l) => l.scope !== 'diger' && l.match.level !== 'uygun_degil' && (!l.deadline || l.deadline >= today);
   const tomorrow = addDays(today, 1);
-  const closing = listings.filter(
-    (l) => l.notified !== false && l.match.level === 'uygun' && l.scope !== 'diger' && (l.deadline === today || l.deadline === tomorrow),
-  );
+  // Kamu ilanları önce: sayıları az, başvuru süreleri kısa
+  const order = (a, b) => (a.sector === 'ozel') - (b.sector === 'ozel') || b.match.score - a.match.score;
+  const closing = listings
+    .filter((l) => live(l) && l.match.level === 'uygun' && (l.deadline === today || l.deadline === tomorrow))
+    .sort((a, b) => a.deadline.localeCompare(b.deadline) || order(a, b));
+  const closingIds = new Set(closing.map((l) => l.id));
+  const fresh = listings.filter((l) => live(l) && l.notified === false && !closingIds.has(l.id));
+  const strong = fresh.filter((l) => l.match.level === 'uygun').sort(order);
+  const maybe = fresh.filter((l) => l.match.level === 'incele').sort(order);
+  const link = (l) => (site ? `${site}#ilan/${l.id}` : undefined);
 
   if (!fresh.length && !closing.length) {
     if (!notifyWhenEmpty) return null;
-    return {
-      title: 'Bugün yeni uygun ilan yok',
-      message: 'Kaynaklar tarandı. Açık ilanlara uygulamadan bakabilirsin.',
-      priority: 2,
-      tags: ['white_check_mark'],
-    };
+    return { title: 'Bugün yeni uygun ilan yok', message: 'Kaynaklar tarandı. Açık ilanlar uygulamada.', priority: 2, tags: ['white_check_mark'], click: site || undefined };
   }
 
+  const what = (l) => {
+    if (l.sector === 'ozel') return short([l.institution, l.facts?.district].filter(Boolean).join(', '), 40);
+    return (l.roles || []).filter((r) => r.fit === 'hedef' || r.fit === 'acik').slice(0, 2).map((r) => short(r.name, 32)).join(', ');
+  };
+  const line = (l) => `• ${short(nameOf(l), 70)}${what(l) ? ` — ${what(l)}` : ''}${l.deadline ? ` (son ${shortDate(l.deadline)})` : ''}`;
   const lines = [];
-  const openRoles = (l) => (l.roles || []).filter((r) => r.fit === 'hedef' || r.fit === 'acik').slice(0, 2).map((r) => r.name).join(', ');
-  const short = (s, n) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);
-  const extra = (l) => (l.sector === 'ozel' ? short(l.institution || '', 38) : openRoles(l));
-  const line = (l) => `• ${l.title}${extra(l) ? ` — ${extra(l)}` : ''}${l.deadline ? ` (son: ${trDate(l.deadline)})` : ''}`;
-  const top = [...strong, ...maybe].slice(0, 5);
+  for (const l of closing.slice(0, 3)) {
+    lines.push(`⏰ ${l.deadline === today ? `Bugün${l.deadlineTime ? ` ${l.deadlineTime}` : ''}` : 'Yarın'} kapanıyor: ${short(nameOf(l), 70)}`);
+  }
+  const top = [...strong.slice(0, 5), ...maybe.slice(0, Math.max(0, Math.min(2, 5 - strong.length)))];
+  if (top.length && lines.length) lines.push('');
   for (const l of top) lines.push(line(l));
   if (fresh.length > top.length) lines.push(`+${fresh.length - top.length} ilan daha`);
-  if (closing.length) {
-    if (lines.length) lines.push('');
-    lines.push('Süresi dolmak üzere:');
-    for (const l of closing.slice(0, 3)) lines.push(`• ${l.title} (${l.deadline === today ? 'bugün son gün' : 'yarın son gün'})`);
-  }
 
-  let title;
-  const nOzel = strong.filter((l) => l.sector === 'ozel').length;
-  const split = nOzel && nOzel < strong.length ? ` · ${strong.length - nOzel} kamu, ${nOzel} özel` : nOzel ? ' · özel sektör' : '';
-  if (strong.length) title = `${strong.length} yeni uygun ilan${split}${maybe.length ? ` (+${maybe.length} incelenecek)` : ''}`;
-  else if (maybe.length) title = `${maybe.length} yeni ilan incelemeni bekliyor`;
-  else title = `${closing.length} ilanın süresi dolmak üzere`;
+  const closingToday = closing.filter((l) => l.deadline === today).length;
+  const parts = [];
+  if (closingToday) parts.push(`Bugün son gün: ${closingToday} başvuru`);
+  else if (closing.length) parts.push(`Yarın son gün: ${closing.length} başvuru`);
+  if (strong.length) parts.push(`${strong.length} yeni uygun ilan`);
+  if (!parts.length) parts.push(`${maybe.length} yeni ilana göz at`);
 
+  const first = [...closing, ...strong, ...maybe];
   return {
-    title,
+    title: parts.join(' · '),
     message: lines.join('\n'),
-    priority: strong.length || closing.length ? 4 : 3,
-    tags: strong.length ? ['briefcase'] : closing.length ? ['hourglass_flowing_sand'] : ['mag'],
+    priority: closingToday ? 5 : strong.length || closing.length ? 4 : 3,
+    tags: closing.length ? ['alarm_clock'] : strong.length ? ['briefcase'] : ['mag'],
+    click: first.length === 1 || closing.length ? link(first[0]) : site || undefined,
+    actions: site ? first.slice(0, 3).map((l) => ({ action: 'view', label: short(nameOf(l), 30), url: link(l) })) : [],
   };
 }
 
 export async function sendNtfy(digest, { topic, server = 'https://ntfy.sh', click } = {}) {
   if (!topic) return { sent: false, reason: 'NTFY_TOPIC tanımlı değil' };
+  const target = digest.click || click;
   const res = await fetch(server, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -79,7 +85,8 @@ export async function sendNtfy(digest, { topic, server = 'https://ntfy.sh', clic
       message: digest.message,
       priority: digest.priority,
       tags: digest.tags,
-      ...(click ? { click } : {}),
+      ...(target ? { click: target } : {}),
+      ...(digest.actions?.length ? { actions: digest.actions } : {}),
     }),
   });
   if (!res.ok) return { sent: false, reason: `ntfy HTTP ${res.status}` };

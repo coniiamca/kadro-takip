@@ -6,14 +6,19 @@ import * as kariyerkapisi from './kariyerkapisi.mjs';
 import * as osym from './osym.mjs';
 import { isinolsa, kpsshaber } from './rss.mjs';
 import * as isinolsun from './isinolsun.mjs';
+import * as isbul from './isbul.mjs';
+import * as saatte24 from './saatte24.mjs';
+import * as adalet from './adalet.mjs';
 import * as secretcv from './secretcv.mjs';
 import * as elemannet from './elemannet.mjs';
 
 export const SOURCES = [
   // Kamu
-  pinned, memurlar, ilangov, kariyerkapisi, osym, isinolsa, kpsshaber,
+  // Sıra güvenilirliğe göredir: resmî kaynak > ilan arşivi > haber sitesi
+  pinned, osym, adalet, kariyerkapisi, ilangov, memurlar, isinolsa, kpsshaber,
   // Özel sektör (aynı işverenin aynı ilanı birden çok sitedeyse üstteki kalır).
   // Kariyer.net, Indeed, Yenibiris, Jooble ve Careerjet otomatik istekleri engelliyor (robot doğrulaması);
-  // bu engel aşılmaz, o yüzden bu siteler taranmaz (uygulama arama bağlantısı verir).
-  isinolsun, secretcv, elemannet,
+  // bu engel aşılmaz, o yüzden bu siteler taranmaz (uygulama arama bağlantısı verir). İŞKUR'un ilan araması da
+  // otomatik isteği reddetti (24.12.2026, "Request Rejected").
+  isbul, saatte24, secretcv, elemannet, isinolsun,
 ];

@@ -18,7 +18,7 @@ function decode(bytes, charset) {
   }
 }
 
-export async function fetchText(url, { method = 'GET', headers = {}, body, timeoutMs = 25000, retries = 1 } = {}) {
+async function request(url, { method = 'GET', headers = {}, body, timeoutMs = 25000, retries = 1 } = {}, read) {
   let lastError;
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
@@ -35,8 +35,7 @@ export async function fetchText(url, { method = 'GET', headers = {}, body, timeo
         },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const bytes = new Uint8Array(await res.arrayBuffer());
-      return decode(bytes, pickCharset(res.headers.get('content-type'), bytes));
+      return read(res, new Uint8Array(await res.arrayBuffer()));
     } catch (err) {
       lastError = err;
       if (attempt < retries) await new Promise((r) => setTimeout(r, 1500));
@@ -45,6 +44,11 @@ export async function fetchText(url, { method = 'GET', headers = {}, body, timeo
   const reason = lastError?.name === 'TimeoutError' ? `Zaman aşımı (${Math.round(timeoutMs / 1000)} sn)` : lastError?.message || String(lastError);
   throw new Error(reason);
 }
+
+export const fetchText = (url, opts) => request(url, opts, (res, bytes) => decode(bytes, pickCharset(res.headers.get('content-type'), bytes)));
+
+/** İkili dosya (ör. PDF) indirir. */
+export const fetchBytes = (url, opts) => request(url, opts, (_res, bytes) => bytes);
 
 export async function fetchJson(url, opts = {}) {
   const text = await fetchText(url, { ...opts, headers: { Accept: 'application/json, text/plain, */*', ...(opts.headers || {}) } });

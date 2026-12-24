@@ -35,7 +35,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.yayin.outputs.page_url }}
+      url: ${{ steps.yayin.outputs.page_url || steps.yayin2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -91,6 +91,17 @@ jobs:
 
       - id: yayin
         if: steps.karar.outputs.tara == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      # GitHub ara sıra az önce yüklenen paketi bulamıyor ("No artifacts named github-pages"; 16 ve 23 Aralık 2026).
+      # Kısa bir bekleyişten sonra bir kez daha denenir; ikinci deneme de olmazsa iş başarısız görünür.
+      - name: Yayın olmadıysa bekle
+        if: steps.yayin.outcome == 'failure'
+        run: sleep 20
+
+      - id: yayin2
+        if: steps.yayin.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
       - name: Tarama başarısızsa işi başarısız göster

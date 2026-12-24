@@ -1,0 +1,69 @@
+{
+ "2026/2": {
+  "deadline": "2026-12-24",
+  "deadlineTime": "23:59",
+  "total": 184,
+  "roles": [
+   {
+    "name": "Destek Personeli (temizlik) · Devlet Su İşleri",
+    "count": 1,
+    "level": "lise",
+    "local": 1,
+    "code": "102010584",
+    "notes": [
+     "temizlik",
+     "vardiyalı"
+    ],
+    "fit": "acik",
+    "places": [
+     "Alanya"
+    ]
+   },
+   {
+    "name": "Destek Personeli (temizlik) · Devlet Su İşleri",
+    "count": 1,
+    "level": "lise",
+    "local": 1,
+    "code": "102010591",
+    "notes": [
+     "temizlik",
+     "vardiyalı"
+    ],
+    "fit": "acik",
+    "places": [
+     "Finike"
+    ]
+   },
+   {
+    "name": "Destek Personeli (temizlik) · Devlet Su İşleri",
+    "count": 1,
+    "level": "lise",
+    "local": 1,
+    "code": "102010598",
+    "notes": [
+     "temizlik",
+     "vardiyalı"
+    ],
+    "fit": "acik",
+    "places": [
+     "Manavgat"
+    ]
+   },
+   {
+    "name": "Destek Personeli (temizlik) · Türkiye İstatistik Kurumu",
+    "count": 1,
+    "level": "lise",
+    "local": 1,
+    "code": "102011277",
+    "notes": [
+     "temizlik"
+    ],
+    "fit": "acik",
+    "places": [
+     "Antalya Merkez"
+    ]
+   }
+  ],
+  "table": "https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf"
+ }
+}

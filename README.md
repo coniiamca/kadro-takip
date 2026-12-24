@@ -18,8 +18,10 @@ GitHub Actions (her gün)
   └─ collector/collect.mjs
        ├─ sources/*      kaynaklardan ilanları çeker
        ├─ normalize.mjs  metni temizler, tarihleri ve illeri algılar
+       ├─ olay.mjs       aynı ilanın farklı sitelerdeki kopyalarını tek kayıtta toplar, haberi ilandan ayırır
        ├─ match.mjs      profile göre puanlar: Uygun / İncele / Uygun değil
-       ├─ notify.mjs     yeni uygun ilanları ntfy ile bildirir
+       ├─ checks.mjs     "Size uyuyor mu?" listesini üretir (konum, kadro, öğrenim, puan, belge…)
+       ├─ notify.mjs     yeni uygun ilanları ve bugün kapanan başvuruları ntfy ile bildirir
        └─ site/data/listings.json dosyasını yazar ve depoya kaydeder
   └─ site/ klasörünü GitHub Pages'e yayınlar
 ```
@@ -43,7 +45,7 @@ Dosyayı GitHub'da düzenleyip kaydetmek yeterlidir; iş akışı kendiliğinden
 
 1. Telefona **ntfy** uygulamasını kurun (Google Play / App Store).
 2. Uygulamada "Subscribe to topic" ile size verilen kanal adını yazın (sunucu: `ntfy.sh`).
-3. Bildirime dokununca uygulama açılır.
+3. Bildirime dokununca ilgili ilan açılır.
 
 Kanal adını değiştirmek için: depo → Settings → Secrets and variables → Actions → `NTFY_TOPIC`.
 
@@ -73,15 +75,20 @@ npm run site
 | Kaynak | Ne getirir |
 |---|---|
 | `pinned` | `collector/pinned.json` içindeki elle eklenen kayıtlar |
-| `memurlar` | ilan.memurlar.net arşivi: resmî ilan metinlerinin tamamı |
+| `memurlar` | memurlar.net/ilan: resmî ilanlar. Metin yalnızca şartları anlamak için okunur, yayımlanmaz |
 | `ilangov` | ilan.gov.tr (Basın İlan Kurumu): Resmî Gazete personel alımı ilanları, tam metin |
 | `kariyerkapisi` | Kariyer Kapısı / e-Devlet: son başvuru tarihi, kadro bazında öğrenim şartı ve il kontenjanı. Servise ulaşılamazsa RSS'e düşer (yalnızca başlık) |
-| `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları |
+| `osym` | ÖSYM duyuruları: KPSS tercih/yerleştirme duyuruları. Tercih kılavuzunun kadro tablosu (PDF) okunur, seçili ildeki kadrolar tercih kodlarıyla çıkarılır (`pdf.mjs`) |
+| `adalet` | Adalet Bakanlığı Personel Genel Müdürlüğü: zabıt kâtibi ve benzeri alım duyuruları |
 | `isinolsa`, `kpsshaber` | Haber beslemeleri (yalnızca gerçek ilan haberleri) |
-| `isinolsun`, `secretcv`, `elemannet` | Özel sektör: İşin Olsun, SecretCV ve Eleman.net'teki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası) |
+| `isbul`, `saatte24`, `secretcv`, `elemannet`, `isinolsun` | Özel sektör: isbul.net, 24 Saatte İş, SecretCV, Eleman.net ve İşin Olsun'daki Antalya ilanları (iş alanına göre arama sayfaları + ilan sayfası). İşin Olsun 14 Aralık 2026'da otomatik isteği reddettiği için durduruldu |
 
 Kariyer Kapısı ilanlarında değerlendirme kadro bazında yapılır: büro kadrosu lise düzeyinde değilse ya da
 lise düzeyindeki kadroların Antalya kontenjanı yoksa ilan "uygun" sayılmaz.
+
+Bir ilan birden çok kaynakta varsa tek kart olur; diğer bağlantılar ayrıntıda "Aynı ilan başka kaynaklarda" altında durur
+ve eski kimlikler `aka` alanında tutulur, böylece telefondaki durum ve notlar yeni kayda taşınır.
+Metinden okunan kişi sayısı ilanın toplamıyla çelişirse gösterilmez.
 
 ### Özel sektör ilanları
 

@@ -88,6 +88,9 @@ const ADJ = '(?:adet|kisi|kisilik|kadrolu|sozlesmeli|surekli|gecici|daimi|mevsim
 const COUNT = `(?:(?<![\\d.,/:-])(\\d{1,4})\\s*(?:\\([a-z ]{2,20}\\)\\s*)?(?:${ADJ}){0,3})?`;
 const COMPILED = ROLE_DEFS.map(([label, re, flag]) => ({ label, flag: flag || '', re: new RegExp(`${COUNT}(${re})`, 'g') }));
 
+// Tablo satırı: "Büro Görevlisi 3 Ön lisans 70" → sayı unvandan sonra gelir, sondaki 70 taban puandır
+const SCORE_BEFORE = /(?:lisans|lise|ogretim|dengi|kpss|puan[a-z]*|en az|asgari|yok)\s*$/;
+const ROW_AFTER = /^\s*(?:\((?:erkek|kadin|bayan|silahli|silahsiz)\)\s*)?(\d{1,3})\s+(?:on ?lisans|lisans|lise|ortaogretim|ilkogretim|ilkokul)(?![a-z])/;
 const isYear = (n) => n >= 1990 && n <= 2100;
 
 /** Katlanmış metinde unvanları arar; eşleşen yerleri boşlukla maskeleyip kalan metni döndürür. */
@@ -99,8 +102,9 @@ function scan(folded, onHit) {
     let m;
     while ((m = def.re.exec(text))) {
       if (!m[0]) { def.re.lastIndex++; continue; }
-      const n = m[1] ? Number(m[1]) : null;
-      onHit(def, n != null && n > 0 && !isYear(n) ? n : null);
+      const row = ROW_AFTER.exec(text.slice(m.index + m[0].length, m.index + m[0].length + 40));
+      const n = row ? Number(row[1]) : m[1] && !SCORE_BEFORE.test(text.slice(Math.max(0, m.index - 24), m.index)) ? Number(m[1]) : null;
+      onHit(def, n != null && n > 0 && !isYear(n) ? n : null, Boolean(row));
       spans.push([m.index, m.index + m[0].length]);
     }
     for (const [a, b] of spans) text = text.slice(0, a) + ' '.repeat(b - a) + text.slice(b);
@@ -114,10 +118,14 @@ function scan(folded, onHit) {
  */
 export function rolesFromText(title, body) {
   const found = new Map();
-  const note = (source) => (def, count) => {
+  const note = (source) => (def, count, row) => {
     const cur = found.get(def.label) || { name: def.label, count: null, flag: def.flag, inTitle: false, counted: false };
     if (source === 'title') cur.inTitle = true;
-    if (count != null) { cur.counted = true; if (cur.count == null) cur.count = count; }
+    if (count != null) {
+      cur.counted = true;
+      if (row) { cur.count = (cur.rows ? cur.count : 0) + count; cur.rows = true; } // aynı unvanın tablo satırları toplanır
+      else if (cur.count == null) cur.count = count;
+    }
     found.set(def.label, cur);
   };
   scan(fold(title || ''), note('title'));
@@ -131,12 +139,21 @@ export function rolesFromText(title, body) {
   return roles;
 }
 
+/** Metinden okunan sayılar ilanın toplamıyla çelişiyorsa sayı hiç gösterilmez; yanlış sayı eksik bilgiden kötüdür. */
+export function plausibleCounts(roles, headcount) {
+  if (!headcount) return roles;
+  const sum = roles.reduce((n, r) => n + (r.count || 0), 0);
+  const off = sum > headcount || (headcount >= 100 && sum < headcount * 0.1);
+  return off ? roles.map((r) => ({ ...r, count: null })) : roles;
+}
+
 /** "… 406 Sözleşmeli Personel Alacak" → { count: 406, kind: 'sözleşmeli personel' } */
 export function headline(title) {
   const t = String(title || '');
-  const m = /(?<![\d.,/])(\d{1,5})(?!\s+y[ıi]l)\s+((?:[\p{L}/().'’-]+\s+){1,4}?)al(?:acak|ınacak|ım)/iu.exec(t);
+  // "60 KPSS ile", "7 bin", "10 ilde" kişi sayısı değildir
+  const m = /(?<![\d.,/])(\d{1,3}(?:\.\d{3})+|\d{1,5})(?!\s+(?:y[ıi]l|kpss|bin(?!\p{L})|il(?:de)?(?!\p{L})|puan|farklı|bölüm|şehir))\s+((?:[\p{L}\d/().'’-]+\s+){1,4}?)al(?:acak|ınacak|ım)/iu.exec(t);
   if (m) {
-    const count = Number(m[1]);
+    const count = Number(m[1].replace(/\./g, ''));
     const kind = m[2].trim().toLocaleLowerCase('tr');
     if (count > 0 && !isYear(count) && kind.length >= 3) return { count, kind };
   }
@@ -160,6 +177,8 @@ export function tidyRoles(roles, max = 24) {
       level: LEVELS.has(r.level) ? r.level : null,
       fit: r.fit in FIT_ORDER ? r.fit : null,
       local: num(r.local),
+      ...(/^\d{6,12}$/.test(r.code || '') ? { code: String(r.code) } : {}),
+      ...(Array.isArray(r.notes) && r.notes.length ? { notes: r.notes.map((n) => String(n).slice(0, 40)).slice(0, 4) } : {}),
       places: Array.isArray(r.places) ? r.places.map((p) => String(p).slice(0, 40)).filter(Boolean).slice(0, 6) : [],
     });
   }

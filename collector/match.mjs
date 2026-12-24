@@ -76,6 +76,47 @@ const LOCAL_INSTITUTION_RE = /universite|belediye|kaymakamlig|valiligi|sydv|sosy
 // Başka illerde adaşı olabilen Antalya ilçeleri: yalnızca yerel kurum adıyla birlikte sayılır
 const ANTALYA_LOCAL_RE = /(?<![a-z])(?:kas|kemer|aksu|elmali|kepez) (?:belediye|kaymakamlig|sydv|ilce|sosyal yardimlasma)/;
 
+// Kadro adları arasındaki sınırlar: bir unvanın şartı, sonraki unvan başlayana kadar sürer
+const ROLE_BREAK = /zabit katib|icra katib|buro personel|buro memur|buro iscisi|tibbi sekreter|hasta kayit|veri hazirlama|veri giris|bilgisayar isletmeni|destek personel|mubasir|koruma ve guvenlik|(?<![a-z])(?:sofor|asci|garson|hizmetli|tekniker|teknisyen|muhendis|mimar|avukat|hemsire|ebe|eczaci|diyetisyen|fizyoterapist|psikolog|laborant|programci|cozumleyici|biyolog|kimyager|kutuphaneci|mutercim)(?![a-z])/g;
+
+/** Metin parçasındaki öğrenim düzeyi: lise varsa "lise", yalnızca üstü varsa "yuksek". */
+function levelOf(seg) {
+  if (RE.orta.test(seg) || RE.p94.test(seg)) return 'lise';
+  if (RE.onlisans.test(seg) || RE.lisans.test(seg) || RE.p93.test(seg) || RE.p3.test(seg)) return 'yuksek';
+  return null;
+}
+
+/**
+ * Hedef kadronun öğrenim şartını, kadronun geçtiği yerin çevresinden okur. Uzun ilanlarda "lise" ile
+ * "büro personeli" ayrı kadrolara ait olabilir; ikisinin metinde bulunması tek başına yetmez.
+ * @returns {'lise'|'yuksek'|null}
+ */
+function targetEducation(f, targets) {
+  let higher = false;
+  const breaks = [...f.matchAll(ROLE_BREAK)].map((m) => ({ at: m.index, end: m.index + m[0].length, t: m[0] }));
+  for (const p of targets) {
+    for (const m of f.matchAll(new RegExp(p.re.source, 'g'))) {
+      const end = m.index + m[0].length;
+      const next = breaks.find((b) => b.at >= end && !m[0].startsWith(b.t) && !b.t.startsWith(m[0]));
+      let level = levelOf(f.slice(m.index, Math.min(end + 450, next ? next.at : Infinity)));
+      if (!level) {
+        const prev = breaks.filter((b) => b.end <= m.index).at(-1);
+        level = levelOf(f.slice(Math.max(prev ? prev.end : 0, m.index - 140), m.index));
+      }
+      if (level === 'lise') return 'lise';
+      if (level) higher = true;
+    }
+  }
+  return higher ? 'yuksek' : null;
+}
+
+/** "Nevşehir'de bulunan birimlerinde istihdam etmek üzere": bakanlığa bağlı olsa da tek yerdeki kurumun ili. */
+function workplaceCity(body, cities) {
+  const f = fold(body);
+  if (/tasra/.test(f)) return null;
+  return cities.find((c) => new RegExp(`(?<![a-z])${fold(c)}(?:['’ ]?[dt][ae])?(?: il(?:i|inde))?(?: bulunan)? [^.]{0,70}(?:birim|teskilat|isyer|tesis|mudurlu|baskanli)[^.]{0,60}(?:istihdam|calistir|gorevlendir)`).test(f)) || null;
+}
+
 /** Başlık + kurum + gövdeden illeri ve kapsamı çıkarır. */
 export function locate(listing, profile) {
   const wanted = new Set(profile.iller || []);
@@ -87,6 +128,8 @@ export function locate(listing, profile) {
   const inWanted = (list) => list.filter((c) => wanted.has(c));
 
   if (inWanted(head).length) return { scope: 'antalya', cities: inWanted(head), note: null };
+  // Yapısal kaynak seçili ilde kontenjan bildirdiyse metinden tahmine gerek yok
+  if ((listing.roles || []).some((r) => r.local && r.fit !== 'kapali')) return { scope: 'antalya', cities: [...wanted].slice(0, 1), note: null };
   // Başlık belirli bir başka ili gösteriyorsa gövdede Antalya geçmesi yeterli değildir
   if (head.length) return { scope: 'diger', cities: head.slice(0, 3), note: null };
   const headF = fold(`${listing.title || ''} ${listing.institution || ''}`);
@@ -95,6 +138,8 @@ export function locate(listing, profile) {
   const national = /bakanlig|baskanlig|genel mudurlu|kurumu(?![a-z])|kurulu(?![a-z])/.test(headF);
   if (!national && LOCAL_INSTITUTION_RE.test(headF)) return { scope: 'diger', cities: [], note: 'yerel' };
   if (inWanted(all).length) return { scope: 'antalya', cities: inWanted(all), note: 'govde' };
+  const only = workplaceCity(listing.body || '', bodyCities);
+  if (only) return { scope: 'diger', cities: [only], note: null };
   // Başlıkta il yok: ülke geneli ya da konumu belirsiz
   const manyOthers = bodyCities.length >= 6;
   return { scope: 'ulusal', cities: [], note: manyOthers ? 'liste-disi' : null };
@@ -151,6 +196,8 @@ export function evaluate(listing, profile, today) {
   const posScore = filtered.map((p) => p.w).sort((a, b) => b - a).slice(0, 2).reduce((a, b) => a + b, 0);
   score += Math.min(28, posScore);
   const targets = filtered.filter((p) => p.target).map((p) => p.label);
+  // Kadroları yapısal olarak veren kaynakta (Kariyer Kapısı) hedef kadronun lise düzeyinde açık olduğu bilinir
+  const structuredOpen = (listing.roles || []).some((r) => r.fit === 'hedef');
   if (targets.length) reasons.push(`Hedef kadro: ${targets.slice(0, 3).join(', ')}`);
   else if (filtered.length) reasons.push(`${filtered[0].label} kadrosu var`);
   // Destek personeli büro işi değildir; hedef kadro yoksa bunu açıkça söyle
@@ -175,13 +222,25 @@ export function evaluate(listing, profile, today) {
   const orta = RE.orta.test(f);
   const ilk = RE.ilk.test(f);
   const higher = RE.onlisans.test(f) || RE.lisans.test(f);
-  let eduPositive = false;
   let eduNegative = false;
-  if (orta) {
-    score += 18; eduPositive = true; tags.push('Lise');
+  let edu = null; // başvurulabilecek kadronun öğrenim düzeyi: lise | yuksek | belirsiz | null
+  if (structuredOpen) edu = 'lise';
+  else if (targetFound) {
+    edu = targetEducation(f, filtered.filter((p) => p.target));
+    if (!edu && orta) edu = higher && f.length > 1200 ? 'belirsiz' : 'lise';
+    if (!edu && higher) edu = 'yuksek';
+  } else if (orta || ilk) edu = 'lise';
+  else if (higher) edu = 'yuksek';
+  if (orta && edu === 'yuksek') {
+    warnings.push('Büro kadrosu önlisans/lisans istiyor; lise düzeyi yalnızca diğer kadrolarda geçiyor');
+  } else if (orta && edu === 'belirsiz') {
+    score += 8; tags.push('Lise');
+    warnings.push('İlanda lise düzeyi geçiyor ama hangi kadro için olduğu metinden ayrılamadı');
+  } else if (orta || structuredOpen) {
+    score += 18; tags.push('Lise');
     reasons.push('Lise mezunları başvurabiliyor');
   } else if (ilk) {
-    score += 16; eduPositive = true;
+    score += 16;
     reasons.push('En az ilköğretim mezunu olmak yeterli');
   } else if (higher) {
     score -= 30; eduNegative = true;
@@ -280,11 +339,16 @@ export function evaluate(listing, profile, today) {
   if (hardFail) {
     level = 'uygun_degil';
     score = Math.min(score, 30);
-  } else if (score >= 66 && (eduPositive || targetFound) && !supportOnly) {
+  } else if (score >= 66 && edu === 'lise' && filtered.length > 0 && !supportOnly && listing.tier !== 'haber') {
     level = 'uygun';
   } else {
     level = 'incele';
-    if (supportOnly) score = Math.min(score, 62);
+    // Puan, "uygun" ilanların altında kalmalı: sıralama da bunu yansıtır
+    score = Math.min(score, supportOnly ? 55 : 62);
+  }
+  if (listing.tier === 'haber' && level !== 'uygun_degil') {
+    score = Math.min(score, 50);
+    warnings.unshift('Haber sitesinden; resmî ilanı henüz bulunamadı, başvurmadan önce doğrulayın');
   }
 
   return {
@@ -292,5 +356,9 @@ export function evaluate(listing, profile, today) {
     tags: [...new Set(tags)].slice(0, 5),
     positions: filtered.map((p) => p.label).slice(0, 4),
     expired,
+    criteria: {
+      edu, orta, targets, support: filtered.filter((p) => !p.target).map((p) => p.label),
+      min: minApplies ? min : null, p94, kpssFree: RE.kpssFree.test(f), keyboard: RE.keyboard.test(f), computerCert: RE.computerCert.test(f),
+    },
   };
 }

@@ -7,10 +7,13 @@
 // servise ulaşılamayan taramalar bu önbelleği (süresi dolmamış ilanlar) + RSS'teki yeni başlıkları kullanır.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { readFeed } from './rss.mjs';
+import { tidyTitle, centralPeriod } from '../olay.mjs';
 
 export const id = 'kariyerkapisi';
 export const name = 'Kariyer Kapısı (e-Devlet)';
 export const homepage = 'https://kariyerkapisi.gov.tr/isealim';
+export const tier = 'resmi';
+export const expectItems = true;
 
 const API = process.env.KK_API_BASE || 'https://api.kariyerkapisi.gov.tr/api';
 const CACHE_URL = new URL('../cache/kariyerkapisi.json', import.meta.url);
@@ -34,7 +37,7 @@ async function writeCache(ctx, items) {
   }
 }
 const RSS = 'https://kariyerkapisi.gov.tr/RSS';
-const MAX_DETAILS = 50;
+const MAX_DETAILS = 90;
 const ANTALYA_RE = /antalya|alanya|manavgat|serik|kumluca|korkuteli|gazipasa|finike|elmali|akdeniz universitesi/;
 const OFFICE_RE = /buro|katip|sekreter|memur|veri hazirlama|veri giris|bilgisayar isletmeni|hasta kayit|mubasir|santral|vhki|idari destek/;
 const SKIP_RE =/ogretim (?:uyesi|gorevlisi|elemani)|arastirma gorevlisi|akademik|ogrenci al|stajyer|staj /;
@@ -63,6 +66,7 @@ function plain(ctx, text) {
   return ctx.cleanText(String(text || '').replace(/\[\/?[a-z*][^\]\n]{0,40}\]/gi, ' '));
 }
 
+const clock = (stamp) => { const t = /T(\d{2}:\d{2})/.exec(stamp || '')?.[1]; return t && t !== '00:00' ? t : null; };
 const day = (stamp) => (/^\d{4}-\d{2}-\d{2}/.test(stamp || '') ? stamp.slice(0, 10) : null);
 
 /** "Destek Personeli (Dp01) (Kadın) - B Sınıfı Ehliyet Şartı Olan Birimler" → "Destek Personeli (Kadın)" */
@@ -119,7 +123,7 @@ export async function fetchListings(ctx) {
     items.push({
       guid: row.guid,
       idKey: `kk:${row.guid}`,
-      title: tidyName(ctx.cleanText(row.ilanBaslik)),
+      title: tidyTitle(tidyName(ctx.cleanText(row.ilanBaslik))),
       institution: tidyName(row.kurumAdi) + unit,
       url,
       officialUrl: url,
@@ -127,12 +131,14 @@ export async function fetchListings(ctx) {
       // Onay tarihi ilan düzeltilince yenilenir; başvuru başlangıcı daha eskiyse yayın günü odur
       publishedAt: [day(row.onayDate), day(row.basTarih)].filter(Boolean).sort()[0] || null,
       deadline: day(row.bitTarih),
+      deadlineTime: clock(row.bitTarih),
       summary: [row.ilanTuru, day(row.basTarih) && `Başvuru başlangıcı: ${day(row.basTarih).split('-').reverse().join('.')}`].filter(Boolean).join(' · '),
     });
   }
 
   // Ayrıntı: ilan metni + alt ilanlar (unvan ve aranan nitelikler)
-  await ctx.mapLimit(items.slice(0, MAX_DETAILS), 4, async (it) => {
+  // ÖSYM yerleştirmesine ait kurum duyuruları tek kayıtta toplanacağı için ayrıntıları istenmez
+  await ctx.mapLimit(items.filter((it) => !centralPeriod(it.title, it.summary)).slice(0, MAX_DETAILS), 4, async (it) => {
     const [preview, subs] = await Promise.all([
       post(ctx, '/ilan/GetIlanPreviewPublic', { ilanGuid: it.guid }, { retries: 0 }).catch(() => null),
       post(ctx, '/altilan/GetAltIlanInfoByIlanIdPublic', { ilanGuid: it.guid }, { retries: 0 }).catch(() => null),

@@ -305,6 +305,7 @@ export function evaluateJob(listing, profile, today) {
   if (listing.publishedAt) {
     const age = daysBetween(listing.publishedAt, today);
     if (age <= 2) score += 4;
+    else if (age > 90) { score -= 14; blockers.push('İlan üç aydan eski; dolmuş olabilir'); }
     else if (age > 30) { score -= 6; notes.push('İlan bir aydan eski; hâlâ açık mı kontrol edin'); }
   }
 

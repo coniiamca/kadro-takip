@@ -18,7 +18,11 @@
         "places": [
           "Alanya"
         ],
-        "code": "102010584"
+        "code": "102010584",
+        "notes": [
+          "temizlik",
+          "vardiyalı"
+        ]
       },
       {
         "name": "Destek Personeli (temizlik) · DSİ",
@@ -29,7 +33,11 @@
         "places": [
           "Finike"
         ],
-        "code": "102010591"
+        "code": "102010591",
+        "notes": [
+          "temizlik",
+          "vardiyalı"
+        ]
       },
       {
         "name": "Destek Personeli (temizlik) · DSİ",
@@ -40,7 +48,11 @@
         "places": [
           "Manavgat"
         ],
-        "code": "102010598"
+        "code": "102010598",
+        "notes": [
+          "temizlik",
+          "vardiyalı"
+        ]
       },
       {
         "name": "Destek Personeli (temizlik) · TÜİK",
@@ -51,7 +63,10 @@
         "places": [
           "Antalya Merkez"
         ],
-        "code": "102011277"
+        "code": "102011277",
+        "notes": [
+          "temizlik"
+        ]
       }
     ],
     "rolesNote": "Lise tablosunda (Tablo-1) büro, sekreterlik ya da VHKİ kadrosu yok. Antalya’da yalnızca bu dört kadro var ve öncelikli görev temizlik.",
@@ -79,7 +94,37 @@
         "Bir kadroya yerleşen aday, aynı KPSS puanıyla sonraki alımlara başvuramaz (Kılavuz 1.5)",
         "DSİ kadrolarında vardiyalı çalışma koşulu da var (7248)",
         "Kodları tercih ekranında kılavuzdaki Tablo-1 ile karşılaştırın"
+      ],
+      "checks": [
+        {
+          "k": "konum",
+          "s": "ok",
+          "t": "Antalya: Alanya, Finike, Manavgat, Antalya Merkez"
+        },
+        {
+          "k": "kadro",
+          "s": "uyari",
+          "t": "Büro kadrosu yok; dört kadro da destek personeli (temizlik)"
+        },
+        {
+          "k": "ogrenim",
+          "s": "ok",
+          "t": "Lisenin herhangi bir alanından mezun olmak yeterli (2001)"
+        },
+        {
+          "k": "puan",
+          "s": "ok",
+          "t": "P94 puanıyla, sınavsız ve mülakatsız yerleştirme (puanınız 76)"
+        },
+        {
+          "k": "belge",
+          "s": "uyari",
+          "t": "Yerleşen aday aynı KPSS puanını sonraki alımlarda kullanamaz (Kılavuz 1.5)"
+        }
       ]
-    }
+    },
+    "central": "2026/2",
+    "centralEvent": true,
+    "deadlineTime": "23:59"
   }
 ]
