@@ -28,6 +28,8 @@ GitHub Actions (her gün)
 
 Arayüz (`site/`) derleme gerektirmeyen düz HTML/CSS/JS'tir. Başvuru durumu, notlar ve belge listesi yalnızca kullanılan cihazın tarayıcısında saklanır; depoya ya da başka bir yere gönderilmez. Cihaz değiştirirken Ayarlar → "Yedeği indir / yükle" kullanılır.
 
+Tasarım: en acil ilan, kalkış saati gibi son başvuru saatini gösteren bir "kapanış bileti"dir. Yeşil size uyanı, turuncu zamanı anlatır; iş türleri aynı açıklıkta soluk tonlarla ayrılır (`styles.css` başındaki değişkenler). Yazı tipi Instrument Sans, `site/fonts/` içinden gelir (SIL Open Font License, `OFL.txt`); dışarıya istek yapılmaz. Kabuk dosyalarından biri değişince `site/sw.js` içindeki `VERSION` artırılmalıdır.
+
 ## Profili değiştirmek
 
 `collector/profile.json`:

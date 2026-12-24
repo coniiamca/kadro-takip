@@ -98,7 +98,8 @@ function buildSummary(summary, body) {
 
 function normalizeItem(raw, source, today) {
   const sector = source.sector === 'ozel' || raw.sector === 'ozel' ? 'ozel' : 'kamu';
-  const title = (sector === 'kamu' ? tidyTitle(cleanText(raw.title)) : cleanText(raw.title)).slice(0, 220);
+  // Kaynak site "PART TIME" sözünü Türkçe kurala göre küçültünce "Part Tıme" oluyor
+  const title = (sector === 'kamu' ? tidyTitle(cleanText(raw.title)) : cleanText(raw.title).replace(/(part|full)([ -])tıme/gi, (_, a, b) => `${a}${b}Time`)).slice(0, 220);
   const url = canonicalUrl(raw.url);
   if (!title || !url || !/^https?:/i.test(url)) return null;
   const body = cleanText(raw.body).slice(0, 30000);

@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'icons');
-const BG = [11, 110, 127], WHITE = [255, 255, 255], AMBER = [242, 180, 65];
+const BRAND = [12, 87, 81], WHITE = [255, 255, 255], SUN = [242, 107, 43], TOP = [22, 112, 106], END = [8, 50, 48];
 
 const sdRoundRect = (px, py, cx, cy, hw, hh, r) => {
   const qx = Math.abs(px - cx) - (hw - r), qy = Math.abs(py - cy) - (hh - r);
@@ -19,12 +19,16 @@ const sdSeg = (px, py, ax, ay, bx, by) => {
 };
 // 512 birimlik tuvalde bir noktanın rengi
 function colorAt(x, y) {
-  let c = BG;
-  if (sdRoundRect(x, y, 256, 256, 108, 132, 34) <= 0) c = WHITE;
-  if (Math.min(sdSeg(x, y, 202, 262, 240, 300), sdSeg(x, y, 240, 300, 310, 216)) <= 15) c = BG;
-  const d = Math.hypot(x - 358, y - 138);
-  if (d <= 48) c = BG;
-  if (d <= 36) c = AMBER;
+  const t = Math.max(0, Math.min(1, (x * 0.55 + y) / (512 * (0.55 * 0.55 + 1))));
+  const base = TOP.map((v, i) => v + (END[i] - v) * t);
+  let c = base;
+  const notch = Math.min(Math.hypot(x - 144, y - 325), Math.hypot(x - 368, y - 325)) <= 27;
+  if (!notch && sdRoundRect(x, y, 256, 256, 112, 140, 34) <= 0) c = WHITE;
+  for (let k = 0; k < 6; k++) if (Math.hypot(x - (194.5 + k * 24.6), y - 325) <= 5) c = [172, 199, 197]; // koparma çizgisi
+  if (Math.min(sdSeg(x, y, 204, 218, 242, 256), sdSeg(x, y, 242, 256, 310, 180)) <= 15) c = BRAND;
+  const d = Math.hypot(x - 366, y - 128);
+  if (d <= 50) c = base;
+  if (d <= 35) c = SUN;
   return c;
 }
 function render(size) {

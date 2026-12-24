@@ -160,7 +160,7 @@ const fold = (s) => str(s).toLocaleLowerCase('tr-TR')
 
 /* ---------- Tarihler ---------- */
 const fmtLong = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
-const fmtFull = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long' });
+const fmtDay = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' });
 const fmtShort = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'short' });
 const fmtDayMonth = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long' });
 const fmtTime = new Intl.DateTimeFormat('tr-TR', { hour: '2-digit', minute: '2-digit' });
@@ -185,7 +185,13 @@ function leftText(ms) {
   return hr ? `${hr} sa ${min % 60} dk` : `${min} dk`;
 }
 /* Canlı geri sayım: metin düzenli olarak yenilenir (dosya sonundaki tick) */
-const countdown = (l) => { const e = endOf(l); return h('b', { 'data-until': e.getTime() }, leftText(e - Date.now())); };
+function paintLeft(el, text) {
+  if (el.dataset.t === text) return;
+  el.dataset.t = text;
+  // "20 sa 27 dk" → rakamlar öne çıkar, birimler küçük yazılır
+  el.replaceChildren(...(/^\d/.test(text) ? text.split(' ').map((p) => (/^\d+$/.test(p) ? p : h('small', null, `${p} `))) : [text]));
+}
+const countdown = (l) => { const e = endOf(l), el = h('b', { 'data-until': e.getTime() }); paintLeft(el, leftText(e - Date.now())); return el; };
 const clockText = (l) => (l.deadlineTime ? l.deadlineTime.replace(':', '.') : '');
 function deadlineInfo(l) {
   const n = daysLeft(l.deadline);
@@ -583,10 +589,10 @@ function jobCard(l, i = 0) {
     h('span', { class: 'jc-top' }, famGlyph(l.family, 'glyph--sm'), when),
     h('span', { class: 'jc-name' }, l.title),
     h('span', { class: 'jc-firm' }, l.institution || 'Firma belirtilmemiş'),
-    h('span', { class: 'jc-place' }, icon(f.remote ? 'house' : 'pin', 'icon--xs'), h('span', null, f.remote ? 'Evden çalışma' : f.district || homeCity())),
-    h('span', { class: 'jc-chips' },
-      f.salary ? h('span', { class: 'jchip jchip--pay' }, f.salary) : null,
-      key ? h('span', { class: 'jchip' + (key[0] ? ` jchip--${key[0]}` : '') }, key[1]) : null));
+    h('span', { class: 'jc-foot' },
+      f.salary ? h('span', { class: 'jc-pay' }, h('span', null, f.salary)) : null,
+      key ? h('span', { class: 'jc-key' + (key[0] ? ` jc-key--${key[0]}` : '') }, h('span', null, key[1])) : null,
+      h('span', { class: 'jc-place' }, icon(f.remote ? 'house' : 'pin', 'icon--xs'), h('span', null, f.remote ? 'Evden çalışma' : f.district || homeCity()))));
   el.style.setProperty('--i', String(Math.min(i, 9)));
   return el;
 }
@@ -606,21 +612,21 @@ function splitName(name) {
 }
 function openDetail(id) { state.detailFromApp = true; location.hash = '#ilan/' + encodeURIComponent(id); }
 
-/* Ayrıntı sayfasındaki kadro satırı */
-function roleRow(r, full = false) {
-  const closed = r.fit === 'kapali';
-  const meta = [r.level ? EDU[r.level] : '', r.count ? `${r.count} kişi` : ''].filter(Boolean).join(' · ');
-  let local = null;
+/* Ayrıntı sayfasındaki kadro satırı: iş, kurum, yer ve kişi sayısı */
+function roleRow(r) {
+  const closed = r.fit === 'kapali', city = homeCity(), n = splitRole(r.name);
+  let where = null;
   if (r.local && !closed) {
-    const city = homeCity();
-    const places = full ? r.places.filter((p) => fold(p) !== fold(city)) : [];
-    local = h('span', { class: 'role-local' }, `${city} ${r.local}`, places.length ? ` (${places.join(', ')})` : '');
-  }
-  const code = full && r.code ? h('button', { class: 'code-btn', type: 'button', 'aria-label': `Tercih kodu ${r.code}. Kopyala`, onclick: () => copyText(r.code, `${r.code} kopyalandı`) }, r.code, icon('copy', 'icon--xs')) : null;
+    const all = !r.count || r.local >= r.count, places = localPlaces(r);
+    where = [h('span', { class: 'role-local' }, places.length ? places.join(', ') : city), ` · ${r.local} kişi`, all ? '' : `, Türkiye geneli ${fmtNum(r.count)}`];
+  } else where = [closed && r.level ? EDU[r.level] : '', r.count ? `${fmtNum(r.count)} kişi` : ''].filter(Boolean).join(' · ');
+  const sub = n.org || n.over;
+  const code = r.code ? h('button', { class: 'code-btn', type: 'button', 'aria-label': `Tercih kodu ${r.code}. Kopyala`, onclick: () => copyText(r.code, `${r.code} kopyalandı`) }, r.code, icon('copy', 'icon--xs')) : null;
   return h('li', { class: `role role--${r.fit || 'none'}` }, closed ? lockGlyph() : jobGlyph(r.name),
     h('span', { class: 'role-body' }, r.fit ? h('span', { class: 'sr-only' }, ROLE_SR[r.fit]) : null,
-      h('span', { class: 'role-name' }, r.name),
-      meta || local ? h('span', { class: 'role-meta' }, meta, meta && local ? ' · ' : '', local) : null),
+      h('span', { class: 'role-name' }, n.main),
+      sub ? h('span', { class: 'role-meta' }, sub) : null,
+      where && where.length ? h('span', { class: 'role-meta' }, where) : null),
     code || (r.fit === 'hedef' ? h('span', { class: 'pill pill--ok pill--plain' }, 'Hedef') : null));
 }
 const OFFICE_NAME_RE = /buro|katip|katib|sekreter|memur|veri|santral|mubasir/;
@@ -657,7 +663,7 @@ function localPlaces(r) {
 function miniRole({ r, s, orgs }) {
   const closed = r.fit === 'kapali';
   const meta = [s.over, closed && r.level ? EDU[r.level] : '', r.count ? `${fmtNum(r.count)} kişi` : '', closed ? '' : [orgs.join(', '), localPlaces(r).join(', ')].filter(Boolean).join(': ')].filter(Boolean).join(' · ');
-  return h('li', { class: 'mini' + (closed ? ' mini--closed' : '') },
+  return h('li', { class: 'mini' + (closed ? ' mini--closed' : ` tone--${jobType(r.name)[1]}`) },
     h('span', { class: 'mini-top' }, closed ? lockGlyph() : jobGlyph(r.name),
       r.local && !closed ? h('span', { class: 'mini-loc' }, `${homeCity()} ${r.local}`) : null),
     h('span', { class: 'mini-name' }, r.fit ? h('span', { class: 'sr-only' }, ROLE_SR[r.fit]) : null, s.main),
@@ -710,29 +716,20 @@ function roleTile(e, i = 0) {
   }
   const due = n == null || isExpired(l) ? null : h('span', { class: 'rt-due' + (n <= 3 ? ' rt-due--urgent' : '') }, icon('clock', 'icon--xs'),
     n === 0 ? 'Bugün' : n === 1 ? 'Yarın' : `${n} gün`, h('span', { class: 'sr-only' }, n > 1 ? ' kaldı' : ' son gün'));
-  const flag = r && r.fit === 'hedef' ? h('span', { class: 'rt-flag' }, icon('star', 'icon--xs'), 'Hedef')
+  const flag = r && r.fit === 'hedef' ? h('span', { class: 'rt-flag' }, icon('star', 'icon--xs'), 'Hedef kadro')
     : !r && wide ? h('span', { class: 'rt-flag' }, icon('checkCircle', 'icon--xs'), 'Uygun') : null;
-  const loc = r && r.local ? h('span', { class: 'rt-loc' }, icon('pin', 'icon--xs'), `${homeCity()} · ${r.local}`, h('span', { class: 'sr-only' }, ' kontenjan'))
-    : e.away ? h('span', { class: 'rt-loc rt-loc--away' }, 'Diğer iller')
-      : h('span', { class: 'rt-loc rt-loc--soft' }, icon('pin', 'icon--xs'), locText(l));
+  const loc = r && r.local ? h('span', { class: 'rt-loc rt-loc--local' }, icon('pin', 'icon--xs'), r.count && r.local < r.count ? `${homeCity()} ${r.local}` : homeCity())
+    : h('span', { class: 'rt-loc' }, e.away ? 'Diğer iller' : locText(l));
   const isNew = l.isNew && itemOf(l.id).seen !== true;
   const countEl = count ? h('span', { class: 'rt-count' }, h('b', null, fmtNum(count)), 'kişi') : r && r.level ? h('span', { class: 'rt-count' }, EDU[r.level]) : null;
-  const inTop = wide && !countEl;
   const el = h('a', { class: `rt tone--${tone}${wide ? ' rt--wide' : ''}${isNew ? ' is-new' : ''}`, href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id },
-    icon(ic, 'rt-bg'),
-    h('span', { class: 'rt-top' }, h('span', { class: 'rt-glyph', 'aria-hidden': 'true' }, icon(ic)), flag, inTop ? loc : null, due),
-    over ? h('span', { class: 'rt-over' }, over) : null,
+    h('span', { class: 'rt-top' }, h('span', { class: 'rt-glyph', 'aria-hidden': 'true' }, icon(ic)), flag, due),
     h('span', { class: 'rt-name' }, main),
-    sub ? h('span', { class: 'rt-inst' }, sub) : null,
-    inTop ? null : h('span', { class: 'rt-foot' }, countEl, loc),
+    sub || over ? h('span', { class: 'rt-inst' }, [over, sub].filter(Boolean).join(' · ')) : null,
+    h('span', { class: 'rt-foot' }, countEl, loc),
     isNew ? h('span', { class: 'sr-only' }, ' Yeni ilan.') : null);
   el.style.setProperty('--i', String(Math.min(i, 9)));
   return el;
-}
-/* Tek kalan küçük kart satırı doldurur; ızgarada boşluk kalmaz */
-function fitTiles(grid) {
-  const small = [...grid.children].filter((el) => !el.classList.contains('rt--wide'));
-  small.forEach((el, i) => el.classList.toggle('rt--fill', small.length % 2 === 1 && i === small.length - 1));
 }
 function locText(l) {
   if (l.scope === 'antalya') return 'Antalya';
@@ -744,10 +741,10 @@ function statusChip(id) {
   const extra = st === 'basvurdum' && it.appliedAt ? ` · ${fmtYmd(it.appliedAt, fmtShort)}` : '';
   return h('span', { class: 'pill pill--accent pill--plain' }, STATUS_LABEL[st] + extra);
 }
-function deadlineEl(info) {
+function deadlineEl(info, withDate = true) {
   const frac = info.days == null || info.days < 0 ? 0 : Math.max(0.07, Math.min(1, info.days / 14));
   return h('span', { class: `deadline deadline--${info.kind}` }, ring(frac),
-    h('span', { class: 'deadline-text' }, info.text), info.date ? h('span', { class: 'deadline-date' }, '· ' + info.date) : null);
+    h('span', { class: 'deadline-text' }, info.text), info.date && withDate ? h('span', { class: 'deadline-date' }, '· ' + info.date) : null);
 }
 const shortSource = (l) => l.sourceName.replace(/\s*\(.*\)\s*$/, '');
 /* Son başvuru tarihi olmayan özel sektör ilanında yayın tarihi gösterilir */
@@ -803,17 +800,17 @@ function card(l) {
   return h('article', { class: `card card--${l.level}${st === 'ilgilenmiyorum' ? ' card--dim' : ''}`, 'data-card-id': l.id },
     h('div', { class: 'card-head' }, oz ? famGlyph(l.family) : glyph(v.inst),
       h('div', { class: 'card-headtext' }, h('span', { class: 'card-inst' }, v.inst),
-        h('span', { class: 'card-sub' }, icon('pin', 'icon--xs'), h('span', null, [oz ? ozelPlace(l) : locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
+        h('span', { class: 'card-sub' }, h('span', null, [oz ? ozelPlace(l) : locText(l), shortSource(l)].filter(Boolean).join(' · ')))),
       quickActions(l)),
     h('h3', { class: 'card-title' }, h('a', { class: 'card-link', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
     middle,
-    h('div', { class: 'card-foot' }, oz && !l.deadline ? postedEl(l) : deadlineEl(info),
-      h('span', { class: 'card-pills' }, l.isNew && !seen ? h('span', { class: 'new-pill' }, 'Yeni') : null, st !== 'yeni' ? statusChip(l.id) : matchBadge(l.level))));
+    h('div', { class: 'card-foot' }, oz && !l.deadline ? postedEl(l) : deadlineEl(info, st === 'yeni'),
+      h('span', { class: 'card-pills' }, l.isNew && !seen && st === 'yeni' ? h('span', { class: 'new-pill' }, 'Yeni') : null, st !== 'yeni' ? statusChip(l.id) : matchBadge(l.level))));
 }
 /* Sıkışık liste satırı: takvim ve "şartına bakılacak" bölümlerinde kullanılır */
-function lrow(l, note = '') {
+function lrow(l, note = '', when = null) {
   const v = display(l), oz = isOzel(l), info = deadlineInfo(l);
-  const side = info.days == null ? (oz ? postedText(l) : '') : info.days === 0 ? `Bugün${clockText(l) ? ' ' + clockText(l) : ''}` : info.days === 1 ? 'Yarın' : info.date;
+  const side = when !== null ? when : info.days == null ? (oz ? postedText(l) : '') : info.days === 0 ? `Bugün${clockText(l) ? ' ' + clockText(l) : ''}` : info.days === 1 ? 'Yarın' : info.date;
   return h('a', { class: 'lrow', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id },
     oz ? famGlyph(l.family, 'glyph--row') : glyph(v.inst, 'glyph--row'),
     h('span', { class: 'lrow-main' }, h('span', { class: 'lrow-title' }, v.title),
@@ -854,7 +851,7 @@ function renderBanner() {
 }
 
 /* ---------- Bugün ---------- */
-function greeting(d) { const hr = d.getHours(); return hr >= 5 && hr < 12 ? 'Günaydın' : hr < 18 ? 'İyi günler' : hr < 23 ? 'İyi akşamlar' : 'İyi geceler'; }
+function greeting(d) { const hr = d.getHours(); return hr < 5 || hr >= 23 ? 'İyi geceler' : hr < 12 ? 'Günaydın' : hr < 18 ? 'İyi günler' : 'İyi akşamlar'; }
 const isLive = (l) => statusOf(l.id) !== 'ilgilenmiyorum';
 const applyTarget = (l) => (isOzel(l) ? l.url : l.applyUrl || l.officialUrl || l.url);
 /* Başvuru bağlantısı: açıldığı hatırlanır, dönünce "Başvurdunuz mu?" diye sorulur */
@@ -881,22 +878,47 @@ function pickHero(open) {
   if (closing.length) return closing[0];
   return rows.filter((l) => l.level === 'uygun' && itemOf(l.id).seen !== true).sort((a, b) => isOzel(a) - isOzel(b) || b.isNew - a.isNew || byScore(a, b))[0] || null;
 }
+/* Kapanış bileti: üstte kalan süre, altta uygunluk ve yapılacak iş */
 function heroCard(l) {
-  const v = display(l), n = daysLeft(l.deadline), near = n != null && n <= 3;
+  const v = display(l), n = daysLeft(l.deadline), near = n != null && n <= 3, end = endOf(l);
   const ok = l.checks.filter((c) => c.s === 'ok').length, warn = l.checks.find((c) => c.s === 'uyari' || c.s === 'yok');
   const kicker = n === 0 ? 'Bugün son gün' : n === 1 ? 'Yarın son gün' : near ? `Son ${n} gün` : l.isNew ? 'Yeni ve size uygun' : 'Size en uygun ilan';
   const place = isOzel(l) ? ozelPlace(l) : locText(l);
-  return h('section', { class: 'hero' + (near ? ' hero--near' : ''), 'aria-labelledby': 'hero-h' },
-    h('div', { class: 'hero-top' }, h('span', { class: 'hero-kicker' }, icon(near ? 'clock' : 'star', 'icon--sm'), kicker),
-      n != null ? h('span', { class: 'hero-left' }, countdown(l), h('span', null, n === 0 && clockText(l) ? `kapanış ${clockText(l)}` : 'kaldı')) : null),
-    h('h2', { class: 'hero-title', id: 'hero-h' }, h('a', { href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, v.title)),
-    h('p', { class: 'hero-sub' }, [v.inst, place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
-    h('ul', { class: 'hero-checks' },
-      ok ? h('li', null, icon('checkCircle', 'icon--sm'), h('span', null, `${ok} şart size uyuyor`)) : null,
-      warn ? h('li', { class: 'is-warn' }, icon('alert', 'icon--sm'), h('span', null, warn.t)) : null),
-    h('div', { class: 'hero-actions' },
-      h('a', { class: 'btn hero-btn', href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id }, 'Ayrıntılara bak'),
-      applyTarget(l) ? applyLink(l, 'btn hero-btn hero-btn--soft', isOzel(l) ? 'İlanı aç' : 'Başvuruya git', icon('external', 'icon--sm')) : null));
+  const link = { href: '#ilan/' + encodeURIComponent(l.id), 'data-open': l.id };
+  let route = null;
+  if (end) {
+    // Yayın gününden kapanışa kadar geçen sürenin oranı; yayın günü bilinmiyorsa son iki hafta esas alınır
+    const from = parseYmd(l.publishedAt), start = from && from < end ? from.getTime() : end.getTime() - 14 * 864e5;
+    const track = h('i');
+    track.style.setProperty('--p', Math.max(.03, Math.min(.97, (Date.now() - start) / (end.getTime() - start))).toFixed(3));
+    route = h('div', { class: 'tk-route' }, h('div', { class: 'tk-track', 'aria-hidden': 'true' }, track),
+      h('p', { class: 'tk-ends' }, h('span', null, from ? `Yayın ${fmtYmd(l.publishedAt, fmtDayMonth)}` : ''),
+        h('span', null, `Kapanış ${n === 0 ? 'bugün' : fmtYmd(l.deadline, fmtDayMonth)} ${clockText(l)}`.trim())));
+  }
+  return h('section', { class: 'tk' + (near ? ' tk--near' : '') + (end ? ' has-clock' : ''), 'aria-labelledby': 'hero-h' },
+    h('div', { class: 'tk-top' },
+      h('div', { class: 'tk-head' }, h('span', { class: 'tk-kicker' }, kicker), h('span', { class: 'tk-org' }, v.inst)),
+      end ? h('p', { class: 'tk-clock' }, countdown(l), h('span', { class: 'sr-only' }, ' kaldı')) : null,
+      h('h2', { class: 'tk-title', id: 'hero-h' }, h('a', link, v.title)),
+      h('p', { class: 'tk-sub' }, [place, l.headcount ? `${fmtNum(l.headcount)} kişi` : ''].filter(Boolean).join(' · ')),
+      route),
+    h('div', { class: 'tk-stub' },
+      ok || warn ? h('ul', { class: 'tk-checks' },
+        ok ? h('li', null, icon('checkCircle'), h('span', null, `${ok} şart size uyuyor`)) : null,
+        warn ? h('li', { class: 'is-warn' }, icon('alert'), h('span', null, warn.t)) : null) : null,
+      h('div', { class: 'tk-actions' },
+        h('a', { class: 'btn btn--primary', ...link }, 'Ayrıntılar'),
+        applyTarget(l) ? applyLink(l, 'btn btn--secondary', isOzel(l) ? 'İlanı aç' : 'Başvuruya git', icon('external')) : null)));
+}
+/* Ana sayfanın başlığı günün özetidir: ne kapanıyor, ne yeni */
+function headline(open, fresh) {
+  const closing = open.filter((l) => daysLeft(l.deadline) === 0 && !APPLIED.has(statusOf(l.id)) && (l.level === 'uygun' || statusOf(l.id) === 'inceliyorum')).length;
+  const qty = (n) => (n === 1 ? 'bir ilan' : `${n} ilan`), time = (t) => h('span', { class: 'hl hl--time' }, t), mark = (t) => h('span', { class: 'hl' }, t);
+  if (closing && fresh.length) return ['Bugün ', time(qty(closing)), ' kapanıyor, ', mark(`${fresh.length} yeni ilan`), ' var.'];
+  if (closing) return ['Bugün ', time(qty(closing)), ' kapanıyor.'];
+  if (fresh.length) return ['Size uyabilecek ', mark(fresh.length === 1 ? 'yeni bir ilan' : `${fresh.length} yeni ilan`), ' var.'];
+  const ok = open.filter((l) => l.level === 'uygun').length;
+  return ok ? ['Yeni ilan yok, ', mark(`${ok} ilan`), ' size açık.'] : ['Bugün yeni ilan yok.'];
 }
 /* Yapılacaklar: kullanıcının kendi kayıtlarından ve son günlerden üretilir */
 function buildTodos(open, heroId, fresh, showFresh) {
@@ -953,12 +975,12 @@ function calendarStrip(items) {
     by.get(n).push(l);
   }
   if (!by.size) return null;
-  const out = h('div', { class: 'panel cal-list' });
+  const out = h('div', { class: 'cal-list' });
   const strip = h('div', { class: 'cal', role: 'group', 'aria-label': 'Son başvuru günleri' });
   const pick = (n) => {
     for (const b of strip.children) b.setAttribute('aria-pressed', String(b.dataset.n === String(n)));
     const rows = by.get(n);
-    out.replaceChildren(...rows.slice(0, 6).map((l) => lrow(l)));
+    out.replaceChildren(...rows.slice(0, 6).map((l) => lrow(l, '', clockText(l)))); // gün zaten seçili; yalnızca saat yazılır
     if (rows.length > 6) out.append(h('p', { class: 'cal-more' }, `+${rows.length - 6} ilan daha`));
   };
   for (let n = 0; n < CAL_DAYS; n++) {
@@ -966,10 +988,10 @@ function calendarStrip(items) {
     strip.append(h('button', { class: 'cal-day' + (n === 0 ? ' is-today' : ''), type: 'button', disabled: !rows, 'data-n': n, 'aria-pressed': 'false',
       'aria-label': `${fmtDayMonth.format(d)}: ${rows ? `${rows.length} son başvuru` : 'son başvuru yok'}`, onclick: () => pick(n) },
     h('span', { class: 'cal-w' }, d.getDate() === 1 ? fmtMonth.format(d) : n === 0 ? 'Bugün' : fmtWeekday.format(d)), h('b', null, String(d.getDate())),
-    h('span', { class: 'cal-n' }, rows ? String(rows.length) : '')));
+    h('span', { class: 'cal-n', 'aria-hidden': 'true' }, rows ? rows.slice(0, 3).map(() => h('i')) : null)));
   }
   pick(Math.min(...by.keys()));
-  return h('div', null, strip, out);
+  return h('div', { class: 'panel cal-panel' }, strip, out);
 }
 const SRC_STATE = { ok: ['', 'Çalışıyor'], onbellek: [' dot--warn', 'Son kayıt kullanıldı'], hata: [' dot--bad', 'Hata'], durduruldu: [' dot--off', 'Durduruldu'] };
 function healthCard(d) {
@@ -981,10 +1003,12 @@ function healthCard(d) {
       h('span', null, [d.generatedAt ? `Son tarama ${relTime(d.generatedAt)}` : '', bad.length ? `eksik: ${bad.map((x) => x.name.replace(/\s*\(.*\)\s*$/, '')).join(', ')}` : ''].filter(Boolean).join(' · '))),
     icon('chevronRight', 'icon--sm lrow-go'));
 }
+const WIDE = window.matchMedia('(min-width: 1080px)');
+WIDE.addEventListener('change', () => { if (state.tab === 'bugun' && state.data) renderCurrent(); });
 function renderBugun(root) {
   const now = new Date();
   state.homeDirty = false; state.homeDay = toYmd(now);
-  if (!state.data) { root.append(viewHead('bugun', greeting(now), fmtFull.format(now)), loadingOrError()); return; }
+  if (!state.data) { root.append(viewHead('bugun', greeting(now), fmtDay.format(now)), loadingOrError()); return; }
   const d = state.data;
   const open = d.listings.filter((l) => isRelevant(l) && !isExpired(l) && isLive(l));
   const kamu = open.filter((l) => !isOzel(l)), ozel = open.filter(isOzel);
@@ -992,7 +1016,11 @@ function renderBugun(root) {
   const nKamu = kamu.filter((l) => l.level === 'uygun').length, nOzel = ozel.filter((l) => l.level === 'uygun').length;
   const lead = nKamu || nOzel ? `Şartları size uyan ${[nKamu ? `${nKamu} kamu` : '', nOzel ? `${nOzel} özel sektör` : ''].filter(Boolean).join(' ve ')} ilanı açık.`
     : open.length ? `${open.length} açık ilanın şartlarına bakmanız gerekiyor.` : 'Bugün açık ilan yok.';
-  root.append(viewHead('bugun', greeting(now), fmtFull.format(now), lead));
+  const head = viewHead('bugun', headline(open, fresh), `${greeting(now)}, ${fmtDay.format(now)}`, lead);
+  head.classList.add('view-head--home');
+  // Geniş ekranda takvim ve yapılacaklar sağ sütuna geçer; telefonda her şey tek sıra akar
+  const wide = WIDE.matches, main = h('div', { class: 'home-main' }), side = wide ? h('div', { class: 'home-side' }) : main;
+  root.append(head, wide ? h('div', { class: 'home-cols' }, main, side) : main);
 
   const showAll = (filters, sort) => () => {
     store.prefs.filters = { ...DEFAULT_FILTERS(), ...filters };
@@ -1004,36 +1032,34 @@ function renderBugun(root) {
     h('div', { class: 'section-head' }, h('h2', { id: id + '-h', tabindex: '-1' }, title, count ? h('span', { class: 'count' }, String(count)) : null), more || null), body);
 
   if (d.generatedAt && (Date.now() - d.generatedAt.getTime()) / 36e5 > STALE_HOURS) {
-    root.append(h('p', { class: 'notice notice--warn' }, icon('info'),
+    main.append(h('p', { class: 'notice notice--warn' }, icon('info'),
       h('span', null, 'Liste bir süredir güncellenmedi. Önemli bir ilanı kaçırmamak için bugün resmî siteleri de kontrol etmenizde fayda var.')));
   }
   const hero = pickHero(open);
-  if (hero) root.append(heroCard(hero));
+  if (hero) main.append(heroCard(hero));
 
   const todos = buildTodos(open, hero && hero.id, fresh, showAll({}, 'yeni'));
-  if (todos.length) root.append(section('sec-yap', 'Yapılacaklar', 0, h('ul', { class: 'panel todos' }, todos.map(todoRow))));
+  if (todos.length) side.append(section('sec-yap', 'Yapılacaklar', 0, h('ul', { class: 'panel todos' }, todos.map(todoRow))));
 
   // Kadro kartları: hangi işlerin arandığı ilana girmeden görünür
   const entries = roleEntries(kamu);
   if (entries.length) {
     const limit = state.allTiles ? entries.length : Math.min(entries.length, entries.slice(0, 6).some(isWideTile) ? 7 : 6);
     const grid = h('div', { class: 'rt-grid' }, entries.slice(0, limit).map(roleTile));
-    fitTiles(grid);
     const more = entries.length > limit ? h('button', { class: 'btn btn--secondary btn--block rt-more', type: 'button' }, `${entries.length - limit} kadro daha göster`) : null;
     if (more) more.addEventListener('click', () => {
       state.allTiles = true;
       grid.append(...entries.slice(limit).map((e, i) => roleTile(e, i)));
-      fitTiles(grid);
       more.remove();
       announce(`${entries.length} kadro gösteriliyor`);
     });
-    root.append(section('sec-kadro', 'Kamu kadroları', 0, h('div', null, grid, more), moreLink('Tümü', showAll({ sektor: ['kamu'] }))));
+    main.append(section('sec-kadro', 'Kamu kadroları', 0, h('div', null, grid, more), moreLink('Tümü', showAll({ sektor: ['kamu'] }))));
   } else {
-    root.append(section('sec-kadro', 'Kamu kadroları', 0, emptyBox('landmark', 'Şu an açık kamu kadrosu yok', 'Kaynaklar her gün taranıyor. Yeni kadro açılınca burada görünür ve bildirim gelir.')));
+    main.append(section('sec-kadro', 'Kamu kadroları', 0, emptyBox('landmark', 'Şu an açık kamu kadrosu yok', 'Kaynaklar her gün taranıyor. Yeni kadro açılınca burada görünür ve bildirim gelir.')));
   }
 
   const cal = calendarStrip(open);
-  if (cal) root.append(section('sec-takvim', 'Son gün takvimi', 0, cal));
+  if (cal) side.append(section('sec-takvim', 'Son gün takvimi', 0, cal));
 
   if (ozel.length) {
     const byFresh = (a, b) => (a.level === 'uygun' ? 0 : 1) - (b.level === 'uygun' ? 0 : 1) || (b.publishedAt || '').localeCompare(a.publishedAt || '') || b.score - a.score;
@@ -1045,7 +1071,7 @@ function renderBugun(root) {
     const mixed = [];
     const longest = Math.max(0, ...fams.map((f) => f.items.length));
     for (let i = 0; i < longest; i++) for (const f of fams) if (f.items[i]) mixed.push(f.items[i]);
-    const perPage = window.matchMedia('(min-width: 760px)').matches ? 8 : 6;
+    const perPage = 6;
     const grid = h('div', { class: 'jc-grid' });
     const allBtn = h('button', { class: 'btn btn--secondary btn--block rt-more', type: 'button' });
     const chipRow = h('div', { class: 'fam-row', role: 'group', 'aria-label': 'İş alanı' });
@@ -1064,18 +1090,18 @@ function renderBugun(root) {
       onclick: () => { state.homeFam = id; paint(); announce(`${label}: ${count} ilan`); } }, label, h('span', { class: 'fam-n' }, String(count)));
     chipRow.append(famChip('', 'Tümü', ozel.length), ...fams.map((f) => famChip(f.id, f.short, f.items.length)));
     paint();
-    root.append(section('sec-ozel', 'Özel sektör', ozel.length, h('div', null, chipRow, grid, allBtn, sites)));
+    main.append(section('sec-ozel', 'Özel sektör', ozel.length, h('div', null, chipRow, grid, allBtn, sites)));
   }
 
   // Kesinleşmeyen kamu ilanları: her satırda ilanda neye bakılacağı yazar
   const check = kamu.filter((l) => l.level === 'incele' && (!hero || l.id !== hero.id)).sort(byScore);
   if (check.length) {
-    root.append(section('sec-kontrol', 'Şartına bakılacak kamu ilanları', check.length,
+    main.append(section('sec-kontrol', 'Şartına bakılacak kamu ilanları', check.length,
       h('div', { class: 'panel' }, check.slice(0, 6).map((l) => lrow(l, openQuestion(l)))),
       check.length > 6 ? moreLink('Tümü', showAll({ sektor: ['kamu'], uygunluk: ['incele'] })) : null));
   }
   const health = healthCard(d);
-  if (health) root.append(h('div', { class: 'section' }, health));
+  if (health) side.append(h('div', { class: 'section' }, health));
 }
 
 /* ---------- İlanlar ---------- */
@@ -1254,7 +1280,7 @@ function renderBelgeler(root) {
 function applyTheme() {
   const t = store.prefs.theme, root = document.documentElement;
   if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t); else root.removeAttribute('data-theme');
-  const colors = { light: '#F2F2F7', dark: '#000000' };
+  const colors = { light: '#F2F5F3', dark: '#0A1211' };
   for (const m of document.querySelectorAll('meta[data-theme-color]')) m.setAttribute('content', colors[t === 'system' ? m.dataset.themeColor : t]);
 }
 function segmented(name, options, value, onChange, cols) {
@@ -1445,7 +1471,7 @@ function buildDetail(l) {
     fact('Öğrenim', eduMin ? EDU[eduMin] : '—', eduMin ? (eduMin === 'ilk' || eduMin === 'lise' ? 'yeterli' : 'en az') : f.detail ? 'Şart belirtilmemiş' : 'İlanda yazıyor'),
     f.remote ? fact('Konum', 'Evden', 'şehir fark etmez') : fact('Konum', f.district || homeCity(), f.district ? homeCity() : f.multiCity ? 've başka iller' : ''))
     : h('dl', { class: 'facts' },
-      fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', l.deadline ? info.text : 'İlandan kontrol edin', dueTone),
+      fact('Son tarih', l.deadline ? fmtShort.format(parseYmd(l.deadline)) : '—', !l.deadline ? 'İlandan kontrol edin' : info.days === 0 ? `bugün ${clockText(l)}`.trim() : info.text, dueTone),
       fact('Alınacak', l.headcount ? fmtNum(l.headcount) : roleCount ? String(roleCount) : '—', l.headcount ? 'kişi' : roleCount ? 'kadro' : 'İlanda yazıyor'),
       fact('Konum', l.scope === 'antalya' ? homeCity() : l.scope === 'ulusal' ? 'Türkiye' : (l.cities[0] || 'Diğer il'),
         localSum ? `${localSum} kontenjan` : l.scope === 'ulusal' ? 'geneli' : l.scope === 'diger' && l.cities.length > 1 ? `+${l.cities.length - 1} il` : ''));
@@ -1475,11 +1501,11 @@ function buildDetail(l) {
   if (l.roles.length) {
     const unknown = l.roles.filter((r) => !r.fit), closed = orderedRoles(l).filter((r) => r.fit === 'kapali');
     rolesEl = h('div', { class: 'roles' });
-    if (mine.length) rolesEl.append(h('p', { class: 'role-group' }, 'Lise mezununa açık'), h('ul', { class: 'role-list' }, mine.map((r) => roleRow(r, true))));
-    if (unknown.length) rolesEl.append(h('ul', { class: 'role-list' }, unknown.map((r) => roleRow(r, true))));
+    if (mine.length) rolesEl.append(h('p', { class: 'role-group' }, 'Lise mezununa açık'), h('ul', { class: 'role-list' }, mine.map((r) => roleRow(r))));
+    if (unknown.length) rolesEl.append(h('ul', { class: 'role-list' }, unknown.map((r) => roleRow(r))));
     if (closed.length) rolesEl.append(h('details', { class: 'more-roles', open: !mine.length && !unknown.length },
       h('summary', null, `Önlisans ya da lisans isteyen ${closed.length} kadro`, icon('chevronDown', 'icon--sm')),
-      h('ul', { class: 'role-list' }, closed.map((r) => roleRow(r, true)))));
+      h('ul', { class: 'role-list' }, closed.map((r) => roleRow(r)))));
     const codes = l.roles.map((r) => r.code).filter(Boolean);
     if (codes.length > 1) rolesEl.append(h('button', { class: 'codes-all', type: 'button', onclick: () => copyText(codes.join('\n'), `${codes.length} tercih kodu kopyalandı`) }, icon('copy', 'icon--sm'), 'Tüm tercih kodlarını kopyala'));
     if (l.rolesNote) rolesEl.append(h('p', { class: 'roles-more' }, l.rolesNote));
@@ -1741,8 +1767,7 @@ document.addEventListener('visibilitychange', () => {
 /* Geri sayımlar */
 function tick() {
   for (const el of document.querySelectorAll('[data-until]')) {
-    const t = leftText(Number(el.dataset.until) - Date.now());
-    if (el.textContent !== t) el.textContent = t;
+    paintLeft(el, leftText(Number(el.dataset.until) - Date.now()));
   }
 }
 setInterval(tick, 15000);
