@@ -1,0 +1,414 @@
+{
+ "savedAt": "2026-12-24",
+ "items": [
+  {
+   "idKey": "elemanonline:6b23ccd2afbb0378eb5a7114",
+   "title": "Ön Muhasebe Personeli",
+   "institution": "İnovatech Otomasyon Elektrik San. Ve Tic. Ltd. Şti.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6b23ccd2afbb0378eb5a7114",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6b23ccd2afbb0378eb5a7114",
+   "publishedAt": "2026-12-17",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "salary": null,
+    "edu": [
+     "lise"
+    ],
+    "exp": "var",
+    "expYears": 3,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6b1ffcbfafbb0378ebe946ed",
+   "title": "Müşteri Temsilcisi",
+   "institution": "Nedim Özcan",
+   "url": "https://www.elemanonline.com.tr/is-ilani/musteri-temsilcisi/6b1ffcbfafbb0378ebe946ed",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/musteri-temsilcisi/6b1ffcbfafbb0378ebe946ed",
+   "publishedAt": "2026-12-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": true,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": "Remote",
+    "district": null,
+    "branch": null,
+    "salary": "30.000 TL",
+    "age": [
+     25,
+     41
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6b1bd32aafbb0378eb8bfc60",
+   "title": "Müşteri İlişkileri Uzmanı",
+   "institution": "Traveltourshop",
+   "url": "https://www.elemanonline.com.tr/is-ilani/musteri-iliskileri-uzmani/6b1bd32aafbb0378eb8bfc60",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/musteri-iliskileri-uzmani/6b1bd32aafbb0378eb8bfc60",
+   "publishedAt": "2026-12-11",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Serik",
+    "branch": null,
+    "salary": null,
+    "lang": [
+     "İngilizce"
+    ],
+    "langPref": [
+     "Rusça",
+     "Almanca",
+     "Yabancı dil"
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6b13b2328a2061552ad14e15",
+   "title": "Ön Muhasebe Personeli",
+   "institution": "İnovatech Otomasyon Elektrik San. Ve Tic. Ltd. Şti.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6b13b2328a2061552ad14e15",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6b13b2328a2061552ad14e15",
+   "publishedAt": "2026-12-05",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "salary": null,
+    "edu": [
+     "lise"
+    ],
+    "exp": "var",
+    "expYears": 3,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6ae994cc4701e9810bf04b83",
+   "title": "Çağrı Merkezi Personeli",
+   "institution": "G&d Araştırma",
+   "url": "https://www.elemanonline.com.tr/is-ilani/cagri-merkezi-personeli/6ae994cc4701e9810bf04b83",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/cagri-merkezi-personeli/6ae994cc4701e9810bf04b83",
+   "publishedAt": "2026-11-03",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": true,
+   "facts": {
+    "work": "Freelance",
+    "model": "Remote",
+    "district": null,
+    "branch": null,
+    "salary": null,
+    "exp": "yok",
+    "age": [
+     18,
+     57
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6ad87f0f4701e9810bf21904",
+   "title": "Muhasebe Elemanı",
+   "institution": "Smmm Eyüp Gümüş",
+   "url": "https://www.elemanonline.com.tr/is-ilani/muhasebe-elemani/6ad87f0f4701e9810bf21904",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/muhasebe-elemani/6ad87f0f4701e9810bf21904",
+   "publishedAt": "2026-10-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "salary": null,
+    "exp": "var",
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6ad76c824701e9810be26315",
+   "title": "Ön Muhasebe Personeli",
+   "institution": "Aef Jeneratör San A.ş.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6ad76c824701e9810be26315",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/on-muhasebe-personeli/6ad76c824701e9810be26315",
+   "publishedAt": "2026-10-20",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Döşemealtı",
+    "branch": null,
+    "salary": null,
+    "exp": "var",
+    "expYears": 1,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6ad6375d4701e9810bcfcda3",
+   "title": "Uçak Bilet Satış Ofis Personeli",
+   "institution": "Bdt Belek Doğa Tur",
+   "url": "https://www.elemanonline.com.tr/is-ilani/ucak-bilet-satis-ofis-personeli/6ad6375d4701e9810bcfcda3",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/ucak-bilet-satis-ofis-personeli/6ad6375d4701e9810bcfcda3",
+   "publishedAt": "2026-10-20",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Serik",
+    "branch": null,
+    "salary": null,
+    "exp": "var",
+    "expYears": 1,
+    "age": [
+     24,
+     38
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6abcb3898b89edcfa8e0eeee",
+   "title": "Ofis Elemanı",
+   "institution": "Hakan Gayrimenkul",
+   "url": "https://www.elemanonline.com.tr/is-ilani/ofis-elemani/6abcb3898b89edcfa8e0eeee",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/ofis-elemani/6abcb3898b89edcfa8e0eeee",
+   "publishedAt": "2026-09-30",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "salary": "29.000 TL",
+    "age": [
+     30,
+     42
+    ],
+    "service": true,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6ab5387b1e94a151c8d15861",
+   "title": "Backoffice Personeli",
+   "institution": "724 Teknoloji",
+   "url": "https://www.elemanonline.com.tr/is-ilani/backoffice-personeli/6ab5387b1e94a151c8d15861",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/backoffice-personeli/6ab5387b1e94a151c8d15861",
+   "publishedAt": "2026-09-24",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "salary": null,
+    "eduPref": true,
+    "exp": "var",
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6a846d8af3fadc97c29cf677",
+   "title": "Muhasebe Elemanı",
+   "institution": "Erlab Laboratuar Sistemleri",
+   "url": "https://www.elemanonline.com.tr/is-ilani/muhasebe-elemani/6a846d8af3fadc97c29cf677",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/muhasebe-elemani/6a846d8af3fadc97c29cf677",
+   "publishedAt": "2026-08-18",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "salary": null,
+    "edu": [
+     "lise",
+     "onlisans",
+     "lisans"
+    ],
+    "age": [
+     18,
+     35
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6a7eec02f3fadc97c231a205",
+   "title": "Uçak Bilet Satış Ofis Personeli",
+   "institution": "Bdt Belek Doğa Tur",
+   "url": "https://www.elemanonline.com.tr/is-ilani/ucak-bilet-satis-ofis-personeli/6a7eec02f3fadc97c231a205",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/ucak-bilet-satis-ofis-personeli/6a7eec02f3fadc97c231a205",
+   "publishedAt": "2026-08-14",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Serik",
+    "branch": null,
+    "salary": null,
+    "exp": "var",
+    "expYears": 1,
+    "age": [
+     24,
+     38
+    ],
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6a7ae1e5f3fadc97c2ddf444",
+   "title": "Ofis Personeli",
+   "institution": "Salih Işık Güneş Enerji Sist.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/ofis-personeli/6a7ae1e5f3fadc97c2ddf444",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/ofis-personeli/6a7ae1e5f3fadc97c2ddf444",
+   "publishedAt": "2026-08-11",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": null,
+    "salary": null,
+    "service": true,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6a79bab2f3fadc97c2ce315b",
+   "title": "Sekreter",
+   "institution": "Ekin Tarım Tic. Ltd. Şti.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/sekreter/6a79bab2f3fadc97c2ce315b",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/sekreter/6a79bab2f3fadc97c2ce315b",
+   "publishedAt": "2026-08-10",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Döşemealtı",
+    "branch": null,
+    "salary": null,
+    "age": [
+     20,
+     30
+    ],
+    "service": true,
+    "detail": true,
+    "v": 3
+   }
+  },
+  {
+   "idKey": "elemanonline:6a7602ddf3fadc97c298194f",
+   "title": "Ofis & Ön Büro Elemanı",
+   "institution": "Özkan Peyzaj İnşaat A.ş.",
+   "url": "https://www.elemanonline.com.tr/is-ilani/ofis-on-buro-elemani/6a7602ddf3fadc97c298194f",
+   "applyUrl": "https://www.elemanonline.com.tr/is-ilani/ofis-on-buro-elemani/6a7602ddf3fadc97c298194f",
+   "publishedAt": "2026-08-08",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Konyaaltı",
+    "branch": null,
+    "salary": null,
+    "detail": true,
+    "v": 3
+   }
+  }
+ ]
+}

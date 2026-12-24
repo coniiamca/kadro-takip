@@ -15,34 +15,47 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
+    "district": "Muratpaşa",
     "branch": null,
-    "edu": null,
-    "eduPref": false,
+    "salary": null,
     "exp": "var",
     "expYears": 3,
-    "lang": [],
-    "langPref": [],
     "age": [
      18,
      40
     ],
-    "male": false,
-    "driving": false,
-    "office": false,
     "detail": true,
-    "multiCity": false,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-01-23",
-    "v": 2,
-    "remote": false,
-    "local": true,
+    "v": 3,
+    "until": "2027-01-23"
+   }
+  },
+  {
+   "idKey": "elemannet:4826279",
+   "title": "Döviz Bürosu Gişe Görevlisi - Antalya",
+   "institution": "HIŞIM GRUP",
+   "url": "https://www.eleman.net/is-ilani/doviz-burosu-gise-gorevlisi-antalya-i4826279",
+   "applyUrl": "https://www.eleman.net/is-ilani/doviz-burosu-gise-gorevlisi-antalya-i4826279",
+   "publishedAt": "2026-12-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
     "salary": null,
-    "count": null
+    "edu": [
+     "lise"
+    ],
+    "detail": true,
+    "v": 3,
+    "until": "2027-12-16"
    }
   },
   {
@@ -59,38 +72,25 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "district": "Muratpaşa",
     "work": "Tam Zamanlı",
     "model": null,
+    "district": "Muratpaşa",
     "branch": null,
+    "salary": null,
     "edu": [
      "lise",
      "onlisans",
      "lisans"
     ],
-    "eduPref": false,
     "exp": "var",
     "expYears": 1,
-    "lang": [],
-    "langPref": [],
     "age": [
      23,
      40
     ],
-    "male": false,
-    "driving": false,
-    "office": false,
     "detail": true,
-    "multiCity": false,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-01-06",
-    "v": 2,
-    "remote": false,
-    "local": true,
-    "salary": null,
-    "count": null
+    "v": 3,
+    "until": "2027-01-06"
    }
   },
   {
@@ -107,33 +107,17 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "district": "Korkuteli",
     "work": "Tam Zamanlı",
     "model": null,
+    "district": "Korkuteli",
     "branch": null,
+    "salary": null,
     "edu": [
      "lise"
     ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
     "detail": true,
-    "multiCity": false,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-12-03",
-    "v": 2,
-    "remote": false,
-    "local": true,
-    "salary": null,
-    "count": null
+    "v": 3,
+    "until": "2027-12-03"
    }
   },
   {
@@ -168,7 +152,7 @@
     ],
     "male": true,
     "detail": true,
-    "v": 2,
+    "v": 3,
     "until": "2027-12-11"
    }
   }
