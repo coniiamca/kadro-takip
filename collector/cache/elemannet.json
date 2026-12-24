@@ -2,6 +2,34 @@
  "savedAt": "2026-12-24",
  "items": [
   {
+   "idKey": "elemannet:4830575",
+   "title": "Ön Muhasebe Elemanı",
+   "institution": "Segesta Kitap Kırtasiye Dağıtım",
+   "url": "https://www.eleman.net/is-ilani/on-muhasebe-elemani-i4830575",
+   "applyUrl": "https://www.eleman.net/is-ilani/on-muhasebe-elemani-i4830575",
+   "publishedAt": "2026-12-24",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Muratpaşa",
+    "branch": null,
+    "salary": null,
+    "exp": "var",
+    "expYears": 3,
+    "age": [
+     18,
+     40
+    ],
+    "detail": true
+   }
+  },
+  {
    "idKey": "elemannet:4821380",
    "title": "Ön Büro Halkla İlişkiler Görevlisi",
    "institution": "Özel Renk Eğitim Kurumları",
