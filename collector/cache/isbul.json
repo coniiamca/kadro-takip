@@ -2,49 +2,6 @@
  "savedAt": "2026-12-25",
  "items": [
   {
-   "idKey": "isbul:faba-demirciler-celik-konstruksyon-imalat-on-muhasebe-elemani-102097",
-   "title": "Ön Muhasebe Elemanı",
-   "institution": "FABA DEMIRCILER ÇELIK KONSTRÜKSYON IMALAT MONT.LTD.ŞTİ.",
-   "url": "https://www.isbul.net/is-ilani/faba-demirciler-celik-konstruksyon-imalat-on-muhasebe-elemani-102097",
-   "applyUrl": "https://www.isbul.net/is-ilani/faba-demirciler-celik-konstruksyon-imalat-on-muhasebe-elemani-102097",
-   "publishedAt": "2026-12-09",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "district": "Kepez",
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Hizmet",
-    "edu": [
-     "onlisans"
-    ],
-    "eduPref": false,
-    "exp": "var",
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": false,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-02-07",
-    "v": 3,
-    "remote": false,
-    "local": true,
-    "salary": "45.000–50.000 TL",
-    "count": null
-   }
-  },
-  {
    "idKey": "isbul:t-s-s-turizm-ofis-elemani-101145",
    "title": "Ofis Elemanı",
    "institution": "NİVELMANN OTELCİLİK TURİZM İNŞAAT AŞ.",
@@ -131,49 +88,6 @@
    }
   },
   {
-   "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
-   "title": "Home Office İnsan Kaynakları",
-   "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
-   "url": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
-   "applyUrl": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
-   "publishedAt": "2026-12-21",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": true,
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "İnsan Kaynakları",
-    "edu": [
-     "ilk"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": true,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-02-09",
-    "v": 3,
-    "remote": true,
-    "local": true,
-    "salary": null,
-    "count": 3
-   }
-  },
-  {
    "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
    "title": "Home Office Çağrı Merkezi Personeli",
    "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
@@ -217,6 +131,49 @@
    }
   },
   {
+   "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
+   "title": "Home Office İnsan Kaynakları",
+   "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
+   "url": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
+   "applyUrl": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
+   "publishedAt": "2026-12-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": true,
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "İnsan Kaynakları",
+    "edu": [
+     "ilk"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": "2027-02-09",
+    "v": 3,
+    "remote": true,
+    "local": true,
+    "salary": null,
+    "count": 3
+   }
+  },
+  {
    "idKey": "isbul:levent-form-kurs-call-canter-101215",
    "title": "Call Center",
    "institution": "SIHHAT ÖZEL ÖĞRETİM LTD.ŞTİ",
@@ -242,49 +199,6 @@
     "detail": true,
     "v": 3,
     "until": "2027-01-31"
-   }
-  },
-  {
-   "idKey": "isbul:faba-demirciler-celik-konstruksyon-imalat-musteri-temsilcisi-102090",
-   "title": "Müşteri Temsilcisi",
-   "institution": "FABA DEMIRCILER ÇELIK KONSTRÜKSYON IMALAT MONT.LTD.ŞTİ.",
-   "url": "https://www.isbul.net/is-ilani/faba-demirciler-celik-konstruksyon-imalat-musteri-temsilcisi-102090",
-   "applyUrl": "https://www.isbul.net/is-ilani/faba-demirciler-celik-konstruksyon-imalat-musteri-temsilcisi-102090",
-   "publishedAt": "2026-12-09",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": true,
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Hizmet",
-    "edu": [
-     "onlisans"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": true,
-    "sales": false,
-    "commission": false,
-    "service": false,
-    "until": "2027-02-07",
-    "v": 3,
-    "remote": false,
-    "local": true,
-    "salary": "35.000–40.000 TL",
-    "count": null
    }
   },
   {
