@@ -88,49 +88,6 @@
    }
   },
   {
-   "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
-   "title": "Home Office Çağrı Merkezi Personeli",
-   "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
-   "url": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
-   "applyUrl": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
-   "publishedAt": "2026-12-21",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": true,
-   "facts": {
-    "district": null,
-    "work": "Tam Zamanlı",
-    "model": null,
-    "branch": "Çağrı Merkezi",
-    "edu": [
-     "ilk"
-    ],
-    "eduPref": false,
-    "exp": null,
-    "expYears": null,
-    "lang": [],
-    "langPref": [],
-    "age": null,
-    "male": false,
-    "driving": false,
-    "office": false,
-    "detail": true,
-    "multiCity": true,
-    "sales": true,
-    "commission": false,
-    "service": false,
-    "until": "2027-02-07",
-    "v": 3,
-    "remote": true,
-    "local": true,
-    "salary": "30.000–35.000 TL",
-    "count": null
-   }
-  },
-  {
    "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-servisi-home-office-insan-kaynaklari-102239",
    "title": "Home Office İnsan Kaynakları",
    "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
@@ -171,6 +128,49 @@
     "local": true,
     "salary": null,
     "count": 3
+   }
+  },
+  {
+   "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
+   "title": "Home Office Çağrı Merkezi Personeli",
+   "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
+   "url": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
+   "applyUrl": "https://www.isbul.net/is-ilani/ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
+   "publishedAt": "2026-12-21",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": true,
+   "facts": {
+    "district": null,
+    "work": "Tam Zamanlı",
+    "model": null,
+    "branch": "Çağrı Merkezi",
+    "edu": [
+     "ilk"
+    ],
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
+    "detail": true,
+    "multiCity": true,
+    "sales": true,
+    "commission": false,
+    "service": false,
+    "until": "2027-02-07",
+    "v": 3,
+    "remote": true,
+    "local": true,
+    "salary": "30.000–35.000 TL",
+    "count": null
    }
   },
   {
@@ -270,7 +270,7 @@
    "url": "https://www.isbul.net/is-ilani/bakicibul-muratpasa-antalya-gunduzlu-ofis-asistani-ariyorum-102049",
    "applyUrl": "https://www.isbul.net/is-ilani/bakicibul-muratpasa-antalya-gunduzlu-ofis-asistani-ariyorum-102049",
    "publishedAt": "2026-12-08",
-   "deadline": null,
+   "deadline": "2026-12-26",
    "cities": [
     "Antalya"
    ],
