@@ -2,6 +2,34 @@
  "savedAt": "2026-12-29",
  "items": [
   {
+   "idKey": "isbul:saturnn-global-yapi-insaat-taahhut-ithalat-ve-muhasebe-personeli-102990",
+   "title": "Muhasebe Personeli",
+   "institution": "SATÜRNN GLOBAL YAPI İNŞAAT TAAHHÜT İTHALAT VE İHRACAT LTD. ŞTİ.",
+   "url": "https://www.isbul.net/is-ilani/saturnn-global-yapi-insaat-taahhut-ithalat-ve-muhasebe-personeli-102990",
+   "applyUrl": "https://www.isbul.net/is-ilani/saturnn-global-yapi-insaat-taahhut-ithalat-ve-muhasebe-personeli-102990",
+   "publishedAt": "2026-12-29",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Kepez",
+    "branch": "İnşaat",
+    "salary": null,
+    "edu": [
+     "lisans"
+    ],
+    "exp": "var",
+    "detail": true,
+    "v": 3,
+    "until": "2027-02-27"
+   }
+  },
+  {
    "idKey": "isbul:t-s-s-turizm-ofis-elemani-101145",
    "title": "Ofis Elemanı",
    "institution": "NİVELMANN OTELCİLİK TURİZM İNŞAAT AŞ.",
@@ -278,7 +306,7 @@
    "multiCity": false,
    "facts": {
     "district": "Muratpaşa",
-    "work": null,
+    "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
     "edu": null,
@@ -319,7 +347,7 @@
    "multiCity": false,
    "facts": {
     "district": "Kepez",
-    "work": null,
+    "work": "Tam Zamanlı",
     "model": null,
     "branch": null,
     "edu": null,
@@ -359,7 +387,7 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
-    "work": null,
+    "work": "Tam Zamanlı",
     "model": null,
     "district": "Demre",
     "branch": null,
