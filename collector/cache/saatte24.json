@@ -1,12 +1,12 @@
 {
- "savedAt": "2026-12-29",
+ "savedAt": "2026-12-30",
  "items": [
   {
-   "idKey": "saatte24:6e37cb83-c61f-44a7-adce-70bb2974cc1c",
+   "idKey": "saatte24:fe5dcdaf-3d84-444a-b32b-90858509953f",
    "title": "Muhasebe Personeli",
-   "institution": "Mira Dan. AŞ.",
-   "url": "https://www.24saatteis.com/is-ilani/muhasebe-personeli/antalya/6e37cb83-c61f-44a7-adce-70bb2974cc1c",
-   "applyUrl": "https://www.24saatteis.com/is-ilani/muhasebe-personeli/antalya/6e37cb83-c61f-44a7-adce-70bb2974cc1c",
+   "institution": "Lojistik",
+   "url": "https://www.24saatteis.com/is-ilani/muhasebe-personeli/antalya/fe5dcdaf-3d84-444a-b32b-90858509953f",
+   "applyUrl": "https://www.24saatteis.com/is-ilani/muhasebe-personeli/antalya/fe5dcdaf-3d84-444a-b32b-90858509953f",
    "publishedAt": "2026-03-02",
    "deadline": null,
    "cities": [
@@ -17,7 +17,7 @@
    "facts": {
     "work": null,
     "model": null,
-    "district": "Muratpaşa",
+    "district": null,
     "branch": null,
     "salary": null,
     "exp": "var",

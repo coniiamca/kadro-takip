@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-29",
+ "savedAt": "2026-12-30",
  "items": [
   {
    "idKey": "isbul:saturnn-global-yapi-insaat-taahhut-ithalat-ve-muhasebe-personeli-102990",
@@ -116,6 +116,34 @@
    }
   },
   {
+   "idKey": "isbul:levent-form-kurs-call-canter-101215",
+   "title": "Call Center",
+   "institution": "SIHHAT ÖZEL ÖĞRETİM KURUMLARI VE YAY.SAN.TİC.LTD ŞTİ",
+   "url": "https://www.isbul.net/is-ilani/levent-form-kurs-call-canter-101215",
+   "applyUrl": "https://www.isbul.net/is-ilani/levent-form-kurs-call-canter-101215",
+   "publishedAt": "2026-12-29",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": true,
+   "facts": {
+    "work": "Part Time",
+    "model": null,
+    "district": null,
+    "branch": "Eğitim",
+    "salary": "15.000–20.000 TL",
+    "edu": [
+     "onlisans"
+    ],
+    "sales": true,
+    "detail": true,
+    "v": 3,
+    "until": "2027-01-31"
+   }
+  },
+  {
    "idKey": "isbul:ortak-su-aritma-cihazlari-teknik-home-office-cagri-merkezi-personeli-102125",
    "title": "Home Office Çağrı Merkezi Personeli",
    "institution": "Ortak Su Arıtma Cihazları Teknik Servisi",
@@ -202,34 +230,6 @@
    }
   },
   {
-   "idKey": "isbul:levent-form-kurs-call-canter-101215",
-   "title": "Call Center",
-   "institution": "SIHHAT ÖZEL ÖĞRETİM LTD.ŞTİ",
-   "url": "https://www.isbul.net/is-ilani/levent-form-kurs-call-canter-101215",
-   "applyUrl": "https://www.isbul.net/is-ilani/levent-form-kurs-call-canter-101215",
-   "publishedAt": "2026-12-15",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": true,
-   "facts": {
-    "work": "Part Time",
-    "model": null,
-    "district": null,
-    "branch": "Eğitim",
-    "salary": "15.000–20.000 TL",
-    "edu": [
-     "onlisans"
-    ],
-    "sales": true,
-    "detail": true,
-    "v": 3,
-    "until": "2027-01-31"
-   }
-  },
-  {
    "idKey": "isbul:ali-guzel-cince-bilen-turkiye-yerel-operasyon-asistani-yari-zamanli-101036",
    "title": "Çince Bilen Türkiye Yerel Operasyon Asistanı (Yarı Zamanlı)",
    "institution": "Ali Güzel",
@@ -257,38 +257,6 @@
     "detail": true,
     "v": 3,
     "until": "2027-01-19"
-   }
-  },
-  {
-   "idKey": "isbul:dizayn-hizmet-muh-ltd-uzaktan-musteri-temsilcisi-100726",
-   "title": "Uzaktan Müşteri Temsilcisi",
-   "institution": "DİZAYN HİZMET ORG.DAY.TÜK.MAL.İNŞ.SAN.LTD.Ş",
-   "url": "https://www.isbul.net/is-ilani/dizayn-hizmet-muh-ltd-uzaktan-musteri-temsilcisi-100726",
-   "applyUrl": "https://www.isbul.net/is-ilani/dizayn-hizmet-muh-ltd-uzaktan-musteri-temsilcisi-100726",
-   "publishedAt": "2026-10-30",
-   "deadline": "2026-12-29",
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": true,
-   "facts": {
-    "work": "Sözleşmeli",
-    "model": null,
-    "district": null,
-    "branch": "Su Arıtma",
-    "salary": null,
-    "remote": true,
-    "local": true,
-    "edu": [
-     "onlisans"
-    ],
-    "sales": true,
-    "commission": true,
-    "count": 10,
-    "detail": true,
-    "v": 3,
-    "until": "2026-12-29"
    }
   },
   {
