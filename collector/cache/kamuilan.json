@@ -1,6 +1,36 @@
 {
- "savedAt": "2026-12-29",
+ "savedAt": "2026-12-30",
  "items": [
+  {
+   "idKey": "ki:ticaret bakanligi|245 personel alacak|2027-01-22",
+   "title": "Ticaret Bakanlığı 245 Personel Alacak",
+   "institution": "Ticaret Bakanlığı",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "officialUrl": "https://kamuilan.sbb.gov.tr/",
+   "deadline": "2027-01-22",
+   "headcount": 245,
+   "summary": "Resmî listede: başvuru 11.01.2027 – 22.01.2027. Şartları sitedeki ilan metninden kontrol edin."
+  },
+  {
+   "idKey": "ki:malatya turgut ozal universitesi|3 sozlesmeli personel alacak|2027-01-13",
+   "title": "Malatya Turgut Özal Üniversitesi 3 Sözleşmeli Personel Alacak",
+   "institution": "Malatya Turgut Özal Üniversitesi",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "officialUrl": "https://kamuilan.sbb.gov.tr/",
+   "deadline": "2027-01-13",
+   "headcount": 3,
+   "summary": "Resmî listede: başvuru 30.12.2026 – 13.01.2027. Şartları sitedeki ilan metninden kontrol edin."
+  },
+  {
+   "idKey": "ki:saglik bakanligi|29061 sozlesmeli personel alacak|2027-01-07",
+   "title": "Sağlık Bakanlığı 29061 Sözleşmeli Personel Alacak",
+   "institution": "Sağlık Bakanlığı",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "officialUrl": "https://kamuilan.sbb.gov.tr/",
+   "deadline": "2027-01-07",
+   "headcount": 29061,
+   "summary": "Resmî listede: başvuru 30.12.2026 – 07.01.2027. Şartları sitedeki ilan metninden kontrol edin."
+  },
   {
    "idKey": "ki:recep tayyip erdogan universitesi|1 sozlesmeli personel alacak|2027-01-12",
    "title": "Recep Tayyip Erdoğan Üniversitesi 1 Sözleşmeli Personel Alacak",
@@ -180,26 +210,6 @@
    "deadline": "2027-01-11",
    "headcount": 15,
    "summary": "Resmî listede: başvuru 28.12.2026 – 11.01.2027. Şartları sitedeki ilan metninden kontrol edin."
-  },
-  {
-   "idKey": "ki:mardin artuklu universitesi|2 sozlesmeli personel alacak|2026-12-29",
-   "title": "Mardin Artuklu Üniversitesi 2 Sözleşmeli Personel Alacak",
-   "institution": "Mardin Artuklu Üniversitesi",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "officialUrl": "https://kamuilan.sbb.gov.tr/",
-   "deadline": "2026-12-29",
-   "headcount": 2,
-   "summary": "Resmî listede: başvuru 15.12.2026 – 29.12.2026. Şartları sitedeki ilan metninden kontrol edin."
-  },
-  {
-   "idKey": "ki:gazi universitesi|20 sozlesmeli personel alacak|2026-12-29",
-   "title": "Gazi Üniversitesi 20 Sözleşmeli Personel Alacak",
-   "institution": "Gazi Üniversitesi",
-   "url": "https://kamuilan.sbb.gov.tr/",
-   "officialUrl": "https://kamuilan.sbb.gov.tr/",
-   "deadline": "2026-12-29",
-   "headcount": 20,
-   "summary": "Resmî listede: başvuru 14.12.2026 – 29.12.2026. Şartları sitedeki ilan metninden kontrol edin."
   },
   {
    "idKey": "ki:ipekyolu kalkinma ajansi|2 sozlesmeli personel alacak|2027-01-20",
