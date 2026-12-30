@@ -129,18 +129,33 @@
    "sector": "ozel",
    "multiCity": true,
    "facts": {
+    "district": null,
     "work": "Part Time",
     "model": null,
-    "district": null,
     "branch": "Eğitim",
-    "salary": "15.000–20.000 TL",
     "edu": [
      "onlisans"
     ],
-    "sales": true,
+    "eduPref": false,
+    "exp": null,
+    "expYears": null,
+    "lang": [],
+    "langPref": [],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
+    "multiCity": true,
+    "sales": true,
+    "commission": false,
+    "service": false,
+    "until": "2027-01-31",
     "v": 3,
-    "until": "2027-01-31"
+    "remote": false,
+    "local": true,
+    "salary": "15.000–20.000 TL",
+    "count": null
    }
   },
   {
