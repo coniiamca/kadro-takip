@@ -2,6 +2,37 @@
  "savedAt": "2027-01-02",
  "items": [
   {
+   "idKey": "isbul:belek-emlak-insaat-resepsiyonist-ofis-karsilama-sorumlusu-103152",
+   "title": "Resepsiyonist -Ofis Karşılama Sorumlusu",
+   "institution": "SELMAN ÜNVER - BELEK EMLAK",
+   "url": "https://www.isbul.net/is-ilani/belek-emlak-insaat-resepsiyonist-ofis-karsilama-sorumlusu-103152",
+   "applyUrl": "https://www.isbul.net/is-ilani/belek-emlak-insaat-resepsiyonist-ofis-karsilama-sorumlusu-103152",
+   "publishedAt": "2027-01-02",
+   "deadline": null,
+   "cities": [
+    "Antalya"
+   ],
+   "sector": "ozel",
+   "multiCity": false,
+   "facts": {
+    "work": "Tam Zamanlı",
+    "model": null,
+    "district": "Serik",
+    "branch": "Gayrimenkul - Emlak",
+    "salary": null,
+    "edu": [
+     "lise"
+    ],
+    "exp": "var",
+    "langPref": [
+     "İngilizce"
+    ],
+    "detail": true,
+    "v": 3,
+    "until": "2027-03-03"
+   }
+  },
+  {
    "idKey": "isbul:saturnn-global-yapi-insaat-taahhut-ithalat-ve-muhasebe-personeli-102990",
    "title": "Muhasebe Personeli",
    "institution": "SATÜRNN GLOBAL YAPI İNŞAAT TAAHHÜT İTHALAT VE İHRACAT LTD. ŞTİ.",
@@ -354,33 +385,6 @@
     "local": true,
     "salary": "36.000 TL",
     "count": null
-   }
-  },
-  {
-   "idKey": "isbul:bakicibul-ofis-asistani-101608",
-   "title": "Gündüzlü Ofis Asistanı",
-   "institution": "Bakicibul.net",
-   "url": "https://www.isbul.net/is-ilani/bakicibul-ofis-asistani-101608",
-   "applyUrl": "https://www.isbul.net/is-ilani/bakicibul-ofis-asistani-101608",
-   "publishedAt": "2026-11-03",
-   "deadline": null,
-   "cities": [
-    "Antalya"
-   ],
-   "sector": "ozel",
-   "multiCity": false,
-   "facts": {
-    "work": "Tam Zamanlı",
-    "model": null,
-    "district": "Demre",
-    "branch": null,
-    "salary": "50.000 TL",
-    "langPref": [
-     "İngilizce"
-    ],
-    "detail": true,
-    "v": 3,
-    "until": "2026-12-26"
    }
   }
  ]
