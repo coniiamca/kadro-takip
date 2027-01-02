@@ -15,21 +15,35 @@
    "sector": "ozel",
    "multiCity": false,
    "facts": {
+    "district": "Serik",
     "work": "Tam Zamanlı",
     "model": null,
-    "district": "Serik",
     "branch": "Gayrimenkul - Emlak",
-    "salary": null,
     "edu": [
      "lise"
     ],
+    "eduPref": false,
     "exp": "var",
+    "expYears": null,
+    "lang": [],
     "langPref": [
      "İngilizce"
     ],
+    "age": null,
+    "male": false,
+    "driving": false,
+    "office": false,
     "detail": true,
+    "multiCity": false,
+    "sales": false,
+    "commission": false,
+    "service": false,
+    "until": "2027-03-03",
     "v": 3,
-    "until": "2027-03-03"
+    "remote": false,
+    "local": true,
+    "salary": null,
+    "count": null
    }
   },
   {
